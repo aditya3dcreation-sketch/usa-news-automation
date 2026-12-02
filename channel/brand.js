@@ -3,8 +3,8 @@
 // Change the name here and re-render to rebrand everything.
 
 const BRAND = {
-  name: 'SAND LEFT',
-  tagline: 'Short animated films about the time you lose — and how to take it back.',
+  name: 'TINY WARS',
+  tagline: 'Short animated films about the small wars you fight every night — and how to win them.',
   schedule: 'NEW FILM EVERY WEEK',
 };
 
@@ -27,12 +27,16 @@ function edgeVignette(ctx, w, h, k = 0.8) {
 }
 
 const ASSETS = {
-  // 800x800, shown as a circle. Hero looking up at his hourglass.
+  // 800x800, shown as a circle. The face-off: hero vs the Feed.
   profile: { w: 800, h: 800, draw(ctx) {
     roomBackdrop(ctx, 800, 800);
-    logoMark(ctx, 400, 250, 230, 0.35);
-    heroHead(ctx, 400, 590, { face: 'determined', s: 2.1, look: 0 });
-    edgeVignette(ctx, 800, 800, 0.6);
+    lightPool(ctx, 250, 470, 420, 'rgba(255,179,71,A)', 0.16);
+    ctx.save(); ctx.translate(560, 0); ctx.scale(0.95, 0.95);
+    feedVillain(ctx, 0, 1080, 0.8, { appear: 1, reach: 0 });
+    ctx.restore();
+    heroHead(ctx, 260, 470, { face: 'determined', s: 2.0, look: 1 });
+    hourglass(ctx, 260, 215, 120, 0.6, 0);
+    edgeVignette(ctx, 800, 800, 0.55);
   } },
 
   // 2560x1440. Safe area for all devices: centre 1546x423.

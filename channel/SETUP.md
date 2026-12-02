@@ -1,4 +1,4 @@
-# Channel setup — SAND LEFT
+# Channel setup — TINY WARS
 
 Saari images `channel/assets/` mein hain. Naam badalna ho to `channel/brand.js` mein `BRAND.name`
 badlo aur `NODE_PATH=$(npm root -g) node engine/brand.js` chalao — sab dobara ban jaayega.
@@ -9,7 +9,7 @@ badlo aur `NODE_PATH=$(npm root -g) node engine/brand.js` chalao — sab dobara 
 1. YouTube kholo → profile photo → **Create a channel**.
 2. **Brand Account** wala option chuno (custom naam). Isse baad mein team/editor add kar sakte ho
    aur channel aapke personal naam se alag rahta hai.
-3. Name: **Sand Left** · Handle: **@sandleftfilms** (Dec 2026 mein khaali tha — jaldi le lo).
+3. Name: **Tiny Wars** · Handle: **@tinywarsanimated** (Dec 2026 mein khaali tha — jaldi le lo).
 
 ## 2. Branding (YouTube Studio → Customization → Branding)
 | Cheez | File | YouTube ki zarurat |
@@ -20,21 +20,24 @@ badlo aur `NODE_PATH=$(npm root -g) node engine/brand.js` chalao — sab dobara 
 
 ## 3. Description (Customization → Basic info) — copy-paste
 ```
-Short animated films about the habits that quietly steal your time — doomscrolling,
-lust, gaming, laziness, overthinking — and the small, hard ways to take it back.
+Every night you fight tiny wars — against your phone, your cravings, your laziness,
+your own head. Nobody sees them. Most of us lose.
+
+Tiny Wars makes short animated films about those fights: doomscrolling, lust, gaming,
+junk food, overthinking — and the small, hard ways to win.
 
 No lectures. No voiceover. Just a short story that hits.
 
-⏳ New film every week.
+⚔️ New film every week.
 ```
 - **Links:** abhi koi nahi. Baad mein Instagram/TikTok jab ban jaaye.
-- **Contact email:** ek alag Gmail banao (jaise sandleftfilms@...) — personal email mat daalo.
+- **Contact email:** ek alag Gmail banao (jaise tinywarsanimated@...) — personal email mat daalo.
 
 ## 4. Settings (Studio → Settings)
 **Channel → Basic info**
 - Country: jahan aap rehte ho (India) — sach likhna zaroori hai, payment/tax isi se hota hai.
 - Keywords:
-  `animated short film, animation, self improvement, discipline, motivation, doomscrolling, dopamine, phone addiction, short film, storytime animation`
+  `tiny wars, animated short film, animation, self improvement, discipline, motivation, doomscrolling, dopamine, phone addiction, short film, storytime animation`
 
 **Channel → Advanced settings**
 - Audience: **"No, set this channel as not made for kids"** ⚠️ ZAROORI.
@@ -47,8 +50,8 @@ No lectures. No voiceover. Just a short story that hits.
 ```
 {one line hook}
 
-Made by Sand Left — short animated films about the time you lose.
-⏳ New film every week. Subscribe if you've lost a few hours too.
+Tiny Wars — short animated films about the small wars you fight every night.
+⚔️ New film every week. Subscribe if you're fighting one too.
 
 #animation #shortfilm #selfimprovement
 ```
