@@ -1,0 +1,90 @@
+{
+  "object": "the pillow",
+  "title": "How you invented the pillow! 🛏️",
+  "description": "Your neck hurt every morning, so you fixed it.",
+  "hashtags": [
+    "#inventions",
+    "#history",
+    "#funfacts",
+    "#shorts"
+  ],
+  "scenes": [
+    {
+      "say": "Every morning you wake up with a neck so stiff you can only look left.",
+      "props": [
+        "😫",
+        "🛏️"
+      ],
+      "tag": "The problem",
+      "fx": "night"
+    },
+    {
+      "say": "So you put your head on a nice, flat rock.",
+      "props": [
+        "🪨",
+        "😴"
+      ],
+      "tag": "Try #1",
+      "fx": "night"
+    },
+    {
+      "say": "Your neck is better. Your head is freezing, and it feels like sleeping on a rock. Because it is.",
+      "props": [
+        "🪨",
+        "🥶"
+      ],
+      "result": "fail"
+    },
+    {
+      "say": "Upgrade. You carve a curved wooden stand to hold up your head.",
+      "props": [
+        "🪵",
+        "😌"
+      ],
+      "tag": "Try #2",
+      "fx": "night"
+    },
+    {
+      "say": "It keeps your hair perfect. It's still a block of wood.",
+      "props": [
+        "🪵",
+        "😑"
+      ],
+      "result": "fail"
+    },
+    {
+      "say": "So you sew a cloth sack and stuff it with straw.",
+      "props": [
+        "🌾",
+        "🧵"
+      ],
+      "tag": "Try #3"
+    },
+    {
+      "say": "Soft! Also itchy. And something is living in it.",
+      "props": [
+        "🌾",
+        "🪳"
+      ],
+      "result": "fail"
+    },
+    {
+      "say": "Last try. You fill the sack with soft feathers instead. Squishy, warm, and bug-free.",
+      "props": [
+        "🪶",
+        "☁️"
+      ],
+      "fx": "sparkle",
+      "result": "win"
+    },
+    {
+      "say": "Congratulations. You just invented the pillow.",
+      "props": [
+        "😴",
+        "💤"
+      ],
+      "fx": "confetti",
+      "outro": true
+    }
+  ]
+}

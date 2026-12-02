@@ -1,0 +1,89 @@
+{
+  "object": "the alarm clock",
+  "title": "How you invented the alarm clock! ⏰",
+  "description": "You kept oversleeping, so you fixed it.",
+  "hashtags": [
+    "#inventions",
+    "#history",
+    "#funfacts",
+    "#shorts"
+  ],
+  "scenes": [
+    {
+      "say": "You overslept. Again. Everyone left for the hunt without you.",
+      "props": [
+        "😴",
+        "🛏️"
+      ],
+      "tag": "The problem",
+      "fx": "night"
+    },
+    {
+      "say": "So you move your bed so the morning sun hits your face.",
+      "props": [
+        "☀️",
+        "🛏️"
+      ],
+      "tag": "Try #1"
+    },
+    {
+      "say": "Great plan. Then winter comes, it's cloudy for a month, and you sleep till noon.",
+      "props": [
+        "☁️",
+        "😴"
+      ],
+      "fx": "snow",
+      "result": "fail"
+    },
+    {
+      "say": "Fine. You get a rooster.",
+      "props": [
+        "🐓"
+      ],
+      "tag": "Try #2"
+    },
+    {
+      "say": "He wakes you up, all right. At three in the morning. Every morning. Forever.",
+      "props": [
+        "🐓",
+        "😵"
+      ],
+      "fx": "night",
+      "result": "fail"
+    },
+    {
+      "say": "So you stick a nail into a candle. When the wax burns down, the nail drops onto a metal plate. Clang!",
+      "props": [
+        "🕯️",
+        "🔩"
+      ],
+      "tag": "Try #3",
+      "fx": "night"
+    },
+    {
+      "say": "It works, but you have to remember to light a fire next to your bed every night.",
+      "props": [
+        "🔥",
+        "🛏️"
+      ],
+      "fx": "heat",
+      "result": "fail"
+    },
+    {
+      "say": "So you swap the candle for a spring-powered clock with gears, and hook it up to a bell.",
+      "props": [
+        "⏰"
+      ],
+      "result": "win"
+    },
+    {
+      "say": "Congratulations. You just invented the alarm clock. Sorry.",
+      "props": [
+        "⏰",
+        "😎"
+      ],
+      "fx": "confetti",
+      "outro": true
+    }
+  ]
+}

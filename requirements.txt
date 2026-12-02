@@ -1,0 +1,7 @@
+numpy
+pillow
+soundfile
+cairosvg
+kokoro-onnx      # natural free voice (recommended)
+piper-tts        # fallback voice
+anthropic        # only needed for `python -m shorts write` / `next` with new topics

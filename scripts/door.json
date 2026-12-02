@@ -1,0 +1,87 @@
+{
+  "object": "the door",
+  "title": "How you invented the door! 🚪",
+  "description": "Wolves kept walking into your house, so you fixed it.",
+  "hashtags": [
+    "#inventions",
+    "#history",
+    "#funfacts",
+    "#shorts"
+  ],
+  "scenes": [
+    {
+      "say": "Your home has one tiny problem. There's a giant hole in the wall, and the wolves have noticed.",
+      "props": [
+        "🛖",
+        "🐺"
+      ],
+      "tag": "The problem",
+      "fx": "night"
+    },
+    {
+      "say": "So every night, you pile rocks in the doorway.",
+      "props": [
+        "🪨",
+        "🪨"
+      ],
+      "tag": "Try #1",
+      "fx": "night"
+    },
+    {
+      "say": "Safe! Until morning, when it takes you an hour to dig yourself out.",
+      "props": [
+        "🪨",
+        "😩"
+      ],
+      "result": "fail"
+    },
+    {
+      "say": "Okay. You hang an animal hide across the opening instead.",
+      "props": [
+        "🛖",
+        "🧣"
+      ],
+      "tag": "Try #2"
+    },
+    {
+      "say": "Easy to open. Also easy for the wind. And the bear.",
+      "props": [
+        "💨",
+        "🐻"
+      ],
+      "fx": "wind",
+      "result": "fail"
+    },
+    {
+      "say": "So you cut a big, solid slab of wood and lean it in the gap.",
+      "props": [
+        "🪵"
+      ],
+      "tag": "Try #3"
+    },
+    {
+      "say": "It blocks everything, but it weighs a ton and keeps falling on your foot.",
+      "props": [
+        "🪵",
+        "🦶"
+      ],
+      "result": "fail"
+    },
+    {
+      "say": "Then it clicks. Strap one side of the slab to the wall so it swings. Add a latch. Push to open, pull to close.",
+      "props": [
+        "🚪"
+      ],
+      "result": "win"
+    },
+    {
+      "say": "Congratulations. You just invented the door.",
+      "props": [
+        "🚪",
+        "😎"
+      ],
+      "fx": "confetti",
+      "outro": true
+    }
+  ]
+}

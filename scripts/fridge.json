@@ -1,0 +1,82 @@
+{
+  "object": "the fridge",
+  "title": "How you invented the fridge! 🧊",
+  "description": "Your food kept going bad, so you fixed it.",
+  "hashtags": [
+    "#inventions",
+    "#history",
+    "#science",
+    "#shorts"
+  ],
+  "scenes": [
+    {
+      "say": "It's summer. Your fresh meat lasts about a day before it smells like feet.",
+      "props": [
+        "🍖",
+        "🤢"
+      ],
+      "tag": "The problem",
+      "fx": "heat"
+    },
+    {
+      "say": "So you dig a deep hole where the ground stays cool and bury your food.",
+      "props": [
+        "🕳️",
+        "🍖"
+      ],
+      "tag": "Try #1"
+    },
+    {
+      "say": "It stays cooler, but now it's covered in dirt, and the worms got there first.",
+      "props": [
+        "🪱",
+        "🍖"
+      ],
+      "result": "fail"
+    },
+    {
+      "say": "Winter idea. You cut huge blocks of ice from a frozen lake and pack them in sawdust.",
+      "props": [
+        "🧊",
+        "🪚"
+      ],
+      "tag": "Try #2",
+      "fx": "snow"
+    },
+    {
+      "say": "It works great. Until August, when your ice house becomes a puddle house.",
+      "props": [
+        "💧",
+        "☀️"
+      ],
+      "fx": "heat",
+      "result": "fail"
+    },
+    {
+      "say": "So you need cold you can make any day. You pump a special gas around a box.",
+      "props": [
+        "⚙️",
+        "📦"
+      ],
+      "tag": "Try #3"
+    },
+    {
+      "say": "The gas soaks up heat inside, carries it out the back, and dumps it. Cold food, all year.",
+      "props": [
+        "🧊",
+        "🥶"
+      ],
+      "fx": "snow",
+      "result": "win"
+    },
+    {
+      "say": "Congratulations. You just invented the fridge.",
+      "props": [
+        "🥛",
+        "😎"
+      ],
+      "fx": "confetti",
+      "outro": true
+    }
+  ]
+}

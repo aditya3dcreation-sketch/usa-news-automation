@@ -1,0 +1,81 @@
+{
+  "object": "sunglasses",
+  "title": "How you invented sunglasses! 🕶️",
+  "description": "The snow kept blinding you, so you fixed it.",
+  "hashtags": [
+    "#inventions",
+    "#history",
+    "#funfacts",
+    "#shorts"
+  ],
+  "scenes": [
+    {
+      "say": "Sun plus fresh snow equals you, completely blind, walking into a tree.",
+      "props": [
+        "☀️",
+        "🏔️"
+      ],
+      "tag": "The problem",
+      "fx": "snow"
+    },
+    {
+      "say": "So you just squint. All day.",
+      "props": [
+        "😣"
+      ],
+      "tag": "Try #1",
+      "fx": "snow"
+    },
+    {
+      "say": "Now you have a headache, and your face is stuck like that.",
+      "props": [
+        "😣",
+        "🤕"
+      ],
+      "result": "fail"
+    },
+    {
+      "say": "Next, you carve a strip of bone with two thin slits and tie it over your eyes.",
+      "props": [
+        "🦴",
+        "👀"
+      ],
+      "tag": "Try #2",
+      "fx": "snow"
+    },
+    {
+      "say": "The glare is gone. So is everything that isn't directly in front of you.",
+      "props": [
+        "🌲",
+        "😵"
+      ],
+      "fx": "snow",
+      "result": "fail"
+    },
+    {
+      "say": "What if you could see through something dark? You hold up a flat piece of smoky crystal.",
+      "props": [
+        "💎",
+        "👀"
+      ],
+      "tag": "Try #3"
+    },
+    {
+      "say": "Make it thin, tint the glass, put two in a light frame that hooks over your ears.",
+      "props": [
+        "🕶️"
+      ],
+      "fx": "sparkle",
+      "result": "win"
+    },
+    {
+      "say": "Congratulations. You just invented sunglasses. Looking good.",
+      "props": [
+        "🕶️",
+        "😎"
+      ],
+      "fx": "confetti",
+      "outro": true
+    }
+  ]
+}

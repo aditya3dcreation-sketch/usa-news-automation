@@ -1,0 +1,54 @@
+name: Daily Short
+
+on:
+  schedule:
+    - cron: "17 14 * * *"   # every day, 14:17 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: System packages
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg espeak-ng fonts-noto-color-emoji fonts-inter libcairo2
+
+      - name: Cache voice models
+        uses: actions/cache@v4
+        with:
+          path: voices
+          key: voices-kokoro-v1.0-piper-ryan
+
+      - name: Python packages + voices
+        run: ./setup.sh
+
+      - name: Write (if needed) and render the next Short
+        env:
+          # Optional: without it, only the pre-written scripts in scripts/ are used.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m shorts next
+
+      - name: Upload video
+        uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ github.run_number }}
+          path: output/*
+          retention-days: 30
+
+      - name: Record progress
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rendered.txt scripts/
+          git diff --cached --quiet || git commit -m "Render $(tail -n1 rendered.txt)"
+          git push

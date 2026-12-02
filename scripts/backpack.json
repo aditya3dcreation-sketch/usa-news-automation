@@ -1,0 +1,86 @@
+{
+  "object": "the backpack",
+  "title": "How you invented the backpack! 🎒",
+  "description": "Your arms were always full, so you fixed it.",
+  "hashtags": [
+    "#inventions",
+    "#history",
+    "#funfacts",
+    "#shorts"
+  ],
+  "scenes": [
+    {
+      "say": "You have a long walk ahead, and way too much stuff to carry.",
+      "props": [
+        "📦",
+        "😩"
+      ],
+      "tag": "The problem"
+    },
+    {
+      "say": "So you just carry it all in your arms.",
+      "props": [
+        "🙌",
+        "📦"
+      ],
+      "tag": "Try #1"
+    },
+    {
+      "say": "You make it three steps before everything ends up in the mud.",
+      "props": [
+        "📦",
+        "💥"
+      ],
+      "result": "fail"
+    },
+    {
+      "say": "Next, you tie it all in a cloth and hang it off a stick over your shoulder.",
+      "props": [
+        "🧣",
+        "🪵"
+      ],
+      "tag": "Try #2"
+    },
+    {
+      "say": "Hands free! But one shoulder is screaming, and the bundle keeps swinging into your head.",
+      "props": [
+        "😖",
+        "🤕"
+      ],
+      "result": "fail"
+    },
+    {
+      "say": "So you balance a big basket on top of your head.",
+      "props": [
+        "🧺",
+        "😬"
+      ],
+      "tag": "Try #3"
+    },
+    {
+      "say": "Now your neck hurts, and you can't look down. Or at birds.",
+      "props": [
+        "🧺",
+        "🐦"
+      ],
+      "result": "fail"
+    },
+    {
+      "say": "Then you get it. Put the weight on your back, with one strap over each shoulder.",
+      "props": [
+        "🎒"
+      ],
+      "fx": "sparkle",
+      "result": "win"
+    },
+    {
+      "say": "Congratulations. You just invented the backpack.",
+      "props": [
+        "🎒",
+        "😎"
+      ],
+      "fx": "confetti",
+      "outro": true
+    }
+  ]
+}

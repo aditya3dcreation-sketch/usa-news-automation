@@ -1,0 +1,32 @@
+# One everyday object per line. `python -m shorts next` writes (with Claude) and renders
+# the first topic that doesn't have a script yet. Keep "the" where it reads naturally.
+the stapler
+the zipper
+the paper clip
+the shopping cart
+the vacuum cleaner
+the microwave
+the safety pin
+the mousetrap
+the doorbell
+the ladder
+the wheelbarrow
+the clothespin
+the lunchbox
+the sleeping bag
+the flashlight
+the bookmark
+the rake
+the spatula
+the oven mitt
+the cooler
+the hammock
+the sponge
+the bottle cap
+the coat hanger
+the dustpan
+the scissors
+the ice pop
+the band-aid
+the rubber band
+the thermos

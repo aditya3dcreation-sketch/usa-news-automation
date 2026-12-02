@@ -1,0 +1,78 @@
+{
+  "object": "the toothbrush",
+  "title": "How you invented the toothbrush! 🪥",
+  "description": "Your breath could knock out a mammoth, so you fixed it.",
+  "hashtags": [
+    "#inventions",
+    "#history",
+    "#funfacts",
+    "#shorts"
+  ],
+  "scenes": [
+    {
+      "say": "Your teeth hurt, and your breath could knock out a mammoth.",
+      "props": [
+        "🦷",
+        "🤢"
+      ],
+      "tag": "The problem"
+    },
+    {
+      "say": "So you rub your teeth with your finger and a pinch of salt.",
+      "props": [
+        "☝️",
+        "🧂"
+      ],
+      "tag": "Try #1"
+    },
+    {
+      "say": "It's gritty, it's gross, and you can't reach the back teeth.",
+      "props": [
+        "🧂",
+        "😖"
+      ],
+      "result": "fail"
+    },
+    {
+      "say": "Next, you chew the end of a twig until it frays into a little brush.",
+      "props": [
+        "🌿",
+        "🦷"
+      ],
+      "tag": "Try #2"
+    },
+    {
+      "say": "Way better! Until a splinter goes straight into your gums.",
+      "props": [
+        "🌿",
+        "😭"
+      ],
+      "result": "fail"
+    },
+    {
+      "say": "So you take a smooth bone handle and stick stiff hog hairs into one end.",
+      "props": [
+        "🦴",
+        "🐗"
+      ],
+      "tag": "Try #3"
+    },
+    {
+      "say": "Scrub, scrub, scrub. It actually works. Later, you swap the hog hair for nylon, and your mouth thanks you.",
+      "props": [
+        "🪥"
+      ],
+      "fx": "sparkle",
+      "result": "win"
+    },
+    {
+      "say": "Congratulations. You just invented the toothbrush.",
+      "props": [
+        "🪥",
+        "😁"
+      ],
+      "fx": "confetti",
+      "outro": true
+    }
+  ]
+}

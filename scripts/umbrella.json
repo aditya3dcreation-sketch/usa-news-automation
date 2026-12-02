@@ -1,0 +1,16 @@
+{
+  "object": "the umbrella",
+  "title": "How you invented the umbrella! ☔",
+  "description": "You were tired of getting soaked, so you fixed it.",
+  "hashtags": ["#inventions", "#howitsmade", "#history", "#shorts"],
+  "scenes": [
+    {"say": "It's raining. Again. You're soaked, and your hair is ruined.", "props": ["🧍", "🌧️"], "tag": "The problem", "fx": "rain"},
+    {"say": "So you grab a giant leaf and hold it over your head.", "props": ["🍃", "🧍"], "tag": "Try #1", "fx": "rain"},
+    {"say": "It works! For about four seconds. Then the wind rips it in half.", "props": ["🍃", "💨"], "fx": "wind", "result": "fail"},
+    {"say": "Fine. You carry a whole wooden board instead.", "props": ["🪵", "🧍"], "tag": "Try #2", "fx": "rain"},
+    {"say": "You're dry. But your arms are dying, and you can't fit through a single door.", "props": ["🪵", "🚪"], "result": "fail"},
+    {"say": "What if the roof could fold? You stretch some cloth over a ring of thin sticks.", "props": ["🧵", "🥢"], "tag": "Try #3", "fx": "rain"},
+    {"say": "Add a handle in the middle. Open it in the rain. Snap it shut when you're done.", "props": ["☂️"], "fx": "rain", "result": "win"},
+    {"say": "Congratulations. You just invented the umbrella.", "props": ["☂️", "😎"], "fx": "confetti", "outro": true}
+  ]
+}
