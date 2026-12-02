@@ -1,0 +1,47 @@
+{
+  "slug": "hot-coffee-case",
+  "headline": [
+    {"text": "She sued McDonald's over spilled coffee.", "color": "black"},
+    {"text": "Then the jury saw the evidence.", "color": "red"}
+  ],
+  "words_per_sec": 2.7,
+  "source": "Liebeck v. McDonald's Restaurants (New Mexico, 1994)",
+  "scenes": [
+    {
+      "vo": "In 1992, a 79-year-old woman spilled McDonald's coffee in her lap.",
+      "type": "counter", "emoji": "☕", "from": 1975, "to": 1992, "format": "plain",
+      "label": "ALBUQUERQUE, NEW MEXICO", "sub": "Stella Liebeck, age 79"
+    },
+    {
+      "vo": "The whole country called it a joke lawsuit.",
+      "type": "emoji_burst", "emojis": ["😂", "🤣", "😆", "📺", "📰"], "text": "JOKE LAWSUIT?"
+    },
+    {
+      "vo": "But that coffee was served at up to 190 degrees.",
+      "type": "thermometer", "to": 190, "unit": "°F", "label": "SERVED AT UP TO"
+    },
+    {
+      "vo": "She suffered third-degree burns and needed skin grafts.",
+      "type": "alert", "emoji": "🏥", "lines": ["3RD-DEGREE BURNS", "SKIN GRAFTS"]
+    },
+    {
+      "vo": "She asked McDonald's to cover her medical bills. They offered $800.",
+      "type": "versus",
+      "left": {"title": "SHE ASKED", "value": "Medical bills"},
+      "right": {"title": "THEY OFFERED", "value": "$800"}
+    },
+    {
+      "vo": "Then the jury learned about 700 earlier burn complaints.",
+      "type": "stack", "to": 700, "label": "EARLIER BURN COMPLAINTS"
+    },
+    {
+      "vo": "They awarded her nearly three million dollars. A judge later cut it down.",
+      "type": "counter", "emoji": "⚖️", "from": 0, "to": 2860000, "format": "money",
+      "label": "JURY AWARD", "sub": "Later reduced by the judge"
+    },
+    {
+      "vo": "Still think it was a joke?",
+      "type": "end", "text": "STILL THINK IT WAS A JOKE?", "cta": "FOLLOW FOR MORE REAL CASES"
+    }
+  ]
+}
