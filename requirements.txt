@@ -1,0 +1,57 @@
+# USA News Video Automation System — Python dependencies
+# Python 3.11+ required. FFmpeg (with ffprobe) must be installed on the system separately.
+# Every library here is open source. External services used are free / free-tier only.
+
+# --- Core / configuration ---------------------------------------------------
+pydantic>=2.8
+pydantic-settings>=2.4          # typed settings loaded from environment variables
+python-dotenv>=1.0              # loads .env for local development
+tenacity>=8.5                   # retries with backoff for network calls
+
+# --- 1. News research & RSS feeds -------------------------------------------
+feedparser>=6.0.11              # RSS / Atom parsing
+httpx>=0.27                     # HTTP client
+trafilatura>=1.12               # article full-text extraction
+beautifulsoup4>=4.12            # HTML fallback parsing
+tldextract>=5.1                 # source-domain normalization for allowlists
+
+# --- 2. Fact verification ----------------------------------------------------
+rapidfuzz>=3.9                  # cross-source claim / headline similarity matching
+
+# --- 3. AI news script generation (local LLM, no paid API) ------------------
+ollama>=0.3                     # client for a locally running Ollama server
+
+# --- 4. American English voiceover (local, offline TTS) ---------------------
+piper-tts>=1.2.0                # Piper neural TTS with en_US voices
+soundfile>=0.12                 # audio I/O
+pyloudnorm>=0.1.1               # loudness normalization (YouTube target ~ -14 LUFS)
+numpy>=1.26
+
+# --- 5. Licensed news visuals ------------------------------------------------
+# Providers (Pexels, Pixabay, Wikimedia Commons, U.S. government public domain)
+# are called through httpx; no extra SDK needed.
+Pillow>=10.4                    # image resizing, crops, headline cards
+
+# --- 6–9. FFmpeg rendering, captions, Shorts (9:16) & long-form (16:9) ------
+# FFmpeg is invoked via subprocess using command builders in rendering/ffmpeg.
+pysubs2>=1.7                    # ASS subtitle files for animated captions
+faster-whisper>=1.0.3           # local word-level timestamps for caption sync
+
+# --- 10. Video quality control ----------------------------------------------
+# Uses ffprobe (system FFmpeg) + pyloudnorm/numpy above.
+
+# --- Human approval, API & mobile-friendly dashboard ------------------------
+fastapi>=0.115
+uvicorn[standard]>=0.30
+jinja2>=3.1                     # server-rendered mobile dashboard templates
+python-multipart>=0.0.9         # form handling for approve / reject actions
+sqlalchemy>=2.0                 # job + approval state (SQLite by default)
+apscheduler>=3.10,<4            # scheduled feed polling
+
+# --- Publishing (only after human approval; YouTube Data API is free w/ quota)
+google-api-python-client>=2.140
+google-auth-oauthlib>=1.2
+
+# --- Development & testing --------------------------------------------------
+pytest>=8.3
+ruff>=0.6
