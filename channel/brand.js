@@ -181,6 +181,27 @@ const ASSETS = {
     text(ctx, '3H GONE', 860, 330, { size: 120, color: '#ffffff', glow: PAL.danger, spacing: 4 });
     edgeVignette(ctx, 1280, 720, 0.55);
   } },
+  // Option B: close-up, bigger shapes for small screens.
+  thumb_doomscrolling_b: { w: 1280, h: 720, draw(ctx) {
+    ctx.fillStyle = '#0b0d12'; ctx.fillRect(0, 0, 1280, 720);
+    lightPool(ctx, 620, 560, 420, 'rgba(56,225,255,A)', 0.22);
+    ctx.save(); ctx.translate(250, 760); ctx.scale(1.15, 1.15);
+    const v = feedVillain(ctx, 0, 0, 0.3, { appear: 1, reach: 1, grin: 1.3 });
+    ctx.restore();
+    // hero: hoodie + big lit head, phone in hands
+    rr(ctx, 470, 500, 300, 300, 110); fill(ctx, PAL.hoodie);
+    line(ctx, [[600, 520], [604, 580]]); stroke(ctx, PAL.hoodieDark, 7);
+    line(ctx, [[640, 520], [636, 580]]); stroke(ctx, PAL.hoodieDark, 7);
+    heroHead(ctx, 620, 400, { face: 'tired', lit: 1, lookY: 1, s: 2.0 });
+    rr(ctx, 575, 560, 90, 140, 14); fill(ctx, '#0a0b0e');
+    withGlow(ctx, PAL.feed, 40, () => { rr(ctx, 583, 570, 74, 118, 9); fill(ctx, PAL.feed); }, 2);
+    circle(ctx, 572, 640, 22); fill(ctx, PAL.skin); circle(ctx, 668, 640, 22); fill(ctx, PAL.skin);
+    stealCable(ctx, [250 + v.hand[0] * 1.15, 760 + v.hand[1] * 1.15], [600, 590], 0.3, { appear: 1, speed: 0.45 });
+    text(ctx, "IT'S", 1040, 190, { size: 96, family: 'Heavy', color: '#ffffff', glow: 'rgba(0,0,0,.9)' });
+    text(ctx, 'HOLDING', 1040, 320, { size: 96, family: 'Heavy', color: '#ffffff', glow: 'rgba(0,0,0,.9)' });
+    text(ctx, 'YOU.', 1040, 460, { size: 130, family: 'Heavy', color: PAL.danger, glow: PAL.danger });
+    edgeVignette(ctx, 1280, 720, 0.5);
+  } },
 };
 
 // ---------- minimal cinematic look (main) ----------
