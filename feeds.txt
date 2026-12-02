@@ -1,0 +1,7 @@
+# Official RSS feeds to scan, one URL per line. Lines starting with # are ignored.
+# Open each URL in a browser once to confirm it still works; agencies move feeds.
+# If a feed fails, the pipeline skips it with a warning.
+https://blog.ssa.gov/feed/
+https://www.cms.gov/newsroom/rss
+https://www.irs.gov/newsroom/rss
+https://www.federalreserve.gov/feeds/press_all.xml
