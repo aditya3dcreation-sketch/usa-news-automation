@@ -5,8 +5,8 @@ A Python + FFmpeg pipeline that turns verified U.S. news stories into
 English voiceover, licensed visuals, and animated captions. **Nothing is ever
 published without explicit human approval.**
 
-> Status: **scaffolding only.** This commit contains the folder structure,
-> this README, and `requirements.txt`. No pipeline code yet.
+> Status: **foundation.** Configuration, SQLite storage, video job status
+> tracking and a health-check API are done. The pipeline stages aren't built yet.
 
 ---
 
@@ -42,9 +42,20 @@ published without explicit human approval.**
                          Publishing (YouTube)
 ```
 
-Job states: `DISCOVERED → VERIFIED → SCRIPTED → VOICED → VISUALS_READY →
-RENDERED → QC_PASSED → AWAITING_APPROVAL → APPROVED → PUBLISHED`
-(with `REJECTED` / `FAILED` branches at any step).
+Job states (`src/news_automation/core/job_status.py`):
+
+```
+discovered → researching → scripting → voiceover → editing → quality_check
+          → awaiting_approval → approved → completed
+```
+
+- `quality_check` can send a job back to `editing` for a re-render.
+- `awaiting_approval` can only be left by a **named human reviewer**
+  (`approved` or `rejected`). The pipeline's `system` actor can't approve or reject.
+- `completed` is only reachable from `approved`.
+- Any working state can go to `failed`, and a failed job can be retried from `discovered`.
+- `completed` and `rejected` are final. Every change is recorded in an audit table
+  (`job_status_changes`) with who made it, when, and why.
 
 ---
 
@@ -147,19 +158,23 @@ usa-news-automation/
 
 ## Environment variables
 
-All secrets and settings are read from environment variables. For local
-development, put them in a `.env` file (git-ignored). A `.env.example`
-template will be added with the first code commit.
+All secrets and settings are read from environment variables using Pydantic
+Settings (`src/news_automation/core/config.py`). For local development,
+`cp .env.example .env` and fill in values. `.env` is git-ignored. API keys are
+held as `SecretStr`, so they're masked in logs and error messages.
 
 | Variable | Purpose |
 |---|---|
+| `ENVIRONMENT` | `development` \| `test` \| `production` (API docs are hidden in production) |
+| `LOG_LEVEL` | `DEBUG` … `CRITICAL` |
+| `API_HOST` / `API_PORT` | Defaults to `127.0.0.1:8000` (local only) |
 | `PEXELS_API_KEY` | Pexels stock photos/video (free) |
 | `PIXABAY_API_KEY` | Pixabay stock photos/video (free) |
 | `OLLAMA_HOST` | Local LLM endpoint, default `http://localhost:11434` |
 | `OLLAMA_MODEL` | Local model name used for scripts |
 | `PIPER_VOICE` | Piper voice model, e.g. `en_US-lessac-medium` |
 | `YOUTUBE_CLIENT_SECRETS_FILE` | Path to the OAuth client JSON (never committed) |
-| `DATABASE_URL` | Defaults to `sqlite:///data/app.db` |
+| `DATABASE_URL` | Defaults to `sqlite:///data/app.db` (SQLite only) |
 | `DASHBOARD_ADMIN_TOKEN` | Protects the approval dashboard |
 | `PUBLISHING_ENABLED` | Must be `true` for uploads; default `false` |
 
@@ -188,16 +203,27 @@ template will be added with the first code commit.
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-```
 
-There's no runnable code yet. See the roadmap below.
+# 3. Configuration
+cp .env.example .env             # then edit; never commit .env
+
+# 4. Run the API (local only)
+uvicorn news_automation.api.main:app --app-dir src
+curl http://127.0.0.1:8000/health
+# -> {"status":"ok","database":"ok","version":"0.1.0"}
+
+# 5. Run the tests
+pytest
+```
 
 ---
 
 ## Roadmap
 
 - [x] Folder structure, README, requirements
-- [ ] Core: settings, logging, job state model, `.env.example`, `.gitignore`
+- [x] Core: settings (env vars), `.env.example`, `.gitignore`, SQLite, job state
+      tracking with audit trail, `/health` endpoint, unit tests
+- [ ] Logging setup
 - [ ] Stage 1: RSS research
 - [ ] Stage 2: Fact verification
 - [ ] Stage 3: Script generation

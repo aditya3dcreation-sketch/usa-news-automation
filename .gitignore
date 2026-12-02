@@ -1,0 +1,86 @@
+# ============================================================================
+# Secrets & credentials — never commit these
+# ============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+client_secret*.json
+client_secrets*.json
+credentials*.json
+token*.json
+*oauth*.json
+service-account*.json
+secrets/
+
+# ============================================================================
+# Runtime data, databases & generated output
+# ============================================================================
+# Everything under data/ is generated at runtime; keep only the folder skeleton.
+data/**
+!data/**/
+!data/**/.gitkeep
+
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Generated video / audio / subtitle files anywhere in the repo…
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.wav
+*.ass
+*.srt
+*.vtt
+# …except intentionally licensed brand/music/sfx assets.
+!assets/**/*.mp4
+!assets/**/*.mov
+!assets/**/*.wav
+
+# Downloaded ML models (Piper voices, Whisper, etc.) — root-level folder only,
+# so the ORM package src/news_automation/storage/models/ is NOT ignored.
+/models/
+*.onnx
+*.onnx.json
+*.bin
+*.safetensors
+
+# ============================================================================
+# Python
+# ============================================================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ============================================================================
+# Temp, logs, editor & OS files
+# ============================================================================
+tmp/
+temp/
+*.tmp
+*.log
+*.swp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
