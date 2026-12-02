@@ -4,6 +4,8 @@
 
 const BRAND = {
   name: 'TINY WARS',
+  title: 'TINY WARS.',
+  slogan: 'win tonight.',
   tagline: 'Short animated films about the small wars you fight every night — and how to win them.',
   schedule: 'NEW FILM EVERY WEEK',
 };
@@ -112,8 +114,8 @@ function grain(ctx, w, h, n = 4000) {
 
 // ---------- assets ----------
 const ASSETS = {
-  // 800x800, shown as a circle (and at ~98px). Big faces, one clash.
-  profile: { w: 800, h: 800, draw(ctx) {
+  // Alternative 'war poster' look. 800x800.
+  profile_poster: { w: 800, h: 800, draw(ctx) {
     splitBackdrop(ctx, 800, 800, { tilt: 0.25 });
     speedLines(ctx, 0, 380, 520, 500, 14, PAL.amber, 3);
     speedLines(ctx, 800, 420, 300, 500, 14, PAL.feed, 9);
@@ -133,8 +135,8 @@ const ASSETS = {
     edgeVignette(ctx, 800, 800, 0.45);
   } },
 
-  // 2560x1440. Safe area for all devices: centre 1546x423 (x 507-2053, y 508-931).
-  banner: { w: 2560, h: 1440, draw(ctx) {
+  // Alternative 'war poster' banner. 2560x1440.
+  banner_poster: { w: 2560, h: 1440, draw(ctx) {
     splitBackdrop(ctx, 2560, 1440, { tilt: 0.12 });
     speedLines(ctx, 0, 1200, 820, 900, 40, PAL.amber, 1);
     speedLines(ctx, 2560, 1360, 620, 900, 40, PAL.feed, 4);
@@ -180,3 +182,76 @@ const ASSETS = {
     edgeVignette(ctx, 1280, 720, 0.55);
   } },
 };
+
+// ---------- minimal cinematic look (main) ----------
+function hoodieBust(ctx, cx, top, s = 1) {
+  ctx.save(); ctx.translate(cx, top); ctx.scale(s, s);
+  rr(ctx, -230, 0, 460, 420, 160); fill(ctx, PAL.hoodie);
+  line(ctx, [[-40, 20], [-30, 90]]); stroke(ctx, PAL.hoodieDark, 8);           // drawstrings
+  line(ctx, [[40, 20], [30, 90]]); stroke(ctx, PAL.hoodieDark, 8);
+  // crossed arms
+  for (const [a, b] of [[[-200, 120], [150, 210]], [[200, 120], [-150, 210]]]) {
+    line(ctx, [a, b]); stroke(ctx, PAL.hoodieDark, 84);
+    line(ctx, [a, b]); stroke(ctx, PAL.hoodie, 72);
+  }
+  circle(ctx, 165, 214, 30); fill(ctx, PAL.skin);
+  circle(ctx, -165, 214, 30); fill(ctx, PAL.skin);
+  ctx.restore();
+}
+
+function spotlight(ctx, x, topY, floorY, halfW, alpha = 0.18) {
+  const g = ctx.createLinearGradient(0, topY, 0, floorY);
+  g.addColorStop(0, `rgba(255,236,200,${alpha * 0.2})`); g.addColorStop(1, `rgba(255,236,200,${alpha})`);
+  ctx.beginPath(); ctx.moveTo(x - 40, topY); ctx.lineTo(x + 40, topY); ctx.lineTo(x + halfW, floorY); ctx.lineTo(x - halfW, floorY); ctx.closePath();
+  ctx.fillStyle = g; ctx.fill();
+  ctx.beginPath(); ctx.ellipse(x, floorY, halfW * 1.05, halfW * 0.16, 0, 0, Math.PI * 2);
+  ctx.fillStyle = `rgba(255,236,200,${alpha * 0.9})`; ctx.fill();
+}
+
+Object.assign(ASSETS, {
+  // 800x800: close-up, arms crossed, amber ring.
+  profile: { w: 800, h: 800, draw(ctx) {
+    ctx.fillStyle = '#08090c'; ctx.fillRect(0, 0, 800, 800);
+    lightPool(ctx, 400, 300, 480, 'rgba(255,190,110,A)', 0.14);
+    ctx.save(); circle(ctx, 400, 400, 330); ctx.clip();
+    rr(ctx, 272, 212, 256, 250, 112); fill(ctx, PAL.hoodieDark);                // hood behind head
+    hoodieBust(ctx, 400, 470, 0.85);
+    heroHead(ctx, 400, 360, { face: 'determined', s: 1.95, look: 0 });
+    ctx.restore();
+    circle(ctx, 400, 400, 336);
+    withGlow(ctx, PAL.amber, 30, () => stroke(ctx, PAL.amber, 9), 2);
+    edgeVignette(ctx, 800, 800, 0.5);
+  } },
+
+  // 2560x1440. Safe area for all devices: centre 1546x423 (x 507-2053, y 508-931).
+  banner: { w: 2560, h: 1440, draw(ctx) {
+    ctx.fillStyle = '#07080a'; ctx.fillRect(0, 0, 2560, 1440);
+    // corridor floor in perspective, vanishing toward a far doorway
+    const vp = [2230, 760], floorY = 895;
+    const fg = ctx.createLinearGradient(0, vp[1], 0, 1440);
+    fg.addColorStop(0, '#0d0f14'); fg.addColorStop(1, '#16181f');
+    ctx.fillStyle = fg; ctx.fillRect(0, vp[1], 2560, 1440 - vp[1]);
+    for (let i = -14; i <= 14; i++) {
+      line(ctx, [vp, [vp[0] + i * 420, 1440]]); stroke(ctx, 'rgba(120,130,150,.08)', 2);
+    }
+    line(ctx, [[0, vp[1]], [2560, vp[1]]]); stroke(ctx, 'rgba(120,130,150,.12)', 2);
+    // the far doorway: the Feed is waiting in the cyan light
+    lightPool(ctx, vp[0], vp[1] - 90, 380, 'rgba(56,225,255,A)', 0.18);
+    rr(ctx, vp[0] - 70, vp[1] - 230, 140, 230, 6);
+    withGlow(ctx, PAL.feed, 40, () => fill(ctx, 'rgba(56,225,255,.16)'), 1);
+    stroke(ctx, 'rgba(56,225,255,.55)', 3);
+    ctx.save(); ctx.translate(vp[0], vp[1]); ctx.scale(0.3, 0.3);
+    feedVillain(ctx, 0, 0, 0.8, { appear: 0.9, reach: 0 });
+    ctx.restore();
+    // our hero alone under one light
+    spotlight(ctx, 1850, 0, floorY, 210, 0.16);
+    ctx.beginPath(); ctx.ellipse(1850, floorY, 80, 12, 0, 0, Math.PI * 2); fill(ctx, 'rgba(0,0,0,.6)');
+    heroStanding(ctx, 1850, floorY, { face: 'determined', s: 0.88, look: 1 });
+    // type
+    text(ctx, BRAND.title, 600, 655, { size: 168, align: 'left', family: 'Heavy', color: '#ffffff', spacing: 2 });
+    ctx.save(); ctx.translate(980, 790); ctx.rotate(-0.035);
+    text(ctx, BRAND.slogan, 0, 0, { size: 150, align: 'left', family: 'Brush', color: '#ff9a3c', glow: 'rgba(255,120,40,.6)' });
+    ctx.restore();
+    edgeVignette(ctx, 2560, 1440, 0.6);
+  } },
+});

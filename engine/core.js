@@ -64,10 +64,10 @@ function camera(ctx, scale, cx, cy, fn) {
 }
 
 // ---------- text ----------
-function font(size) { return `${size}px Hand, sans-serif`; }
-function text(ctx, str, x, y, { size = 44, color = PAL.text, align = 'center', alpha = 1, glow = null, spacing = 0 } = {}) {
+function font(size, family = 'Hand') { return `${size}px ${family}, sans-serif`; }
+function text(ctx, str, x, y, { size = 44, color = PAL.text, align = 'center', alpha = 1, glow = null, spacing = 0, family = 'Hand' } = {}) {
   withAlpha(ctx, alpha, () => {
-    ctx.font = font(size); ctx.textAlign = align; ctx.textBaseline = 'middle';
+    ctx.font = font(size, family); ctx.textAlign = align; ctx.textBaseline = 'middle';
     ctx.letterSpacing = `${spacing}px`;
     ctx.fillStyle = color;
     if (!glow && size >= 44) { ctx.save(); ctx.shadowColor = 'rgba(0,0,0,.95)'; ctx.shadowBlur = 18; ctx.fillText(str, x, y); ctx.fillText(str, x, y); ctx.restore(); }

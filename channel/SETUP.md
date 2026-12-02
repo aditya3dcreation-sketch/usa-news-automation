@@ -15,7 +15,8 @@ badlo aur `NODE_PATH=$(npm root -g) node engine/brand.js` chalao — sab dobara 
 | Cheez | File | YouTube ki zarurat |
 |---|---|---|
 | Picture | `profile.png` | 800×800, circle mein dikhega |
-| Banner | `banner.png` | 2560×1440, text 1546×423 safe area ke andar hai |
+| Banner | `banner.png` | 2560×1440, text 1546×423 safe area ke andar hai (`banner_mobile_preview.png` = phone par kaisa dikhega) |
+| (Option) | `profile_poster.png`, `banner_poster.png` | zyada "war poster" wala look |
 | Video watermark | `watermark.png` | 150×150, "Entire video" par lagao (subscribe button banta hai) |
 
 ## 3. Description (Customization → Basic info) — copy-paste

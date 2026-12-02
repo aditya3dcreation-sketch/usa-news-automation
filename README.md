@@ -35,4 +35,4 @@ NODE_PATH=$(npm root -g) node engine/render.js films/doomscrolling/test.js --sti
    `FILM.audio` cues (music sections + sound effects at exact times).
 3. Check layouts with `--still`, then render the full video.
 
-Font: Patrick Hand (SIL Open Font License, see `assets/fonts/OFL-LICENSE.txt`).
+Fonts (SIL Open Font License, see `assets/fonts/`): Patrick Hand (subtitles), Titan One (titles), Caveat Brush (taglines).
