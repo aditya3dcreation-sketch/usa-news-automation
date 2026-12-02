@@ -54,7 +54,7 @@ function heroInBed(ctx, bx, floorY, bw, { face = 'tired', blink = false, lit = 1
 }
 
 // The Feed. x = centre, floorY = feet. appear 0..1 (fades in out of the dark).
-function feedVillain(ctx, x, floorY, t, { appear = 1, grin = 1, reach = 1 } = {}) {
+function feedVillain(ctx, x, floorY, t, { appear = 1, grin = 1, reach = 1, cracked = 0 } = {}) {
   if (appear <= 0) return null;
   const hgt = 600, headW = 170, headH = 230;
   const top = floorY - hgt;
@@ -96,6 +96,18 @@ function feedVillain(ctx, x, floorY, t, { appear = 1, grin = 1, reach = 1 } = {}
     }
     ctx.beginPath(); ctx.arc(x, hy + headH * 0.55, 44 * grin, 0.25, Math.PI - 0.25);
     withGlow(ctx, '#fff', 12, () => stroke(ctx, '#ffffff', 6), 1);
+    if (cracked > 0) { // jagged cracks spreading from a hit point
+      const cx = hx + headW * 0.3, cy = hy + headH * 0.25;
+      for (let k = 0; k < 7; k++) {
+        let px = cx, py = cy; const ang = k * 0.9 + 0.3;
+        ctx.beginPath(); ctx.moveTo(px, py);
+        for (let j = 0; j < 5; j++) {
+          const a = ang + (rand(k * 13 + j) - 0.5) * 0.9, len = 30 * cracked;
+          px += Math.cos(a) * len; py += Math.sin(a) * len; ctx.lineTo(px, py);
+        }
+        withGlow(ctx, '#fff', 8, () => stroke(ctx, 'rgba(255,255,255,.85)', 2.5), 1);
+      }
+    }
     ctx.restore();
   });
   return { hand, head: [x, top] };

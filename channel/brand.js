@@ -8,16 +8,93 @@ const BRAND = {
   schedule: 'NEW FILM EVERY WEEK',
 };
 
-// a big glowing hourglass, used as the logo mark
-function logoMark(ctx, x, y, s, frac, t = 0) {
-  lightPool(ctx, x, y, s * 1.6, 'rgba(255,179,71,A)', 0.22);
-  hourglass(ctx, x, y, s, frac, t);
+// ---------- poster building blocks ----------
+// Warm (hero) vs cold (Feed) split along a diagonal.
+function splitBackdrop(ctx, w, h, { tilt = 0.18 } = {}) {
+  ctx.fillStyle = '#07080b'; ctx.fillRect(0, 0, w, h);
+  ctx.save();
+  ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(w * (0.5 + tilt), 0); ctx.lineTo(w * (0.5 - tilt), h); ctx.lineTo(0, h); ctx.closePath(); ctx.clip();
+  let g = ctx.createRadialGradient(w * 0.2, h * 0.6, 0, w * 0.2, h * 0.6, w * 0.6);
+  g.addColorStop(0, '#5a2a08'); g.addColorStop(0.5, '#2a1406'); g.addColorStop(1, '#0c0805');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, w, h); ctx.restore();
+  ctx.save();
+  ctx.beginPath(); ctx.moveTo(w * (0.5 + tilt), 0); ctx.lineTo(w, 0); ctx.lineTo(w, h); ctx.lineTo(w * (0.5 - tilt), h); ctx.closePath(); ctx.clip();
+  g = ctx.createRadialGradient(w * 0.8, h * 0.4, 0, w * 0.8, h * 0.4, w * 0.6);
+  g.addColorStop(0, '#2a1a6e'); g.addColorStop(0.5, '#0c1a38'); g.addColorStop(1, '#05070d');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, w, h); ctx.restore();
 }
 
-function roomBackdrop(ctx, w, h) {
-  const g = ctx.createLinearGradient(0, 0, 0, h);
-  g.addColorStop(0, '#0d1017'); g.addColorStop(1, '#07080b');
-  ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+// Clash flash: spiky starburst + ring.
+function clash(ctx, x, y, r, seed = 1) {
+  lightPool(ctx, x, y, r * 3, 'rgba(255,240,210,A)', 0.35);
+  for (const [col, k] of [[PAL.feed, 1.0], [PAL.amber, 0.8], ['#ffffff', 0.5]]) {
+    ctx.beginPath();
+    const n = 18;
+    for (let i = 0; i <= n * 2; i++) {
+      const a = (i / (n * 2)) * Math.PI * 2;
+      const rr_ = (i % 2 ? r * 0.35 : r * (0.7 + 0.6 * rand(i * 7 + seed))) * k;
+      const px = x + Math.cos(a) * rr_, py = y + Math.sin(a) * rr_;
+      i ? ctx.lineTo(px, py) : ctx.moveTo(px, py);
+    }
+    ctx.closePath();
+    withGlow(ctx, col, 40, () => fill(ctx, col), 2);
+  }
+}
+
+// Particles flying from one side to the centre: amber sand (hero) / cyan pixels (Feed).
+function particles(ctx, x0, x1, y, spread, n, color, square, seed) {
+  for (let i = 0; i < n; i++) {
+    const u = rand(i * 3.1 + seed), v = rand(i * 7.7 + seed);
+    const px = lerp(x0, x1, Math.pow(u, 0.7)), py = y + (v - 0.5) * spread * (1 - u * 0.8);
+    const s = 3 + 9 * rand(i * 1.3 + seed) * u;
+    withAlpha(ctx, 0.35 + 0.65 * u, () => withGlow(ctx, color, 12, () => {
+      if (square) { ctx.beginPath(); ctx.rect(px - s / 2, py - s / 2, s, s); } else circle(ctx, px, py, s / 2);
+      fill(ctx, color);
+    }, 1));
+  }
+}
+
+function speedLines(ctx, x0, x1, y, spread, n, color, seed) {
+  for (let i = 0; i < n; i++) {
+    const py = y + (rand(i + seed) - 0.5) * spread;
+    const len = 120 + 380 * rand(i * 2 + seed), px = lerp(x0, x1, rand(i * 5 + seed));
+    withAlpha(ctx, 0.15 + 0.25 * rand(i * 9 + seed), () => { line(ctx, [[px, py], [px + len * Math.sign(x1 - x0), py]]); stroke(ctx, color, 3); });
+  }
+}
+
+// Glitchy title: red/cyan offset copies + slight tilt.
+function glitchTitle(ctx, str, x, y, size, rot = -0.04) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
+  text(ctx, str, -8, 4, { size, color: 'rgba(255,60,90,.85)', spacing: 14 });
+  text(ctx, str, 8, -4, { size, color: 'rgba(56,225,255,.85)', spacing: 14 });
+  text(ctx, str, 0, 0, { size, color: '#fff6e8', glow: PAL.amber, spacing: 14 });
+  // glitch slices
+  ctx.font = font(size); ctx.letterSpacing = '14px'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  for (let i = 0; i < 2; i++) {
+    const sy = -size * 0.25 + i * size * 0.35, sh = 14;
+    ctx.save(); ctx.beginPath(); ctx.rect(-2000, sy, 4000, sh); ctx.clip();
+    ctx.fillStyle = i % 2 ? PAL.feed : '#ffffff';
+    ctx.fillText(str, i ? 22 : -18, 0); ctx.restore();
+  }
+  ctx.letterSpacing = '0px';
+  ctx.restore();
+}
+
+// Glowing amber blade held by the hero.
+function blade(ctx, x0, y0, x1, y1) {
+  line(ctx, [[x0, y0], [x1, y1]]);
+  withGlow(ctx, PAL.amber, 40, () => stroke(ctx, '#ffe2a8', 14), 3);
+  line(ctx, [[x0, y0], [x1, y1]]); stroke(ctx, '#fffaf0', 6);
+}
+
+function feedTentacles(ctx, from, targets, seed = 1) {
+  targets.forEach(([tx, ty], i) => {
+    const mx = (from[0] + tx) / 2, my = (from[1] + ty) / 2 + (rand(i + seed) - 0.5) * 300;
+    ctx.beginPath(); ctx.moveTo(from[0], from[1]); ctx.quadraticCurveTo(mx, my, tx, ty);
+    withGlow(ctx, PAL.feed, 30, () => stroke(ctx, '#05060a', 16), 2);
+    ctx.beginPath(); ctx.moveTo(from[0], from[1]); ctx.quadraticCurveTo(mx, my, tx, ty);
+    stroke(ctx, PAL.feed, 2.5);
+  });
 }
 
 function edgeVignette(ctx, w, h, k = 0.8) {
@@ -26,33 +103,62 @@ function edgeVignette(ctx, w, h, k = 0.8) {
   ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
 }
 
+function grain(ctx, w, h, n = 4000) {
+  for (let i = 0; i < n; i++) {
+    ctx.fillStyle = `rgba(255,255,255,${0.03 + 0.04 * rand(i * 1.7)})`;
+    ctx.fillRect(rand(i * 3.3) * w, rand(i * 5.9) * h, 2, 2);
+  }
+}
+
+// ---------- assets ----------
 const ASSETS = {
-  // 800x800, shown as a circle. The face-off: hero vs the Feed.
+  // 800x800, shown as a circle (and at ~98px). Big faces, one clash.
   profile: { w: 800, h: 800, draw(ctx) {
-    roomBackdrop(ctx, 800, 800);
-    lightPool(ctx, 250, 470, 420, 'rgba(255,179,71,A)', 0.16);
-    ctx.save(); ctx.translate(560, 0); ctx.scale(0.95, 0.95);
-    feedVillain(ctx, 0, 1080, 0.8, { appear: 1, reach: 0 });
+    splitBackdrop(ctx, 800, 800, { tilt: 0.25 });
+    speedLines(ctx, 0, 380, 520, 500, 14, PAL.amber, 3);
+    speedLines(ctx, 800, 420, 300, 500, 14, PAL.feed, 9);
+    // Feed head, top right, cracked
+    ctx.save(); ctx.translate(560, -170); ctx.rotate(-0.12); ctx.scale(1.25, 1.25);
+    feedVillain(ctx, 0, 820, 0.8, { appear: 1, reach: 0, cracked: 1.3 });
     ctx.restore();
-    heroHead(ctx, 260, 470, { face: 'determined', s: 2.0, look: 1 });
-    hourglass(ctx, 260, 215, 120, 0.6, 0);
-    edgeVignette(ctx, 800, 800, 0.55);
+    particles(ctx, 40, 400, 430, 360, 40, PAL.amber, false, 2);
+    particles(ctx, 760, 410, 400, 360, 40, PAL.feed, true, 5);
+    clash(ctx, 410, 410, 95, 3);
+    // hero head, bottom left, furious
+    heroHead(ctx, 250, 560, { face: 'determined', s: 2.15, look: 1.2, rot: 0.1 });
+    // band-aid on the hero's cheek (battle damage)
+    ctx.save(); ctx.translate(170, 610); ctx.rotate(-0.5); rr(ctx, -30, -11, 60, 22, 8); fill(ctx, '#e9b98a');
+    line(ctx, [[-6, -6], [-6, 6]]); stroke(ctx, '#c48a5c', 2); line(ctx, [[6, -6], [6, 6]]); stroke(ctx, '#c48a5c', 2); ctx.restore();
+    grain(ctx, 800, 800, 1500);
+    edgeVignette(ctx, 800, 800, 0.45);
   } },
 
-  // 2560x1440. Safe area for all devices: centre 1546x423.
+  // 2560x1440. Safe area for all devices: centre 1546x423 (x 507-2053, y 508-931).
   banner: { w: 2560, h: 1440, draw(ctx) {
-    roomBackdrop(ctx, 2560, 1440);
-    const floorY = 900;
-    line(ctx, [[0, floorY], [2560, floorY]]); stroke(ctx, PAL.lineSoft, 3);
-    // the Feed on the left, our hero facing it on the right side of the safe area
-    feedVillain(ctx, 380, floorY, 0.8, { appear: 0.95, reach: 0 });
-    heroStanding(ctx, 2190, floorY, { face: 'determined', s: 0.9, look: -1 });
-    hourglass(ctx, 2190, 470, 90, 0.6, 0);
-    // title block (inside safe area)
-    text(ctx, BRAND.name, 1280, 650, { size: 150, color: '#fff4e2', glow: PAL.amber, spacing: 18 });
-    text(ctx, BRAND.tagline, 1280, 760, { size: 42, color: '#c9ced8' });
-    text(ctx, BRAND.schedule, 1280, 840, { size: 34, color: PAL.amber, spacing: 6 });
-    edgeVignette(ctx, 2560, 1440, 0.7);
+    splitBackdrop(ctx, 2560, 1440, { tilt: 0.12 });
+    speedLines(ctx, 0, 1200, 820, 900, 40, PAL.amber, 1);
+    speedLines(ctx, 2560, 1360, 620, 900, 40, PAL.feed, 4);
+    // the Feed: giant, right side, cracked, tentacles reaching for the hero
+    ctx.save(); ctx.translate(2180, 1440); ctx.scale(1.55, 1.55);
+    const v = feedVillain(ctx, 0, 0, 0.8, { appear: 1, reach: 1, cracked: 1 });
+    ctx.restore();
+    feedTentacles(ctx, [2180 + v.hand[0] * 1.55, 1440 + v.hand[1] * 1.55], [[1340, 1150], [1380, 1230], [1420, 1080], [1470, 1290]], 2);
+    particles(ctx, 0, 1260, 1100, 700, 140, PAL.amber, false, 11);
+    particles(ctx, 2560, 1300, 1100, 700, 140, PAL.feed, true, 17);
+    clash(ctx, 1290, 1150, 200, 5);
+    // hero: charging in from the left, leaning forward, blade out
+    ctx.save(); ctx.translate(470, 1330); ctx.rotate(0.16);
+    heroStanding(ctx, 0, 0, { face: 'determined', s: 1.35, look: 1, walk: 0.2 });
+    blade(ctx, 95, -150, 740, -300);
+    ctx.restore();
+    hourglass(ctx, 470, 735, 90, 0.7, 0);
+    // title (inside the safe area)
+    glitchTitle(ctx, BRAND.name, 1280, 650, 220);
+    text(ctx, BRAND.tagline, 1280, 790, { size: 44, color: '#ffffff' });
+    rr(ctx, 1280 - 230, 832, 460, 56, 28); fill(ctx, 'rgba(0,0,0,.55)'); stroke(ctx, PAL.amber, 3);
+    text(ctx, '⚔  ' + BRAND.schedule + '  ⚔', 1280, 861, { size: 32, color: PAL.amber, spacing: 4 });
+    grain(ctx, 2560, 1440, 9000);
+    edgeVignette(ctx, 2560, 1440, 0.55);
   } },
 
   // 150x150 video watermark (transparent background).
@@ -63,7 +169,7 @@ const ASSETS = {
 
   // 1280x720 thumbnail for the first film.
   thumb_doomscrolling: { w: 1280, h: 720, draw(ctx) {
-    roomBackdrop(ctx, 1280, 720);
+    ctx.fillStyle = '#0b0d12'; ctx.fillRect(0, 0, 1280, 720);
     ctx.save(); ctx.scale(1280 / 1920, 720 / 1080); ctx.translate(-120, 40);
     const floorY = 900;
     feedVillain(ctx, 470, floorY, 1.0, { appear: 1, reach: 1 });
