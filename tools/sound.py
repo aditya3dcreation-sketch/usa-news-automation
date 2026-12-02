@@ -16,7 +16,8 @@ The film script describes the soundtrack as a JSON "audio spec":
   "sfx": [ {"t": 0.4, "kind": "ping"}, {"t": 10.9, "kind": "heartbeat", "dur": 1.8}, ... ]
 }
 
-SFX kinds: ping, alarm, swipe, whoosh, heartbeat, ring, impact, riser, shatter, drone, crowd
+SFX kinds: ping, alarm, swipe, whoosh, heartbeat, ring, impact, riser, shatter, drone, crowd,
+           buzz, scribble, bell, powerdown, door, snap
 
   python3 tools/sound.py --spec audio.json --out out/film.wav
 """
@@ -188,6 +189,33 @@ def sfx(kind, dur=None):
     if kind == 'crowd':
         d = dur or 3.0
         return band(noise(d), 400, 3500) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.7 * tt(d))) * env(int(d * SR), 0.4, 1.0), 0.12
+    if kind == 'buzz':  # phone vibrating on a table: two short buzzes
+        t = tt(0.9)
+        gate = ((t < 0.25) | ((t > 0.45) & (t < 0.7))).astype(float)
+        return (np.sign(np.sin(2 * np.pi * 150 * t)) * 0.5 + np.sin(2 * np.pi * 300 * t) * 0.3) * gate * env(len(t), 0.01, 0.05), 0.12
+    if kind == 'scribble':  # pencil on paper
+        d = dur or 2.0
+        n = band(noise(d), 2500, 9000)
+        strokes = (np.sin(2 * np.pi * 3.3 * tt(d)) > -0.2).astype(float) * (0.6 + 0.4 * np.sin(2 * np.pi * 7 * tt(d)))
+        return n * strokes * env(int(d * SR), 0.05, 0.2), 0.10
+    if kind == 'bell':  # school bell / chime
+        t = tt(2.5)
+        s = sum(np.sin(2 * np.pi * f * t) * a for f, a in ((880, 1), (1320, 0.5), (2200, 0.25)))
+        return s * np.exp(-t * 1.8) * env(len(t), 0.005, 0.2), 0.12
+    if kind == 'powerdown':  # phone dying: three falling tones
+        out = np.zeros(int(1.2 * SR))
+        for k, f in enumerate((880, 660, 440)):
+            t = tt(0.3)
+            sg = np.sin(2 * np.pi * f * t) * np.exp(-t * 6)
+            st = int(k * 0.3 * SR)
+            out[st:st + len(sg)] += sg
+        return out, 0.18
+    if kind == 'door':  # door closing thud
+        th = sweep(120, 50, 0.5) * np.exp(-tt(0.5) * 10) + 0.4 * band(noise(0.5), 0, 600) * np.exp(-tt(0.5) * 25)
+        return th, 0.6
+    if kind == 'snap':  # cable snapping
+        s_ = band(noise(0.4), 1500) * np.exp(-tt(0.4) * 30) + 0.5 * sweep(1200, 200, 0.4) * np.exp(-tt(0.4) * 12)
+        return s_, 0.4
     raise ValueError(f'unknown sfx kind: {kind}')
 
 

@@ -2,7 +2,14 @@
 
 function floor(ctx, y) { line(ctx, [[-50, y], [W + 50, y]]); stroke(ctx, PAL.lineSoft, 3); }
 
-function windowFrame(ctx, x, y, w, h, { moon = true } = {}) {
+function windowFrame(ctx, x, y, w, h, { moon = true, sky = null } = {}) {
+  if (sky) { // 'sunset' | 'dawn' | 'day'
+    const c = { sunset: ['#3a2a5a', '#e07a4a'], dawn: ['#2b3a63', '#f2b36d'], day: ['#5d8fc4', '#b9d6ef'] }[sky];
+    const g = ctx.createLinearGradient(0, y, 0, y + h); g.addColorStop(0, c[0]); g.addColorStop(1, c[1]);
+    rr(ctx, x, y, w, h, 18); ctx.fillStyle = g; ctx.fill();
+    lightPool(ctx, x + w / 2, y + h, w * 1.2, sky === 'day' ? 'rgba(200,225,255,A)' : 'rgba(255,170,100,A)', 0.12);
+    moon = false;
+  }
   if (moon) {
     lightPool(ctx, x + w * 0.68, y + h * 0.3, h * 0.9, 'rgba(223,227,234,A)', 0.07);
     withGlow(ctx, 'rgba(223,227,234,.7)', 40, () => { circle(ctx, x + w * 0.68, y + h * 0.3, h * 0.13); fill(ctx, PAL.moon); }, 1);
@@ -130,7 +137,7 @@ function feedCard(ctx, i, x, y, w, h, t) {
 
 // Big phone held in two hands, scrolling an endless feed.
 // swipeTimes: times (local seconds) at which the thumb swipes to the next card.
-function phoneCloseUp(ctx, t, swipeTimes, clockStr = '3:31') {
+function phoneCloseUp(ctx, t, swipeTimes, clockStr = '3:31', cardFn = feedCard) {
   const pw = 520, ph = 1040, px = W / 2 - pw / 2, py = 150;
   lightPool(ctx, W / 2, py + 300, 900, 'rgba(56,225,255,A)', 0.12);
   // which card + scroll offset
@@ -140,7 +147,7 @@ function phoneCloseUp(ctx, t, swipeTimes, clockStr = '3:31') {
   rr(ctx, px, py, pw, ph, 64); fill(ctx, '#08090c'); stroke(ctx, '#7a8290', 4);
   ctx.save(); rr(ctx, sx, sy, sw, sh, 46); ctx.clip();
   const base = Math.floor(pos), frac = pos - base;
-  for (let j = 0; j < 2; j++) feedCard(ctx, base + j + 3, sx, sy + (j - frac) * sh, sw, sh, t);
+  for (let j = 0; j < 2; j++) cardFn(ctx, base + j + 3, sx, sy + (j - frac) * sh, sw, sh, t);
   text(ctx, clockStr, sx + 60, sy + 34, { size: 30 });
   ctx.restore();
   // thumb: rests low, slides up during each swipe
@@ -178,4 +185,156 @@ function stealCable(ctx, from, to, t, { appear = 1, beads = 7, speed = 0.35 } = 
     const c = u < 0.5 ? PAL.amber : PAL.feed;
     withGlow(ctx, c, 16, () => { circle(ctx, p[0], p[1], 7 - 3 * u); fill(ctx, c); }, 1);
   }
+}
+
+
+// ---------------------------------------------------------------- school / desk / art props
+
+function desk(ctx, x, topY, w, floorY) {
+  rr(ctx, x - w / 2, topY, w, 26, 8); fill(ctx, '#2a2420'); stroke(ctx, PAL.line, 3);
+  line(ctx, [[x - w / 2 + 20, topY + 26], [x - w / 2 + 20, floorY]]); stroke(ctx, PAL.line, 6);
+  line(ctx, [[x + w / 2 - 20, topY + 26], [x + w / 2 - 20, floorY]]); stroke(ctx, PAL.line, 6);
+}
+
+function chalkboard(ctx, x, y, w, h, lines = [], reveal = 1) {
+  rr(ctx, x - 10, y - 10, w + 20, h + 20, 10); fill(ctx, '#4a3a2c');
+  rr(ctx, x, y, w, h, 6); fill(ctx, '#1f3a2e');
+  lines.forEach((l, i) => {
+    const n = Math.floor(l.length * clamp(reveal * lines.length - i));
+    text(ctx, l.slice(0, n), x + w / 2, y + 70 + i * 70, { size: i === 0 ? 64 : 48, color: i === 0 ? '#ffffff' : '#ffd36b' });
+  });
+}
+
+// Door: open 0..1, leak = light under the door (colour 'rgba(r,g,b,A)').
+function door(ctx, x, floorY, { w = 210, h = 440, open = 0, leak = 0, leakColor = 'rgba(56,225,255,A)', outside = '#05060a' } = {}) {
+  rr(ctx, x - 10, floorY - h - 10, w + 20, h + 10, 6); fill(ctx, '#15181f'); stroke(ctx, PAL.line, 4);
+  ctx.fillStyle = outside; ctx.fillRect(x, floorY - h, w, h);
+  const pw = w * (1 - open * 0.85);
+  rr(ctx, x, floorY - h, pw, h, 4); fill(ctx, '#2a2f3a'); stroke(ctx, PAL.line, 3);
+  if (open < 0.5) { rr(ctx, x + 24, floorY - h + 30, pw - 48, h * 0.35, 6); stroke(ctx, '#3a4050', 3); circle(ctx, x + pw - 30, floorY - h * 0.48, 9); fill(ctx, '#9aa1ad'); }
+  if (leak > 0) {
+    lightPool(ctx, x + w / 2, floorY, w * 1.1, leakColor, 0.35 * leak);
+    line(ctx, [[x + 6, floorY - 2], [x + w - 6, floorY - 2]]); withGlow(ctx, leakColor.replace('A', 1), 20, () => stroke(ctx, leakColor.replace('A', leak), 5), 1);
+  }
+}
+
+// The hero's drawing at a skill level 0..5 inside a box. reveal 0..1 draws it left to right.
+function heroArt(ctx, x, y, w, h, level, { reveal = 1, t = 0, paper = '#f4efe4' } = {}) {
+  rr(ctx, x, y, w, h, 6); fill(ctx, paper);
+  if (level <= 0) return;
+  ctx.save(); ctx.beginPath(); ctx.rect(x, y, w * reveal, h); ctx.clip();
+  const jit = Math.max(0, 4 - level) * 2.5;
+  const J = (i) => (rand(i + level * 31) - 0.5) * jit * (w / 300);
+  const k = w / 300, ink = '#2a2a2a', lw = (1.5 + level * 0.6) * k;
+  if (level >= 4) { // coloured background, split warm vs cold
+    ctx.fillStyle = 'rgba(255,170,80,.35)'; ctx.fillRect(x, y, w / 2, h);
+    ctx.fillStyle = 'rgba(80,120,255,.3)'; ctx.fillRect(x + w / 2, y, w / 2, h);
+  }
+  // hero (left)
+  const hx = x + w * 0.28, gy = y + h * 0.85;
+  const hs = level <= 1 ? 0.7 : 1;
+  ctx.beginPath(); ctx.roundRect(hx - 22 * k * hs + J(1), gy - 150 * k * hs + J(2), 44 * k * hs, 40 * k * hs, level >= 3 ? 14 * k : 2);
+  if (level >= 4) fill(ctx, '#ece6dc'); stroke(ctx, ink, lw);
+  line(ctx, [[hx + J(3), gy - 110 * k * hs], [hx + J(4), gy - 50 * k * hs]]); stroke(ctx, level >= 4 ? PAL.hoodie : ink, level >= 4 ? 18 * k : lw);
+  line(ctx, [[hx - 18 * k + J(5), gy], [hx + J(6), gy - 50 * k * hs], [hx + 18 * k + J(7), gy]]); stroke(ctx, ink, lw);
+  if (level >= 2) { // sword
+    line(ctx, [[hx + 10 * k, gy - 90 * k], [hx + 80 * k + J(8), gy - 140 * k + J(9)]]);
+    if (level >= 4) withGlow(ctx, PAL.amber, 14, () => stroke(ctx, '#ffcf7a', 6 * k), 1); else stroke(ctx, ink, lw);
+  }
+  if (level >= 3) { // the phone monster (right)
+    const mx = x + w * 0.72;
+    ctx.beginPath(); ctx.roundRect(mx - 30 * k + J(10), gy - 200 * k, 60 * k, 80 * k, 10 * k);
+    if (level >= 4) { fill(ctx, '#5b4bd6'); } stroke(ctx, ink, lw);
+    line(ctx, [[mx, gy - 120 * k], [mx + J(11), gy]]); stroke(ctx, level >= 4 ? '#111' : ink, level >= 4 ? 24 * k : lw);
+    if (level >= 4) { ctx.beginPath(); ctx.arc(mx, gy - 165 * k, 14 * k, 0.3, Math.PI - 0.3); stroke(ctx, '#fff', 3 * k); }
+  }
+  if (level >= 5) { // clash star between them
+    const cx = x + w * 0.5, cy = gy - 140 * k;
+    ctx.beginPath();
+    for (let i = 0; i <= 16; i++) { const a = i / 16 * Math.PI * 2, r = (i % 2 ? 8 : 26) * k; i ? ctx.lineTo(cx + Math.cos(a) * r, cy + Math.sin(a) * r) : ctx.moveTo(cx + r, cy); }
+    withGlow(ctx, '#fff2c0', 16, () => fill(ctx, '#fff2c0'), 1);
+  }
+  ctx.restore();
+}
+
+// Close-up of the sketchbook on the desk, pencil drawing in.
+function sketchbookCloseUp(ctx, level, reveal, t, { pencil = true } = {}) {
+  ctx.fillStyle = '#1a1612'; ctx.fillRect(0, 0, W, H);                               // desk surface
+  lightPool(ctx, W / 2, H / 2, 900, 'rgba(255,200,130,A)', 0.18);
+  rr(ctx, W / 2 - 640, 120, 1280, 840, 14); fill(ctx, '#d9d2c4');                      // open book
+  line(ctx, [[W / 2, 130], [W / 2, 950]]); stroke(ctx, '#b8ae9c', 4);
+  heroArt(ctx, W / 2 - 610, 150, 580, 780, level >= 1 ? Math.max(1, level - 1) : 0, { paper: '#efe8da' });   // previous attempt (left page)
+  heroArt(ctx, W / 2 + 30, 150, 580, 780, level, { reveal, t, paper: '#f6f1e6' });
+  if (pencil && reveal < 1) {
+    const px = W / 2 + 30 + 580 * reveal, py = 400 + Math.sin(t * 14) * 120;
+    line(ctx, [[px, py], [px + 120, py - 260]]); stroke(ctx, PAL.amber, 22);
+    line(ctx, [[px, py], [px + 16, py - 34]]); stroke(ctx, '#3a2a1a', 10);
+    circle(ctx, px + 140, py - 300, 40); fill(ctx, PAL.skin);
+  }
+}
+
+// Framed art on a wall. art: number (generic doodle), 'empty', or {level}
+function wallFrame(ctx, x, y, w, h, art, { label = null, gold = false } = {}) {
+  rr(ctx, x - 12, y - 12, w + 24, h + 24, 6); fill(ctx, gold ? '#c99a3a' : '#3a3026');
+  if (gold) withGlow(ctx, PAL.amber, 40, () => { rr(ctx, x - 12, y - 12, w + 24, h + 24, 6); stroke(ctx, PAL.amber, 4); }, 1);
+  if (art === 'empty') {
+    rr(ctx, x, y, w, h, 2); fill(ctx, '#e9e4d8');
+    text(ctx, '?', x + w / 2, y + h / 2, { size: h * 0.5, color: '#b9b2a2' });
+  } else if (typeof art === 'object') heroArt(ctx, x, y, w, h, art.level);
+  else {
+    const hue = Math.floor(rand(art * 5) * 360);
+    rr(ctx, x, y, w, h, 2); fill(ctx, `hsl(${hue},40%,85%)`);
+    for (let i = 0; i < 5; i++) {
+      circle(ctx, x + w * rand(art * 11 + i), y + h * rand(art * 13 + i), w * (0.06 + 0.12 * rand(art * 17 + i)));
+      fill(ctx, `hsl(${(hue + i * 50) % 360},55%,${45 + 10 * (i % 3)}%)`);
+    }
+  }
+  if (label) text(ctx, label, x + w / 2, y + h + 50, { size: 30, color: '#c9ced8' });
+}
+
+// Art-feed card: other people's amazing art, with a like counter.
+function artCard(ctx, i, x, y, w, h, t) {
+  const hue = Math.floor(rand(i * 2.3) * 360), k = i % 3;
+  const g = ctx.createLinearGradient(x, y, x, y + h);
+  g.addColorStop(0, `hsl(${hue},60%,45%)`); g.addColorStop(1, `hsl(${(hue + 60) % 360},65%,25%)`);
+  ctx.fillStyle = g; ctx.fillRect(x, y, w, h);
+  const cx = x + w / 2, cy = y + h * 0.42;
+  if (k === 0) { // landscape
+    circle(ctx, cx + 80, cy - 120, 60); fill(ctx, '#ffe6a0');
+    ctx.beginPath(); ctx.moveTo(x, cy + 120); ctx.lineTo(cx - 120, cy - 40); ctx.lineTo(cx, cy + 60); ctx.lineTo(cx + 140, cy - 80); ctx.lineTo(x + w, cy + 100); ctx.lineTo(x + w, y + h); ctx.lineTo(x, y + h); ctx.closePath();
+    fill(ctx, `hsl(${(hue + 180) % 360},35%,20%)`);
+  } else if (k === 1) { // portrait
+    ctx.beginPath(); ctx.ellipse(cx, cy, 110, 140, 0, 0, Math.PI * 2); fill(ctx, '#f2c9a0');
+    ctx.beginPath(); ctx.ellipse(cx, cy - 90, 130, 80, 0, Math.PI, 0); fill(ctx, '#3a1f12');
+    circle(ctx, cx - 40, cy, 10); fill(ctx, '#222'); circle(ctx, cx + 40, cy, 10); fill(ctx, '#222');
+    ctx.beginPath(); ctx.arc(cx, cy + 50, 30, 0.2, Math.PI - 0.2); stroke(ctx, '#a04a3a', 6);
+  } else { // abstract
+    for (let j = 0; j < 7; j++) { circle(ctx, x + w * rand(i * 7 + j), y + h * 0.7 * rand(i * 9 + j), 40 + 80 * rand(i + j)); fill(ctx, `hsla(${(hue + j * 40) % 360},70%,60%,.75)`); }
+  }
+  text(ctx, `♥ ${(10 + rand(i) * 900).toFixed(1)}K`, x + w - 110, y + 110, { size: 34, color: '#ffffff' });
+  rr(ctx, x + 30, y + h - 160, w * 0.5, 20, 10); fill(ctx, 'rgba(255,255,255,.85)');
+}
+
+// Big dead phone: black screen reflecting the hero, and (feed > 0) the Feed standing behind him.
+function deadPhoneReflection(ctx, t, feed = 0) {
+  const pw = 640, ph = 1180, px = W / 2 - pw / 2, py = 60;
+  rr(ctx, px, py, pw, ph, 70); fill(ctx, '#050607'); stroke(ctx, '#7a8290', 4);
+  ctx.save(); rr(ctx, px + 24, py + 24, pw - 48, ph - 48, 50); ctx.clip();
+  ctx.fillStyle = '#0b0d10'; ctx.fillRect(px, py, pw, ph);
+  if (feed > 0) withAlpha(ctx, feed * 0.8, () => { ctx.save(); ctx.translate(W / 2 + 150, py + 1250); ctx.scale(1.4, 1.4); feedVillain(ctx, 0, 0, t, { appear: 1, reach: 0 }); ctx.restore(); });
+  withAlpha(ctx, 0.55, () => heroHead(ctx, W / 2 - 60, py + 640, { face: feed > 0.5 ? 'shock' : 'sad', s: 2.2, look: 0 }));
+  // glass sheen
+  const g = ctx.createLinearGradient(px, py, px + pw, py + ph);
+  g.addColorStop(0, 'rgba(255,255,255,.06)'); g.addColorStop(0.5, 'rgba(255,255,255,0)'); g.addColorStop(1, 'rgba(255,255,255,.03)');
+  ctx.fillStyle = g; ctx.fillRect(px, py, pw, ph);
+  ctx.restore();
+}
+
+// Small low-battery icon (for the phone dying).
+function lowBattery(ctx, x, y, pct, alpha = 1) {
+  withAlpha(ctx, alpha, () => {
+    rr(ctx, x - 50, y - 24, 100, 48, 10); stroke(ctx, PAL.danger, 5);
+    rr(ctx, x + 52, y - 10, 10, 20, 3); fill(ctx, PAL.danger);
+    rr(ctx, x - 42, y - 16, 84 * pct, 32, 6); fill(ctx, PAL.danger);
+  });
 }
