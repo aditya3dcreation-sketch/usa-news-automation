@@ -26,6 +26,8 @@ NODE_PATH=$(npm root -g) node engine/render.js films/doomscrolling/test.js --sti
 | `engine/render.js` | renders a film in headless Chromium and encodes with ffmpeg |
 | `tools/sound.py` | soundtrack: music bed with cuts (tape-stop, hard cut, muffled) + synthesized SFX (ping, swipe, heartbeat, riser, impact, ring, alarm, whoosh, shatter, crowd) |
 | `films/<name>/` | one folder per film: script(s) + `SHOTLIST.md` |
+| `channel/brand.js` | channel name, profile picture, banner, watermark, thumbnails (render: `node engine/brand.js`) |
+| `channel/SETUP.md` | step-by-step YouTube channel setup guide |
 
 ## Making a new film
 1. Write the beat sheet in `films/<name>/SHOTLIST.md`.

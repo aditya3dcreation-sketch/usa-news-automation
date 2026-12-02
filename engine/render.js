@@ -10,9 +10,7 @@
 const path = require('path');
 const fs = require('fs');
 const { spawn, spawnSync } = require('child_process');
-const { chromium } = require('playwright');
-
-const ROOT = path.resolve(__dirname, '..');
+const { ROOT, setupPage } = require('./page');
 
 function parseArgs(argv) {
   const a = { film: null, out: null, stills: null, music: true };
@@ -25,21 +23,6 @@ function parseArgs(argv) {
   }
   if (!a.film) { console.error('usage: node engine/render.js <film.js> [--out file.mp4] [--still t1,t2] [--no-music]'); process.exit(1); }
   return a;
-}
-
-async function setupPage(filmPath) {
-  const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
-  page.on('pageerror', e => { console.error('page error:', e.message); process.exit(1); });
-  await page.setContent('<html><body style="margin:0;background:#000"><canvas id="c" width="1920" height="1080"></canvas></body></html>');
-  const fontB64 = fs.readFileSync(path.join(ROOT, 'assets/fonts/PatrickHand-Regular.woff')).toString('base64');
-  await page.evaluate(async b64 => {
-    const bin = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
-    const f = new FontFace('Hand', bin.buffer); await f.load(); document.fonts.add(f);
-  }, fontB64);
-  for (const f of ['engine/core.js', 'engine/props.js', 'engine/characters.js']) await page.addScriptTag({ path: path.join(ROOT, f) });
-  await page.addScriptTag({ path: filmPath });
-  return { browser, page };
 }
 
 const grab = (page, t) => page.evaluate(t => {

@@ -17,7 +17,7 @@ function heroHead(ctx, x, y, { face = 'neutral', look = 0, blink = false, lit = 
     if (face === 'shock') { circle(ctx, px, py, 10); fill(ctx, ink); }
     else { circle(ctx, px, py + (face === 'tired' ? 3 : 0), 6.5); fill(ctx, ink); }
     if (face === 'tired') { line(ctx, [[px - 13, py - 4], [px + 13, py - 4]]); stroke(ctx, ink, 4); }
-    if (face === 'determined') { line(ctx, [[px - 14 * side, py - 22], [px + 12 * side, py - 14]]); stroke(ctx, ink, 4.5); }
+    if (face === 'determined') { line(ctx, [[px - 12 * side, py - 15], [px + 14 * side, py - 25]]); stroke(ctx, ink, 4.5); }
     if (face === 'shock') { line(ctx, [[px - 10, py - 26], [px + 10, py - 28]]); stroke(ctx, ink, 4); }
   }
   // mouth
@@ -99,4 +99,25 @@ function feedVillain(ctx, x, floorY, t, { appear = 1, grin = 1, reach = 1 } = {}
     ctx.restore();
   });
   return { hand, head: [x, top] };
+}
+
+// Hero standing (or walking with `walk` phase). x = centre, floorY = feet.
+function heroStanding(ctx, x, floorY, { face = 'neutral', s = 1, look = 0, walk = null, blink = false } = {}) {
+  ctx.save(); ctx.translate(x, floorY); ctx.scale(s, s);
+  const sw = walk === null ? 0 : Math.sin(walk * Math.PI * 2) * 22;
+  // legs
+  line(ctx, [[-22, -100], [-22 + sw, 0]]); stroke(ctx, '#2b2f3a', 26);
+  line(ctx, [[22, -100], [22 - sw, 0]]); stroke(ctx, '#2b2f3a', 26);
+  // hoodie body
+  rr(ctx, -58, -260, 116, 175, 46); fill(ctx, PAL.hoodie);
+  line(ctx, [[-20, -235], [-14, -200]]); stroke(ctx, PAL.hoodieDark, 4);   // drawstrings
+  line(ctx, [[20, -235], [14, -200]]); stroke(ctx, PAL.hoodieDark, 4);
+  rr(ctx, -34, -160, 68, 34, 12); stroke(ctx, PAL.hoodieDark, 4);         // pocket
+  // arms
+  line(ctx, [[-50, -230], [-66 - sw * 0.5, -120]]); stroke(ctx, PAL.hoodie, 30);
+  line(ctx, [[50, -230], [66 + sw * 0.5, -120]]); stroke(ctx, PAL.hoodie, 30);
+  circle(ctx, -66 - sw * 0.5, -112, 15); fill(ctx, PAL.skin);
+  circle(ctx, 66 + sw * 0.5, -112, 15); fill(ctx, PAL.skin);
+  ctx.restore();
+  heroHead(ctx, x, floorY - (260 + 50) * s, { face, look, blink, s });
 }
