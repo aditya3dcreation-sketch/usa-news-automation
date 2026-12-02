@@ -9,7 +9,7 @@ so characters always look the same and a new film is just a new script file.
 Requirements: Node + Playwright with Chromium, `ffmpeg`, `python3` + `numpy`.
 
 ```bash
-# full video -> out/test.mp4 (music is generated automatically)
+# full video -> out/test.mp4 (soundtrack is generated automatically)
 NODE_PATH=$(npm root -g) node engine/render.js films/doomscrolling/test.js
 
 # quick still frames for checking a layout -> out/test_2.png, out/test_15.png
@@ -24,12 +24,13 @@ NODE_PATH=$(npm root -g) node engine/render.js films/doomscrolling/test.js --sti
 | `engine/props.js` | room, bed, clock, window, phones, feed cards, hourglass meter, steal cable |
 | `engine/characters.js` | hero (5 expressions) and the Feed (villain) |
 | `engine/render.js` | renders a film in headless Chromium and encodes with ffmpeg |
-| `tools/make_music.py` | generates a royalty-free calm piano/pad track (+ tension drone) |
+| `tools/sound.py` | soundtrack: music bed with cuts (tape-stop, hard cut, muffled) + synthesized SFX (ping, swipe, heartbeat, riser, impact, ring, alarm, whoosh, shatter, crowd) |
 | `films/<name>/` | one folder per film: script(s) + `SHOTLIST.md` |
 
 ## Making a new film
 1. Write the beat sheet in `films/<name>/SHOTLIST.md`.
-2. Copy `films/doomscrolling/test.js`, change scenes in `FILM.render` and the `CAPS` list.
+2. Copy `films/doomscrolling/test.js`, change scenes in `FILM.render`, the `CAPS` list and the
+   `FILM.audio` cues (music sections + sound effects at exact times).
 3. Check layouts with `--still`, then render the full video.
 
 Font: Patrick Hand (SIL Open Font License, see `assets/fonts/OFL-LICENSE.txt`).

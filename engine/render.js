@@ -5,7 +5,7 @@
 //   node engine/render.js films/doomscrolling/test.js --still 2,8,14  -> out/test_2.png ...
 //   node engine/render.js films/doomscrolling/test.js --out my.mp4 --no-music
 //
-// Needs: Playwright + Chromium, ffmpeg, python3 + numpy (for the music).
+// Needs: Playwright + Chromium, ffmpeg, python3 + numpy (for the soundtrack).
 
 const path = require('path');
 const fs = require('fs');
@@ -20,7 +20,7 @@ function parseArgs(argv) {
     const v = argv[i];
     if (v === '--out') a.out = argv[++i];
     else if (v === '--still') a.stills = argv[++i].split(',').map(Number);
-    else if (v === '--no-music') a.music = false;
+    else if (v === '--no-music' || v === '--no-audio') a.music = false;
     else a.film = v;
   }
   if (!a.film) { console.error('usage: node engine/render.js <film.js> [--out file.mp4] [--still t1,t2] [--no-music]'); process.exit(1); }
@@ -56,7 +56,7 @@ const grab = (page, t) => page.evaluate(t => {
   const name = path.basename(filmPath, '.js');
   const outDir = path.join(ROOT, 'out'); fs.mkdirSync(outDir, { recursive: true });
   const { browser, page } = await setupPage(filmPath);
-  const meta = await page.evaluate(() => ({ fps: FILM.fps, duration: FILM.duration, music: FILM.music || null }));
+  const meta = await page.evaluate(() => ({ fps: FILM.fps, duration: FILM.duration, audio: FILM.audio || null }));
 
   if (args.stills) {
     for (const t of args.stills) {
@@ -66,14 +66,14 @@ const grab = (page, t) => page.evaluate(t => {
     await browser.close(); return;
   }
 
-  // music
+  // soundtrack: music with cuts + sound effects, described by FILM.audio
   let wav = null;
-  if (args.music && meta.music) {
-    wav = path.join(outDir, `${name}_music.wav`);
-    const r = spawnSync('python3', [path.join(ROOT, 'tools/make_music.py'), '--duration', String(meta.duration),
-      '--out', wav, ...(meta.music.tension ? ['--tension', meta.music.tension.join(',')] : []),
-      ...(meta.music.seed ? ['--seed', String(meta.music.seed)] : [])], { stdio: 'inherit' });
-    if (r.status !== 0) { console.error('music generation failed'); process.exit(1); }
+  if (args.music && meta.audio) {
+    wav = path.join(outDir, `${name}_audio.wav`);
+    const spec = path.join(outDir, `${name}_audio.json`);
+    fs.writeFileSync(spec, JSON.stringify({ duration: meta.duration, ...meta.audio }, null, 2));
+    const r = spawnSync('python3', [path.join(ROOT, 'tools/sound.py'), '--spec', spec, '--out', wav], { stdio: 'inherit' });
+    if (r.status !== 0) { console.error('soundtrack generation failed'); process.exit(1); }
   }
 
   const out = path.resolve(args.out || path.join(outDir, `${name}.mp4`));
