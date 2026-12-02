@@ -276,3 +276,133 @@ Object.assign(ASSETS, {
     edgeVignette(ctx, 2560, 1440, 0.6);
   } },
 });
+
+// ---------- "big word + big face" thumbnail style ----------
+// Huge white word with a fat black outline, slightly tilted, top of frame.
+function thumbWord(ctx, str, x, y, size, { rot = -0.03, color = '#ffffff', maxW = 1220 } = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
+  ctx.font = font(size, 'Heavy'); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  const w = ctx.measureText(str).width; if (w > maxW) ctx.scale(maxW / w, maxW / w);
+  ctx.lineJoin = 'round';
+  ctx.shadowColor = 'rgba(0,0,0,.8)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 10;
+  ctx.strokeStyle = '#000'; ctx.lineWidth = size * 0.2; ctx.strokeText(str, 0, 0);
+  ctx.shadowColor = 'transparent';
+  ctx.fillStyle = color; ctx.fillText(str, 0, 0);
+  ctx.restore();
+}
+
+// Generic glowing app/notification icons (no real logos).
+function appIcon(ctx, kind, x, y, s, color) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  withGlow(ctx, color, 30, () => { rr(ctx, -40, -40, 80, 80, 22); fill(ctx, color); }, 1);
+  ctx.fillStyle = '#fff'; ctx.strokeStyle = '#fff'; ctx.lineWidth = 7; ctx.lineCap = 'round';
+  if (kind === 'play') { ctx.beginPath(); ctx.moveTo(-12, -18); ctx.lineTo(20, 0); ctx.lineTo(-12, 18); ctx.closePath(); ctx.fill(); }
+  if (kind === 'heart') { ctx.beginPath(); ctx.moveTo(0, 20); ctx.bezierCurveTo(-40, -8, -16, -34, 0, -12); ctx.bezierCurveTo(16, -34, 40, -8, 0, 20); ctx.fill(); }
+  if (kind === 'bell') { ctx.beginPath(); ctx.moveTo(-18, 12); ctx.quadraticCurveTo(-16, -24, 0, -24); ctx.quadraticCurveTo(16, -24, 18, 12); ctx.closePath(); ctx.fill(); circle(ctx, 0, 20, 6); ctx.fill(); }
+  if (kind === 'chat') { rr(ctx, -22, -18, 44, 30, 10); ctx.fill(); ctx.beginPath(); ctx.moveTo(-8, 10); ctx.lineTo(-16, 24); ctx.lineTo(6, 10); ctx.fill(); }
+  if (kind === 'note') { line(ctx, [[-10, 16], [-10, -20], [16, -26], [16, 10]]); ctx.stroke(); circle(ctx, -16, 16, 8); ctx.fill(); circle(ctx, 10, 10, 8); ctx.fill(); }
+  ctx.restore();
+}
+
+// Big emotional close-up of our hero (rounded-square head), lit by a phone from below.
+//   mood: 'rotting' (bags, red eyes, slack) | 'angry' | 'shock' | 'cry'
+function bigFace(ctx, cx, cy, s, { mood = 'rotting', light = PAL.feed, phone = true, hoodie = true } = {}) {
+  ctx.save(); ctx.translate(cx, cy); ctx.scale(s, s);
+  if (hoodie) { rr(ctx, -230, 170, 460, 400, 170); fill(ctx, PAL.hoodieDark); rr(ctx, -215, 180, 430, 380, 160); fill(ctx, PAL.hoodie);
+    const g0 = ctx.createLinearGradient(0, 180, 0, 500); g0.addColorStop(0, 'rgba(0,0,0,.0)'); g0.addColorStop(1, 'rgba(0,0,0,.55)'); ctx.fillStyle = g0; ctx.fill(); }
+  // hair
+  for (const [a, b, c, d] of [[-50, -170, -80, -250], [0, -178, 8, -270], [46, -170, 84, -240]]) { line(ctx, [[a, b], [c, d]]); stroke(ctx, PAL.hair, 22); }
+  // head
+  rr(ctx, -200, -185, 400, 360, 140);
+  const g = ctx.createLinearGradient(0, -185, 0, 175);
+  g.addColorStop(0, '#e6dfd3'); g.addColorStop(0.55, '#ece6dc'); g.addColorStop(1, '#bfe9f2');
+  ctx.fillStyle = g; ctx.fill(); stroke(ctx, '#9c9384', 6);
+  // light from below
+  ctx.save(); rr(ctx, -200, -185, 400, 360, 140); ctx.clip();
+  const lg = ctx.createRadialGradient(0, 260, 20, 0, 200, 380); lg.addColorStop(0, light.replace(')', ',.55)').replace('rgb', 'rgba')); lg.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.fillStyle = light === PAL.feed ? (() => { const q = ctx.createRadialGradient(0, 260, 20, 0, 200, 380); q.addColorStop(0, 'rgba(56,225,255,.45)'); q.addColorStop(1, 'rgba(56,225,255,0)'); return q; })() : lg;
+  ctx.fillRect(-220, -200, 440, 400);
+  const top = ctx.createLinearGradient(0, -185, 0, 0); top.addColorStop(0, 'rgba(20,14,30,.25)'); top.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = top; ctx.fillRect(-220, -200, 440, 210);
+  ctx.restore();
+  const eyeY = -10;
+  for (const sd of [-1, 1]) {
+    const ex = sd * 80;
+    if (mood === 'rotting' || mood === 'cry') { // dark bags
+      ctx.beginPath(); ctx.ellipse(ex, eyeY + 42, 58, 24, 0, 0, Math.PI * 2); fill(ctx, 'rgba(90,60,110,.55)');
+    }
+    // eye white
+    ctx.beginPath(); ctx.ellipse(ex, eyeY, 52, mood === 'shock' ? 50 : 40, 0, 0, Math.PI * 2); fill(ctx, mood === 'rotting' ? '#f6dede' : '#ffffff'); stroke(ctx, '#3a2f2a', 5);
+    if (mood === 'rotting') for (let i = 0; i < 4; i++) { const a = (i / 4) * Math.PI + 0.3; line(ctx, [[ex + Math.cos(a) * 50 * sd, eyeY + Math.sin(a) * 16], [ex + Math.cos(a) * 30 * sd, eyeY + Math.sin(a) * 10]]); stroke(ctx, '#e0485a', 2.5); }
+    // pupil (looking down at phone)
+    const py = mood === 'shock' ? eyeY : eyeY + 14;
+    circle(ctx, ex + (mood === 'angry' ? 0 : sd * -6), py, mood === 'shock' ? 13 : 17); fill(ctx, '#15110f');
+    circle(ctx, ex + (mood === 'angry' ? 6 : 0), py - 6, 5); fill(ctx, '#bff6ff');
+    // eyelid
+    ctx.save(); ctx.beginPath(); ctx.ellipse(ex, eyeY, 54, mood === 'shock' ? 52 : 42, 0, 0, Math.PI * 2); ctx.clip();
+    const lid = mood === 'rotting' ? 0.55 : mood === 'angry' ? 0.45 : mood === 'cry' ? 0.3 : 0;
+    if (lid) { ctx.fillStyle = '#cfc6b8'; if (mood === 'angry') { ctx.beginPath(); ctx.moveTo(ex - 60 * sd, eyeY + 2); ctx.lineTo(ex + 60 * sd, eyeY - 34); ctx.lineTo(ex + 60 * sd, eyeY - 60); ctx.lineTo(ex - 60 * sd, eyeY - 60); ctx.closePath(); ctx.fill(); line(ctx, [[ex - 60 * sd, eyeY + 2], [ex + 60 * sd, eyeY - 34]]); stroke(ctx, '#3a2f2a', 6); }
+      else ctx.fillRect(ex - 60, eyeY - 50, 120, lid * 84); }
+    ctx.restore();
+    if (lid && mood !== 'angry') { line(ctx, [[ex - 52, eyeY - 50 + lid * 84], [ex + 52, eyeY - 50 + lid * 84]]); stroke(ctx, '#3a2f2a', 6); }
+    // brows
+    if (mood === 'angry') { line(ctx, [[ex - 52 * sd, eyeY - 36], [ex + 50 * sd, eyeY - 76]]); stroke(ctx, '#2b2320', 18); }
+    else if (mood === 'shock') { line(ctx, [[ex - 40, eyeY - 82], [ex + 40, eyeY - 88]]); stroke(ctx, '#2b2320', 12); }
+    else { line(ctx, [[ex - 44 * sd, eyeY - 76], [ex + 44 * sd, eyeY - 56]]); stroke(ctx, '#2b2320', 12); }
+  }
+  // mouth
+  if (mood === 'rotting') { ctx.beginPath(); ctx.ellipse(10, 105, 34, 16, -0.08, 0, Math.PI * 2); fill(ctx, '#3a1f22'); }
+  if (mood === 'angry') { rr(ctx, -50, 92, 100, 34, 12); fill(ctx, '#fff'); stroke(ctx, '#2b2320', 6); line(ctx, [[-50, 109], [50, 109]]); stroke(ctx, '#2b2320', 4); }
+  if (mood === 'shock') { ctx.beginPath(); ctx.ellipse(0, 112, 36, 46, 0, 0, Math.PI * 2); fill(ctx, '#3a1f22'); }
+  if (mood === 'cry') { ctx.beginPath(); ctx.moveTo(-46, 122); ctx.quadraticCurveTo(0, 82, 46, 122); stroke(ctx, '#2b2320', 9);
+    for (const sd of [-1, 1]) { ctx.beginPath(); ctx.moveTo(sd * 96, 20); ctx.quadraticCurveTo(sd * 110, 80, sd * 98, 140); stroke(ctx, 'rgba(140,220,255,.9)', 12); } }
+  // sweat drop
+  if (mood === 'rotting' || mood === 'shock') { ctx.beginPath(); ctx.moveTo(170, -110); ctx.quadraticCurveTo(196, -66, 170, -56); ctx.quadraticCurveTo(144, -66, 170, -110); fill(ctx, 'rgba(160,230,255,.9)'); }
+  // phone + hands
+  if (phone) {
+    ctx.save(); ctx.translate(150, 290); ctx.rotate(-0.25);
+    rr(ctx, -70, -110, 140, 230, 22); fill(ctx, '#0a0b0e');
+    withGlow(ctx, PAL.feed, 50, () => { rr(ctx, -60, -98, 120, 206, 14); fill(ctx, '#7be9ff'); }, 2);
+    ctx.restore();
+    circle(ctx, 60, 330, 42); fill(ctx, PAL.skin); stroke(ctx, PAL.skinEdge, 4);
+    circle(ctx, 245, 290, 42); fill(ctx, PAL.skin); stroke(ctx, PAL.skinEdge, 4);
+  }
+  ctx.restore();
+}
+
+// Shared thumbnail backdrop: dark room, coloured glow behind the face.
+function thumbBackdrop(ctx, glow = 'rgba(123,92,255,A)', glow2 = 'rgba(56,225,255,A)') {
+  ctx.fillStyle = '#07080c'; ctx.fillRect(0, 0, 1280, 720);
+  lightPool(ctx, 640, 520, 620, glow, 0.35);
+  lightPool(ctx, 760, 700, 420, glow2, 0.3);
+}
+
+Object.assign(ASSETS, {
+  thumb_doomscrolling_hooked: { w: 1280, h: 720, draw(ctx) {
+    thumbBackdrop(ctx);
+    appIcon(ctx, 'play', 220, 470, 0.95, '#ff3b3b'); appIcon(ctx, 'heart', 1060, 410, 0.9, '#ff3f8e');
+    appIcon(ctx, 'bell', 300, 650, 0.75, '#f4b400'); appIcon(ctx, 'note', 1150, 560, 0.8, '#111'); appIcon(ctx, 'chat', 1000, 650, 0.7, '#3d7bff');
+    bigFace(ctx, 610, 475, 1.12, { mood: 'rotting' });
+    // clock
+    rr(ctx, 1040, 250, 150, 66, 14); fill(ctx, 'rgba(0,0,0,.7)'); text(ctx, '3:00', 1115, 284, { size: 44, color: '#ff4d4d', glow: '#ff4d4d', family: 'Heavy' });
+    thumbWord(ctx, 'HOOKED.', 640, 130, 190);
+    edgeVignette(ctx, 1280, 720, 0.45);
+  } },
+  thumb_doomscrolling_owned: { w: 1280, h: 720, draw(ctx) {
+    thumbBackdrop(ctx, 'rgba(255,60,60,A)', 'rgba(56,225,255,A)');
+    ctx.save(); ctx.translate(1050, 860); ctx.scale(1.25, 1.25); feedVillain(ctx, 0, 0, 0.3, { appear: 0.9, reach: 0, grin: 1.4 }); ctx.restore();
+    bigFace(ctx, 560, 475, 1.12, { mood: 'shock' });
+    thumbWord(ctx, "IT OWNS YOU.", 640, 125, 170);
+    edgeVignette(ctx, 1280, 720, 0.45);
+  } },
+  thumb_doomscrolling_win: { w: 1280, h: 720, draw(ctx) {
+    thumbBackdrop(ctx, 'rgba(255,150,60,A)', 'rgba(255,190,90,A)');
+    bigFace(ctx, 560, 475, 1.12, { mood: 'angry', phone: false });
+    // hand smashing the phone
+    ctx.save(); ctx.translate(980, 560); ctx.rotate(0.5); rr(ctx, -60, -100, 120, 200, 18); fill(ctx, '#0a0b0e');
+    rr(ctx, -50, -88, 100, 176, 12); fill(ctx, '#1d2a35'); line(ctx, [[-40, -70], [10, -10], [-20, 30], [30, 80]]); stroke(ctx, '#bfefff', 5);
+    line(ctx, [[10, -10], [45, -40]]); stroke(ctx, '#bfefff', 4); ctx.restore();
+    for (let i = 0; i < 14; i++) { const a = i / 14 * 6.28; line(ctx, [[980 + Math.cos(a) * 140, 560 + Math.sin(a) * 140], [980 + Math.cos(a) * 190, 560 + Math.sin(a) * 190]]); stroke(ctx, 'rgba(255,220,150,.8)', 6); }
+    thumbWord(ctx, 'NOT TONIGHT.', 640, 125, 160);
+    edgeVignette(ctx, 1280, 720, 0.45);
+  } },
+});
