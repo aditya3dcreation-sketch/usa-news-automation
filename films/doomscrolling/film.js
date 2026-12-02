@@ -398,6 +398,7 @@ FILM.audio = {
     ...at(58, ART_SWIPES, 'swipe'),
     { t: 70, kind: 'drone', dur: 14 }, { t: 70.2, kind: 'ping' }, { t: 74.8, kind: 'ping' }, { t: 79.4, kind: 'ping' },
     { t: 86, kind: 'crowd', dur: 5, gain: 0.6 },
+    { t: 91.4, kind: 'drone', dur: 11.6, gain: 0.25 }, { t: 94.5, kind: 'heartbeat', dur: 7, gain: 0.6 },
     { t: 101.0, kind: 'powerdown' },
     { t: 103.6, kind: 'heartbeat', dur: 11.5 }, { t: 108.4, kind: 'riser', dur: 1.2 }, { t: 109.6, kind: 'impact', gain: 0.6 },
     { t: 110.6, kind: 'ring', dur: 5.4 },
