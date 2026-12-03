@@ -424,3 +424,25 @@ Object.assign(ASSETS, {
     edgeVignette(ctx, 1280, 720, 0.35);
   } },
 });
+
+// ---------- Shorts covers (1080x1920, keep key art in the centre 1080x1080) ----------
+Object.assign(ASSETS, {
+  short2_cover: { w: 1080, h: 1920, draw(ctx) {
+    const bg = ctx.createLinearGradient(0, 0, 0, 1920);
+    bg.addColorStop(0, '#1a0614'); bg.addColorStop(0.5, '#2b0a1f'); bg.addColorStop(1, '#04131c');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, 1080, 1920);
+    lightPool(ctx, 540, 1000, 600, 'rgba(255,70,90,A)', 0.3);
+    // empty hourglass up top: the 14 days are gone
+    lightPool(ctx, 540, 300, 220, 'rgba(255,77,77,A)', 0.35);
+    hourglass(ctx, 540, 300, 150, 0.0, 0.2);
+    // his empty contest frame, tilted, behind his shoulder
+    ctx.save(); ctx.translate(205, 1060); ctx.rotate(-0.1);
+    wallFrame(ctx, -150, -190, 300, 380, 'empty', {});
+    ctx.restore();
+    lightPool(ctx, 620, 1750, 520, 'rgba(56,225,255,A)', 0.5);
+    bigFace(ctx, 560, 1330, 1.3, { mood: 'cry', skin: ['#ffe2c4', '#f7cfaa', '#8fe9ff'], edgeC: '#3a1f12', bags: 'rgba(110,30,90,.75)', shade: 0.05 });
+    thumbWord(ctx, '14 DAYS.', 540, 600, 200, { maxW: 980 });
+    thumbWord(ctx, 'ZERO DRAWINGS.', 540, 770, 120, { maxW: 980, color: '#ff4d4d', rot: -0.02 });
+    edgeVignette(ctx, 1080, 1920, 0.35);
+  } },
+});
