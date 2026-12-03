@@ -319,8 +319,9 @@ function bigFace(ctx, cx, cy, s, { mood = 'rotting', light = PAL.feed, phone = t
   ctx.fillStyle = g; ctx.fill(); stroke(ctx, edgeC, 8);
   // light from below
   ctx.save(); rr(ctx, -200, -185, 400, 360, 140); ctx.clip();
-  const lg = ctx.createRadialGradient(0, 260, 20, 0, 200, 380); lg.addColorStop(0, light.replace(')', ',.55)').replace('rgb', 'rgba')); lg.addColorStop(1, 'rgba(0,0,0,0)');
-  ctx.fillStyle = light === PAL.feed ? (() => { const q = ctx.createRadialGradient(0, 260, 20, 0, 200, 380); q.addColorStop(0, 'rgba(56,225,255,.45)'); q.addColorStop(1, 'rgba(56,225,255,0)'); return q; })() : lg;
+  const lc = light === PAL.feed ? '56,225,255' : '255,170,80';
+  const lg = ctx.createRadialGradient(0, 260, 20, 0, 200, 380); lg.addColorStop(0, `rgba(${lc},.4)`); lg.addColorStop(1, `rgba(${lc},0)`);
+  ctx.fillStyle = lg;
   ctx.fillRect(-220, -200, 440, 400);
   const top = ctx.createLinearGradient(0, -185, 0, 0); top.addColorStop(0, `rgba(20,14,30,${shade})`); top.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = top; ctx.fillRect(-220, -200, 440, 210);
   ctx.restore();
@@ -444,5 +445,23 @@ Object.assign(ASSETS, {
     thumbWord(ctx, '14 DAYS.', 540, 600, 200, { maxW: 980 });
     thumbWord(ctx, 'ZERO DRAWINGS.', 540, 770, 120, { maxW: 980, color: '#ff4d4d', rot: -0.02 });
     edgeVignette(ctx, 1080, 1920, 0.35);
+  } },
+});
+
+// ---------- film 2: January Won't Save You ----------
+Object.assign(ASSETS, {
+  thumb_january: { w: 1280, h: 720, draw(ctx) {
+    const bg = ctx.createLinearGradient(0, 0, 1280, 720);
+    bg.addColorStop(0, '#2a0b3d'); bg.addColorStop(0.6, '#140a26'); bg.addColorStop(1, '#0b1630');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, 1280, 720);
+    lightPool(ctx, 560, 470, 520, 'rgba(255,170,90,A)', 0.3);
+    // the same crossed-out list, three years, fanned behind him
+    [['2024', 60, 250, -0.22], ['2025', 120, 290, -0.08], ['2026', 190, 330, 0.06]].forEach(([y, x, yy, r]) =>
+      listPage(ctx, x, yy, 250, 320, { year: y, items: ['Gym every day', 'Read 20 pages', 'Wake up at 6', 'Less phone'], marks: ['cross', 'cross', 'cross', 'cross'], bigX: 1, rot: r }));
+    // Tomorrow, smug, on the right
+    ctx.save(); ctx.translate(1110, 760); ctx.scale(0.95, 0.95); tomorrowMonster(ctx, 0, 0, 0.4, { appear: 1, mood: 'smug' }); ctx.restore();
+    bigFace(ctx, 640, 500, 1.05, { mood: 'shock', phone: false, light: '#ffb347', skin: ['#ffe2c4', '#f9d3ae', '#f6c08f'], edgeC: '#3a1f12', shade: 0.05 });
+    thumbWord(ctx, 'SAME LIST.', 640, 120, 190);
+    edgeVignette(ctx, 1280, 720, 0.35);
   } },
 });

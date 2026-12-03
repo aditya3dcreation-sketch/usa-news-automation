@@ -338,3 +338,109 @@ function lowBattery(ctx, x, y, pct, alpha = 1) {
     rr(ctx, x - 42, y - 16, 84 * pct, 32, 6); fill(ctx, PAL.danger);
   });
 }
+
+// ================================================================= film 2 props (January)
+const TOMO = { body: '#c3b1ee', bodyDark: '#8c78c8', seam: '#6d5aa8', cap: '#4e3f86', glow: '#b49cff' };
+
+// Fireworks inside a rectangle (sky). Deterministic bursts every `period` s.
+function fireworks(ctx, t, { x = 0, y = 0, w = W, h = H * 0.6, period = 0.9, seed = 1, scale = 1, intensity = 1 } = {}) {
+  const cols = ['#ffb347', '#ff5a8a', '#38e1ff', '#b49cff', '#ffe36e', '#7dffb0'];
+  const n0 = Math.floor(t / period) - 3;
+  for (let k = n0; k <= Math.floor(t / period); k++) {
+    if (k < -10) continue;
+    const st = k * period + rand(k * 7.1 + seed) * period * 0.6;
+    const age = t - st; if (age < 0 || age > 2.6) continue;
+    const bx = x + w * (0.1 + 0.8 * rand(k * 3.3 + seed)), by = y + h * (0.15 + 0.5 * rand(k * 5.7 + seed));
+    const col = cols[Math.floor(rand(k * 9.9 + seed) * cols.length)];
+    const r = (90 + 90 * rand(k * 2.2 + seed)) * scale;
+    if (age < 0.55) { // rocket trail
+      const p = age / 0.55, ry = y + h + 40 - (y + h + 40 - by) * easeOut(p);
+      withAlpha(ctx, intensity, () => { line(ctx, [[bx, ry], [bx, ry + 60 * scale]]); withGlow(ctx, col, 12, () => stroke(ctx, col, 3 * scale), 1); });
+      continue;
+    }
+    const p = (age - 0.55) / 2.0, a = (1 - p) * intensity;
+    if (p < 0.12) lightPool(ctx, bx, by, r * 3, 'rgba(255,220,160,A)', 0.25 * (1 - p / 0.12) * intensity);
+    for (let i = 0; i < 28; i++) {
+      const ang = i / 28 * Math.PI * 2 + rand(k + i) * 0.2;
+      const d = r * easeOut(Math.min(1, p * 1.6));
+      const px = bx + Math.cos(ang) * d, py = by + Math.sin(ang) * d + 60 * p * p * scale;
+      withAlpha(ctx, a, () => { withGlow(ctx, col, 10, () => { circle(ctx, px, py, 4 * scale * (1 - p * 0.5)); fill(ctx, col); }, 1); });
+    }
+  }
+}
+
+// A resolution list on paper. items: strings; marks: per item 'tick' | 'cross' | null; reveal 0..1 (written so far)
+function listPage(ctx, x, y, w, h, { year = '2027', items = [], marks = [], reveal = 1, bigX = 0, rot = 0, paper = '#f3eee2', ticksReveal = 1 } = {}) {
+  ctx.save(); ctx.translate(x + w / 2, y + h / 2); ctx.rotate(rot); ctx.translate(-w / 2, -h / 2);
+  ctx.save(); ctx.shadowColor = 'rgba(0,0,0,.5)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 10; rr(ctx, 0, 0, w, h, 10); fill(ctx, paper); ctx.restore();
+  for (let i = 1; i < 9; i++) { line(ctx, [[w * 0.08, h * (0.18 + i * 0.09)], [w * 0.92, h * (0.18 + i * 0.09)]]); stroke(ctx, 'rgba(110,140,200,.25)', 2); }
+  line(ctx, [[w * 0.14, 0], [w * 0.14, h]]); stroke(ctx, 'rgba(220,90,90,.35)', 2);
+  ctx.save(); ctx.fillStyle = '#26303f'; ctx.font = font(h * 0.11); ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+  ctx.fillText(`${year}:`, w * 0.2, h * 0.14);
+  const total = items.reduce((s, it) => s + it.length, 0); let budget = Math.floor(total * reveal);
+  ctx.font = font(h * 0.075);
+  items.forEach((it, i) => {
+    const yy = h * (0.3 + i * 0.13), shown = it.slice(0, Math.max(0, budget)); budget -= it.length;
+    ctx.fillStyle = '#26303f'; ctx.fillText(shown, w * 0.27, yy);
+    rr(ctx, w * 0.18, yy - h * 0.03, h * 0.06, h * 0.06, 4); stroke(ctx, '#26303f', 2.5);
+    const m = marks[i], mp = clamp(ticksReveal * marks.length - i);
+    if (m === 'cross' && shown.length === it.length && mp > 0) {
+      const tw = ctx.measureText(it).width;
+      line(ctx, [[w * 0.25, yy], [w * 0.25 + (tw + w * 0.05) * mp, yy - 4]]); stroke(ctx, '#d23b3b', h * 0.012);
+    }
+    if (m === 'tick' && mp > 0) {
+      const bx = w * 0.18, by = yy - h * 0.03, s = h * 0.06;
+      line(ctx, [[bx + s * 0.1, by + s * 0.5], [bx + s * 0.4, by + s * 0.85], [bx + s * 0.4 + (s * 0.9) * mp, by - s * 0.2 * mp]]); stroke(ctx, '#2e9e55', h * 0.016);
+    }
+  });
+  ctx.restore();
+  if (bigX > 0) {
+    const p1 = clamp(bigX * 2), p2 = clamp(bigX * 2 - 1);
+    line(ctx, [[w * 0.1, h * 0.1], [w * 0.1 + w * 0.8 * p1, h * 0.1 + h * 0.8 * p1]]); stroke(ctx, 'rgba(210,40,40,.85)', w * 0.035);
+    if (p2 > 0) { line(ctx, [[w * 0.9, h * 0.1], [w * 0.9 - w * 0.8 * p2, h * 0.1 + h * 0.8 * p2]]); stroke(ctx, 'rgba(210,40,40,.85)', w * 0.035); }
+  }
+  ctx.restore();
+}
+
+// Tear-off wall calendar. mark: 'tick' | 'cross' | null (0..1 via markP). tear 0..1 = top page flying off.
+function wallCalendar(ctx, x, y, w, h, { month = 'JAN', day = '1', mark = null, markP = 1, tear = 0, under = null } = {}) {
+  const page = (mo, dy, mk, mkp) => {
+    rr(ctx, 0, 0, w, h, 12); fill(ctx, '#f4f0e6'); stroke(ctx, '#b9b2a2', 3);
+    ctx.save(); rr(ctx, 0, 0, w, h, 12); ctx.clip(); ctx.fillStyle = '#d64545'; ctx.fillRect(0, 0, w, h * 0.24); ctx.restore();
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.font = font(h * 0.13, 'Heavy'); ctx.fillStyle = '#fff6ee'; ctx.fillText(mo, w / 2, h * 0.125);
+    ctx.font = font(h * 0.42, 'Heavy'); ctx.fillStyle = '#2a2f3a';
+    const dw = ctx.measureText(dy).width; ctx.save(); ctx.translate(w / 2, h * 0.61); if (dw > w * 0.8) ctx.scale(w * 0.8 / dw, w * 0.8 / dw); ctx.fillText(dy, 0, 0); ctx.restore();
+    if (mk === 'tick' && mkp > 0) { line(ctx, [[w * 0.2, h * 0.6], [w * 0.42, h * 0.82], [w * 0.42 + w * 0.45 * mkp, h * 0.82 - h * 0.55 * mkp]]); withGlow(ctx, 'rgba(40,180,90,.6)', 10, () => stroke(ctx, '#2eb35f', w * 0.07), 1); }
+    if (mk === 'cross' && mkp > 0) {
+      const p1 = clamp(mkp * 2), p2 = clamp(mkp * 2 - 1);
+      line(ctx, [[w * 0.15, h * 0.32], [w * 0.15 + w * 0.7 * p1, h * 0.32 + h * 0.6 * p1]]); stroke(ctx, '#e03b3b', w * 0.06);
+      if (p2 > 0) { line(ctx, [[w * 0.85, h * 0.32], [w * 0.85 - w * 0.7 * p2, h * 0.32 + h * 0.6 * p2]]); stroke(ctx, '#e03b3b', w * 0.06); }
+    }
+  };
+  ctx.save(); ctx.translate(x, y);
+  if (under) page(under.month, under.day, under.mark || null, under.markP === undefined ? 1 : under.markP);
+  if (tear < 1) {
+    ctx.save();
+    if (tear > 0) { const e = easeInOut(tear); ctx.translate(w * 0.5 + e * w * 0.9, e * h * 0.9); ctx.rotate(e * 0.9); ctx.translate(-w * 0.5, 0); ctx.globalAlpha *= 1 - tear * 0.6; }
+    page(month, day, mark, markP);
+    ctx.restore();
+  }
+  for (const rx of [0.25, 0.75]) { rr(ctx, w * rx - 8, -18, 16, 36, 8); fill(ctx, '#7a8290'); }
+  ctx.restore();
+}
+
+function dumbbell(ctx, x, y, s = 1, dust = 0) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  line(ctx, [[-50, 0], [50, 0]]); stroke(ctx, '#9aa1ad', 12);
+  for (const sd of [-1, 1]) { rr(ctx, sd * 50 - 16, -30, 32, 60, 8); fill(ctx, '#3b414d'); }
+  if (dust > 0) { ctx.globalAlpha *= dust; rr(ctx, -66, -32, 132, 14, 6); fill(ctx, 'rgba(190,180,160,.6)'); }
+  ctx.restore();
+}
+function book(ctx, x, y, s = 1, color = '#3d6bd6', open = false) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  if (open) {
+    ctx.beginPath(); ctx.moveTo(-80, 0); ctx.quadraticCurveTo(-40, -16, 0, -6); ctx.quadraticCurveTo(40, -16, 80, 0); ctx.lineTo(80, 10); ctx.lineTo(-80, 10); ctx.closePath(); fill(ctx, '#f3eee2'); stroke(ctx, '#b9b2a2', 2);
+  } else { rr(ctx, -60, -18, 120, 22, 4); fill(ctx, color); rr(ctx, -56, -6, 112, 8, 2); fill(ctx, '#efe8da'); }
+  ctx.restore();
+}

@@ -216,3 +216,105 @@ function feedShatter(ctx, x, floorY, p, t, scale = 1) {
   }
   if (p < 0.3) lightPool(ctx, x, cy, 600 * scale, 'rgba(56,225,255,A)', 0.5 * (1 - p / 0.3));
 }
+
+// ================================================================= film 2: "Tomorrow"
+// A soft lavender pillow-monster in a nightcap. Not scary — comfortable. That's the trap.
+//   mood: 'smug' | 'sleepy' | 'shock' | 'sad'; reach 0..1 (left arm toward -x); cracked 0..1 (seams split, feathers)
+function tomorrowMonster(ctx, x, floorY, t, { appear = 1, s = 1, mood = 'smug', reach = 0, cracked = 0, flip = false } = {}) {
+  if (appear <= 0) return null;
+  const bw = 300, bh = 360, breathe = 1 + 0.025 * Math.sin(t * 1.6);
+  const rise = (1 - easeOut(appear)) * 60;
+  let hand = null;
+  withAlpha(ctx, Math.min(1, appear * 1.3), () => {
+    ctx.save(); ctx.translate(x, floorY + rise * s); ctx.scale(s * (flip ? -1 : 1), s);
+    lightPool(ctx, 0, -bh * 0.5, 360, 'rgba(180,156,255,A)', 0.16);
+    ctx.save(); ctx.scale(1 / breathe * 1.0 + 0.02, breathe);
+    // puffy pillow body
+    const body = () => {
+      ctx.beginPath();
+      ctx.moveTo(-bw / 2 + 20, -bh); ctx.quadraticCurveTo(0, -bh - 26, bw / 2 - 20, -bh);
+      ctx.quadraticCurveTo(bw / 2 + 26, -bh / 2, bw / 2 - 10, -6);
+      ctx.quadraticCurveTo(0, 14, -bw / 2 + 10, -6);
+      ctx.quadraticCurveTo(-bw / 2 - 26, -bh / 2, -bw / 2 + 20, -bh); ctx.closePath();
+    };
+    const g = ctx.createLinearGradient(0, -bh, 0, 0); g.addColorStop(0, TOMO.body); g.addColorStop(1, TOMO.bodyDark);
+    withGlow(ctx, TOMO.glow, 30, () => { body(); fill(ctx, g); }, 1);
+    body(); stroke(ctx, TOMO.seam, 4);
+    // stitched seam
+    ctx.save(); ctx.setLineDash([10, 9]);
+    ctx.beginPath(); ctx.moveTo(-bw / 2 + 34, -bh + 18); ctx.quadraticCurveTo(0, -bh - 6, bw / 2 - 34, -bh + 18);
+    ctx.quadraticCurveTo(bw / 2 + 4, -bh / 2, bw / 2 - 26, -22); ctx.quadraticCurveTo(0, -6, -bw / 2 + 26, -22);
+    ctx.quadraticCurveTo(-bw / 2 - 4, -bh / 2, -bw / 2 + 34, -bh + 18);
+    stroke(ctx, 'rgba(90,70,150,.55)', 3); ctx.restore();
+    // corner tassels
+    for (const [cx, cy] of [[-bw / 2 + 16, -bh + 2], [bw / 2 - 16, -bh + 2], [-bw / 2 + 12, -8], [bw / 2 - 12, -8]]) { circle(ctx, cx, cy, 10); fill(ctx, TOMO.seam); }
+    // face
+    const fy = -bh * 0.62;
+    circle(ctx, -78, fy + 34, 20); fill(ctx, 'rgba(255,140,170,.35)'); circle(ctx, 78, fy + 34, 20); fill(ctx, 'rgba(255,140,170,.35)');
+    for (const sd of [-1, 1]) {
+      const ex = sd * 52;
+      if (mood === 'shock') { circle(ctx, ex, fy, 20); fill(ctx, '#fff'); stroke(ctx, '#3b2f5c', 4); circle(ctx, ex, fy, 8); fill(ctx, '#2a2140'); }
+      else if (mood === 'sad') { ctx.beginPath(); ctx.arc(ex, fy + 4, 18, Math.PI * 1.1, Math.PI * 1.9); stroke(ctx, '#3b2f5c', 6); }
+      else { // smug / sleepy: half-closed lids
+        ctx.beginPath(); ctx.arc(ex, fy, 20, 0, Math.PI); fill(ctx, '#fff'); stroke(ctx, '#3b2f5c', 4);
+        circle(ctx, ex + 4, fy + 9, 7); fill(ctx, '#2a2140');
+        line(ctx, [[ex - 24, fy], [ex + 24, fy]]); stroke(ctx, '#3b2f5c', 6);
+        if (mood === 'smug') { line(ctx, [[ex - 22 * sd, fy - 26], [ex + 18 * sd, fy - 34]]); stroke(ctx, '#3b2f5c', 5); }
+      }
+    }
+    if (mood === 'shock') { ctx.beginPath(); ctx.ellipse(0, fy + 58, 18, 24, 0, 0, Math.PI * 2); fill(ctx, '#3b2f5c'); }
+    else if (mood === 'sad') { ctx.beginPath(); ctx.arc(0, fy + 70, 26, Math.PI * 1.15, Math.PI * 1.85); stroke(ctx, '#3b2f5c', 6); }
+    else { ctx.beginPath(); ctx.arc(6, fy + 38, 30, 0.15 * Math.PI, 0.8 * Math.PI); stroke(ctx, '#3b2f5c', 6); }
+    if (mood === 'sleepy') text(ctx, 'z', 120, -bh - 20 - (t * 20) % 40, { size: 40, color: '#d9ccff', alpha: 0.8 });
+    // cracks + feathers poking out
+    if (cracked > 0) {
+      for (const [ax, ay, bx2, by2] of [[-90, -300, -40, -230], [60, -120, 110, -60], [-20, -90, 30, -40]].slice(0, Math.ceil(cracked * 3))) {
+        line(ctx, [[ax, ay], [(ax + bx2) / 2 + 10, (ay + by2) / 2 - 8], [bx2, by2]]); stroke(ctx, '#3b2f5c', 5);
+        ctx.save(); ctx.translate((ax + bx2) / 2, (ay + by2) / 2); ctx.rotate(-0.6); ctx.beginPath(); ctx.ellipse(0, -14, 6, 16, 0, 0, Math.PI * 2); fill(ctx, '#fbf8ff'); ctx.restore();
+      }
+    }
+    ctx.restore();
+    // nightcap
+    ctx.save(); ctx.translate(40, -bh - 4); ctx.rotate(0.35);
+    ctx.beginPath(); ctx.moveTo(-90, 0); ctx.quadraticCurveTo(-10, -150, 120, -110); ctx.quadraticCurveTo(40, -60, 70, 0); ctx.closePath(); fill(ctx, TOMO.cap);
+    rr(ctx, -100, -14, 180, 30, 15); fill(ctx, '#efe8ff'); circle(ctx, 124, -112, 20); fill(ctx, '#efe8ff');
+    ctx.restore();
+    // stubby arms
+    const ry = -bh * 0.38;
+    const lh = [-bw / 2 - 40 - 140 * reach, ry + 40 - 50 * reach];
+    line(ctx, [[-bw / 2 + 10, ry], [lh[0], lh[1]]]); stroke(ctx, TOMO.bodyDark, 44); line(ctx, [[-bw / 2 + 10, ry], [lh[0], lh[1]]]); stroke(ctx, TOMO.body, 34);
+    line(ctx, [[bw / 2 - 10, ry], [bw / 2 + 44, ry + 70]]); stroke(ctx, TOMO.bodyDark, 44); line(ctx, [[bw / 2 - 10, ry], [bw / 2 + 44, ry + 70]]); stroke(ctx, TOMO.body, 34);
+    ctx.restore();
+    hand = [x + lh[0] * s * (flip ? -1 : 1), floorY + rise * s + lh[1] * s];
+  });
+  return { hand, head: [x, floorY - bh * 0.62 * s] };
+}
+
+// Pillow bursting into feathers (p 0..1).
+function featherBurst(ctx, x, cy, p, scale = 1) {
+  if (p < 0.12) lightPool(ctx, x, cy, 520 * scale, 'rgba(200,180,255,A)', 0.5 * (1 - p / 0.12));
+  for (let i = 0; i < 90; i++) {
+    const a = rand(i * 1.7) * Math.PI * 2, sp = (180 + 520 * rand(i * 3.1)) * scale;
+    const px = x + Math.cos(a) * sp * easeOut(Math.min(1, p * 1.5)) + Math.sin(p * 6 + i) * 30 * p * scale;
+    const py = cy + Math.sin(a) * sp * easeOut(Math.min(1, p * 1.5)) + 380 * p * p * scale;
+    withAlpha(ctx, 1 - p * 0.85, () => {
+      ctx.save(); ctx.translate(px, py); ctx.rotate(a + p * 4 * (i % 2 ? 1 : -1)); ctx.scale(scale, scale);
+      ctx.beginPath(); ctx.ellipse(0, 0, 7, 20, 0, 0, Math.PI * 2); fill(ctx, i % 4 ? '#fbf8ff' : TOMO.body);
+      line(ctx, [[0, -20], [0, 22]]); stroke(ctx, 'rgba(140,120,200,.6)', 1.5);
+      ctx.restore();
+    });
+  }
+}
+
+// Push-up, side view. phase 0 = down, 1 = up. Facing left.
+function pushupHero(ctx, x, floorY, phase, { face = 'determined', s = 1 } = {}) {
+  ctx.save(); ctx.translate(x, floorY); ctx.scale(s, s);
+  const up = easeInOut(phase), sh = [0, -70 - 90 * up], hip = [190, -50 - 55 * up], ft = [380, -14];
+  line(ctx, [hip, ft]); stroke(ctx, '#2b2f3a', 30);
+  line(ctx, [sh, hip]); stroke(ctx, PAL.hoodieDark, 64); line(ctx, [sh, hip]); stroke(ctx, PAL.hoodie, 56);
+  line(ctx, [[sh[0] + 6, sh[1]], [-4, -12]]); stroke(ctx, PAL.hoodie, 28);
+  circle(ctx, -6, -10, 14); fill(ctx, PAL.skin);
+  rr(ctx, ft[0] - 8, -22, 34, 22, 8); fill(ctx, '#1d2028');
+  ctx.restore();
+  heroHead(ctx, x + (sh[0] - 70) * s, floorY + (sh[1] - 30) * s, { face, s: 0.85 * s, rot: -0.25, look: -1 });
+}

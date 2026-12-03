@@ -90,7 +90,7 @@ function captions(ctx, t, list) {
     else if (c.kind === 'whisper') {
       // letters appear one by one, like it is typing to him
       const n = Math.floor(c.text.length * prog(t, c.a, c.a + 0.8));
-      text(ctx, c.text.slice(0, n), c.x, c.y, { size: 42, color: PAL.feed, glow: PAL.feed, alpha: a });
+      text(ctx, c.text.slice(0, n), c.x, c.y, { size: 42, color: c.color || PAL.feed, glow: c.color || PAL.feed, alpha: a });
     } else if (c.kind === 'say') {
       withAlpha(ctx, a, () => {
         ctx.font = font(34);

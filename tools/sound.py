@@ -16,7 +16,7 @@ The film script describes the soundtrack as a JSON "audio spec":
   "sfx": [ {"t": 0.4, "kind": "ping"}, {"t": 10.9, "kind": "heartbeat", "dur": 1.8}, ... ]
 }
 
-SFX kinds: ping, alarm, swipe, whoosh, heartbeat, ring, impact, riser, shatter, drone, crowd,
+SFX kinds: firework, tear, tick, poof, thud, ping, alarm, swipe, whoosh, heartbeat, ring, impact, riser, shatter, drone, crowd,
            buzz, scribble, bell, powerdown, door, snap
 
   python3 tools/sound.py --spec audio.json --out out/film.wav
@@ -216,6 +216,30 @@ def sfx(kind, dur=None):
     if kind == 'snap':  # cable snapping
         s_ = band(noise(0.4), 1500) * np.exp(-tt(0.4) * 30) + 0.5 * sweep(1200, 200, 0.4) * np.exp(-tt(0.4) * 12)
         return s_, 0.4
+    if kind == 'firework':  # distant whistle up, then a boom + crackle
+        out = np.zeros(int(2.2 * SR))
+        wh = sweep(900, 2400, 0.6) * np.linspace(0.2, 1, int(0.6 * SR)) * 0.25
+        out[:len(wh)] += wh
+        bt = int(0.62 * SR)
+        boom = band(noise(1.2), 0, 400) * np.exp(-tt(1.2) * 5) + 0.6 * sweep(70, 35, 1.2) * np.exp(-tt(1.2) * 4)
+        out[bt:bt + len(boom)] += boom
+        for _ in range(30):
+            st = bt + int(RNG.uniform(0.15, 1.3) * SR)
+            c = band(noise(0.03), 2500) * np.exp(-tt(0.03) * 120)
+            out[st:st + len(c)] += c * RNG.uniform(0.2, 0.6)
+        return out, 0.35
+    if kind == 'tear':  # paper page ripped off
+        d = 0.35
+        n = band(noise(d), 1200, 8000) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 45 * tt(d))))
+        return n * env(int(d * SR), 0.01, 0.12), 0.22
+    if kind == 'tick':  # pen tick / click
+        t = tt(0.12)
+        return (band(noise(0.12), 2000, 9000) * np.exp(-t * 60) + np.sin(2 * np.pi * 1800 * t) * np.exp(-t * 50) * 0.4), 0.3
+    if kind == 'poof':  # soft pillow burst
+        d = 1.2
+        return (band(noise(d), 200, 2500) * np.exp(-tt(d) * 4) + sweep(140, 60, d) * np.exp(-tt(d) * 6) * 0.6), 0.6
+    if kind == 'thud':  # body/hands on the floor
+        return sweep(110, 45, 0.3) * np.exp(-tt(0.3) * 16), 0.5
     raise ValueError(f'unknown sfx kind: {kind}')
 
 
