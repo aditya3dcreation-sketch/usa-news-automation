@@ -306,7 +306,7 @@ function appIcon(ctx, kind, x, y, s, color) {
 
 // Big emotional close-up of our hero (rounded-square head), lit by a phone from below.
 //   mood: 'rotting' (bags, red eyes, slack) | 'angry' | 'shock' | 'cry'
-function bigFace(ctx, cx, cy, s, { mood = 'rotting', light = PAL.feed, phone = true, hoodie = true } = {}) {
+function bigFace(ctx, cx, cy, s, { mood = 'rotting', light = PAL.feed, phone = true, hoodie = true, skin = ['#e6dfd3', '#ece6dc', '#bfe9f2'], edgeC = '#9c9384', bags = 'rgba(90,60,110,.55)', shade = 0.25 } = {}) {
   ctx.save(); ctx.translate(cx, cy); ctx.scale(s, s);
   if (hoodie) { rr(ctx, -230, 170, 460, 400, 170); fill(ctx, PAL.hoodieDark); rr(ctx, -215, 180, 430, 380, 160); fill(ctx, PAL.hoodie);
     const g0 = ctx.createLinearGradient(0, 180, 0, 500); g0.addColorStop(0, 'rgba(0,0,0,.0)'); g0.addColorStop(1, 'rgba(0,0,0,.55)'); ctx.fillStyle = g0; ctx.fill(); }
@@ -315,20 +315,20 @@ function bigFace(ctx, cx, cy, s, { mood = 'rotting', light = PAL.feed, phone = t
   // head
   rr(ctx, -200, -185, 400, 360, 140);
   const g = ctx.createLinearGradient(0, -185, 0, 175);
-  g.addColorStop(0, '#e6dfd3'); g.addColorStop(0.55, '#ece6dc'); g.addColorStop(1, '#bfe9f2');
-  ctx.fillStyle = g; ctx.fill(); stroke(ctx, '#9c9384', 6);
+  g.addColorStop(0, skin[0]); g.addColorStop(0.55, skin[1]); g.addColorStop(1, skin[2]);
+  ctx.fillStyle = g; ctx.fill(); stroke(ctx, edgeC, 8);
   // light from below
   ctx.save(); rr(ctx, -200, -185, 400, 360, 140); ctx.clip();
   const lg = ctx.createRadialGradient(0, 260, 20, 0, 200, 380); lg.addColorStop(0, light.replace(')', ',.55)').replace('rgb', 'rgba')); lg.addColorStop(1, 'rgba(0,0,0,0)');
   ctx.fillStyle = light === PAL.feed ? (() => { const q = ctx.createRadialGradient(0, 260, 20, 0, 200, 380); q.addColorStop(0, 'rgba(56,225,255,.45)'); q.addColorStop(1, 'rgba(56,225,255,0)'); return q; })() : lg;
   ctx.fillRect(-220, -200, 440, 400);
-  const top = ctx.createLinearGradient(0, -185, 0, 0); top.addColorStop(0, 'rgba(20,14,30,.25)'); top.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = top; ctx.fillRect(-220, -200, 440, 210);
+  const top = ctx.createLinearGradient(0, -185, 0, 0); top.addColorStop(0, `rgba(20,14,30,${shade})`); top.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = top; ctx.fillRect(-220, -200, 440, 210);
   ctx.restore();
   const eyeY = -10;
   for (const sd of [-1, 1]) {
     const ex = sd * 80;
     if (mood === 'rotting' || mood === 'cry') { // dark bags
-      ctx.beginPath(); ctx.ellipse(ex, eyeY + 42, 58, 24, 0, 0, Math.PI * 2); fill(ctx, 'rgba(90,60,110,.55)');
+      ctx.beginPath(); ctx.ellipse(ex, eyeY + 42, 58, 24, 0, 0, Math.PI * 2); fill(ctx, bags);
     }
     // eye white
     ctx.beginPath(); ctx.ellipse(ex, eyeY, 52, mood === 'shock' ? 50 : 40, 0, 0, Math.PI * 2); fill(ctx, mood === 'rotting' ? '#f6dede' : '#ffffff'); stroke(ctx, '#3a2f2a', 5);
@@ -404,5 +404,23 @@ Object.assign(ASSETS, {
     for (let i = 0; i < 14; i++) { const a = i / 14 * 6.28; line(ctx, [[980 + Math.cos(a) * 140, 560 + Math.sin(a) * 140], [980 + Math.cos(a) * 190, 560 + Math.sin(a) * 190]]); stroke(ctx, 'rgba(255,220,150,.8)', 6); }
     thumbWord(ctx, 'NOT TONIGHT.', 640, 125, 160);
     edgeVignette(ctx, 1280, 720, 0.45);
+  } },
+});
+
+// v2: warmer skin, stronger colour and contrast so it pops at small size in "suggested".
+Object.assign(ASSETS, {
+  thumb_doomscrolling_hooked2: { w: 1280, h: 720, draw(ctx) {
+    const bg = ctx.createLinearGradient(0, 0, 1280, 720);
+    bg.addColorStop(0, '#2a0b3d'); bg.addColorStop(0.55, '#12061f'); bg.addColorStop(1, '#03161f');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, 1280, 720);
+    lightPool(ctx, 640, 470, 520, 'rgba(255,60,120,A)', 0.35);
+    lightPool(ctx, 720, 720, 420, 'rgba(56,225,255,A)', 0.55);
+    appIcon(ctx, 'play', 190, 450, 1.15, '#ff2d2d'); appIcon(ctx, 'heart', 1090, 400, 1.1, '#ff2f86');
+    appIcon(ctx, 'bell', 250, 640, 0.95, '#ffb400'); appIcon(ctx, 'chat', 1060, 630, 0.95, '#2f7bff');
+    bigFace(ctx, 620, 490, 1.2, { mood: 'rotting', skin: ['#ffe2c4', '#f7cfaa', '#8fe9ff'], edgeC: '#3a1f12', bags: 'rgba(110,30,90,.75)', shade: 0.05 });
+    rr(ctx, 1020, 250, 170, 74, 16); fill(ctx, 'rgba(0,0,0,.85)'); stroke(ctx, '#ff3b3b', 4);
+    text(ctx, '3:00', 1105, 288, { size: 50, color: '#ff3b3b', glow: '#ff3b3b', family: 'Heavy' });
+    thumbWord(ctx, 'HOOKED.', 640, 125, 200);
+    edgeVignette(ctx, 1280, 720, 0.35);
   } },
 });
