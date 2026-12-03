@@ -24,11 +24,11 @@ REG = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 
 # (start, end, kind, data)
 GAMES = [
-    (5, "BROOKHAVEN RP", "All-time visits ka KING", "80 BILLION+ visits", (255, 92, 168), (60, 10, 50)),
+    (5, "BROOKHAVEN RP", "The all-time visits KING", "80 BILLION+ visits", (255, 92, 168), (60, 10, 50)),
     (4, "BLOX FRUITS", "Anime combat legend", "#2 most visited ever", (255, 170, 40), (60, 30, 5)),
-    (3, "ESCAPE TSUNAMI\nFOR BRAINROTS", "Live charts pe top pe!", "Players ki line lagi hai", (40, 200, 255), (5, 30, 70)),
-    (2, "STEAL A\nBRAINROT", "Sabse fast climber", "~26.7 BILLION visits", (140, 255, 90), (10, 50, 15)),
-    (1, "DONT SPLASH", "Naya BREAKOUT hit", "~10 MILLION visits / din", (255, 60, 60), (70, 5, 5)),
+    (3, "ESCAPE TSUNAMI\nFOR BRAINROTS", "Topping the live charts!", "Everyone is jumping in", (40, 200, 255), (5, 30, 70)),
+    (2, "STEAL A\nBRAINROT", "The fastest climber", "~26.7 BILLION visits", (140, 255, 90), (10, 50, 15)),
+    (1, "DONT SPLASH", "The new BREAKOUT hit", "~10 MILLION visits / day", (255, 60, 60), (70, 5, 5)),
 ]
 INTRO, SEG, OUTRO = 3.0, 5.5, 4.0
 DUR = INTRO + SEG * len(GAMES) + OUTRO
@@ -162,7 +162,7 @@ def frame(i):
         lt = t
         pop_text(img, W / 2, 560, "TOP 5", 230, (255, 220, 0), lt / 0.5, rot=-4 * math.sin(t * 3))
         pop_text(img, W / 2, 820, "TRENDING\nROBLOX GAMES", 98, (255, 255, 255), (lt - 0.3) / 0.5)
-        pill(img, W / 2, 1150, "Abhi sab yahi khel rahe hain!", 54, (255, 60, 90), (255, 255, 255), (lt - 0.8) / 0.4)
+        pill(img, W / 2, 1150, "Everyone is playing these now!", 54, (255, 60, 90), (255, 255, 255), (lt - 0.8) / 0.4)
         pop_text(img, W / 2, 1450, "DEC 2026", 80, (255, 220, 0), (lt - 1.2) / 0.4, stroke=8)
     elif t < INTRO + SEG * len(GAMES):
         idx = int((t - INTRO) // SEG)
@@ -183,8 +183,8 @@ def frame(i):
                      rot=5 * math.sin(t * 8))
     else:
         lt = t - INTRO - SEG * len(GAMES)
-        pop_text(img, W / 2, 620, "TUMHARA\nFAVOURITE\nKAUNSA?", 130, (255, 255, 255), lt / 0.5)
-        pill(img, W / 2, 1150, "Comment karo!", 70, (255, 220, 0), (0, 0, 0), (lt - 0.6) / 0.4)
+        pop_text(img, W / 2, 620, "WHICH ONE\nIS YOUR\nFAVORITE?", 130, (255, 255, 255), lt / 0.5)
+        pill(img, W / 2, 1150, "Comment below!", 70, (255, 220, 0), (0, 0, 0), (lt - 0.6) / 0.4)
         pill(img, W / 2, 1340, "FOLLOW for more", 70, (255, 40, 80), (255, 255, 255), (lt - 1.1) / 0.4)
         pop_text(img, W / 2, 1600, "Like  |  Share  |  Subscribe", 56, (255, 255, 255), (lt - 1.6) / 0.4, stroke=6)
 
