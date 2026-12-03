@@ -28,7 +28,7 @@ function parseArgs(argv) {
 const grab = (page, t) => page.evaluate(t => {
   const c = document.getElementById('c'); const ctx = c.getContext('2d');
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.shadowBlur = 0;
-  ctx.fillStyle = '#000'; ctx.fillRect(0, 0, 1920, 1080);
+  ctx.fillStyle = '#000'; ctx.fillRect(0, 0, c.width, c.height);
   FILM.render(ctx, t);
   return c.toDataURL('image/png').slice('data:image/png;base64,'.length);
 }, t).then(b => Buffer.from(b, 'base64'));

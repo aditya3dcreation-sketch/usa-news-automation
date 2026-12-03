@@ -19,7 +19,11 @@ async function setupPage(scriptPath, { width = 1920, height = 1080 } = {}) {
     }, [family, b64]);
   }
   for (const f of ['engine/core.js', 'engine/props.js', 'engine/characters.js']) await page.addScriptTag({ path: path.join(ROOT, f) });
+  // A film script can pull in another one first: `// @include films/x/film.js` (reuse its scenes).
+  for (const m of fs.readFileSync(scriptPath, 'utf8').matchAll(/^\/\/ @include (\S+)/gm)) await page.addScriptTag({ path: path.join(ROOT, m[1]) });
   await page.addScriptTag({ path: scriptPath });
+  // Vertical / custom size: FILM.width, FILM.height (default 1920x1080).
+  await page.evaluate(() => { if (typeof FILM !== 'undefined' && FILM.width) { const c = document.getElementById('c'); c.width = FILM.width; c.height = FILM.height; } });
   return { browser, page };
 }
 
