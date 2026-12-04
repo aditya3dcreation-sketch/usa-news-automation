@@ -1,0 +1,41 @@
+name: Update cricket news
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # har 30 minute
+  workflow_dispatch:          # Actions tab se manually bhi chala sakte hain
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch news and post to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+        run: python scripts/fetch_news.py
+
+      - name: Commit updated news
+        run: |
+          git config user.name "cricket-news-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/data/news.json data/posted.json 2>/dev/null || git add docs/data/news.json
+          if git diff --cached --quiet; then
+            echo "Koi nayi khabar nahi."
+          else
+            git commit -m "Update cricket news"
+            git push
+          fi
