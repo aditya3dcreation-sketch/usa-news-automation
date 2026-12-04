@@ -1,0 +1,209 @@
+[
+ {
+  "scene": "SCENE 1 — HOOK (0:00–0:15)",
+  "windows": [
+   {
+    "start": 0.4,
+    "end": 14.6,
+    "lines": [
+     "For nineteen years,|nobody drove this truck.",
+     "But every single Sunday…",
+     "someone opened|the passenger door.",
+     "And sat inside. Alone.",
+     "Next to a radio|that hadn't worked in decades.",
+     "That someone|was my grandmother."
+    ]
+   }
+  ]
+ },
+ {
+  "scene": "SCENE 2 — OWNER (0:15–0:45)",
+  "windows": [
+   {
+    "start": 15.3,
+    "end": 44.6,
+    "lines": [
+     "My name is Caleb.",
+     "I clean and restore cars|for a living in Omaha.",
+     "Last spring,|Grandma Ruth called me.",
+     "She's eighty-six.|She doesn't ask for much.",
+     "She said, “Caleb, I want to see it|shine one more time.”",
+     "“The way your grandpa kept it.”",
+     "I drove out to the farm|that weekend.",
+     "When I opened the barn door,|she just stood there…",
+     "hand on the fender,",
+     "like she was saying hello|to an old friend."
+    ]
+   }
+  ]
+ },
+ {
+  "scene": "SCENE 3 — BACKSTORY (0:45–1:20)",
+  "windows": [
+   {
+    "start": 45.3,
+    "end": 79.7,
+    "lines": [
+     "This is a 1964 Ford F-100.",
+     "Grandpa Walter bought it brand new,|the spring my dad was born.",
+     "Its very first trip|was to the hospital.",
+     "And every summer,|it took them to Sandhill Lake,",
+     "where they first met.",
+     "Grandma never learned to drive it.|She never needed to.",
+     "She rode right beside him.",
+     "Then, in 2007, he got sick.",
+     "He parked it in the barn and said,|“Don't let anyone touch it.”",
+     "“I'll fix her up|when I'm better.”",
+     "He never got better.",
+     "So the truck waited.|And so did she."
+    ]
+   }
+  ]
+ },
+ {
+  "scene": "SCENE 4 — INSPECTION (1:20–1:45)",
+  "windows": [
+   {
+    "start": 80.3,
+    "end": 104.6,
+    "lines": [
+     "My buddy Tommy came out|to look her over.",
+     "Paint gone in places.|Rust on the rockers.",
+     "Tires rotted flat.|Mice living in the seat.",
+     "Cracked mirror. Brittle wiring.",
+     "Tommy just whistled.",
+     "Then he looked at me|and said, “You sure about this?”",
+     "I looked at Grandma,|watching from the porch.",
+     "I was sure."
+    ]
+   }
+  ]
+ },
+ {
+  "scene": "SCENE 5 — EXTERIOR (1:45–2:30)",
+  "windows": [
+   {
+    "start": 106.0,
+    "end": 118.5,
+    "lines": [
+     "We trailered her|back to my shop.",
+     "Grandma insisted on riding along.|Passenger seat, of course.",
+     "Nineteen years of dust|takes more than one wash."
+    ]
+   },
+   {
+    "start": 126.5,
+    "end": 149.8,
+    "lines": [
+     "Every layer we took off|showed us a little more",
+     "of what was underneath.",
+     "Under the mud on the bumper,|Grandpa's old county fair sticker. 1971.",
+     "And slowly,|that seafoam green came back.",
+     "The white roof. The chrome.",
+     "And the letters on the doors.",
+     "“Hale Farms. Established 1958.”",
+     "Grandpa painted those himself."
+    ]
+   }
+  ]
+ },
+ {
+  "scene": "SCENE 6 — MECHANICAL & INTERIOR (2:30–3:20)",
+  "windows": [
+   {
+    "start": 150.5,
+    "end": 164.0,
+    "lines": [
+     "Tommy rebuilt the brakes|and replaced every fuel line.",
+     "That old V8 had been waiting, too.",
+     "The first time it fired up,|Tommy actually laughed.",
+     "While he worked under the hood,|I took the cab."
+    ]
+   },
+   {
+    "start": 169.5,
+    "end": 199.5,
+    "lines": [
+     "Seat stuffing. Old receipts.|A bent fishing lure.",
+     "And when I cleaned out|the glove box…",
+     "I found something.",
+     "A folded sheet of notebook paper.|Grandpa's handwriting.",
+     "At the top:|“Fix for Ruthie. 50th anniversary.”",
+     "New seat cover. New tires.|Fix the radio. Polish the chrome.",
+     "Their fiftieth anniversary|would have been 2008.",
+     "He was going to restore it for her.",
+     "He just ran out of time."
+    ]
+   }
+  ]
+ },
+ {
+  "scene": "SCENE 7 — PAINT CORRECTION (3:20–4:00)",
+  "windows": [
+   {
+    "start": 200.5,
+    "end": 217.5,
+    "lines": [
+     "From that moment,|it wasn't my project anymore.",
+     "It was his.",
+     "I followed that list,|line by line.",
+     "Tommy found an original radio|at a swap meet in Lincoln.",
+     "Grandma called every night|to ask how “her truck” was doing."
+    ]
+   },
+   {
+    "start": 220.5,
+    "end": 239.6,
+    "lines": [
+     "The paint took three full days.",
+     "Every swirl, every scratch,|one pass at a time.",
+     "And when the light finally|hit that hood…",
+     "I could see my own face in it.",
+     "I think Grandpa|would've seen his."
+    ]
+   }
+  ]
+ },
+ {
+  "scene": "SCENE 8 — FINAL REVEAL (4:00–4:40)",
+  "windows": [
+   {
+    "start": 246.0,
+    "end": 262.0,
+    "lines": [
+     "Original paint. Original engine.",
+     "Sixty-two years old.",
+     "Nineteen years in a barn.",
+     "And she looks like she just|rolled off the lot.",
+     "Grandma hadn't seen her|since the day we towed her away."
+    ]
+   },
+   {
+    "start": 266.0,
+    "end": 279.6,
+    "lines": [
+     "Every line on that list,|crossed off… but one.",
+     "The last line just said:|“Take her to the lake.”"
+    ]
+   }
+  ]
+ },
+ {
+  "scene": "SCENE 9 — ENDING (4:40–5:00)",
+  "windows": [
+   {
+    "start": 280.5,
+    "end": 299.5,
+    "lines": [
+     "When Grandma saw it,|she didn't say a word.",
+     "She walked to the passenger side…|like always.",
+     "And I drove her to the lake.",
+     "Grandpa never finished that list.",
+     "So we finished it for him.",
+     "Some things don't need to be new.",
+     "They just need someone|who remembers."
+    ]
+   }
+  ]
+ }
+]
