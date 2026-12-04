@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Mukta;font-weight:400;src:url(assets/mukta-devanagari-400-normal.woff2) format('woff2');unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF;}
+@font-face{font-family:Mukta;font-weight:600;src:url(assets/mukta-devanagari-600-normal.woff2) format('woff2');unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF;}
+@font-face{font-family:Mukta;font-weight:800;src:url(assets/mukta-devanagari-800-normal.woff2) format('woff2');unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF;}
+@font-face{font-family:Mukta;font-weight:400;src:url(assets/mukta-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+2212,U+2713;}
+@font-face{font-family:Mukta;font-weight:600;src:url(assets/mukta-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+2212,U+2713;}
+@font-face{font-family:Mukta;font-weight:800;src:url(assets/mukta-latin-800-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+2212,U+2713;}
+:root{--bg:#0d1726;--bg2:#13223a;--panel:#182a45;--line:#2a4166;--text:#eef2f7;--mute:#9fb0c8;--amber:#f2a541;--teal:#3fb7a6;--red:#e2645a;--blue:#5b8def}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden}
+body{font-family:Mukta,sans-serif;color:var(--text);background:radial-gradient(1200px 700px at 85% -10%,#1c3358 0%,transparent 60%),radial-gradient(900px 600px at -10% 110%,#16304a 0%,transparent 60%),var(--bg);position:relative}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:60px 60px}
+#stage{position:absolute;left:120px;right:120px;top:80px;bottom:240px}
+.kicker{font-size:34px;font-weight:600;color:var(--amber);letter-spacing:1px;margin-bottom:6px}
+h1{font-size:68px;font-weight:800;line-height:1.15;margin-bottom:28px}
+.brand{position:absolute;top:36px;right:120px;font-size:24px;color:var(--mute);font-weight:600}
+.asof{position:absolute;top:36px;left:120px;font-size:24px;color:var(--mute)}
+#cap{position:absolute;left:160px;right:160px;bottom:70px;min-height:120px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:40px;line-height:1.4;font-weight:600;color:#fff;background:rgba(5,10,18,.72);border-radius:18px;padding:18px 36px;border:1px solid rgba(255,255,255,.07)}
+#cap:empty{display:none}
+#prog{position:absolute;left:0;bottom:0;height:8px;background:var(--amber)}
+#chap{position:absolute;left:120px;bottom:28px;font-size:22px;color:var(--mute)}
+.hidden{visibility:hidden}
+/* title */
+.t-wrap{display:flex;flex-direction:column;justify-content:center;height:100%}
+.t-title{font-size:150px;font-weight:800;line-height:1.05;background:linear-gradient(90deg,#fff,#ffd59a);-webkit-background-clip:text;color:transparent;padding-bottom:10px}
+.t-sub{font-size:52px;color:#d7e0ec;margin-top:18px;font-weight:600}
+.chips{display:flex;gap:26px;margin-top:56px}
+.chip{font-size:38px;font-weight:600;padding:16px 30px;border-radius:999px;background:var(--panel);border:2px solid var(--line)}
+.chip:nth-child(1){border-color:var(--amber)} .chip:nth-child(2){border-color:var(--teal)} .chip:nth-child(3){border-color:var(--blue)}
+/* bullets */
+.bl{list-style:none;display:flex;flex-direction:column;gap:14px}
+.bl li{font-size:40px;font-weight:600;display:flex;gap:22px;align-items:center;padding:11px 26px;border-radius:16px;background:rgba(24,42,69,.6);border-left:8px solid var(--line);transition:none}
+.bl li .n{flex:0 0 52px;height:52px;border-radius:50%;background:var(--line);display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800}
+.bl li.hl{background:var(--panel);border-left-color:var(--acc,var(--amber))}
+.bl li.hl .n{background:var(--acc,var(--amber));color:#10192a}
+.bl li.dim{opacity:.55}
+.foot{position:absolute;bottom:-34px;left:0;font-size:24px;color:var(--mute)}
+/* myth */
+.myth{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.mc{border-radius:20px;padding:30px 36px;background:var(--panel);border:2px solid var(--line)}
+.mc .tag{font-size:30px;font-weight:800;margin-bottom:10px}
+.mc .tx{font-size:44px;font-weight:600;line-height:1.3}
+.mc.bad{border-color:var(--red)} .mc.bad .tag{color:var(--red)} .mc.bad .tx{text-decoration:line-through;text-decoration-color:rgba(226,100,90,.8);text-decoration-thickness:4px}
+.mc.good{border-color:var(--teal)} .mc.good .tag{color:var(--teal)}
+.mc.info .tag{color:var(--amber)}
+/* timeline */
+.tl{position:relative;display:flex;justify-content:space-between;margin-top:120px}
+.tl:before{content:"";position:absolute;left:0;right:0;top:46px;height:6px;background:var(--line);border-radius:3px}
+.tli{position:relative;width:19%;text-align:center}
+.tli .dot{width:96px;height:96px;border-radius:50%;margin:0 auto 26px;background:var(--panel);border:6px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800}
+.tli .y{font-size:44px;font-weight:800;color:var(--amber)}
+.tli .t{font-size:36px;font-weight:800;margin-top:8px}
+.tli .d{font-size:30px;color:#c9d4e3;margin-top:10px;line-height:1.3}
+.tli.hl .dot{border-color:var(--amber);background:#2c3b55}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-top:20px}
+.sp{border-radius:24px;padding:50px;min-height:430px;background:var(--panel);border-top:10px solid var(--teal)}
+.sp:nth-child(2){border-top-color:var(--amber)}
+.sp h2{font-size:60px;font-weight:800;margin-bottom:24px}
+.sp p{font-size:46px;line-height:1.4;color:#dbe3ee}
+.ns{display:flex;justify-content:center;gap:60px;margin-top:30px}
+/* vote */
+.vote{display:flex;flex-direction:column;gap:46px}
+.vr .vh{font-size:38px;font-weight:800;margin-bottom:14px;display:flex;justify-content:space-between}
+.vr .vh .res{color:var(--teal)} .vr .vh .res.fail{color:var(--red)}
+.vbar{position:relative;height:96px;border-radius:14px;background:#0a1220;border:2px solid var(--line);overflow:visible;display:flex}
+.vy{background:var(--teal);height:100%;border-radius:12px 0 0 12px;display:flex;align-items:center;padding-left:24px;font-size:40px;font-weight:800;color:#0b1b20}
+.vn{background:var(--red);height:100%;display:flex;align-items:center;padding-left:20px;font-size:40px;font-weight:800;color:#2a0d0b}
+.need{position:absolute;top:-16px;bottom:-16px;width:6px;background:var(--amber)}
+.need span{position:absolute;top:-46px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:28px;font-weight:800;color:var(--amber)}
+.vnote{font-size:28px;color:var(--mute);margin-top:-20px;margin-bottom:30px}
+.vbl{list-style:none;display:flex;flex-direction:column;gap:16px;margin-bottom:40px}
+.vbl li{font-size:38px;font-weight:600;padding-left:34px;position:relative}
+.vbl li:before{content:"";position:absolute;left:0;top:20px;width:16px;height:16px;border-radius:50%;background:var(--amber)}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:20px}
+.cd{border-radius:22px;padding:40px;background:var(--panel);border:2px solid var(--line);min-height:400px}
+.cd .num{font-size:90px;font-weight:800;color:var(--amber);line-height:1}
+.cd h3{font-size:44px;font-weight:800;margin:20px 0 16px;line-height:1.25}
+.cd p{font-size:34px;color:#cfd9e6;line-height:1.35}
+.cd.hl{border-color:var(--amber)}
+/* grid */
+.g6{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.gi{border-radius:20px;padding:30px 32px;background:var(--panel);border:2px solid var(--line);min-height:250px}
+.gi .gn{display:inline-flex;width:54px;height:54px;border-radius:50%;background:var(--line);align-items:center;justify-content:center;font-size:30px;font-weight:800}
+.gi h3{display:inline-block;font-size:44px;font-weight:800;margin-left:16px;vertical-align:middle}
+.gi p{font-size:34px;color:#d3dcea;margin-top:16px;line-height:1.35}
+.gi.hl{border-color:var(--amber);background:#203556}
+.gi.hl .gn{background:var(--amber);color:#10192a}
+/* bars */
+.bars{display:flex;flex-direction:column;gap:9px}
+.br{display:grid;grid-template-columns:420px 1fr;align-items:center;gap:20px}
+.br .bl2{font-size:32px;font-weight:600;text-align:right}
+.br .tr{position:relative;height:46px}
+.br .bb{position:absolute;left:0;top:0;height:46px;border-radius:8px;background:rgba(91,141,239,.25);border:2px dashed var(--blue)}
+.br .ba{position:absolute;left:0;top:0;height:46px;border-radius:8px;background:var(--blue);display:flex;align-items:center;padding-left:14px;font-size:30px;font-weight:800;color:#0c1730}
+.br .bv{position:absolute;top:0;height:46px;display:flex;align-items:center;padding-left:16px;font-size:34px;font-weight:800;color:#fff;white-space:nowrap}
+.br.total .bl2{color:var(--amber)} .br.total .ba{background:var(--amber)} .br.total .bb{border-color:var(--amber);background:rgba(242,165,65,.2)}
+.br.total{margin-top:10px}
+.legend{display:flex;gap:40px;font-size:28px;color:var(--mute);margin:-20px 0 22px 440px}
+.legend i{display:inline-block;width:28px;height:20px;border-radius:4px;vertical-align:middle;margin-right:10px}
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:80px;align-items:stretch}
+.fi{position:relative;border-radius:20px;padding:28px 22px;background:var(--panel);border:2px solid var(--line);min-height:330px}
+.fi .fn{font-size:64px;font-weight:800;color:var(--line);line-height:1}
+.fi h3{font-size:38px;font-weight:800;margin:16px 0 12px;line-height:1.2}
+.fi p{font-size:28px;color:#cbd6e5;line-height:1.35}
+.fi.done{border-color:var(--teal)} .fi.done .fn{color:var(--teal)}
+.fi.hl{border-color:var(--amber)} .fi.hl .fn{color:var(--amber)}
+.fi .ok{position:absolute;top:22px;right:22px;font-size:30px;font-weight:800;color:var(--teal)}
+/* thumbnail */
+body.thumb #cap,body.thumb #prog,body.thumb #chap,body.thumb .asof,body.thumb .brand{display:none}
+</style>
+</head>
+<body>
+<div class="grid-bg"></div>
+<div class="asof" id="asof"></div>
+<div class="brand">परिसीमन 2026 · एक्सप्लेनर</div>
+<div id="stage"></div>
+<div id="cap"></div>
+<div id="chap"></div>
+<div id="prog"></div>
+<script>
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const hid=(i,show)=>i<show?'':' hidden';
+const L={
+ title(s,st){return `<div class="t-wrap"><div class="kicker">${esc(s.kicker)}</div><div class="t-title">${esc(s.title)}</div><div class="t-sub">${esc(s.sub)}</div>
+  <div class="chips">${s.items.map((c,i)=>`<div class="chip${hid(i,st.show)}">${esc(c)}</div>`).join('')}</div></div>`},
+ bullets(s,st){const acc=s.accent==='teal'?'var(--teal)':'var(--amber)';
+  return head(s)+`<ul class="bl" style="--acc:${acc}">${s.items.map((t,i)=>`<li class="${i===st.show-1?'hl':(i<st.show-1?'dim':'')}${hid(i,st.show)}"><span class="n">${i+1}</span><span>${esc(t)}</span></li>`).join('')}</ul>`+foot(s)},
+ myth(s,st){return head(s)+`<div class="myth">${s.items.map((m,i)=>`<div class="mc ${m.kind}${hid(i,st.show)}"><div class="tag">${m.kind==='bad'?'✗ ':m.kind==='good'?'✓ ':''}${esc(m.tag)}</div><div class="tx">${esc(m.text)}</div></div>`).join('')}</div>`},
+ timeline(s,st){return head(s)+`<div class="tl">${s.items.map((t,i)=>`<div class="tli${i===st.show-1?' hl':''}${hid(i,st.show)}"><div class="dot">${i+1}</div><div class="y">${esc(t.y)}</div><div class="t">${esc(t.t)}</div><div class="d">${esc(t.d)}</div></div>`).join('')}</div>`},
+ split(s,st){return head(s)+`<div class="split">${s.items.map((t,i)=>`<div class="sp${hid(i,st.show)}"><h2>${esc(t.h)}</h2><p>${esc(t.p)}</p></div>`).join('')}</div>`},
+ vote(s,st){const max=Math.max(...s.items.map(v=>v.yes+v.no))*1.0;
+  return head(s)+`<div class="vnote">${esc(s.note||'')}</div>`+
+  (s.bullets&&s.bullets.length?`<ul class="vbl">${s.bullets.map((b,i)=>`<li class="${hid(i,st.bshow||0)}">${esc(b)}</li>`).join('')}</ul>`:'')+
+  `<div class="vote">${s.items.map((v,i)=>{const tot=v.yes+v.no;const W=100;
+    return `<div class="vr${hid(i,st.show)}"><div class="vh"><span>${esc(v.house)}</span><span class="res ${/गिरा/.test(v.res)?'fail':''}${st.res?'':' hidden'}">${esc(v.res)}</span></div>
+    <div class="vbar"><div class="vy" style="width:${v.yes/tot*W}%">पक्ष ${v.yes}</div><div class="vn" style="width:${v.no/tot*W}%">विपक्ष ${v.no}</div>
+    <div class="need" style="left:${v.need/tot*W}%"><span>ज़रूरी: ${v.need}</span></div></div></div>`}).join('')}</div>`},
+ cards(s,st){return head(s)+`<div class="cards">${s.items.map((c,i)=>`<div class="cd${i===st.show-1?' hl':''}${hid(i,st.show)}"><div class="num">${i+1}</div><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join('')}</div>`},
+ grid(s,st){return head(s)+`<div class="g6">${s.items.map((c,i)=>`<div class="gi${i===st.show-1?' hl':''}${hid(i,st.show)}"><span class="gn">${c.n}</span><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join('')}</div>`+foot(s)},
+ bars(s,st){const mx=Math.max(...s.items.map(b=>b.b));const PX=1100;
+  return head(s)+`<div class="legend"><span><i style="background:var(--blue)"></i>मौजूदा सीटें</span><span><i style="border:2px dashed var(--blue);background:rgba(91,141,239,.25)"></i>+50% के बाद (अनुमान)</span></div>
+  <div class="bars">${s.items.map((b,i)=>{const sc=PX/mx;const wa=b.a*sc,wb=b.b*sc;
+   return `<div class="br${b.total?' total':''}${hid(i,st.show)}"><div class="bl2">${esc(b.l)}</div><div class="tr"><div class="bb" style="width:${wb}px"></div><div class="ba" style="width:${wa}px">${b.a}</div><div class="bv" style="left:${wb}px">→ ${b.approx?'~':''}${b.b}</div></div></div>`}).join('')}</div>`+foot(s)},
+ flow(s,st){return head(s)+`<div class="flow">${s.items.map((f,i)=>`<div class="fi${f.done?' done':''}${(i===st.show-1&&!f.done)?' hl':''}${hid(i,st.show)}">${f.done?'<span class="ok">✓</span>':''}<div class="fn">${i+1}</div><h3>${esc(f.h)}</h3><p>${esc(f.p)}</p></div>`).join('')}</div>`},
+};
+function head(s){return `<div class="kicker">${esc(s.kicker)}</div><h1>${esc(s.title)}</h1>`}
+function foot(s){return s.footnote?`<div class="foot">${esc(s.footnote)}</div>`:''}
+window.render=function(scene,st){
+ document.body.classList.toggle('thumb',!!st.thumb);
+ document.getElementById('stage').innerHTML=L[scene.layout](scene,st);
+ document.getElementById('cap').textContent=st.caption||'';
+ document.getElementById('prog').style.width=((st.progress||0)*1920)+'px';
+ document.getElementById('chap').textContent=st.chapter||'';
+ document.getElementById('asof').textContent=st.asof||'';
+};
+</script>
+</body>
+</html>
