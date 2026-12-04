@@ -3,6 +3,8 @@
   "handle": "@yourhandle",
   "dayTagFormat": "DAY {day} / 15",
   "ttsVoice": "hi-IN-MadhurNeural",
-  "ttsRate": "+8%",
+  "ttsRate": "+14%",
+  "ttsPitch": "+3Hz",
+  "elevenVoiceId": "",
   "hashtags": ["claude", "aitools", "animatedreels", "aiinhindi", "15daysofclaude", "contentcreator", "hindistory", "reelsindia"]
 }

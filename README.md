@@ -42,6 +42,26 @@ Output: `output/claude-15-days/day01.mp4` + `day01.txt` (Instagram caption, hash
 
 Agar Playwright ka browser na mile toh `CHROME_PATH=/path/to/chrome node src/build.js ...`.
 
+## Reference reel jaisi awaaz
+
+Reference reel mein energetic male awaaz hai, tez aur lagataar bolne wali (pitch ~134 Hz).
+Isliye `series.json` mein Edge voice ko `ttsRate: +14%` aur `ttsPitch: +3Hz` par set kiya hai. Aur bhi milana ho toh:
+
+```bash
+node src/build.js series/claude-15-days/day01.json --tts --rate +18% --pitch +5Hz
+```
+
+**Sabse realistic: ElevenLabs** (free plan bhi hai). elevenlabs.io par Voice Library se energetic Hindi male voice chuno,
+ya *apni khud ki awaaz* 1–2 minute record karke clone karo, phir uska Voice ID do:
+
+```bash
+export ELEVENLABS_API_KEY=xxxxxxxx     # elevenlabs.io > Profile > API Keys
+node src/build.js series/claude-15-days --tts --eleven-voice <VOICE_ID>
+```
+(ya `series.json` mein `"elevenVoiceId"` bhar do). Key set ho toh ElevenLabs pehle try hota hai, warna Edge → Piper → espeak.
+
+> Kisi doosre creator ki awaaz uski ijaazat ke bina clone mat karo. Ye unki pehchaan hai, aur platforms aisi reels hata bhi dete hain.
+
 ## Apni awaaz mein record karna hai?
 
 `day01.txt` mein har scene ki line di hai. Har line alag file mein record karo:

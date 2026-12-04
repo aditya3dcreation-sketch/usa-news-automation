@@ -16,7 +16,7 @@ const ROOT = path.resolve(__dirname, '..');
 const args = process.argv.slice(2);
 const flag = (n) => args.includes('--' + n);
 const opt = (n, d) => { const i = args.indexOf('--' + n); return i >= 0 && args[i + 1] && !args[i + 1].startsWith('--') ? args[i + 1] : d; };
-const OPT_VALUES = new Set(['music', 'fps', 'scale', 'voice', 'out', 'tts-engine', 'piper-voice', 'espeak-voice']);
+const OPT_VALUES = new Set(['music', 'fps', 'scale', 'voice', 'out', 'tts-engine', 'piper-voice', 'espeak-voice', 'eleven-voice', 'rate', 'pitch']);
 const targets = args.filter((a, i) => !a.startsWith('--') && !(i > 0 && args[i - 1].startsWith('--') && OPT_VALUES.has(args[i - 1].slice(2))));
 
 const FPS = +opt('fps', 30);
@@ -53,7 +53,7 @@ function voiceFor(reel, i, sc) {
   if (!flag('tts') || !sc.voice) return null;
   const tdir = path.join(vdir, '_tts'); fs.mkdirSync(tdir, { recursive: true });
   const text = sc.voice.replace(/\*/g, '');
-  const engines = opt('tts-engine', 'auto') === 'auto' ? (TTS_STATE.engines ||= ['edge', 'piper', 'espeak']) : [opt('tts-engine')];
+  const engines = opt('tts-engine', 'auto') === 'auto' ? (TTS_STATE.engines ||= [...(process.env.ELEVENLABS_API_KEY ? ['eleven'] : []), 'edge', 'piper', 'espeak']) : [opt('tts-engine')];
   for (const eng of [...engines]) {
     const f = TTS[eng](reel, text, tdir, nn);
     if (f) { if (!TTS_STATE.used) { TTS_STATE.used = eng; console.log(`  🎙  voiceover engine: ${eng}`); } return f; }
@@ -66,13 +66,32 @@ function voiceFor(reel, i, sc) {
 const TTS_STATE = {};
 const ok = (f) => fs.existsSync(f) && fs.statSync(f).size > 1000;
 const TTS = {
-  // Microsoft Edge neural voice (internet chahiye) — sabse natural Hindi
+  // ElevenLabs (internet + API key) — sabse realistic; apni khud ki cloned awaaz bhi
+  //   ELEVENLABS_API_KEY=... node src/build.js ... --tts --eleven-voice <voice_id>
+  eleven(reel, text, tdir, nn) {
+    const key = process.env.ELEVENLABS_API_KEY, vid = opt('eleven-voice', reel.elevenVoiceId);
+    if (!key || !vid) { if (key) console.warn('  ! ElevenLabs: voice id do (--eleven-voice ya series.json me "elevenVoiceId")'); return null; }
+    const st = { stability: 0.35, similarity_boost: 0.8, style: 0.45, use_speaker_boost: true, ...(reel.elevenSettings || {}) };
+    const model = reel.elevenModel || 'eleven_multilingual_v2';
+    const f = path.join(tdir, `${nn}-eleven-${hash(vid + model + JSON.stringify(st) + text)}.mp3`);
+    if (ok(f)) return f;
+    const body = JSON.stringify({ text, model_id: model, voice_settings: st });
+    const r = spawnSync('curl', ['-sS', '-f', '-X', 'POST', `https://api.elevenlabs.io/v1/text-to-speech/${encodeURIComponent(vid)}?output_format=mp3_44100_128`,
+      '-H', '@-', '-H', 'Content-Type: application/json', '--data-binary', body, '-o', f], { input: `xi-api-key: ${key}\n`, encoding: 'utf8', timeout: 120000 });
+    if (!r.error && r.status === 0 && ok(f)) return f;
+    console.warn(`  ! ElevenLabs fail: ${(r.stderr || '').trim().slice(0, 200)}`);
+    try { fs.unlinkSync(f); } catch {}
+    return null;
+  },
+  // Microsoft Edge neural voice (internet chahiye) — free, natural Hindi
   edge(reel, text, tdir, nn) {
     const voice = opt('voice', reel.ttsVoice || 'hi-IN-MadhurNeural');
-    const f = path.join(tdir, `${nn}-edge-${hash(voice + text + (reel.ttsRate || ''))}.mp3`);
+    const rate = opt('rate', reel.ttsRate), pitch = opt('pitch', reel.ttsPitch);
+    const f = path.join(tdir, `${nn}-edge-${hash(voice + text + (rate || '') + (pitch || ''))}.mp3`);
     if (ok(f)) return f;
     const a = ['--voice', voice, '--text', text, '--write-media', f];
-    if (reel.ttsRate) a.push(`--rate=${reel.ttsRate}`);
+    if (rate) a.push(`--rate=${rate}`);
+    if (pitch) a.push(`--pitch=${pitch}`);
     const r = spawnSync('edge-tts', a, { encoding: 'utf8', timeout: 60000 });
     if (!r.error && r.status === 0 && ok(f)) return f;
     try { fs.unlinkSync(f); } catch {}
