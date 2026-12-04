@@ -37,6 +37,7 @@ MAP = obj({
     "kind": {"type": "string", "enum": ["map"]},
     "views": arr(obj({"at": INT, "lon": NUM, "lat": NUM, "width_deg": NUM})),
     "empire": arr(obj({"at": INT, "year": INT, "names": arr(STR)})),
+    "rivals": arr(obj({"at": INT, "year": INT, "names": arr(STR)})),
     "places": arr(obj({"name": STR, "lon": NUM, "lat": NUM, "from": INT, "until": INT})),
     "labels": arr(obj({"name": STR, "lon": NUM, "lat": NUM, "from": INT, "until": INT})),
     "routes": arr(obj({"at": INT, "points": arr(arr(NUM)), "seconds": NUM})),
@@ -125,7 +126,7 @@ def repair_borders(plan: dict, log=print) -> dict:
         v = shot["visual"]
         if v["kind"] != "map":
             continue
-        for key in v["empire"]:
+        for key in v["empire"] + v.get("rivals", []):
             names = [n.lower() for n in border_names(key["year"])]
             for name in key["names"]:
                 if not any(name.lower() in n for n in names):
@@ -147,7 +148,7 @@ empty `use` list if nothing fits.\n\n{lists}""",
         v = shot["visual"]
         if v["kind"] != "map":
             continue
-        for key in v["empire"]:
+        for key in v["empire"] + v.get("rivals", []):
             fixed = []
             for name in key["names"]:
                 fixed += table.get((key["year"], name), [name]) if name in bad.get(key["year"], ()) else [name]

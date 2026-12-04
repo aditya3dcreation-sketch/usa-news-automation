@@ -103,6 +103,9 @@ def build(episode_file: str) -> None:
             layers = []
             if v["empire"]:
                 layers.append(atlas.empire([(max(t0, S(e["at"]) - .3), e["year"], e["names"]) for e in v["empire"]]))
+            if v.get("rivals"):  # neighbouring powers, in lapis blue
+                layers.append(atlas.empire([(max(t0, S(e["at"]) - .3), e["year"], e["names"]) for e in v["rivals"]],
+                                           color=D.LAPIS, fill=40))
             for r in v["routes"]:
                 pts = [tuple(p[:2]) for p in r["points"] if len(p) >= 2]
                 if len(pts) >= 2:
