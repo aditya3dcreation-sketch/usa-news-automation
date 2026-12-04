@@ -1,0 +1,28 @@
+# Copy to config.yaml and edit.
+channel_name: "Your Channel Name"
+
+# Script length
+target_minutes: 40
+chapters: 10
+words_per_minute: 150
+
+# Voice: elevenlabs (production), espeak (free, robotic), silent (dry runs)
+voice_provider: elevenlabs
+elevenlabs_voice_id: ""          # pick a voice in ElevenLabs; or set ELEVENLABS_VOICE_ID
+elevenlabs_model: eleven_multilingual_v2
+
+# Look
+accent_color: "#E8B04B"
+font_path: ""                    # a bold .ttf/.otf; blank = auto-detect
+background_music: ""             # path to a royalty-free track you have rights to
+music_volume: 0.07
+
+# Wikimedia asks automated clients to identify themselves; add a contact URL if you like.
+user_agent: "HistoryStudio/0.1 (automated documentary tool)"
+
+# YouTube
+privacy_status: private          # used when no --publish-at is given
+category_id: "27"                # Education
+contains_synthetic_media: false  # set true if a video shows realistic AI-generated people/events
+client_secrets_file: client_secret.json
+token_file: youtube_token.json

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.cache/
+projects/
+config.yaml
+.env
+client_secret.json
+youtube_token.json
+.pytest_cache/
