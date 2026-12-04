@@ -1,0 +1,23 @@
+{
+  "template": "facts",
+  "brand": "MOVIE FACTS DAILY",
+  "hook_a": "You've watched these movies *100 times*...",
+  "hook_b": "But you never knew *THIS*",
+  "hook_emoji": "🎬",
+  "hook_pill": "5 MOVIE FACTS",
+  "countdown": true,
+  "facts": [
+    {"title": "The Wizard of Oz", "tag": "1939", "emoji": "🤖",
+     "text": "The first Tin Man, *Buddy Ebsen*, had to quit after the *aluminum powder* in his makeup made him seriously ill."},
+    {"title": "Jaws", "tag": "1975", "emoji": "🦈",
+     "text": "The mechanical shark kept breaking down. The crew nicknamed it *\"Bruce\"* after *Spielberg's lawyer*."},
+    {"title": "Home Alone", "tag": "1990", "emoji": "🏠",
+     "text": "The gangster movie Kevin watches, *\"Angels with Filthy Souls\"*, isn't real. It was *made just for Home Alone*."},
+    {"title": "Back to the Future", "tag": "1985", "emoji": "⏰",
+     "text": "Michael J. Fox wasn't the first Marty. *Eric Stoltz* filmed the role for *weeks* before being replaced."},
+    {"title": "Jurassic Park", "tag": "1993", "emoji": "🦖",
+     "text": "The T. rex roar was made by mixing a *baby elephant*, a *tiger* and an *alligator*."}
+  ],
+  "outro": ["Which one *shocked* you the most?", "COMMENT THE NUMBER", "Follow for *daily movie facts*"],
+  "caption": "You've seen these movies 100 times... but did you know these? 🎬🍿\n\nWhich fact surprised you most? Comment the number 👇\n\nFollow for daily movie facts.\n\n#moviefacts #movies #hollywood #didyouknow #jurassicpark #homealone #backtothefuture #jaws"
+}

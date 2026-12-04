@@ -1,0 +1,21 @@
+{
+  "template": "quiz",
+  "brand": "POP QUIZ USA",
+  "hook": "Bet you can't get *5/5*",
+  "hook_emoji": "🧠",
+  "hook_pill": "USA EDITION",
+  "hook_sub": "Answer before the timer hits zero",
+  "questions": [
+    {"q": "Which state has the *longest coastline*?", "options": ["Florida", "Alaska", "California"], "answer": 1,
+     "note": "Alaska has more coastline than *all other states combined*"},
+    {"q": "How many *stripes* are on the US flag?", "options": ["50", "15", "13"], "answer": 2,
+     "note": "One for each of the *13 original colonies*"},
+    {"q": "What is the *smallest* US state?", "options": ["Rhode Island", "Delaware", "Connecticut"], "answer": 0,
+     "note": "You could fit it into Alaska *over 400 times*"},
+    {"q": "What is the *capital* of Texas?", "options": ["Houston", "Dallas", "Austin"], "answer": 2},
+    {"q": "Which is the only state made *entirely of islands*?", "options": ["Hawaii", "Florida", "Maine"], "answer": 0,
+     "note": "Hawaii is made up of *137 islands*"}
+  ],
+  "outro": ["How many did you *get right?*", "COMMENT YOUR SCORE", "Follow for a *new quiz every day*"],
+  "caption": "Bet you can't get 5/5 🇺🇸🧠 No Googling!\n\nComment your score below 👇\n\nFollow for a new quiz every day.\n\n#quiz #trivia #usa #geography #america #funfacts #brainteaser"
+}

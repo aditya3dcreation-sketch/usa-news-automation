@@ -1,0 +1,17 @@
+{
+  "template": "story",
+  "brand": "STRANGE HISTORY",
+  "stamp": "JULY 1518  •  STRASBOURG",
+  "hook": "An entire city couldn't stop *DANCING*",
+  "hook_sub": "And historians still argue about why.",
+  "beats": [
+    {"tag": "DAY 1", "emoji": "💃", "text": "A woman named *Frau Troffea* stepped into the street... and started dancing."},
+    {"text": "No music. No celebration. She just *couldn't stop*.", "hit": true},
+    {"tag": "WEEKS LATER", "text": "*Dozens* of people had joined her, dancing for days."},
+    {"tag": "THE \"CURE\"", "emoji": "🎻", "text": "City officials thought the answer was *more dancing*. They even *hired musicians*."},
+    {"text": "Some dancers reportedly kept going until they *collapsed*.", "hit": true},
+    {"tag": "THE MYSTERY", "emoji": "❓", "text": "Mass hysteria? Poisoned bread? *No one knows for sure.*"}
+  ],
+  "outro": ["What do *YOU* think caused it?", "COMMENT BELOW", "Follow for more *strange history*"],
+  "caption": "In 1518, people in Strasbourg started dancing in the streets... and couldn't stop. 😳\n\nWhat do you think caused the Dancing Plague? 👇\n\nFollow for more strange history.\n\n#history #mystery #strangehistory #didyouknow #creepy #historyfacts"
+}
