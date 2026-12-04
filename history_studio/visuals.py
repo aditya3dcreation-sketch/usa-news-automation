@@ -7,6 +7,7 @@ import html
 import io
 import json
 import re
+import time
 from pathlib import Path
 
 import requests
@@ -245,10 +246,14 @@ class Commons:
         self.cache.mkdir(parents=True, exist_ok=True)
 
     def _query(self, params: dict, width: int) -> list[dict]:
-        resp = self.session.get(COMMONS_API, params={
-            "action": "query", "format": "json", "prop": "imageinfo",
-            "iiprop": "url|extmetadata|size|mime", "iiurlwidth": width, **params,
-        }, timeout=60)
+        for attempt in range(4):
+            resp = self.session.get(COMMONS_API, params={
+                "action": "query", "format": "json", "prop": "imageinfo",
+                "iiprop": "url|extmetadata|size|mime", "iiurlwidth": width, **params,
+            }, timeout=60)
+            if resp.status_code != 429:
+                break
+            time.sleep(5 * (attempt + 1))  # Commons rate limit
         resp.raise_for_status()
         pages = resp.json().get("query", {}).get("pages", {})
         results = []
@@ -274,12 +279,12 @@ class Commons:
             })
         return results
 
-    def search(self, query: str, thumb_width: int = 2560) -> list[dict]:
+    def search(self, query: str, thumb_width: int = 1920) -> list[dict]:
         """Free-licence bitmaps matching query, best first."""
         return self._query({"generator": "search", "gsrsearch": f"{query} filetype:bitmap",
                             "gsrnamespace": 6, "gsrlimit": 15}, thumb_width)
 
-    def search_title(self, page_title: str, width: int = 2560) -> dict:
+    def search_title(self, page_title: str, width: int = 1920) -> dict:
         results = self._query({"titles": page_title}, width)
         if not results:
             raise LookupError(f"{page_title} is not available under a free licence")
@@ -289,7 +294,21 @@ class Commons:
         key = hashlib.sha1(url.encode()).hexdigest()
         cached = self.cache / f"{key}.img"
         if not cached.exists():
-            resp = self.session.get(url, timeout=120)
+            # Commons now hands out thumbnails on thumb.wikimedia.org; upload.wikimedia.org serves the
+            # same path, which helps on networks that only allow the upload host.
+            alt = url.replace("://thumb.wikimedia.org/", "://upload.wikimedia.org/").split("?utm_")[0]
+            for attempt in range(4):
+                try:
+                    resp = self.session.get(url if attempt % 2 == 0 else alt, timeout=120)
+                except requests.ConnectionError:
+                    if url == alt:
+                        raise
+                    continue
+                if resp.status_code == 429:
+                    time.sleep(5 * (attempt + 1))
+                    continue
+                if resp.ok:
+                    break
             resp.raise_for_status()
             cached.write_bytes(resp.content)
         return cached.read_bytes()

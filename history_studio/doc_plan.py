@@ -223,7 +223,7 @@ def fetch_art(cfg: Config, plan: dict, media_dir: Path, log=print) -> dict:
             continue
         log(f"art {i}: {v['request']}")
         try:
-            candidates = commons.search(v["request"], thumb_width=768)[:5]
+            candidates = commons.search(v["request"], thumb_width=960)[:5]
             thumbs = [commons.fetch(c["image_url"]) for c in candidates]
         except Exception as exc:  # network trouble: leave for a re-run
             log(f"  search failed: {exc}")
@@ -238,7 +238,7 @@ def fetch_art(cfg: Config, plan: dict, media_dir: Path, log=print) -> dict:
             shot["chosen"] = {"none": True}
             continue
         cand = candidates[pick["choice"]]
-        full = commons.search_title(cand["page_title"], width=2560)
+        full = commons.search_title(cand["page_title"], width=1920)
         name = re.sub(r"[^A-Za-z0-9._-]+", "_", cand["page_title"].split(":", 1)[-1])[:90]
         if not name.lower().endswith((".jpg", ".jpeg", ".png")):
             name += ".jpg"
