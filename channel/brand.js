@@ -465,3 +465,23 @@ Object.assign(ASSETS, {
     edgeVignette(ctx, 1280, 720, 0.35);
   } },
 });
+
+// ---------- Short #3: 3 AM (overthinking) ----------
+Object.assign(ASSETS, {
+  short3_cover: { w: 1080, h: 1920, draw(ctx) {
+    const bg = ctx.createLinearGradient(0, 0, 0, 1920);
+    bg.addColorStop(0, '#2a0820'); bg.addColorStop(0.45, '#3a0a2a'); bg.addColorStop(1, '#0d0a24');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, 1080, 1920);
+    lightPool(ctx, 540, 760, 700, 'rgba(255,60,110,A)', 0.35);
+    // THE NOISE looming over him, staring down at his face
+    noiseCloud(ctx, 540, 590, 420, 0.6, { eyes: 12, look: [540, 1350], bigEye: 2.8 });
+    // red alarm clock, top
+    rr(ctx, 380, 70, 320, 120, 36); fill(ctx, '#0e1015'); stroke(ctx, '#ff4d4d', 5);
+    text(ctx, '3:47', 540, 134, { size: 96, family: 'Heavy', color: '#ff4d4d', glow: '#ff4d4d' });
+    lightPool(ctx, 560, 1700, 560, 'rgba(255,170,90,A)', 0.35);
+    bigFace(ctx, 540, 1380, 1.35, { mood: 'shock', phone: false, light: 'rgba(255,90,120,1)', skin: ['#ffe2c4', '#f9d3ae', '#f6c08f'], edgeC: '#3a1f12', bags: 'rgba(110,30,90,.75)', shade: 0.05 });
+    thumbWord(ctx, "CAN'T", 540, 860, 190, { maxW: 980 });
+    thumbWord(ctx, 'SLEEP.', 540, 1040, 210, { maxW: 980, color: '#ff4d4d', rot: -0.02 });
+    edgeVignette(ctx, 1080, 1920, 0.35);
+  } },
+});

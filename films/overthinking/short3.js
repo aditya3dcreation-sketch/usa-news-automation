@@ -6,64 +6,6 @@ const FILM = { fps: 30, duration: 35, width: 1080, height: 1920 };
 const FLOOR = 1330, BX = 90, BW = 640;
 const INK = '#ff8fa8';                       // the Noise's voice colour
 
-// ---------------------------------------------------------------- THE NOISE
-// r = size, mood: 'grin' | 'sad', eyes = number of extra eyes, look = [x, y] it stares at
-function noiseCloud(ctx, cx, cy, r, t, { mood = 'grin', eyes = 8, look = [BX + 140, FLOOR - 175], appear = 1 } = {}) {
-  if (appear <= 0 || r <= 2) return;
-  const k = r / 300, step = Math.floor(t * 12);   // scribbles "boil" at 12 fps, hand-drawn feel
-  withAlpha(ctx, appear, () => {
-    lightPool(ctx, cx, cy, r * 1.9, 'rgba(255,50,100,A)', 0.16);
-    const puffs = [[0, 0, 0.72]];
-    for (let i = 0; i < 9; i++) {
-      const a = i / 9 * Math.PI * 2 + 0.3, d = r * (0.55 + 0.08 * Math.sin(t * 1.7 + i));
-      puffs.push([Math.cos(a) * d, Math.sin(a) * d * 0.82, 0.42 + 0.12 * rand(i * 4.1)]);
-    }
-    const blob = (pad) => { ctx.beginPath(); for (const [x, y, s] of puffs) { ctx.moveTo(cx + x + r * s + pad, cy + y); ctx.arc(cx + x, cy + y, r * s + pad, 0, Math.PI * 2); } };
-    withGlow(ctx, 'rgba(255,60,110,.55)', 40 * k + 10, () => { blob(5 * k + 3); fill(ctx, '#6a4b86'); }, 1);
-    blob(0); fill(ctx, '#1a1322');
-    // boiling scribbles inside
-    ctx.save(); ctx.beginPath(); for (const [x, y, s] of puffs) { ctx.moveTo(cx + x + r * s, cy + y); ctx.arc(cx + x, cy + y, r * s, 0, Math.PI * 2); } ctx.clip();
-    for (let j = 0; j < 7; j++) {
-      const sx = cx + (rand(step * 3.1 + j) - 0.5) * r * 1.4, sy = cy + (rand(step * 7.7 + j) - 0.5) * r * 1.1;
-      ctx.beginPath(); ctx.moveTo(sx, sy);
-      for (let q = 1; q < 10; q++) ctx.lineTo(sx + Math.cos(q * 2.2 + j) * 40 * k * q * 0.4, sy + Math.sin(q * 2.9 + j * 2) * 30 * k * q * 0.35);
-      stroke(ctx, 'rgba(150,100,190,.45)', 3 * k + 1);
-    }
-    ctx.restore();
-    // eyes: two big ones + many small, all staring at `look`
-    const list = [[-0.3, -0.18, 1.6], [0.3, -0.18, 1.6]];
-    for (let i = 0; i < eyes; i++) {
-      const a = rand(i * 5.3) * Math.PI * 2, d = 0.35 + 0.42 * rand(i * 2.9);
-      list.push([Math.cos(a) * d, Math.sin(a) * d * 0.8, 0.7 + 0.5 * rand(i * 8.3)]);
-    }
-    list.forEach(([ex, ey, es], i) => {
-      const x = cx + ex * r, y = cy + ey * r, rx = 17 * k * es, ry = 12 * k * es;
-      if (i >= 2 && Math.abs(ey) < 0.12 && Math.abs(ex) < 0.25) return;   // keep the mouth clear
-      const blink = ((t * 0.55 + rand(i * 1.3)) % 1) < 0.04;
-      if (blink) { line(ctx, [[x - rx, y], [x + rx, y]]); stroke(ctx, '#f6efe4', 3 * k + 1); return; }
-      ctx.beginPath(); ctx.ellipse(x, y, rx, ry, 0, 0, Math.PI * 2); fill(ctx, '#f6efe4');
-      const dx = look[0] - x, dy = look[1] - y, dl = Math.hypot(dx, dy) || 1;
-      circle(ctx, x + dx / dl * rx * 0.45, y + dy / dl * ry * 0.45, ry * 0.62); fill(ctx, mood === 'sad' ? '#2a2140' : '#ff3b5c');
-    });
-    // mouth
-    const my = cy + r * 0.2;
-    if (mood === 'grin') {
-      ctx.beginPath(); const mw = r * 0.42;
-      for (let i = 0; i <= 10; i++) { const x = cx - mw + i * mw / 5, y = my + Math.sin(i / 10 * Math.PI) * r * 0.13 + (i % 2 ? 12 * k : 0); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }
-      stroke(ctx, '#f6efe4', 5 * k + 1);
-    } else { ctx.beginPath(); ctx.arc(cx, my + r * 0.2, r * 0.16, Math.PI * 1.15, Math.PI * 1.85); stroke(ctx, '#f6efe4', 5 * k + 1.5); }
-  });
-}
-
-function noisePoof(ctx, cx, cy, p) {
-  if (p <= 0 || p >= 1) return;
-  if (p < 0.15) lightPool(ctx, cx, cy, 260, 'rgba(255,90,140,A)', 0.5 * (1 - p / 0.15));
-  for (let i = 0; i < 28; i++) {
-    const a = rand(i * 2.3) * Math.PI * 2, d = (60 + 220 * rand(i * 4.7)) * easeOut(p);
-    withAlpha(ctx, 1 - p, () => { circle(ctx, cx + Math.cos(a) * d, cy + Math.sin(a) * d - 80 * p, 10 * (1 - p) + 3); fill(ctx, i % 3 ? '#3a2850' : INK); });
-  }
-}
-
 // ---------------------------------------------------------------- set
 function lamp(ctx, x, floorY, on) {
   const top = floorY - 170;

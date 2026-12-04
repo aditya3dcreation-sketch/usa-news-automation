@@ -10,4 +10,5 @@ Tonight, try this: write every thought down. On paper, they look small.
 #overthinking #anxiety #animation #shorts
 ```
 **Tags:** overthinking, overthinking at night, 3am thoughts, cant sleep, anxiety, mental health, sleep, self improvement, motivation, animated short, animation, tiny wars
+**Cover:** `channel/assets/short3_cover.png` — "CAN'T SLEEP." (title se alag)
 **Pinned comment:** `What's the thought that keeps YOU up at 3 AM? 👇`
