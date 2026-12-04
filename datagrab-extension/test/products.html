@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Shoes – Demo Store</title>
+<style>.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card{border:1px solid #ddd;padding:8px}</style></head>
+<body>
+<nav><ul><li><a href="/">Home</a></li><li><a href="/men">Men</a></li><li><a href="/women">Women</a></li><li><a href="/sale">Sale</a></li></ul></nav>
+<h1>Running Shoes</h1>
+<div class="grid" id="grid"></div>
+<footer><a href="/about">About</a> <a href="/contact">Contact</a> <a href="/terms">Terms</a></footer>
+<script>
+const grid = document.getElementById('grid');
+function add(n){ for(let i=0;i<n;i++){ const k=grid.children.length+1; grid.insertAdjacentHTML('beforeend',
+ `<div class="card product-card"><a class="product-link" href="/p/${k}"><img class="thumb" src="/img/${k}.jpg" alt="Shoe ${k}"></a>
+  <h3 class="product-title">Runner Model ${k}</h3>
+  <div class="price">₹<b>${1000+k*10}</b></div>
+  <span class="rating">4.${k%10} ★</span>
+  ${k%3===0?'<span class="badge">Bestseller</span>':''}
+  <p class="desc">Comfortable shoe, "light" & fast, size ${6+k%5}</p></div>`); } }
+add(60);
+// infinite scroll
+window.addEventListener('scroll',()=>{ if(innerHeight+scrollY>=document.body.scrollHeight-50 && grid.children.length<120) add(20); });
+</script></body></html>

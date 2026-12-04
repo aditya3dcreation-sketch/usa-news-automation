@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DataGrab</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon-32.png" alt="" width="22" height="22">
+    <h1>DataGrab</h1>
+    <span id="plan-badge" class="badge">Free</span>
+  </header>
+
+  <main>
+    <p id="status" class="status">Scanning this page…</p>
+
+    <section id="picker" hidden>
+      <div class="nav">
+        <button id="prev" class="icon-btn" title="Previous data set" aria-label="Previous data set">‹</button>
+        <div class="nav-label">
+          <strong id="set-title"></strong>
+          <span id="set-preview"></span>
+        </div>
+        <button id="next" class="icon-btn" title="Next data set" aria-label="Next data set">›</button>
+      </div>
+      <p class="hint">Not the right data? Use ‹ › to switch. Highlighted items on the page show what will be exported.</p>
+
+      <div id="columns" class="columns" aria-label="Columns to export"></div>
+
+      <div class="table-wrap"><table id="preview"></table></div>
+      <p id="row-note" class="hint"></p>
+
+      <div class="actions">
+        <button id="csv" class="primary">Download CSV</button>
+        <button id="copy">Copy for Sheets</button>
+      </div>
+      <div class="actions">
+        <button id="json" class="pro">JSON <span class="pro-tag">PRO</span></button>
+        <button id="scroll" class="pro">Load more rows <span class="pro-tag">PRO</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div id="free-box">
+      <p id="limit-note"></p>
+      <a id="upgrade" class="upgrade" href="#" target="_blank" rel="noopener">Upgrade to Pro</a>
+      <details>
+        <summary>Have a license key?</summary>
+        <form id="license-form">
+          <input id="license-key" type="text" placeholder="XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX" autocomplete="off" spellcheck="false">
+          <button type="submit">Activate</button>
+        </form>
+      </details>
+    </div>
+    <div id="pro-box" hidden>
+      <p>✓ Pro active <span id="pro-email"></span></p>
+      <button id="deactivate" class="link-btn">Remove license from this browser</button>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
