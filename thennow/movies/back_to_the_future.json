@@ -1,0 +1,25 @@
+{
+  "slug": "back-to-the-future-then-now",
+  "movie": "Back to the Future",
+  "release_date": "1985-07-03",
+  "today": "2026-12-04",
+  "cast": [
+    {
+      "actor": "Michael J. Fox", "role": "Marty McFly", "born": "1961-06-09",
+      "then_photo": "photos/fox_then.jpg", "now_photo": "photos/fox_now.jpg"
+    },
+    {
+      "actor": "Christopher Lloyd", "role": "Doc Brown", "born": "1938-10-22",
+      "then_photo": "photos/lloyd_then.jpg", "now_photo": "photos/lloyd_now.jpg"
+    },
+    {
+      "actor": "Lea Thompson", "role": "Lorraine Baines", "born": "1961-05-31",
+      "then_photo": "photos/thompson_then.jpg", "now_photo": "photos/thompson_now.jpg"
+    },
+    {
+      "actor": "Wendie Jo Sperber", "role": "Linda McFly", "born": "1958-09-15", "died": "2005-11-29",
+      "then_photo": "photos/sperber_then.jpg", "now_photo": "photos/sperber_last.jpg",
+      "now_photo_year": 2004
+    }
+  ]
+}
