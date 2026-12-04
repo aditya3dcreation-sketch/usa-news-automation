@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000}canvas{display:block}</style>
+</head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Motion-graphics renderer for "AI Pathshala" reels. Pure function of time: draw(t).
+const W = 1080, H = 1920;
+const cv = document.getElementById('c'), x = cv.getContext('2d');
+let TL = null;
+const C = {
+  bg1: '#070A18', bg2: '#150B33', y: '#FFD84D', v: '#7C5CFF', m: '#3CF2B0', r: '#FF4D6D',
+  w: '#FFFFFF', g: '#9AA3C7', card: 'rgba(255,255,255,0.06)', line: 'rgba(255,255,255,0.12)'
+};
+const LCOL = { R: '#FFD84D', T: '#3CF2B0', C: '#7C5CFF', F: '#FF7AB8' };
+const F = (w, s) => `${w} ${s}px Inter, "Inter Display", sans-serif`;
+
+// ---------- helpers ----------
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const p = (t, a, b) => clamp((t - a) / (b - a));
+const eo = k => 1 - Math.pow(1 - k, 3);
+const eio = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+const back = k => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+
+function rr(X, Y, w, h, r) { x.beginPath(); x.roundRect(X, Y, w, h, r); }
+function txt(s, X, Y, font, col, align = 'center', base = 'middle') {
+  x.font = font; x.fillStyle = col; x.textAlign = align; x.textBaseline = base; x.fillText(s, X, Y);
+}
+function wrap(s, maxW, font) {
+  x.font = font; const words = s.split(' '); const lines = []; let cur = '';
+  for (const w of words) { const t = cur ? cur + ' ' + w : w; if (x.measureText(t).width > maxW && cur) { lines.push(cur); cur = w; } else cur = t; }
+  if (cur) lines.push(cur); return lines;
+}
+function withA(a, fn) { x.save(); x.globalAlpha *= clamp(a); fn(); x.restore(); }
+function at(X, Y, s, fn) { x.save(); x.translate(X, Y); x.scale(s, s); fn(); x.restore(); }
+function glow(col, b) { x.shadowColor = col; x.shadowBlur = b; }
+function noGlow() { x.shadowBlur = 0; x.shadowColor = 'transparent'; }
+
+// ---------- background ----------
+function bg(t) {
+  const g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, C.bg1); g.addColorStop(1, C.bg2);
+  x.fillStyle = g; x.fillRect(0, 0, W, H);
+  const blobs = [[C.v, 260, 520, 520, .7], [C.m, 860, 1300, 420, .9], [C.y, 540, 1750, 380, 1.1], ['#FF4D9D', 900, 300, 300, .5]];
+  for (const [col, bx, by, r, sp] of blobs) {
+    const X = bx + Math.sin(t * .35 * sp) * 90, Y = by + Math.cos(t * .3 * sp) * 70;
+    const rg = x.createRadialGradient(X, Y, 0, X, Y, r);
+    rg.addColorStop(0, col + '38'); rg.addColorStop(1, col + '00');
+    x.fillStyle = rg; x.fillRect(0, 0, W, H);
+  }
+  // drifting dot grid
+  x.fillStyle = 'rgba(255,255,255,0.07)';
+  const off = (t * 18) % 60;
+  for (let gy = -60; gy < H + 60; gy += 60) for (let gx = 0; gx < W + 60; gx += 60) { x.beginPath(); x.arc(gx, gy + off, 2, 0, 7); x.fill(); }
+  // vignette
+  const vg = x.createRadialGradient(W / 2, H / 2, 500, W / 2, H / 2, 1200);
+  vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.55)');
+  x.fillStyle = vg; x.fillRect(0, 0, W, H);
+}
+
+// ---------- persistent chrome ----------
+function chrome(t) {
+  const k = t / TL.duration;
+  x.fillStyle = 'rgba(255,255,255,0.1)'; x.fillRect(0, 0, W, 10);
+  const g = x.createLinearGradient(0, 0, W, 0); g.addColorStop(0, C.y); g.addColorStop(1, C.m);
+  x.fillStyle = g; x.fillRect(0, 0, W * k, 10);
+  const a = eo(p(t, 0.1, 0.7));
+  withA(a, () => {
+    const Y = 150 - (1 - a) * 40;
+    x.font = F(800, 34); const w1 = x.measureText('AI PATHSHALA').width + 60;
+    x.font = F(800, 34); const w2 = x.measureText('DAY 0' + TL.episode).width + 50;
+    const X0 = W / 2 - (w1 + w2 + 14) / 2;
+    rr(X0, Y - 34, w1, 68, 34); x.fillStyle = 'rgba(255,255,255,0.08)'; x.fill();
+    x.strokeStyle = C.line; x.lineWidth = 2; x.stroke();
+    txt('AI PATHSHALA', X0 + w1 / 2, Y + 2, F(800, 34), C.w);
+    rr(X0 + w1 + 14, Y - 34, w2, 68, 34); x.fillStyle = C.y; x.fill();
+    txt('DAY 0' + TL.episode, X0 + w1 + 14 + w2 / 2, Y + 2, F(900, 34), '#111');
+  });
+}
+
+// ---------- karaoke captions ----------
+function buildCaptions() {
+  for (const s of TL.segments) {
+    const words = s.caption.split(/\s+/).filter(Boolean);
+    const wts = words.map(w => w.length + 3); const tot = wts.reduce((a, b) => a + b, 0);
+    let acc = s.start; s.words = words.map((w, i) => { const d = (s.end - s.start) * wts[i] / tot; const o = { w, a: acc, b: acc + d }; acc += d; return o; });
+    s.chunks = []; let cur = [];
+    s.words.forEach((o, i) => { cur.push(o); const brk = /[.!?,—]$/.test(o.w) || o.w === '—' || cur.length >= 3; if (brk || i === s.words.length - 1) { s.chunks.push(cur); cur = []; } });
+  }
+}
+function captions(t) {
+  const s = TL.segments.find(s => t >= s.start && t < s.end + 0.15); if (!s) return;
+  const ch = s.chunks.find(c => t < c[c.length - 1].b + 0.05) || s.chunks[s.chunks.length - 1];
+  const t0 = ch[0].a; const k = back(p(t, t0, t0 + 0.18));
+  const Y = 1500; x.font = F(900, 64);
+  const parts = ch.map(o => o.w.toUpperCase()); const sp = 22;
+  const ws = parts.map(w => x.measureText(w).width); const total = ws.reduce((a, b) => a + b, 0) + sp * (parts.length - 1);
+  at(W / 2, Y, lerp(0.85, 1, k), () => {
+    let X = -total / 2;
+    ch.forEach((o, i) => {
+      const on = t >= o.a; const hot = t >= o.a && t < o.b;
+      x.lineWidth = 14; x.lineJoin = 'round'; x.strokeStyle = 'rgba(0,0,0,0.85)';
+      x.font = F(900, 64); x.textAlign = 'left'; x.textBaseline = 'middle';
+      x.strokeText(parts[i], X, 0);
+      x.fillStyle = hot ? C.y : (on ? C.w : 'rgba(255,255,255,0.55)');
+      if (hot) glow(C.y, 25); x.fillText(parts[i], X, 0); noGlow();
+      X += ws[i] + sp;
+    });
+  });
+}
+
+// ---------- reusable UI pieces ----------
+function chatBubble(X, Y, w, s, fromUser, a, font = F(600, 44)) {
+  const lines = wrap(s, w - 70, font); const h = lines.length * 58 + 50;
+  withA(a, () => {
+    rr(X, Y, w, h, 34); x.fillStyle = fromUser ? C.v : 'rgba(255,255,255,0.1)'; x.fill();
+    lines.forEach((l, i) => txt(l, X + 35, Y + 50 + i * 58, font, C.w, 'left'));
+  });
+  return h;
+}
+function typed(s, k) { return s.slice(0, Math.floor(s.length * clamp(k))); }
+function cursor(t) { return (Math.floor(t * 2.5) % 2) ? '' : '|'; }
+function meter(X, Y, w, h, val, col, label) {
+  rr(X, Y, w, h, h / 2); x.fillStyle = 'rgba(255,255,255,0.1)'; x.fill();
+  rr(X, Y, Math.max(h, w * val), h, h / 2); x.fillStyle = col; glow(col, 30); x.fill(); noGlow();
+  if (label) txt(label, X + w / 2, Y + h + 60, F(800, 44), C.w);
+}
+function check(X, Y, s, col) {
+  x.strokeStyle = col; x.lineWidth = 10 * s; x.lineCap = 'round'; x.lineJoin = 'round';
+  x.beginPath(); x.moveTo(X - 22 * s, Y); x.lineTo(X - 6 * s, Y + 16 * s); x.lineTo(X + 24 * s, Y - 18 * s); x.stroke();
+}
+function cross(X, Y, s, col) {
+  x.strokeStyle = col; x.lineWidth = 10 * s; x.lineCap = 'round';
+  x.beginPath(); x.moveTo(X - 18 * s, Y - 18 * s); x.lineTo(X + 18 * s, Y + 18 * s); x.moveTo(X + 18 * s, Y - 18 * s); x.lineTo(X - 18 * s, Y + 18 * s); x.stroke();
+}
+
+// ---------- scenes (lt = local time, d = scene duration) ----------
+const S = {};
+S.hook = (lt, d, s) => {
+  // phone chat mock
+  const a = eo(p(lt, 0, .4));
+  withA(a, () => {
+    const Y0 = 330 + (1 - a) * 80;
+    rr(110, Y0, 860, 760, 50); x.fillStyle = 'rgba(255,255,255,0.05)'; x.fill(); x.strokeStyle = C.line; x.lineWidth = 3; x.stroke();
+    txt('ChatGPT', 170, Y0 + 70, F(800, 40), C.w, 'left');
+    x.fillStyle = C.m; x.beginPath(); x.arc(150, Y0 + 70, 10, 0, 7); x.fill();
+    const msg = 'Write a post on fitness';
+    chatBubble(330, Y0 + 140, 600, typed(msg, p(lt, .3, 1.4)) + (lt < 1.5 ? cursor(lt) : ''), true, 1);
+    const reply = 'Fitness is important for a healthy life. Exercise regularly and eat well...';
+    if (lt > 1.6) chatBubble(150, Y0 + 300, 680, typed(reply, p(lt, 1.6, 2.8)), false, 1, F(500, 40));
+  });
+  // 10% stamp
+  const k = p(lt, 3.0, 3.35);
+  if (k > 0) {
+    withA(k, () => at(W / 2, 980, lerp(2.2, 1, eo(k)), () => {
+      x.rotate(-0.08);
+      rr(-330, -95, 660, 190, 30); x.strokeStyle = C.r; x.lineWidth = 12; glow(C.r, 30); x.stroke(); noGlow();
+      txt('SIRF 10% USE', 0, 0, F(900, 92), C.r);
+    }));
+  }
+  const mk = p(lt, 3.6, 4.6);
+  if (mk > 0) withA(mk, () => meter(190, 1180, 700, 46, 0.1 * eo(mk), C.r, 'ChatGPT POWER'));
+};
+S.intro = (lt, d) => {
+  const a = eo(p(lt, 0, .5));
+  withA(a, () => {
+    txt('1 FORMULA', W / 2, 420 - (1 - a) * 60, F(900, 110), C.w);
+    txt('= EXPERT JAISA JAWAB', W / 2, 530, F(800, 54), C.y);
+  });
+  const L = ['R', 'T', 'C', 'F']; const bw = 190, gap = 30, X0 = W / 2 - (4 * bw + 3 * gap) / 2;
+  // reveal letters when voice says "R T C F" (last ~2s of segment)
+  const rs = Math.max(1.0, d - 2.2);
+  L.forEach((l, i) => {
+    const k = p(lt, rs + i * .28, rs + i * .28 + .45); if (k <= 0) return;
+    const yy = 820 - (1 - back(k)) * 200;
+    withA(k, () => at(X0 + i * (bw + gap) + bw / 2, yy, back(k), () => {
+      rr(-bw / 2, -bw / 2, bw, bw, 40); x.fillStyle = LCOL[l]; glow(LCOL[l], 50); x.fill(); noGlow();
+      txt(l, 0, 8, F(900, 130), '#0B0B18');
+    }));
+  });
+  // placeholder boxes before reveal
+  if (lt < rs + 1.2) L.forEach((l, i) => withA(1 - p(lt, rs + i * .28, rs + i * .28 + .3), () => {
+    rr(X0 + i * (bw + gap), 820 - bw / 2, bw, bw, 40); x.setLineDash([16, 14]); x.strokeStyle = 'rgba(255,255,255,0.35)'; x.lineWidth = 4; x.stroke(); x.setLineDash([]);
+    txt('?', X0 + i * (bw + gap) + bw / 2, 828, F(900, 100), 'rgba(255,255,255,0.35)');
+  }));
+  const k2 = p(lt, rs + 1.4, rs + 1.9);
+  withA(k2, () => txt('Role · Task · Context · Format', W / 2, 1010, F(700, 46), C.g));
+};
+const ORDER = ['R', 'T', 'C', 'F'];
+S.letter = (lt, d, s) => {
+  const col = LCOL[s.letter]; const idx = ORDER.indexOf(s.letter);
+  // stepper
+  ORDER.forEach((l, i) => {
+    const X = W / 2 + (i - 1.5) * 150, Y = 300; const act = i === idx, done = i < idx;
+    x.fillStyle = act ? LCOL[l] : done ? LCOL[l] + '88' : 'rgba(255,255,255,0.1)';
+    rr(X - 50, Y - 50, 100, 100, 26); if (act) glow(LCOL[l], 30); x.fill(); noGlow();
+    txt(l, X, Y + 4, F(900, 54), act || done ? '#0B0B18' : 'rgba(255,255,255,0.5)');
+    if (i < 3) { x.fillStyle = done ? LCOL[l] + '88' : 'rgba(255,255,255,0.12)'; x.fillRect(X + 54, Y - 3, 42, 6); }
+  });
+  // big letter + word
+  const k = back(p(lt, 0, .5));
+  at(250, 560, clamp(k, 0, 2), () => {
+    rr(-125, -125, 250, 250, 56); x.fillStyle = col; glow(col, 60); x.fill(); noGlow();
+    txt(s.letter, 0, 10, F(900, 180), '#0B0B18');
+  });
+  const k2 = eo(p(lt, .2, .7));
+  withA(k2, () => {
+    txt(s.word, 420 + (1 - k2) * 60, 520, F(900, s.word.length > 5 ? 92 : 110), C.w, 'left');
+    txt(s.hint, 424 + (1 - k2) * 60, 615, F(600, 40), col, 'left');
+  });
+  // prompt builder card: accumulating lines from previous letters
+  const k3 = eo(p(lt, .4, .9));
+  withA(k3, () => {
+    const Y0 = 780 + (1 - k3) * 60;
+    rr(90, Y0, 900, 600, 40); x.fillStyle = 'rgba(10,12,30,0.75)'; x.fill(); x.strokeStyle = C.line; x.lineWidth = 3; x.stroke();
+    ['#FF5F57', '#FEBC2E', '#28C840'].forEach((c, i) => { x.fillStyle = c; x.beginPath(); x.arc(140 + i * 36, Y0 + 45, 11, 0, 7); x.fill(); });
+    txt('YOUR PROMPT', 960, Y0 + 47, F(800, 30), C.g, 'right');
+    let yy = Y0 + 110;
+    for (let i = 0; i <= idx; i++) {
+      const seg = TL.segments.find(q => q.letter === ORDER[i]);
+      const cur = i === idx; const lc = LCOL[ORDER[i]];
+      const kk = cur ? p(lt, 1.2, Math.min(d - .3, 1.2 + seg.example.length * 0.045)) : 1;
+      const str = cur ? typed(seg.example, kk) + (kk < 1 ? cursor(lt) : '') : seg.example;
+      rr(130, yy - 6, 70, 52, 14); x.fillStyle = lc; x.fill();
+      txt(ORDER[i], 165, yy + 22, F(900, 34), '#0B0B18');
+      const lines = wrap(str || ' ', 740, F(600, 38));
+      withA(cur ? 1 : .6, () => lines.forEach((l, j) => txt(l, 225, yy + 22 + j * 50, F(600, 38), C.w, 'left')));
+      yy += Math.max(1, wrap(seg.example, 740, F(600, 38)).length) * 50 + 40;
+    }
+  });
+};
+S.compare = (lt, d) => {
+  const a = eo(p(lt, 0, .45));
+  const cardsY = 330;
+  // BEFORE
+  withA(a, () => {
+    const X = 80 - (1 - a) * 100;
+    rr(X, cardsY, 430, 720, 40); x.fillStyle = 'rgba(255,255,255,0.05)'; x.fill(); x.strokeStyle = 'rgba(255,77,109,0.5)'; x.lineWidth = 4; x.stroke();
+    txt('PEHLE', X + 215, cardsY + 75, F(900, 56), C.r);
+    for (let i = 0; i < 6; i++) { rr(X + 50, cardsY + 160 + i * 60, 330 - (i % 3) * 60, 22, 11); x.fillStyle = 'rgba(255,255,255,0.15)'; x.fill(); }
+    cross(X + 215, cardsY + 580, 2.2, C.r);
+    txt('Boring & generic', X + 215, cardsY + 670, F(700, 38), C.g);
+  });
+  // AFTER
+  const b = eo(p(lt, 1.6, 2.2));
+  withA(b, () => {
+    const X = 570 + (1 - b) * 100;
+    rr(X, cardsY, 430, 720, 40); x.fillStyle = 'rgba(60,242,176,0.08)'; x.fill(); x.strokeStyle = C.m; x.lineWidth = 4; glow(C.m, 40); x.stroke(); noGlow();
+    txt('AB', X + 215, cardsY + 75, F(900, 56), C.m);
+    const rows = ['HOOK', 'SCRIPT', 'CAPTION']; rows.forEach((r, i) => {
+      const kk = eo(p(lt, 2.2 + i * .25, 2.6 + i * .25));
+      withA(kk, () => { rr(X + 40, cardsY + 150 + i * 120, 350, 95, 20); x.fillStyle = 'rgba(255,255,255,0.08)'; x.fill();
+        txt(r, X + 70, cardsY + 197 + i * 120, F(800, 36), C.w, 'left'); check(X + 345, cardsY + 197 + i * 120, 1, C.m); });
+    });
+    check(X + 215, cardsY + 580, 2.4 * back(p(lt, 3.0, 3.4)), C.m);
+    txt('Ready-to-use', X + 215, cardsY + 670, F(800, 38), C.w);
+  });
+  const mk = p(lt, 2.4, 4.4);
+  withA(p(lt, 2.2, 2.6), () => meter(190, 1150, 700, 46, lerp(0.1, 1, eio(mk)), C.m, `ChatGPT POWER ${Math.round(lerp(10, 100, eio(mk)))}%`));
+};
+S.cta = (lt, d) => {
+  // PDF cover
+  const a = back(p(lt, 0, .55));
+  at(W / 2, 600, clamp(a, 0, 1.5), () => {
+    x.rotate(Math.sin(lt * 1.5) * 0.03);
+    rr(-210, -280, 420, 560, 30); const g = x.createLinearGradient(0, -280, 0, 280); g.addColorStop(0, C.v); g.addColorStop(1, '#2A1B6B');
+    x.fillStyle = g; glow(C.v, 60); x.fill(); noGlow();
+    rr(-150, -230, 120, 46, 23); x.fillStyle = C.y; x.fill(); txt('FREE', -90, -206, F(900, 28), '#111');
+    txt('50', 0, -60, F(900, 170), C.w);
+    txt('ChatGPT', 0, 60, F(800, 52), C.w); txt('PROMPTS', 0, 120, F(900, 58), C.y);
+    txt('PDF · Ready-to-use', 0, 220, F(600, 30), 'rgba(255,255,255,0.8)');
+  });
+  // step 1: follow button
+  const k1 = eo(p(lt, 3.2, 3.6));
+  withA(k1, () => {
+    const pulse = 1 + 0.05 * Math.sin(lt * 8) * p(lt, 3.6, 4);
+    at(W / 2, 980, pulse, () => {
+      rr(-260, -60, 520, 120, 60); x.fillStyle = '#0095F6'; glow('#0095F6', 40); x.fill(); noGlow();
+      txt('1.  FOLLOW', 0, 4, F(900, 56), C.w);
+    });
+  });
+  // step 2: comment box typing keyword
+  const k2 = eo(p(lt, 4.4, 4.8));
+  withA(k2, () => {
+    rr(140, 1100, 800, 120, 60); x.fillStyle = 'rgba(255,255,255,0.1)'; x.fill(); x.strokeStyle = C.y; x.lineWidth = 4; x.stroke();
+    txt('2.', 190, 1162, F(900, 50), C.y, 'left');
+    const kw = typed(TL.keyword, p(lt, 5.0, 5.8));
+    txt(kw ? kw + (p(lt, 5, 5.8) < 1 ? cursor(lt) : '') : 'Comment karo...', 260, 1162, F(900, 56), kw ? C.w : 'rgba(255,255,255,0.4)', 'left');
+    // send arrow
+    x.fillStyle = C.y; x.beginPath(); x.moveTo(860, 1130); x.lineTo(910, 1160); x.lineTo(860, 1190); x.lineTo(870, 1160); x.fill();
+  });
+  // step 3: DM notification slides in
+  const k3 = eo(p(lt, 7.2, 7.7));
+  withA(k3, () => {
+    const Y = 1290 - (1 - k3) * 40;
+    rr(140, Y, 800, 110, 30); x.fillStyle = 'rgba(255,255,255,0.95)'; x.fill();
+    x.fillStyle = C.v; x.beginPath(); x.arc(205, Y + 55, 34, 0, 7); x.fill();
+    txt('DM', 205, Y + 57, F(900, 26), C.w);
+    txt('3.  Link aapke DM me!', 265, Y + 57, F(800, 42), '#111', 'left');
+  });
+};
+S.outro = (lt, d) => {
+  const a = back(p(lt, 0, .5));
+  at(W / 2, 640, clamp(a, 0, 1.4), () => {
+    x.beginPath(); x.arc(0, 0, 150, 0, 7); x.fillStyle = C.m; glow(C.m, 60); x.fill(); noGlow();
+    check(0, 0, 4 * back(p(lt, .3, .7)), '#0B0B18');
+  });
+  withA(eo(p(lt, .4, .9)), () => {
+    txt('DAY 01 COMPLETE', W / 2, 900, F(900, 84), C.w);
+    txt('Kal: DAY 02 — aur bhi powerful trick', W / 2, 990, F(600, 42), C.g);
+  });
+  withA(eo(p(lt, 1.0, 1.5)), () => {
+    rr(W / 2 - 300, 1100, 600, 120, 60); x.fillStyle = C.y; glow(C.y, 40); x.fill(); noGlow();
+    txt('FOLLOW KARO', W / 2, 1163, F(900, 58), '#111');
+  });
+};
+
+// ---------- main ----------
+function sceneAt(t) {
+  const segs = TL.segments; let i = segs.length - 1;
+  for (let j = 0; j < segs.length - 1; j++) if (t < segs[j + 1].start - 0.15) { i = j; break; }
+  return i;
+}
+window.draw = function (t) {
+  bg(t);
+  const i = sceneAt(t), s = TL.segments[i];
+  const sStart = i === 0 ? 0 : s.start - 0.15;
+  const sEnd = i < TL.segments.length - 1 ? TL.segments[i + 1].start - 0.15 : TL.duration;
+  const lt = t - sStart, d = sEnd - sStart;
+  // transition: zoom-blur style in, quick slide out
+  const out = p(t, sEnd - 0.18, sEnd);
+  x.save();
+  const zin = eo(p(lt, 0, .25));
+  x.globalAlpha = Math.min(zin, 1 - out);
+  x.translate(W / 2, H / 2); x.scale(lerp(1.06, 1, zin) * (1 - 0.04 * out), lerp(1.06, 1, zin) * (1 - 0.04 * out)); x.translate(-W / 2 - out * 120, -H / 2);
+  S[s.scene](lt, d, s);
+  x.restore();
+  chrome(t);
+  captions(t);
+  // flash on scene change
+  const fl = 1 - p(lt, 0, .12); if (i > 0 && fl > 0) { x.fillStyle = `rgba(255,255,255,${0.18 * fl})`; x.fillRect(0, 0, W, H); }
+};
+window.init = function (tl) { TL = tl; buildCaptions(); };
+</script>
+</body></html>

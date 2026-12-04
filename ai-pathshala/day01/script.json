@@ -1,0 +1,78 @@
+{
+  "series": "AI Pathshala",
+  "episode": 1,
+  "title": "RTCF Prompt Formula",
+  "comment_keyword": "PROMPT",
+  "segments": [
+    {
+      "id": "hook",
+      "scene": "hook",
+      "voice": "रुको! अगर तुम चैटजीपीटी को ऐसे इस्तेमाल करते हो, तो तुम उसकी सिर्फ़ दस प्रतिशत ताक़त इस्तेमाल कर रहे हो।",
+      "caption": "Ruko! Agar tum ChatGPT ko aise use karte ho... toh tum uski sirf 10% power use kar rahe ho."
+    },
+    {
+      "id": "intro",
+      "scene": "intro",
+      "voice": "आज मैं तुम्हें एक ऐसा फ़ॉर्मूला सिखाऊँगा, जिससे चैटजीपीटी का हर जवाब एक्सपर्ट जैसा आएगा। इसका नाम है, आर टी सी एफ़।",
+      "caption": "Aaj main tumhe ek formula sikhaunga jisse ChatGPT ka har jawab expert jaisa aayega. Iska naam hai... R.T.C.F."
+    },
+    {
+      "id": "role",
+      "scene": "letter",
+      "letter": "R",
+      "word": "ROLE",
+      "hint": "Usse batao woh kaun hai",
+      "example": "\"Tum ek expert digital marketer ho.\"",
+      "voice": "आर, यानी रोल। पहले उसे बताओ कि वो कौन है। जैसे, तुम एक एक्सपर्ट डिजिटल मार्केटर हो।",
+      "caption": "R yaani ROLE. Pehle usse batao ki woh kaun hai. Jaise — tum ek expert digital marketer ho."
+    },
+    {
+      "id": "task",
+      "scene": "letter",
+      "letter": "T",
+      "word": "TASK",
+      "hint": "Saaf batao karna kya hai",
+      "example": "\"Mere liye 5 Instagram Reel ideas banao.\"",
+      "voice": "टी, यानी टास्क। साफ़ बताओ कि करना क्या है। मेरे लिए पाँच इंस्टाग्राम रील आइडियाज़ बनाओ।",
+      "caption": "T yaani TASK. Saaf batao ki karna kya hai. Mere liye 5 Instagram Reel ideas banao."
+    },
+    {
+      "id": "context",
+      "scene": "letter",
+      "letter": "C",
+      "word": "CONTEXT",
+      "hint": "Apni situation batao",
+      "example": "\"Mera page fitness par hai, audience college students.\"",
+      "voice": "सी, यानी कॉन्टेक्स्ट। अपनी सिचुएशन बताओ। मेरा पेज फ़िटनेस पर है, और मेरी ऑडियंस कॉलेज स्टूडेंट्स हैं।",
+      "caption": "C yaani CONTEXT. Apni situation batao. Mera page fitness par hai aur meri audience college students hain."
+    },
+    {
+      "id": "format",
+      "scene": "letter",
+      "letter": "F",
+      "word": "FORMAT",
+      "hint": "Jawab kis shape me chahiye",
+      "example": "\"Table me do — hook, script aur caption ke saath.\"",
+      "voice": "एफ़, यानी फ़ॉर्मैट। बताओ जवाब कैसे चाहिए। टेबल में दो, हुक, स्क्रिप्ट और कैप्शन के साथ।",
+      "caption": "F yaani FORMAT. Batao jawab kaise chahiye. Table me do — hook, script aur caption ke saath."
+    },
+    {
+      "id": "compare",
+      "scene": "compare",
+      "voice": "बस! अब फ़र्क़ देखो। पहले मिलता था बोरिंग, जनरल जवाब। अब मिलेगा एकदम रेडी टू यूज़ कंटेंट।",
+      "caption": "Bas! Ab farak dekho. Pehle milta tha boring, general jawab. Ab milega ekdum ready-to-use content."
+    },
+    {
+      "id": "cta",
+      "scene": "cta",
+      "voice": "मैंने ऐसे पचास रेडी टू यूज़ प्रॉम्प्ट्स की एक फ़्री पीडीएफ़ बनाई है। चाहिए? तो मुझे फ़ॉलो करो, और कमेंट में लिखो, प्रॉम्प्ट। लिंक सीधा तुम्हारे डीएम में आ जाएगा।",
+      "caption": "Maine aise 50 ready-to-use prompts ki FREE PDF banayi hai. Chahiye? Mujhe FOLLOW karo aur comment me likho \"PROMPT\" — link seedha tumhare DM me aa jayega."
+    },
+    {
+      "id": "outro",
+      "scene": "outro",
+      "voice": "ये था ए आई पाठशाला का डे वन। कल मिलते हैं, डे टू में।",
+      "caption": "Ye tha AI Pathshala ka Day 1. Kal milte hain Day 2 me!"
+    }
+  ]
+}
