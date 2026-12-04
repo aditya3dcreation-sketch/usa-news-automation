@@ -6,7 +6,11 @@ target_minutes: 40
 chapters: 10
 words_per_minute: 150
 
-# Voice: elevenlabs (production), espeak (free, robotic), silent (dry runs)
+# Narrator for the documentary workflow: kokoro (free house narrator, default), elevenlabs, silent
+narrator: kokoro
+narrator_voice: am_michael       # other good Kokoro voices: am_fenrir, bm_george, af_heart, bf_emma
+
+# Voice for the classic slideshow pipeline: elevenlabs, espeak, silent
 voice_provider: elevenlabs
 elevenlabs_voice_id: ""          # pick a voice in ElevenLabs; or set ELEVENLABS_VOICE_ID
 elevenlabs_model: eleven_multilingual_v2

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import html
+import io
 import json
 import re
 from pathlib import Path
@@ -243,11 +244,10 @@ class Commons:
         self.cache = cfg.cache_dir / "commons"
         self.cache.mkdir(parents=True, exist_ok=True)
 
-    def search(self, query: str) -> list[dict]:
+    def _query(self, params: dict, width: int) -> list[dict]:
         resp = self.session.get(COMMONS_API, params={
-            "action": "query", "format": "json", "generator": "search",
-            "gsrsearch": f"{query} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 15,
-            "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 2560,
+            "action": "query", "format": "json", "prop": "imageinfo",
+            "iiprop": "url|extmetadata|size|mime", "iiurlwidth": width, **params,
         }, timeout=60)
         resp.raise_for_status()
         pages = resp.json().get("query", {}).get("pages", {})
@@ -261,16 +261,38 @@ class Commons:
             if not _license_ok(license_name):
                 continue
             w, h = info.get("width", 0), info.get("height", 0)
-            if w < 900 or not h or not 0.5 <= w / h <= 2.6:
+            if w < 900 or not h or not 0.3 <= w / h <= 2.6:
                 continue
             results.append({
+                "page_title": page["title"],
                 "title": page["title"].removeprefix("File:").rsplit(".", 1)[0],
                 "artist": _clean(meta.get("Artist", {}).get("value", "")) or "Unknown",
                 "license": license_name,
                 "page_url": info.get("descriptionurl", ""),
                 "image_url": info.get("thumburl") or info.get("url"),
+                "width": w, "height": h,
             })
         return results
+
+    def search(self, query: str, thumb_width: int = 2560) -> list[dict]:
+        """Free-licence bitmaps matching query, best first."""
+        return self._query({"generator": "search", "gsrsearch": f"{query} filetype:bitmap",
+                            "gsrnamespace": 6, "gsrlimit": 15}, thumb_width)
+
+    def search_title(self, page_title: str, width: int = 2560) -> dict:
+        results = self._query({"titles": page_title}, width)
+        if not results:
+            raise LookupError(f"{page_title} is not available under a free licence")
+        return results[0]
+
+    def fetch(self, url: str) -> bytes:
+        key = hashlib.sha1(url.encode()).hexdigest()
+        cached = self.cache / f"{key}.img"
+        if not cached.exists():
+            resp = self.session.get(url, timeout=120)
+            resp.raise_for_status()
+            cached.write_bytes(resp.content)
+        return cached.read_bytes()
 
     def find(self, query: str) -> dict | None:
         words = query.split()
@@ -283,13 +305,7 @@ class Commons:
         return None
 
     def download(self, result: dict, out: Path, caption: str) -> Path:
-        key = hashlib.sha1(result["image_url"].encode()).hexdigest()
-        cached = self.cache / f"{key}.img"
-        if not cached.exists():
-            resp = self.session.get(result["image_url"], timeout=120)
-            resp.raise_for_status()
-            cached.write_bytes(resp.content)
-        img = Image.open(cached).convert("RGB")
+        img = Image.open(io.BytesIO(self.fetch(result["image_url"]))).convert("RGB")
         img = fit_cover_with_backdrop(img, (2560, 1440))
         draw_caption(self.cfg, img, caption)
         img.save(out, quality=92)

@@ -4,3 +4,13 @@ Pillow>=10.0
 PyYAML>=6.0
 google-api-python-client>=2.100
 google-auth-oauthlib>=1.2
+# Complete History Studio engine (the documentary look)
+skia-python>=87
+numpy
+scipy
+soundfile
+certifi
+# Free house narrator (Kokoro am_michael)
+kokoro-onnx>=0.4
+# Optional: depth layers on paintings
+# rembg onnxruntime opencv-python-headless

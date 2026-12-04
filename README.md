@@ -1,71 +1,75 @@
 # History Studio
 
-An automated pipeline for faceless, long-form (35–50 min) English history documentaries for YouTube. It is modelled on the format that works in this niche ("The ENTIRE History of X in N Minutes"), but every script, voice and visual is your own.
+Makes faceless "The ENTIRE History of X" documentaries for YouTube in the **Complete History Studio** look:
+- public-domain paintings, statues and manuscripts full screen with slow pushes and honest captions
+- a parchment atlas where real historical borders spread and shrink through the centuries
+- ink-and-wash drawings, chapter cards in Cinzel, year titles, timelines and name cards
+- a free house narrator (Kokoro `am_michael`) at documentary pace
+- a generated epic score, so there are no copyright claims
 
-Start with the channel research behind it: [docs/CHANNEL_ANALYSIS.md](docs/CHANNEL_ANALYSIS.md).
+The skill itself (engine, house rules, fonts, maps, the Rome reference film) lives in [`.claude/skills/complete-history-studio/`](.claude/skills/complete-history-studio/SKILL.md). This repo automates its workflow with Claude.
 
-## What it does
+Channel research behind the format: [docs/CHANNEL_ANALYSIS.md](docs/CHANNEL_ANALYSIS.md).
 
-| Step | Tool | Output |
-|---|---|---|
-| Topic ideas | Claude | ranked list of next videos |
-| Script | Claude: outline, then cold open + ~10 chapters + outro, written with a visual cue per scene | `script.json`, `script.md` |
-| Fact-check | Claude, as a second, independent pass | `factcheck.md` (stops the run on high-severity issues) |
-| Voiceover | ElevenLabs (or `espeak` / `silent` for tests) | one MP3 per scene |
-| Visuals | Wikimedia Commons (only public domain, CC0, CC BY, CC BY-SA), Natural Earth maps with the countries highlighted, chapter title cards | one image per scene, `credits.json` |
-| Video | ffmpeg: Ken Burns pans and zooms, chapter cards, optional music bed, loudness normalised to -16 LUFS | `final.mp4` (1080p30) |
-| Packaging | chapters with real timestamps, auto image credits, tags, SRT captions, thumbnail | `metadata.json`, `subtitles.srt`, `thumbnail.jpg` |
-| Upload | YouTube Data API v3, scheduled publishing, thumbnail and captions | video on your channel |
+## Workflow
+
+```bash
+python -m history_studio ideas                                      # 10 subjects with cold-open hooks
+python -m history_studio script "The Entire History of Rome" --minutes 20
+#  -> projects/<slug>/sources.md, script.txt, factcheck.md, kit.json
+#     Read them, fix script.txt (it is what the narrator reads).
+python -m history_studio preview the-entire-history-of-rome        # 60-90 s preview
+#  -> projects/<slug>/preview/episode_final.mp4 (+ contact sheets in build/stills)
+python -m history_studio approve the-entire-history-of-rome
+python -m history_studio film the-entire-history-of-rome           # the full documentary
+python -m history_studio upload the-entire-history-of-rome --publish-at 2026-12-10T15:00:00Z
+```
+
+These steps follow the skill:
+
+| Skill step | What happens |
+|---|---|
+| 1. Subject | `ideas` follows `references/research.md`. View counts are never invented; demand is marked "unverified". |
+| 2. Research | `sources.md`: every date, number, name and quote with a source, legends marked, a "Historians disagree" section (`references/legal.md`). |
+| 3. Script | Cold open, the promise, one `[CHAPTER: PART ONE \| THE KINGS]` per era, legend vs. evidence, a callback ending, ~145 words a minute (`references/script.md`). Then a separate fact-check pass. **You approve the script before anything is rendered.** |
+| 4. Voice | Kokoro `am_michael`: 0.95 speed for the cold open, 0.9 with longer breaths from the first chapter, 2.2 s silence per chapter card. Every sentence's timing is recorded, so shots land on the right words. |
+| 5. Art & maps | Claude plans every shot by sentence (`plan.json`): art, map moments with border keys, ink drawings, captions, name cards, year titles, timelines and music cues (`references/doc.md`). Border names are checked against the historical-basemaps snapshots. For each painting, Claude looks at the free-licence candidates from Wikimedia Commons, picks the one that really shows the subject (or none), and writes the caption from the actual picture. |
+| 6-7. Render | The skill's engine renders contact sheets first, then the film at -14 LUFS with the voice leading and music 8-10 dB under. **Preview first; the full film only after `approve`.** |
+| Deliver | `upload.md` (3 titles, description with chapters, art credits, the borders credit, sources line, tags, 3 thumbnail ideas), `metadata.json`, `subtitles.srt`, `thumbnail.jpg`. |
+
+## Editing a film
+
+Each of `preview/` and `film/` is an engine project:
+- **Change a shot:** edit `plan.json`. For example, change a `push`, a map `views` key or an overlay. To re-pick a painting, delete that shot's `"chosen"` entry and run the command again.
+- **Use your own picture:** put it in `media/` and point the shot's `chosen.file` at it.
+- **Check frames:** `python3 episode.py stills 12 40 95` writes contact sheets to `build/stills/`.
+- **Re-render a segment:** `python3 episode.py redo doc_03`, then `audio` and `final`.
+- **Use your own music:** drop a licensed track into `music/` (see `references/music.md`). It replaces the generated score.
+- **Change the narration:** edit `script.txt` in the project. The next `preview`/`film` run re-narrates and re-plans automatically.
 
 ## Setup
 
 ```bash
-# Python 3.10+ and ffmpeg
-pip install -r requirements.txt
-cp config.example.yaml config.yaml      # set channel_name, voice id, etc.
-
-ant auth login        # or: export ANTHROPIC_API_KEY=...
-export ELEVENLABS_API_KEY=...            # ElevenLabs paid plan (commercial use)
+pip install -r requirements.txt        # Python 3.10-3.13, plus ffmpeg
+# Linux only: sudo apt-get install libegl1   (needed by skia)
+cp config.example.yaml config.yaml     # channel name, narrator, YouTube settings
+ant auth login                         # or: export ANTHROPIC_API_KEY=...
 ```
 
-For uploads, create a Google Cloud project, enable **YouTube Data API v3**, and create an OAuth client of type **Desktop app**. Save its JSON as `client_secret.json` in the repo root. The first upload opens a browser to sign in to your channel.
+The first narration downloads the Kokoro model (~350 MB) to `~/.hds/kokoro`, and the first map downloads its border snapshots to `~/.hds/borders`. For uploads, put a Google OAuth "Desktop app" client with the YouTube Data API v3 enabled in `client_secret.json`.
 
-## Usage
+## Time and cost
 
-```bash
-python -m history_studio ideas                                   # what to make next
-python -m history_studio script "The Entire History of Portugal" # write + fact-check
-#   -> read projects/<slug>/factcheck.md, fix narration in projects/<slug>/script.json
-python -m history_studio build the-entire-history-of-portugal    # voice, visuals, render
-#   -> watch projects/<slug>/final.mp4, check thumbnail.jpg and metadata.json
-python -m history_studio upload the-entire-history-of-portugal --publish-at 2026-12-10T15:00:00Z
-```
+- **Rendering:** about 2x real time on 4 cores here (21 s of film in 39 s). The skill's guide is 10-15 min per 90 s on a laptop, so a 20-minute film takes roughly 1-3 hours. Start with 15-20 minute films.
+- **Claude:** research, script, fact-check, shot plan and one image check per painting come to roughly $2-6 per 20-minute film on Opus 5.5.
+- **Everything else is free:** voice, music, maps and public-domain art.
 
-To do everything at once: `python -m history_studio make "Topic" --upload --publish-at ...`. It stops if the fact-check finds high-severity problems unless you pass `--yes`.
+## Classic pipeline
 
-For a dry run without any voice API: `build <slug> --voice silent`.
-
-**Re-doing part of a video.** Every step is cached per scene. To redo a scene, delete its files in `audio/`, `visuals/` and `build/clips/`, then run `build` again. To swap a picture, drop your own image in as `visuals/<scene_id>.jpg` and delete the matching clip in `build/clips/`.
-
-## Cost per 40-minute video (rough)
-
-- Claude (outline + 12 sections + fact-check on Opus 5.5): roughly $1–3
-- ElevenLabs: ~36,000 characters, which fits within a Creator-tier month for a few videos
-- YouTube API: free (one upload uses ~2,000 of the 10,000 daily quota units)
-
-## Staying monetizable
-
-YouTube demonetizes "inauthentic" (mass-produced, repetitive) content. The pipeline's fact-check step and the per-scene manual overrides are there so you can add real editorial work:
-
-- Read every script and fix the fact-check findings.
-- Replace weak images.
-- Pick a distinctive narrator voice.
-- Add your own music and intro.
-
-Publish at a pace you can review properly; start at ~3 per week. Set `contains_synthetic_media: true` if a video shows realistic AI-generated people or events.
+The earlier slideshow pipeline (ElevenLabs voice, flat maps, Ken Burns stills) is still available as `classic-script`, `classic-build` and `classic-make`.
 
 ## Tests
 
 ```bash
-python -m pytest -q   # includes an offline end-to-end render (needs ffmpeg)
+python -m pytest -q    # includes engine stills, timing, credits, and mocked art picking
 ```

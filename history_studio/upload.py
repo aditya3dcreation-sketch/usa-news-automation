@@ -65,7 +65,10 @@ def upload(cfg: Config, project: Path, publish_at: str | None = None, log=print)
         },
         "status": status,
     }
-    media = MediaFileUpload(str(project / "final.mp4"), mimetype="video/mp4", chunksize=16 * 1024 * 1024,
+    video = next((project / n for n in ("episode_final.mp4", "final.mp4") if (project / n).exists()), None)
+    if video is None:
+        raise FileNotFoundError(f"No rendered video in {project}")
+    media = MediaFileUpload(str(video), mimetype="video/mp4", chunksize=16 * 1024 * 1024,
                             resumable=True)
     request = yt.videos().insert(part="snippet,status", body=body, media_body=media)
     response = None
