@@ -54,6 +54,7 @@ Z ##### ....# ...#. ..#.. .#... #.... #####
 x ..... ..... #...# .#.#. ..#.. .#.#. #...#
 & .##.. #..#. #.#.. .#... #.#.# #..#. .##.#
 + ..... ..#.. ..#.. ##### ..#.. ..#.. .....
+@ .###. #...# #.### #.#.# #.### #.... .####
 """
 for line in _FONT.strip().splitlines():
     ch, *rows = line.split()
@@ -305,4 +306,26 @@ def overlay(img, t, v):
     if t >= 25.6:
         final_card(img, t - 25.6)
     gauge(img, 32768.0 * v)
+    watermark(img)
     return img
+
+
+# ---------------------------------------------------------------- channel watermark (every Short)
+WM_TEXT = '@RPM*PIXELS*'
+
+
+def watermark(img):
+    """@RPMPixels mark top-right, on the same pixel grid: mini gauge icon + handle. Always drawn last."""
+    tw = text_width(WM_TEXT, 1)
+    x1 = W - 5; x0 = x1 - tw - 19; y0, y1 = 6, 20
+    panel(img, x0, y0, x1, y1, border=np.array(hexrgb('#ffd23f'), np.uint8), bw=1)
+    # mini gauge: 9px half-dial, green/yellow/red pixels + white needle into the red
+    cx, cy = x0 + 7, y0 + 11
+    for (dx, dy), col in (((-4, 0), '#5cff7a'), ((-4, -1), '#5cff7a'), ((-3, -2), '#5cff7a'), ((-2, -3), '#ffd23f'),
+                          ((-1, -4), '#ffd23f'), ((0, -4), '#ffd23f'), ((1, -4), '#ffd23f'), ((2, -3), '#ff4a5a'),
+                          ((3, -2), '#ff4a5a'), ((4, -1), '#ff4a5a'), ((4, 0), '#ff4a5a')):
+        img[cy + dy, cx + dx] = hexrgb(col)
+    for dx, dy in ((0, 0), (1, -1), (2, -1), (3, -2)):
+        img[cy + dy, cx + dx] = WHITE
+    # '@' and 'RPM' white, 'PIXELS' yellow (matches the logo)
+    draw_text(img, x0 + 15, y0 + 4, WM_TEXT, 1, color=WHITE, hi=YELLOW, shadow=False)
