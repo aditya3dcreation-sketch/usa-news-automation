@@ -9,7 +9,8 @@ Hindi motion-graphics reels (bokeh background, pop-in bold text, phone mockups, 
 # Node 18+ aur ffmpeg chahiye
 npm install
 npx playwright install chromium
-pip install edge-tts        # optional: AI Hindi voiceover ke liye
+pip install edge-tts        # Hindi neural voiceover (best)
+# offline fallback: sudo apt install espeak-ng   ya   pip install piper-tts + Hindi model .voices/ me
 ```
 
 ## Reel banao
@@ -32,7 +33,8 @@ Output: `output/claude-15-days/day01.mp4` + `day01.txt` (Instagram caption, hash
 
 | Option | Kaam |
 |---|---|
-| `--tts` | Har scene ka `voice` text Microsoft Edge TTS se bolwata hai (`hi-IN-MadhurNeural`; female ke liye `--voice hi-IN-SwaraNeural`) |
+| `--tts` | Har scene ka `voice` text bolwata hai. Engine apne aap chuna jata hai: **edge** (Microsoft neural Hindi, internet chahiye, best) → **piper** (offline, `.voices/hi_IN-pratham-medium.onnx` ho toh) → **espeak** (offline, robotic). Female: `--voice hi-IN-SwaraNeural` |
+| `--tts-engine edge\|piper\|espeak` | Engine khud fix karo |
 | `--music file.mp3` | Background music (loop + voice ke neeche dheema) |
 | `--no-sfx` | Pop / whoosh sound effects band |
 | `--preview` | Har scene ki ek still image + contact sheet |

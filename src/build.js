@@ -16,7 +16,7 @@ const ROOT = path.resolve(__dirname, '..');
 const args = process.argv.slice(2);
 const flag = (n) => args.includes('--' + n);
 const opt = (n, d) => { const i = args.indexOf('--' + n); return i >= 0 && args[i + 1] && !args[i + 1].startsWith('--') ? args[i + 1] : d; };
-const OPT_VALUES = new Set(['music', 'fps', 'scale', 'voice', 'out']);
+const OPT_VALUES = new Set(['music', 'fps', 'scale', 'voice', 'out', 'tts-engine', 'piper-voice', 'espeak-voice']);
 const targets = args.filter((a, i) => !a.startsWith('--') && !(i > 0 && args[i - 1].startsWith('--') && OPT_VALUES.has(args[i - 1].slice(2))));
 
 const FPS = +opt('fps', 30);
@@ -52,20 +52,49 @@ function voiceFor(reel, i, sc) {
   }
   if (!flag('tts') || !sc.voice) return null;
   const tdir = path.join(vdir, '_tts'); fs.mkdirSync(tdir, { recursive: true });
-  const voice = opt('voice', reel.ttsVoice || 'hi-IN-MadhurNeural');
-  const f = path.join(tdir, `${nn}-${hash(voice + sc.voice + (reel.ttsRate || ''))}.mp3`);
-  if (!fs.existsSync(f)) {
-    const a = ['--voice', voice, '--text', sc.voice.replace(/\*/g, ''), '--write-media', f];
-    if (reel.ttsRate) a.push(`--rate=${reel.ttsRate}`);
-    const r = spawnSync('edge-tts', a, { encoding: 'utf8' });
-    if (r.error || r.status !== 0 || !fs.existsSync(f) || fs.statSync(f).size === 0) {
-      try { fs.unlinkSync(f); } catch {}
-      console.warn(`  ! TTS fail (scene ${nn}). "pip install edge-tts" karo aur internet check karo. Bina voice ke aage badh rahe hain.`);
-      return null;
-    }
+  const text = sc.voice.replace(/\*/g, '');
+  const engines = opt('tts-engine', 'auto') === 'auto' ? (TTS_STATE.engines ||= ['edge', 'piper', 'espeak']) : [opt('tts-engine')];
+  for (const eng of [...engines]) {
+    const f = TTS[eng](reel, text, tdir, nn);
+    if (f) { if (!TTS_STATE.used) { TTS_STATE.used = eng; console.log(`  🎙  voiceover engine: ${eng}`); } return f; }
+    // engine kaam nahi kar raha -> is run me dobara try mat karo
+    if (opt('tts-engine', 'auto') === 'auto') TTS_STATE.engines = TTS_STATE.engines.filter((e) => e !== eng);
   }
-  return f;
+  console.warn(`  ! TTS fail (scene ${nn}). Bina voice ke aage badh rahe hain.`);
+  return null;
 }
+const TTS_STATE = {};
+const ok = (f) => fs.existsSync(f) && fs.statSync(f).size > 1000;
+const TTS = {
+  // Microsoft Edge neural voice (internet chahiye) — sabse natural Hindi
+  edge(reel, text, tdir, nn) {
+    const voice = opt('voice', reel.ttsVoice || 'hi-IN-MadhurNeural');
+    const f = path.join(tdir, `${nn}-edge-${hash(voice + text + (reel.ttsRate || ''))}.mp3`);
+    if (ok(f)) return f;
+    const a = ['--voice', voice, '--text', text, '--write-media', f];
+    if (reel.ttsRate) a.push(`--rate=${reel.ttsRate}`);
+    const r = spawnSync('edge-tts', a, { encoding: 'utf8', timeout: 60000 });
+    if (!r.error && r.status === 0 && ok(f)) return f;
+    try { fs.unlinkSync(f); } catch {}
+    return null;
+  },
+  // Piper (offline) — model: .voices/hi_IN-pratham-medium.onnx (+ .onnx.json)
+  piper(reel, text, tdir, nn) {
+    const model = path.join(ROOT, '.voices', `${opt('piper-voice', reel.piperVoice || 'hi_IN-pratham-medium')}.onnx`);
+    if (!fs.existsSync(model)) return null;
+    const f = path.join(tdir, `${nn}-piper-${hash(model + text)}.wav`);
+    if (ok(f)) return f;
+    const r = spawnSync('piper', ['--model', model, '--output_file', f, '--length_scale', String(reel.piperLength || 0.95)], { input: text, encoding: 'utf8', timeout: 120000 });
+    return !r.error && r.status === 0 && ok(f) ? f : null;
+  },
+  // espeak-ng (offline, robotic) — aakhri fallback
+  espeak(reel, text, tdir, nn) {
+    const f = path.join(tdir, `${nn}-espeak-${hash(text)}.wav`);
+    if (ok(f)) return f;
+    const r = spawnSync('espeak-ng', ['-v', opt('espeak-voice', 'hi'), '-s', String(reel.espeakSpeed || 165), '-p', '42', '-w', f, text], { encoding: 'utf8', timeout: 60000 });
+    return !r.error && r.status === 0 && ok(f) ? f : null;
+  },
+};
 function hash(s) { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.codePointAt(0), 16777619); return (h >>> 0).toString(36); }
 
 // ---------------- timing ----------------
@@ -120,7 +149,7 @@ function buildAudio(reel, outWav) {
   reel.scenes.forEach((sc) => {
     if (!sc.audio) return;
     const k = addIn('-i', sc.audio);
-    filters.push(`[${k}:a]aresample=44100,aformat=channel_layouts=stereo,adelay=${Math.round(sc.start * 1000)}|${Math.round(sc.start * 1000)},volume=${reel.voiceVolume ?? 1.6}[v${k}]`);
+    filters.push(`[${k}:a]aresample=44100,aformat=channel_layouts=stereo,adelay=${Math.round(sc.start * 1000)}|${Math.round(sc.start * 1000)},volume=${reel.voiceVolume ?? 1.3}[v${k}]`);
     labels.push(`[v${k}]`);
   });
   const hasVoice = labels.length > 0;
