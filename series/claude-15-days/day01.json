@@ -1,0 +1,109 @@
+{
+  "day": 1,
+  "title": "Day 1 — Claude से पहली कहानी",
+  "caption": "बिना वीडियो एडिटिंग सीखे Animated Story Reels बनाना सीखो 🚀\n15 Days of Learning Claude — Day 1: Claude खोलो और पहली कहानी लिखवाओ।\nकमेंट में CLAUDE लिखो और सीरीज के लिए फॉलो करो!",
+  "scenes": [
+    { "bg": "purple", "voice": "क्या आप भी बिना वीडियो एडिटिंग सीखे", "dur": 3.6, "items": [
+      { "t": "small", "text": "क्या आप भी", "at": 0 },
+      { "t": "big", "text": "बिना वीडियो एडिटिंग", "at": 0.5 },
+      { "t": "pill", "text": "VIDEO EDITING", "style": "white", "at": 1.1, "strike": 2.2, "mt": 30 },
+      { "t": "huge", "text": "सीखे", "color": "cyan", "at": 2.2, "mt": 20 }
+    ]},
+    { "bg": "purple", "voice": "ऐसी एनिमेटेड रील्स बनाना चाहते हैं", "dur": 2.8, "items": [
+      { "t": "big", "text": "ऐसी *एनिमेटेड रील्स*", "color": "white", "hl": "pink", "at": 0 },
+      { "t": "phones", "at": 0.4, "anim": "up", "tag": "ANIMATED REELS", "phones": [{ "emoji": "🐦", "caption": "एक दिन कौवा पेड़ पर बैठा था..." }] }
+    ]},
+    { "bg": "teal", "voice": "जिन पर लाखों व्यूज आते हैं", "dur": 3.0, "items": [
+      { "t": "small", "text": "जिन पर", "at": 0 },
+      { "t": "huge", "text": "लाखों व्यूज", "at": 0.5 },
+      { "t": "phones", "at": 0.9, "anim": "up", "phones": [
+        { "emoji": "🐒", "caption": "बंदर की चालाकी" },
+        { "emoji": "🦊", "caption": "पर आखिर क्यों?" }
+      ]},
+      { "t": "stat", "text": "1.3M views", "at": 1.6 }
+    ]},
+    { "bg": "brown", "center": true, "voice": "तो आज से शुरू हो रही है पंद्रह दिन की Claude सीरीज", "dur": 5.0, "items": [
+      { "t": "small", "text": "तो आज से शुरू हो रही है", "at": 0, "out": 1.0 },
+      { "t": "dots", "n": 15, "at": 1.0 },
+      { "t": "count", "from": 1, "to": 15, "at": 1.1, "dur": 1.0 },
+      { "t": "big", "text": "DAYS", "color": "white", "at": 1.6 },
+      { "t": "small", "text": "of Learning", "color": "cyan", "at": 2.2, "size": 30 },
+      { "t": "huge", "text": "CLAUDE", "color": "orange", "at": 3.0 },
+      { "t": "badge", "text": "सीरीज", "color": "yellow", "at": 3.6 }
+    ]},
+    { "bg": "navy", "center": true, "voice": "जिसमें मैं सिखाऊंगा", "dur": 2.0, "items": [
+      { "t": "small", "text": "जिसमें", "at": 0 },
+      { "t": "huge", "text": "मैं सिखाऊंगा", "at": 0.6 },
+      { "t": "emoji", "e": "✨", "size": 80, "at": 0.9 }
+    ]},
+    { "bg": "plum", "voice": "कैसे सिर्फ मोबाइल से ऐसी रील्स बनाते हैं", "dur": 3.4, "items": [
+      { "t": "big", "text": "सिर्फ मोबाइल से", "color": "white", "at": 0 },
+      { "t": "phones", "at": 0.5, "anim": "up", "phones": [
+        { "emoji": "🐦", "caption": "कौवा और लोमड़ी" },
+        { "emoji": "🧙", "caption": "जादुई चिराग" },
+        { "emoji": "🐘", "caption": "हाथी और चींटी" }
+      ]},
+      { "t": "big", "text": "कैसे बनाते हैं?", "color": "cyan", "at": 1.8, "mt": 20 }
+    ]},
+    { "bg": "green", "voice": "Claude एक AI टूल है, जो कहानी लिखने से लेकर वीडियो प्लानिंग तक सब करता है", "dur": 4.6, "items": [
+      { "t": "small", "text": "Claude एक", "at": 0 },
+      { "t": "huge", "text": "AI टूल है", "color": "green", "at": 0.4 },
+      { "t": "space", "h": 30 },
+      { "t": "flow", "at": 1.4, "gap": 1.3, "steps": [
+        { "icon": "✏️", "text": "कहानी लिखना", "color": "yellow" },
+        { "icon": "📋", "text": "वीडियो प्लानिंग", "color": "cyan" }
+      ]}
+    ]},
+    { "bg": "navy", "voice": "आज का पहला काम", "dur": 2.0, "items": [
+      { "t": "badge", "text": "TASK 1", "color": "yellow", "at": 0 },
+      { "t": "muted", "text": "आज का पहला काम", "at": 0.4, "anim": "fade" }
+    ]},
+    { "bg": "navy", "voice": "Claude की वेबसाइट पर जाओ, या ऐप डाउनलोड करो", "dur": 3.2, "items": [
+      { "t": "big", "text": "वेबसाइट पर जाओ", "color": "white", "at": 0 },
+      { "t": "space", "h": 50 },
+      { "t": "search", "text": "claude.ai", "at": 0.5, "speed": 8 },
+      { "t": "small", "text": "या Play Store / App Store से *Claude ऐप*", "color": "white", "hl": "yellow", "at": 2.0, "mt": 30 }
+    ]},
+    { "bg": "violet", "voice": "फ्री अकाउंट बनाओ, और Claude ओपन!", "dur": 2.6, "items": [
+      { "t": "big", "text": "Claude ओपन!", "color": "white", "at": 0.8 },
+      { "t": "space", "h": 50 },
+      { "t": "check", "at": 1.0 }
+    ]},
+    { "bg": "brown", "voice": "अब ये लिखो: मुझे बच्चों के लिए तीस सेकंड की एक मज़ेदार हिंदी मोरल स्टोरी लिखकर दो", "dur": 6.4, "items": [
+      { "t": "chat", "title": "Claude", "at": 0, "speed": 15, "text": "मुझे बच्चों के लिए *30 सेकंड* की एक मज़ेदार *हिंदी मोरल स्टोरी* लिखकर दो, जिसके अंत में *एक अच्छी सीख* हो।", "sendAt": 5.6 }
+    ]},
+    { "bg": "violet", "center": true, "voice": "जिसके अंत में एक अच्छी सीख हो", "dur": 2.6, "items": [
+      { "t": "small", "text": "अंत में", "at": 0 },
+      { "t": "huge", "text": "अच्छी सीख", "color": "green", "at": 0.4 },
+      { "t": "space", "h": 40 },
+      { "t": "emoji", "e": "💡", "at": 0.9 }
+    ]},
+    { "bg": "green", "voice": "और कुछ ही सेकंड में आपकी कहानी तैयार", "dur": 3.0, "items": [
+      { "t": "big", "text": "कुछ ही सेकंड में", "color": "white", "at": 0 },
+      { "t": "phones", "at": 0.4, "anim": "up", "timer": "3.4s", "timerAt": 1.2, "phones": [{ "emoji": "📜", "caption": "कहानी: कौवा और सोने का हार" }] }
+    ]},
+    { "bg": "wine", "voice": "जिस कहानी को लिखने के लिए घंटों सोचना पड़ता था", "dur": 3.2, "items": [
+      { "t": "small", "text": "कहानी लिखने के लिए", "at": 0 },
+      { "t": "space", "h": 30 },
+      { "t": "clock", "at": 0.4 },
+      { "t": "space", "h": 30 },
+      { "t": "huge", "text": "घंटों सोचना", "color": "white", "at": 1.4 }
+    ]},
+    { "bg": "navy", "voice": "अगले दिन, यही कहानी सीन बाय सीन तोड़ेंगे, और बनाएंगे एनिमेटेड वीडियो", "dur": 4.8, "items": [
+      { "t": "big", "text": "अगले दिन", "at": 0 },
+      { "t": "badge", "text": "DAY 2", "color": "pink", "at": 0.4 },
+      { "t": "space", "h": 20 },
+      { "t": "flow", "at": 1.0, "gap": 1.3, "steps": [
+        { "icon": "✏️", "text": "यही कहानी", "color": "yellow" },
+        { "icon": "🎞️", "text": "सीन बाय सीन", "color": "cyan" },
+        { "icon": "▶️", "text": "Animated Video", "color": "pink" }
+      ]}
+    ]},
+    { "bg": "purple", "center": true, "voice": "सीरीज मिस ना हो, इसलिए अभी फॉलो करो, और कमेंट में लिखो Claude", "dur": 4.2, "items": [
+      { "t": "emoji", "e": "🔔", "at": 0 },
+      { "t": "small", "text": "सीरीज मिस ना हो", "at": 0.6, "mt": 30 },
+      { "t": "huge", "text": "अभी फॉलो करो", "color": "yellow", "at": 1.2 },
+      { "t": "pill", "text": "Comment: CLAUDE", "style": "white", "at": 2.4, "mt": 20 }
+    ]}
+  ]
+}

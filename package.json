@@ -1,0 +1,14 @@
+{
+  "name": "reel-series-maker",
+  "version": "1.0.0",
+  "description": "Hindi motion-graphics reel series generator (script JSON -> 1080x1920 MP4)",
+  "private": true,
+  "scripts": {
+    "build": "node src/build.js",
+    "preview": "node src/build.js --preview"
+  },
+  "dependencies": {
+    "@fontsource/baloo-2": "^5.2.5",
+    "playwright": "^1.48.0"
+  }
+}

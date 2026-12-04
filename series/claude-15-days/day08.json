@@ -1,0 +1,295 @@
+{
+ "day": 8,
+ "title": "Day 8 — इमेज को एनिमेट करना",
+ "caption": "Day 8: स्थिर इमेज से चलता हुआ सीन — AI से या ज़ूम इफ़ेक्ट से।\n15 Days of Learning Claude 🚀 फॉलो करो ताकि अगला दिन मिस ना हो!",
+ "scenes": [
+  {
+   "bg": "brown",
+   "center": true,
+   "voice": "पंद्रह दिन की Claude सीरीज का दिन 8",
+   "dur": 2.8,
+   "items": [
+    {
+     "t": "dots",
+     "n": 15,
+     "at": 0
+    },
+    {
+     "t": "small",
+     "text": "15 Days of Learning Claude",
+     "color": "cyan",
+     "at": 0.3
+    },
+    {
+     "t": "huge",
+     "text": "DAY 8",
+     "color": "yellow",
+     "at": 0.8,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "voice": "कल हमने वॉइसओवर रिकॉर्ड किया। आज सीखेंगे इमेज को एनिमेट करना",
+   "items": [
+    {
+     "t": "badge",
+     "text": "कल",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "t": "muted",
+     "text": "वॉइसओवर रिकॉर्ड किया",
+     "at": 0.2,
+     "anim": "fade",
+     "size": 30
+    },
+    {
+     "t": "space",
+     "h": 40
+    },
+    {
+     "t": "badge",
+     "text": "आज",
+     "color": "pink",
+     "at": 1.6
+    },
+    {
+     "t": "big",
+     "text": "इमेज को एनिमेट करना",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "purple",
+   "center": true,
+   "voice": "आज स्थिर इमेज से बनाएंगे चलता हुआ सीन",
+   "items": [
+    {
+     "t": "small",
+     "text": "स्थिर इमेज से",
+     "at": 0
+    },
+    {
+     "t": "huge",
+     "text": "चलता हुआ सीन",
+     "color": "yellow",
+     "at": 0.5
+    },
+    {
+     "t": "space",
+     "h": 30
+    },
+    {
+     "t": "emoji",
+     "e": "🎞️",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "green",
+   "voice": "किसी भी इमेज टू वीडियो AI टूल में इमेज अपलोड करो, मोशन प्रॉम्प्ट लिखो, और पाँच सेकंड की क्लिप बनाओ",
+   "dur": 4.9,
+   "items": [
+    {
+     "t": "big",
+     "text": "AI वीडियो टूल से",
+     "at": 0
+    },
+    {
+     "t": "space",
+     "h": 20
+    },
+    {
+     "t": "flow",
+     "at": 0.9,
+     "gap": 1.1,
+     "steps": [
+      {
+       "icon": "🖼️",
+       "text": "इमेज अपलोड"
+      },
+      {
+       "icon": "✍️",
+       "text": "मोशन प्रॉम्प्ट"
+      },
+      {
+       "icon": "⏱️",
+       "text": "5 सेकंड क्लिप"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "brown",
+   "voice": "मोशन प्रॉम्प्ट भी Claude लिखेगा: किरदार क्या हरकत करेगा, कैमरा कैसे चलेगा",
+   "dur": 7.5,
+   "items": [
+    {
+     "t": "small",
+     "text": "ये प्रॉम्प्ट कॉपी करो 👇",
+     "color": "cyan",
+     "at": 0
+    },
+    {
+     "t": "chat",
+     "title": "Claude",
+     "at": 0.3,
+     "speed": 15,
+     "text": "हर सीन के लिए छोटा अंग्रेज़ी *motion prompt* लिखो: किरदार क्या *हरकत* करेगा और *कैमरा* कैसे चलेगा।",
+     "sendAt": 6.7
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "voice": "ऐसा प्रॉम्प्ट, और सीन ज़िंदा हो जाता है",
+   "dur": 5.545454545454546,
+   "items": [
+    {
+     "t": "big",
+     "text": "Motion prompt ✓",
+     "color": "green",
+     "at": 0
+    },
+    {
+     "t": "answer",
+     "text": "The crow flaps its wings and tilts its head, camera slowly zooms in, leaves gently moving",
+     "at": 0.5,
+     "speed": 30,
+     "mt": 20
+    }
+   ]
+  },
+  {
+   "bg": "green",
+   "center": true,
+   "voice": "AI वीडियो टूल नहीं? फ्री तरीका है, इमेज पर धीमा ज़ूम इफ़ेक्ट",
+   "items": [
+    {
+     "t": "small",
+     "text": "फ्री तरीका भी है",
+     "at": 0
+    },
+    {
+     "t": "huge",
+     "text": "ज़ूम इफ़ेक्ट",
+     "color": "green",
+     "at": 0.5
+    },
+    {
+     "t": "space",
+     "h": 30
+    },
+    {
+     "t": "emoji",
+     "e": "🔍",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "violet",
+   "center": true,
+   "voice": "प्रो टिप: हरकत छोटी रखो, बड़ी हरकत में किरदार बिगड़ जाता है",
+   "items": [
+    {
+     "t": "emoji",
+     "e": "💡",
+     "at": 0
+    },
+    {
+     "t": "space",
+     "h": 20
+    },
+    {
+     "t": "badge",
+     "text": "PRO TIP",
+     "color": "green",
+     "at": 0.5
+    },
+    {
+     "t": "big",
+     "text": "हरकत *छोटी* रखो, तभी किरदार *बिगड़ेगा नहीं*",
+     "color": "white",
+     "hl": "yellow",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "voice": "कल सब कुछ मोबाइल पर जोड़ेंगे",
+   "dur": 4.4,
+   "items": [
+    {
+     "t": "big",
+     "text": "कल",
+     "at": 0
+    },
+    {
+     "t": "badge",
+     "text": "DAY 9",
+     "color": "pink",
+     "at": 0.4
+    },
+    {
+     "t": "space",
+     "h": 20
+    },
+    {
+     "t": "flow",
+     "at": 1.0,
+     "gap": 1.1,
+     "steps": [
+      {
+       "icon": "📱",
+       "text": "मोबाइल एडिटर"
+      },
+      {
+       "icon": "🧩",
+       "text": "सब जोड़ना"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "purple",
+   "center": true,
+   "voice": "सीरीज मिस ना हो, इसलिए अभी फॉलो करो, और कमेंट में लिखो ANIMATE",
+   "dur": 4.2,
+   "items": [
+    {
+     "t": "emoji",
+     "e": "🔔",
+     "at": 0
+    },
+    {
+     "t": "small",
+     "text": "सीरीज मिस ना हो",
+     "at": 0.6,
+     "mt": 30
+    },
+    {
+     "t": "huge",
+     "text": "अभी फॉलो करो",
+     "color": "yellow",
+     "at": 1.2
+    },
+    {
+     "t": "pill",
+     "text": "Comment: ANIMATE",
+     "style": "white",
+     "at": 2.4,
+     "mt": 20
+    }
+   ]
+  }
+ ]
+}

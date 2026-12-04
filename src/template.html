@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<style>
+/*__FONTS__*/
+:root { --W: 540px; --H: 960px; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: var(--W); height: var(--H); overflow: hidden; background: #000; }
+body { font-family: 'Baloo 2', 'Noto Color Emoji', sans-serif; color: #fff; -webkit-font-smoothing: antialiased; }
+
+.scene { position: absolute; inset: 0; overflow: hidden; opacity: 0; }
+.bg { position: absolute; inset: 0; }
+.bokeh { position: absolute; border-radius: 50%; }
+.content { position: absolute; left: 0; right: 0; top: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; padding: 150px 36px 120px; gap: 14px; text-align: center; }
+.content.center { justify-content: center; padding-top: 60px; }
+.it { will-change: transform, opacity; opacity: 0; }
+
+.small { font-size: 26px; font-weight: 700; line-height: 1.25; }
+.big { font-size: 50px; font-weight: 800; line-height: 1.15; text-shadow: 0 4px 18px rgba(0,0,0,.35); }
+.huge { font-size: 64px; font-weight: 800; line-height: 1.1; text-shadow: 0 4px 18px rgba(0,0,0,.35); }
+.muted { font-size: 38px; font-weight: 800; color: rgba(255,255,255,.55); }
+
+.pill { position: relative; font-weight: 800; font-size: 26px; padding: 8px 24px 4px; border-radius: 14px; letter-spacing: .5px; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
+.pill.white { background: #fff; color: #161026; }
+.pill.pink  { background: #ff3d8b; color: #fff; font-size: 18px; padding: 5px 18px 2px; border-radius: 30px; }
+.pill.yellow{ background: #ffd23f; color: #2a1a00; font-size: 20px; padding: 4px 18px 1px; border-radius: 30px; }
+.pill.green { background: #2ee67a; color: #062b14; }
+.strike { position: absolute; left: 6%; top: 48%; height: 5px; background: #ff2d55; border-radius: 4px; transform-origin: left center; }
+
+.badge { font-weight: 800; font-size: 20px; padding: 4px 18px 1px; border-radius: 30px; }
+
+.count { font-size: 150px; font-weight: 800; line-height: .9; color: #ffd23f; text-shadow: 0 0 60px rgba(255,190,40,.55); }
+.dots { display: flex; gap: 9px; }
+.dot { width: 15px; height: 15px; border-radius: 50%; }
+
+.flow { display: flex; flex-direction: column; align-items: center; gap: 6px; width: 100%; }
+.step { display: flex; align-items: center; gap: 14px; justify-content: center; min-width: 300px; max-width: 92%; padding: 12px 26px 8px; border-radius: 14px; border: 2.5px solid; font-size: 30px; font-weight: 800; background: rgba(255,255,255,.06); }
+.step .ic { font-size: 28px; }
+.arrow { font-size: 30px; font-weight: 800; line-height: 1; }
+
+.search { width: 92%; background: #fff; color: #222; border-radius: 40px; padding: 14px 24px 10px; font-size: 26px; font-weight: 700; text-align: left; display: flex; gap: 10px; align-items: center; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+.cursor { display: inline-block; width: 3px; height: 1em; background: currentColor; vertical-align: -2px; margin-left: 2px; }
+
+.check { position: relative; width: 150px; height: 150px; }
+.check .c { position: absolute; inset: 0; border-radius: 50%; background: #2ee67a; box-shadow: 0 0 50px rgba(46,230,122,.55); }
+.check svg { position: absolute; inset: 0; }
+.conf { position: absolute; left: 50%; top: 50%; width: 8px; height: 14px; border-radius: 2px; }
+
+.chatwrap { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 22px; }
+.chathead { font-size: 30px; font-weight: 800; display: flex; align-items: center; gap: 10px; }
+.chathead .spark { color: #e8774f; font-size: 34px; }
+.chat { width: 98%; min-height: 150px; background: #f6efe6; color: #2a2118; border-radius: 16px; padding: 20px 22px 16px; font-size: 27px; font-weight: 800; line-height: 1.4; text-align: left; box-shadow: 0 12px 30px rgba(0,0,0,.35); }
+.chat .hl { color: #e8613a; }
+.send { align-self: flex-end; margin-right: 2%; width: 46px; height: 46px; border-radius: 50%; background: #e8613a; display: flex; align-items: center; justify-content: center; font-size: 22px; }
+
+.answer { width: 98%; background: rgba(255,255,255,.08); border: 2px solid rgba(255,255,255,.15); border-radius: 16px; padding: 16px 20px 12px; font-size: 23px; font-weight: 600; line-height: 1.45; text-align: left; }
+
+.emoji { font-size: 120px; line-height: 1; position: relative; }
+.glow { position: absolute; left: 50%; top: 50%; width: 260px; height: 260px; margin: -130px; border-radius: 50%; background: radial-gradient(circle, rgba(255,210,63,.55), rgba(255,210,63,0) 65%); z-index: -1; }
+
+.clock { width: 170px; height: 170px; border-radius: 50%; background: #fff; border: 8px solid #ffd23f; position: relative; box-shadow: 0 0 40px rgba(255,210,63,.35); }
+.hand { position: absolute; left: 50%; bottom: 50%; transform-origin: 50% 100%; border-radius: 4px; }
+
+.timer { width: 96px; height: 96px; border-radius: 50%; background: #fff; color: #1b1b1b; border: 6px solid #ffd23f; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 28px; position: absolute; right: 70px; z-index: 3; }
+
+.phones { display: flex; align-items: center; justify-content: center; gap: 0; margin-top: 10px; }
+.phone { width: 190px; height: 380px; border-radius: 30px; background: #111; padding: 8px; box-shadow: 0 20px 40px rgba(0,0,0,.45); position: relative; flex: none; }
+.phone .scr { width: 100%; height: 100%; border-radius: 24px; overflow: hidden; position: relative; background: linear-gradient(#7fd3ff, #bdeaff 55%, #6cc46a 56%, #3e9a46); }
+.phone .notch { position: absolute; top: 14px; left: 50%; width: 60px; height: 14px; margin-left: -30px; border-radius: 10px; background: #111; z-index: 2; }
+.phone img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.phone .ph-emoji { position: absolute; left: 0; right: 0; top: 34%; font-size: 72px; text-align: center; }
+.phone .cap { position: absolute; left: 10px; right: 10px; bottom: 16px; background: rgba(0,0,0,.65); color: #fff; font-size: 14px; font-weight: 700; border-radius: 8px; padding: 5px 6px 3px; text-align: center; line-height: 1.3; }
+
+.stat { display: inline-flex; gap: 8px; align-items: center; background: #2ee67a; color: #062b14; font-weight: 800; font-size: 26px; padding: 6px 18px 2px; border-radius: 30px; }
+
+.list { display: flex; flex-direction: column; gap: 12px; width: 94%; }
+.li { display: flex; gap: 14px; align-items: center; background: rgba(255,255,255,.08); border-radius: 14px; padding: 12px 18px 8px; font-size: 26px; font-weight: 700; text-align: left; border-left: 6px solid; }
+.li .n { font-weight: 800; min-width: 28px; }
+
+.handle { position: absolute; bottom: 34px; left: 0; right: 0; text-align: center; font-size: 18px; font-weight: 700; color: rgba(255,255,255,.55); z-index: 10; }
+.daytag { position: absolute; top: 34px; left: 0; right: 0; text-align: center; z-index: 10; }
+.daytag span { font-size: 16px; font-weight: 800; letter-spacing: 1px; background: rgba(0,0,0,.25); border: 1.5px solid rgba(255,255,255,.25); padding: 4px 14px 1px; border-radius: 20px; color: rgba(255,255,255,.8); }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+// ---------- helpers ----------
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const easeOutBack = p => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(p - 1, 3) + c1 * Math.pow(p - 1, 2); };
+const easeOutCubic = p => 1 - Math.pow(1 - p, 3);
+function rng(seed) { let s = seed >>> 0 || 1; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
+const seg = new Intl.Segmenter('hi', { granularity: 'grapheme' });
+const graphemes = s => Array.from(seg.segment(s), x => x.segment);
+const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+const PALETTES = {
+  purple: ['#2a0b55', '#4a1590', '#7a1f9a'],
+  violet: ['#1b0d3d', '#3a1773', '#5b1f8c'],
+  teal:   ['#062b33', '#0d4a4f', '#14605a'],
+  brown:  ['#1a0a05', '#4a1c08', '#7a3a10'],
+  navy:   ['#0a1230', '#152257', '#2a3f9a'],
+  green:  ['#062616', '#0c4a2a', '#147a3c'],
+  wine:   ['#200511', '#4a0d26', '#7a1530'],
+  plum:   ['#250a2e', '#4a0f55', '#8a1a7a'],
+  dark:   ['#0b0b14', '#161628', '#24243f'],
+};
+const ACCENT = { yellow: '#ffd23f', cyan: '#3ee6e6', green: '#41f08a', pink: '#ff4d94', orange: '#ff8a3d', white: '#ffffff', red: '#ff3d5a', blue: '#5aa8ff' };
+const col = c => ACCENT[c] || c || '#fff';
+
+// rich text: *highlight*  -> span in accent colour
+function richSegments(text, hlColor) {
+  const out = []; let on = false;
+  for (const part of text.split('*')) { if (part) out.push({ s: part, hl: on }); on = !on; }
+  return out.map(o => ({ ...o, g: graphemes(o.s), color: o.hl ? hlColor : null }));
+}
+function richHTML(segs, nChars, cursor) {
+  let left = nChars === undefined ? Infinity : nChars, html = '';
+  for (const sg of segs) {
+    if (left <= 0) break;
+    const take = sg.g.slice(0, left).join(''); left -= sg.g.length;
+    html += sg.color ? `<span style="color:${sg.color}">${esc(take)}</span>` : esc(take).replace(/\n/g, '<br>');
+  }
+  return html + (cursor ? '<span class="cursor"></span>' : '');
+}
+const totalChars = segs => segs.reduce((a, s) => a + s.g.length, 0);
+
+// ---------- build DOM ----------
+let REEL, SCENES = [];
+function el(tag, cls, html) { const e = document.createElement(tag); if (cls) e.className = cls; if (html !== undefined) e.innerHTML = html; return e; }
+
+function buildScene(sc, idx) {
+  const root = el('div', 'scene');
+  const pal = PALETTES[sc.bg] || PALETTES.purple;
+  const bg = el('div', 'bg');
+  bg.style.background = `radial-gradient(120% 80% at 50% ${sc.bg === 'brown' ? '45%' : '100%'}, ${pal[2]} 0%, ${pal[1]} 45%, ${pal[0]} 100%)`;
+  root.appendChild(bg);
+  // bokeh
+  const r = rng(idx * 97 + 13), bok = [];
+  const bc = ['#ff4d94', '#ffd23f', '#3ee6e6', '#41f08a', '#5aa8ff', '#ff8a3d'];
+  for (let i = 0; i < 16; i++) {
+    const b = el('div', 'bokeh'), size = 14 + r() * 70, ring = r() < 0.4, c = bc[Math.floor(r() * bc.length)];
+    b.style.width = b.style.height = size + 'px';
+    if (ring) { b.style.border = `2px solid ${c}`; b.style.opacity = 0.35; }
+    else { b.style.background = c; b.style.opacity = 0.12 + r() * 0.25; b.style.filter = `blur(${r() * 2}px)`; }
+    const o = { e: b, x: r() * 540, y: r() * 960, vx: (r() - .5) * 10, vy: -4 - r() * 10, s: size };
+    bok.push(o); bg.appendChild(b);
+  }
+  const content = el('div', 'content' + (sc.center ? ' center' : ''));
+  if (sc.top) content.style.paddingTop = sc.top + 'px';
+  root.appendChild(content);
+  const items = (sc.items || []).map(it => buildItem(it, content));
+  document.getElementById('root').appendChild(root);
+  return { sc, root, bok, content, items };
+}
+
+function buildItem(it, parent) {
+  const t = it.t, I = { it, kids: [] };
+  const hl = col(it.hl || 'yellow');
+  let e;
+  switch (t) {
+    case 'small': case 'big': case 'huge': case 'muted':
+      e = el('div', 'it ' + t); e.style.color = col(it.color || (t === 'small' ? 'white' : t === 'muted' ? 'rgba(255,255,255,.55)' : 'yellow'));
+      I.segs = richSegments(it.text, hl); e.innerHTML = richHTML(I.segs); break;
+    case 'pill':
+      e = el('div', 'it pill ' + (it.style || 'white'), esc(it.text));
+      if (it.strike !== undefined) { I.strike = el('div', 'strike'); I.strike.style.width = '88%'; e.appendChild(I.strike); }
+      break;
+    case 'badge':
+      e = el('div', 'it badge', esc(it.text)); e.style.background = col(it.color || 'yellow');
+      e.style.color = ['yellow', 'green', 'white', 'cyan'].includes(it.color || 'yellow') ? '#1b1200' : '#fff'; break;
+    case 'count':
+      e = el('div', 'it count', String(it.from ?? 0)); if (it.color) e.style.color = col(it.color); break;
+    case 'dots': {
+      e = el('div', 'it dots'); const cs = ['#ffd23f', '#ff8a3d', '#ff4d94'];
+      for (let i = 0; i < (it.n || 15); i++) { const d = el('div', 'dot'); d.style.background = cs[i % 3]; e.appendChild(d); I.kids.push(d); }
+      break; }
+    case 'flow': {
+      e = el('div', 'it flow'); const cs = ['#ffd23f', '#3ee6e6', '#ff4d94', '#41f08a', '#ff8a3d'];
+      it.steps.forEach((s, i) => {
+        if (i) { const a = el('div', 'arrow', '↓'); a.style.opacity = 0; e.appendChild(a); I.kids.push(a); }
+        const st = el('div', 'step', `${s.icon ? `<span class="ic">${s.icon}</span>` : ''}<span>${esc(s.text)}</span>`);
+        st.style.borderColor = col(s.color) || cs[i % cs.length]; if (s.color) st.style.borderColor = col(s.color); else st.style.borderColor = cs[i % cs.length];
+        st.style.opacity = 0; e.appendChild(st); I.kids.push(st);
+      });
+      break; }
+    case 'search':
+      e = el('div', 'it search'); e.innerHTML = '🔒 <span></span>'; I.span = e.querySelector('span'); I.segs = richSegments(it.text, '#222'); break;
+    case 'check': {
+      e = el('div', 'it check'); e.innerHTML = '<div class="c"></div><svg viewBox="0 0 150 150"><path d="M45 78 L67 99 L106 56" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="100" stroke-dashoffset="100"/></svg>';
+      I.path = e.querySelector('path'); const r = rng(77), cs = ['#ffd23f', '#ff4d94', '#3ee6e6', '#41f08a', '#ff8a3d'];
+      I.conf = []; for (let i = 0; i < 26; i++) { const c = el('div', 'conf'); c.style.background = cs[i % 5]; e.appendChild(c); I.conf.push({ e: c, a: r() * Math.PI * 2, v: 140 + r() * 160, rot: r() * 720 }); }
+      break; }
+    case 'chat': {
+      e = el('div', 'it chatwrap');
+      e.innerHTML = `<div class="chathead"><span class="spark">✳</span>${esc(it.title || 'Claude')}</div><div class="chat"></div>${it.send === false ? '' : '<div class="send">➤</div>'}`;
+      I.box = e.querySelector('.chat'); I.sendBtn = e.querySelector('.send'); I.segs = richSegments(it.text, '#e8613a');
+      if (I.sendBtn) I.sendBtn.style.opacity = 0;
+      break; }
+    case 'answer':
+      e = el('div', 'it answer'); I.segs = richSegments(it.text, hl); break;
+    case 'emoji':
+      e = el('div', 'it emoji', esc(it.e)); if (it.glow !== false) e.appendChild(el('div', 'glow')); if (it.size) e.style.fontSize = it.size + 'px'; break;
+    case 'clock':
+      e = el('div', 'it clock'); I.h1 = el('div', 'hand'); I.h2 = el('div', 'hand');
+      Object.assign(I.h1.style, { width: '8px', height: '45px', marginLeft: '-4px', background: '#222' });
+      Object.assign(I.h2.style, { width: '6px', height: '62px', marginLeft: '-3px', background: '#ff3d5a' });
+      e.append(I.h1, I.h2); break;
+    case 'phones': {
+      e = el('div', 'it phones'); const list = it.phones || [{}];
+      list.forEach((p, i) => {
+        const ph = el('div', 'phone'); ph.innerHTML = '<div class="notch"></div><div class="scr"></div>';
+        const scr = ph.querySelector('.scr');
+        if (p.img) scr.innerHTML = `<img src="${p.img}">`; else scr.innerHTML = `<div class="ph-emoji">${esc(p.emoji || '🐦‍⬛')}</div>`;
+        if (p.caption) scr.appendChild(el('div', 'cap', esc(p.caption)));
+        if (list.length > 1) {
+          const mid = (list.length - 1) / 2, off = i - mid;
+          ph.style.transform = `rotate(${off * 10}deg) scale(${off === 0 ? 1 : .82})`; ph.style.margin = `0 -26px`; ph.style.zIndex = off === 0 ? 2 : 1;
+        }
+        e.appendChild(ph);
+      });
+      if (it.timer) { I.timer = el('div', 'timer', esc(it.timer)); I.timer.style.opacity = 0; e.style.position = 'relative'; e.appendChild(I.timer); I.timer.style.top = '-20px'; }
+      if (it.tag) { const tg = el('div', 'pill pink', esc(it.tag)); tg.style.position = 'absolute'; tg.style.bottom = '-14px'; e.style.position = 'relative'; e.appendChild(tg); }
+      break; }
+    case 'stat':
+      e = el('div', 'it stat', `👁 <span>${esc(it.text)}</span>`); break;
+    case 'list': {
+      e = el('div', 'it list'); const cs = ['#ffd23f', '#3ee6e6', '#ff4d94', '#41f08a', '#ff8a3d'];
+      it.items.forEach((x, i) => { const li = el('div', 'li', `<span class="n" style="color:${cs[i % 5]}">${it.numbered === false ? '•' : i + 1}</span><span>${esc(x)}</span>`); li.style.borderColor = cs[i % 5]; li.style.opacity = 0; e.appendChild(li); I.kids.push(li); });
+      break; }
+    case 'space':
+      e = el('div', 'it'); e.style.height = (it.h || 20) + 'px'; break;
+    default:
+      e = el('div', 'it small', esc(JSON.stringify(it)));
+  }
+  if (it.size && t !== 'emoji') e.style.fontSize = it.size + 'px';
+  if (it.mt !== undefined) e.style.marginTop = it.mt + 'px';
+  I.e = e; parent.appendChild(e); return I;
+}
+
+// ---------- per-frame render ----------
+function renderItem(I, lt) {
+  const it = I.it, at = it.at || 0, p = clamp((lt - at) / 0.38), e = I.e;
+  const out = it.out !== undefined ? clamp((lt - it.out) / 0.25) : 0;
+  const anim = it.anim || 'pop';
+  let s = 1, y = 0, o = p > 0 ? 1 : 0;
+  if (anim === 'pop') { s = 0.55 + 0.45 * easeOutBack(p); o = clamp(p * 2.5); y = (1 - easeOutCubic(p)) * 18; }
+  else if (anim === 'fade') { o = easeOutCubic(p); y = (1 - easeOutCubic(p)) * 24; }
+  else if (anim === 'up') { o = clamp(p * 2); y = (1 - easeOutBack(p)) * 120; }
+  if (it.t === 'phones') y += Math.sin(lt * 2.2) * 4 * (p >= 1 ? 1 : 0);
+  if (it.t === 'emoji' || it.t === 'clock') y += Math.sin(lt * 2.6) * 5 * (p >= 1 ? 1 : 0);
+  o *= 1 - out;
+  e.style.opacity = o; e.style.transform = `translateY(${y}px) scale(${s})`;
+  const lp = lt - at;
+  switch (it.t) {
+    case 'small': case 'big': case 'huge': case 'muted':
+      if (it.type) { const n = Math.floor(lp * (it.speed || 18)); e.innerHTML = richHTML(I.segs, Math.max(0, n)); }
+      break;
+    case 'pill':
+      if (I.strike) I.strike.style.transform = `scaleX(${easeOutCubic(clamp((lt - it.strike) / 0.35))})`; break;
+    case 'count': {
+      const q = easeOutCubic(clamp(lp / (it.dur || 1.2))); e.textContent = Math.round((it.from ?? 0) + ((it.to ?? 15) - (it.from ?? 0)) * q); break; }
+    case 'dots': I.kids.forEach((d, i) => { const q = clamp((lp - i * (it.gap || 0.07)) / 0.25); d.style.transform = `scale(${easeOutBack(q)})`; d.style.opacity = q > 0 ? 1 : 0; }); break;
+    case 'flow': case 'list': {
+      const gap = it.gap || 0.7, times = it.times; let k = 0;
+      I.kids.forEach((d) => {
+        const isArrow = d.classList.contains('arrow'); const idx = isArrow ? null : k++;
+        const t0 = isArrow ? (times ? times[k] - 0.15 : (k) * gap - 0.15) : (times ? times[idx] : idx * gap);
+        const q = clamp((lp - t0) / 0.35);
+        d.style.opacity = clamp(q * 2); d.style.transform = isArrow ? `translateY(${(1 - q) * -10}px)` : `scale(${0.7 + 0.3 * easeOutBack(q)})`;
+      }); break; }
+    case 'search': case 'chat': case 'answer': {
+      const delay = it.typeDelay ?? 0.3; const n = Math.max(0, Math.floor((lp - delay) * (it.speed || 22)));
+      const done = n >= totalChars(I.segs); const blink = Math.floor(lt * 2.5) % 2 === 0;
+      const html = richHTML(I.segs, n, !done || blink);
+      if (it.t === 'search') I.span.innerHTML = html; else if (it.t === 'chat') I.box.innerHTML = html; else e.innerHTML = richHTML(I.segs, n, false);
+      if (I.sendBtn) { const sp = it.sendAt !== undefined ? clamp((lp - it.sendAt) / .3) : (done ? 1 : 0); I.sendBtn.style.opacity = sp; I.sendBtn.style.transform = `scale(${0.5 + 0.5 * easeOutBack(sp)})`; }
+      break; }
+    case 'check': {
+      I.path.setAttribute('stroke-dashoffset', 100 * (1 - easeOutCubic(clamp((lp - .25) / .35))));
+      const cp = clamp((lp - .3) / 1.2);
+      I.conf.forEach(c => { const d = c.v * easeOutCubic(cp); c.e.style.opacity = cp > 0 && cp < 1 ? 1 - cp * cp : 0; c.e.style.transform = `translate(${Math.cos(c.a) * d}px, ${Math.sin(c.a) * d + 120 * cp * cp}px) rotate(${c.rot * cp}deg)`; });
+      break; }
+    case 'clock': I.h1.style.transform = `rotate(${-90 + lp * 30}deg)`; I.h2.style.transform = `rotate(${lp * 260}deg)`; break;
+    case 'phones': if (I.timer) { const q = clamp((lp - (it.timerAt ?? .6)) / .35); I.timer.style.opacity = q; I.timer.style.transform = `scale(${easeOutBack(q)})`; } break;
+  }
+}
+
+function renderFrame(t) {
+  const fade = 0.22;
+  SCENES.forEach((S, i) => {
+    const lt = t - S.start; const visible = lt >= 0 && lt < S.dur + fade;
+    if (!visible) { S.root.style.opacity = 0; S.root.style.display = 'none'; return; }
+    S.root.style.display = 'block';
+    const fin = i === 0 ? 1 : clamp(lt / fade);
+    S.root.style.opacity = fin; S.root.style.zIndex = i;
+    S.content.style.transform = `scale(${1.04 - 0.04 * easeOutCubic(fin)})`;
+    S.bok.forEach(b => {
+      let x = b.x + b.vx * (lt + 3), y = ((b.y + b.vy * (lt + 3)) % 1060 + 1060) % 1060 - 50;
+      b.e.style.transform = `translate(${x}px, ${y}px)`;
+    });
+    S.items.forEach(I => renderItem(I, lt));
+  });
+}
+
+window.setup = (reel) => {
+  REEL = reel;
+  document.getElementById('root').innerHTML = '';
+  SCENES = reel.scenes.map((sc, i) => Object.assign(buildScene(sc, i), { start: sc.start, dur: sc.dur }));
+  if (reel.handle) document.body.appendChild(el('div', 'handle', esc(reel.handle)));
+  if (reel.dayTag) document.body.appendChild(el('div', 'daytag', `<span>${esc(reel.dayTag)}</span>`));
+  return document.fonts.ready.then(() => Promise.all(Array.from(document.images).map(im => im.complete ? 1 : new Promise(r => (im.onload = im.onerror = r))))).then(() => true);
+};
+window.renderFrame = renderFrame;
+</script>
+</body>
+</html>

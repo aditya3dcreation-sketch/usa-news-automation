@@ -1,0 +1,300 @@
+{
+ "day": 4,
+ "title": "Day 4 — इमेज प्रॉम्प्ट लिखवाना",
+ "caption": "Day 4: सीन + Character Sheet = परफेक्ट इमेज प्रॉम्प्ट।\n15 Days of Learning Claude 🚀 फॉलो करो ताकि अगला दिन मिस ना हो!",
+ "scenes": [
+  {
+   "bg": "brown",
+   "center": true,
+   "voice": "पंद्रह दिन की Claude सीरीज का दिन 4",
+   "dur": 2.8,
+   "items": [
+    {
+     "t": "dots",
+     "n": 15,
+     "at": 0
+    },
+    {
+     "t": "small",
+     "text": "15 Days of Learning Claude",
+     "color": "cyan",
+     "at": 0.3
+    },
+    {
+     "t": "huge",
+     "text": "DAY 4",
+     "color": "yellow",
+     "at": 0.8,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "voice": "कल हमने किरदार की Character Sheet बनाई। आज सीखेंगे इमेज प्रॉम्प्ट",
+   "items": [
+    {
+     "t": "badge",
+     "text": "कल",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "t": "muted",
+     "text": "किरदार की Character Sheet बनाई",
+     "at": 0.2,
+     "anim": "fade",
+     "size": 30
+    },
+    {
+     "t": "space",
+     "h": 40
+    },
+    {
+     "t": "badge",
+     "text": "आज",
+     "color": "pink",
+     "at": 1.6
+    },
+    {
+     "t": "big",
+     "text": "इमेज प्रॉम्प्ट",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "purple",
+   "center": true,
+   "voice": "अच्छी इमेज का राज़ है, अच्छा प्रॉम्प्ट",
+   "items": [
+    {
+     "t": "small",
+     "text": "अच्छी इमेज का राज़",
+     "at": 0
+    },
+    {
+     "t": "big",
+     "text": "अच्छा प्रॉम्प्ट",
+     "color": "yellow",
+     "at": 0.5
+    },
+    {
+     "t": "space",
+     "h": 30
+    },
+    {
+     "t": "emoji",
+     "e": "🖼️",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "green",
+   "voice": "एक अच्छे प्रॉम्प्ट में चार चीज़ें: सीन, किरदार, स्टाइल और साइज़",
+   "dur": 6.0,
+   "items": [
+    {
+     "t": "big",
+     "text": "एक प्रॉम्प्ट में 4 चीज़ें",
+     "at": 0
+    },
+    {
+     "t": "space",
+     "h": 20
+    },
+    {
+     "t": "flow",
+     "at": 0.9,
+     "gap": 1.1,
+     "steps": [
+      {
+       "icon": "🎬",
+       "text": "सीन"
+      },
+      {
+       "icon": "🐦",
+       "text": "किरदार"
+      },
+      {
+       "icon": "🎨",
+       "text": "स्टाइल"
+      },
+      {
+       "icon": "📐",
+       "text": "साइज़ 9:16"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "brown",
+   "voice": "अब लिखो: हर सीन के लिए अंग्रेज़ी में इमेज प्रॉम्प्ट लिखो, कैरेक्टर शीट जोड़ो, स्टाइल थ्री डी कार्टून, और साइज़ नाइन बाय सिक्सटीन वर्टिकल",
+   "dur": 10.9,
+   "items": [
+    {
+     "t": "small",
+     "text": "ये प्रॉम्प्ट कॉपी करो 👇",
+     "color": "cyan",
+     "at": 0
+    },
+    {
+     "t": "chat",
+     "title": "Claude",
+     "at": 0.3,
+     "speed": 15,
+     "text": "हर सीन के लिए अंग्रेज़ी में *image prompt* लिखो। हर प्रॉम्प्ट में *Character Sheet* जोड़ो, स्टाइल: *3D cartoon, vibrant colors*, साइज़ *9:16 vertical*।",
+     "sendAt": 10.1
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "voice": "हर सीन का प्रॉम्प्ट, बस कॉपी पेस्ट के लिए तैयार",
+   "dur": 7.5,
+   "items": [
+    {
+     "t": "big",
+     "text": "प्रॉम्प्ट तैयार ✓",
+     "color": "green",
+     "at": 0
+    },
+    {
+     "t": "answer",
+     "text": "Scene 1: A small black crow with a red scarf sitting on a dry tree branch, hot summer day, 3D cartoon, vibrant colors, 9:16 vertical",
+     "at": 0.5,
+     "speed": 30,
+     "mt": 20
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "voice": "कुछ आसान स्टाइल शब्द: थ्री डी कार्टून, सॉफ्ट लाइटिंग, वाइब्रेंट कलर्स, किड्स स्टोरीबुक",
+   "dur": 5.5,
+   "items": [
+    {
+     "t": "big",
+     "text": "स्टाइल के आसान शब्द",
+     "at": 0
+    },
+    {
+     "t": "space",
+     "h": 10
+    },
+    {
+     "t": "list",
+     "at": 0.7,
+     "gap": 0.9,
+     "items": [
+      "3D cartoon",
+      "soft lighting",
+      "vibrant colors",
+      "kids storybook"
+     ],
+     "numbered": false
+    }
+   ]
+  },
+  {
+   "bg": "violet",
+   "center": true,
+   "voice": "प्रो टिप: पूरी रील में एक ही स्टाइल रखो, वरना वीडियो जुड़ा हुआ नहीं लगेगा",
+   "items": [
+    {
+     "t": "emoji",
+     "e": "💡",
+     "at": 0
+    },
+    {
+     "t": "space",
+     "h": 20
+    },
+    {
+     "t": "badge",
+     "text": "PRO TIP",
+     "color": "green",
+     "at": 0.5
+    },
+    {
+     "t": "big",
+     "text": "सारे सीन में *एक ही स्टाइल* रखो",
+     "color": "white",
+     "hl": "yellow",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "voice": "कल इन प्रॉम्प्ट से असली इमेज बनाएंगे",
+   "dur": 4.4,
+   "items": [
+    {
+     "t": "big",
+     "text": "कल",
+     "at": 0
+    },
+    {
+     "t": "badge",
+     "text": "DAY 5",
+     "color": "pink",
+     "at": 0.4
+    },
+    {
+     "t": "space",
+     "h": 20
+    },
+    {
+     "t": "flow",
+     "at": 1.0,
+     "gap": 1.1,
+     "steps": [
+      {
+       "icon": "🖼️",
+       "text": "इमेज बनाना"
+      },
+      {
+       "icon": "✅",
+       "text": "बेस्ट इमेज चुनना"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "purple",
+   "center": true,
+   "voice": "सीरीज मिस ना हो, इसलिए अभी फॉलो करो, और कमेंट में लिखो PROMPT",
+   "dur": 4.2,
+   "items": [
+    {
+     "t": "emoji",
+     "e": "🔔",
+     "at": 0
+    },
+    {
+     "t": "small",
+     "text": "सीरीज मिस ना हो",
+     "at": 0.6,
+     "mt": 30
+    },
+    {
+     "t": "huge",
+     "text": "अभी फॉलो करो",
+     "color": "yellow",
+     "at": 1.2
+    },
+    {
+     "t": "pill",
+     "text": "Comment: PROMPT",
+     "style": "white",
+     "at": 2.4,
+     "mt": 20
+    }
+   ]
+  }
+ ]
+}
