@@ -37,6 +37,7 @@ byzantine empire, byzantium, entire history, history documentary, constantinople
 3. Parchment map: the empire in 555 next to the city alone in 1450, arrow between them, text 'HOW?'
 
 ## Art credits (full)
+- Thumbnail map: Nzeemin, Relief Map of Mediterranean Sea, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Relief_Map_of_Mediterranean_Sea.png (borders: historical-basemaps, year 600)
 - Jean Le Tavernier, after 1455, The siege of Constantinople: Public domain, https://commons.wikimedia.org/wiki/File:Le_si%C3%A8ge_de_Constantinople_(1453)_by_Jean_Le_Tavernier_after_1455.jpg
 - Fausto Zonaro (1854–1929), The Ottoman army and its guns, as Fausto Zonaro imagined them: Public domain, https://commons.wikimedia.org/wiki/File:Conquest_of_Constantinople,_Zonaro.jpg
 - Photo: Carole Raddato, CC BY-SA 2.0, The land walls of Constantinople, today: CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Theodosian_Walls_of_Constantinople,_Istanbul_(24053561188).jpg
