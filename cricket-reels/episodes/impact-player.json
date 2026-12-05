@@ -1,0 +1,159 @@
+{
+  "brand": {
+    "logoText": "CRIC EXPLAINED",
+    "handle": "@YOUR*CHANNEL*",
+    "primary": "#1E6BD6",
+    "accent": "#F7C325"
+  },
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+18%",
+  "captions": false,
+  "music": null,
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "IPL RULES EXPLAINED",
+      "title": "IMPACT\n*PLAYER*\nRULE",
+      "badge": "EP 01",
+      "sub": "12th man ka *game-changer*",
+      "vo": "IPL का सबसे बड़ा game changer rule... Impact Player! आख़िर ये है क्या? चलिए समझते हैं।"
+    },
+    {
+      "type": "bigstat",
+      "kicker": "SINCE IPL 2023",
+      "label": "HAR TEAM AB",
+      "value": 12,
+      "unit": "PLAYERS *USE* KAR SAKTI HAI",
+      "chips": [
+        "11 + 1 IMPACT PLAYER"
+      ],
+      "vo": "IPL 2023 से अब हर टीम एक मैच में ग्यारह नहीं, बारह खिलाड़ी इस्तेमाल कर सकती है।"
+    },
+    {
+      "type": "points",
+      "kicker": "STEP BY STEP",
+      "title": "KAISE *KAAM*\nKARTA HAI?",
+      "items": [
+        {
+          "text": "TOSS KE BAAD XI + *5 SUBSTITUTES*",
+          "sub": "Captain team sheet mein 5 extra naam deta hai"
+        },
+        {
+          "text": "UNMEIN SE *SIRF 1* BANEGA IMPACT PLAYER",
+          "sub": "Match situation dekh ke decision"
+        },
+        {
+          "text": "KISI BHI PLAYER KI *JAGAH* AA SAKTA HAI",
+          "sub": "Batter, bowler — koi bhi"
+        },
+        {
+          "text": "BAHAR GAYA PLAYER *WAPAS NAHI* AAYEGA",
+          "sub": "Fielding mein bhi nahi"
+        }
+      ],
+      "vo": "Toss के बाद captain, playing eleven के साथ पाँच substitutes के नाम देता है। इनमें से सिर्फ़ एक Impact Player बनेगा। वो किसी की भी जगह आ सकता है, और बाहर गया खिलाड़ी वापस नहीं आएगा।"
+    },
+    {
+      "type": "list",
+      "kicker": "TIMING",
+      "title": "KAB LA SAKTE\n*HAIN?*",
+      "items": [
+        {
+          "text": "INNINGS SHURU *HONE SE PEHLE*"
+        },
+        {
+          "text": "OVER *KHATAM* HONE PAR"
+        },
+        {
+          "text": "*WICKET* GIRNE PAR"
+        },
+        {
+          "text": "BATTER *RETIRE* HONE PAR"
+        }
+      ],
+      "vo": "इसे चार मौकों पर लाया जा सकता है। Innings से पहले, over खत्म होने पर, wicket गिरने पर, या batter के retire होने पर।"
+    },
+    {
+      "type": "duo",
+      "kicker": "EXAMPLE",
+      "title": "PEHLE *BOWLING*,\nPHIR *CHASE*",
+      "vsText": "⇄",
+      "left": {
+        "name": "BOWLER",
+        "tag": "OUT",
+        "tagStyle": "danger"
+      },
+      "right": {
+        "name": "EXTRA BATTER",
+        "tag": "IN",
+        "tagStyle": "ok"
+      },
+      "foot": "Bowling khatam → *batting depth double*",
+      "vo": "मान लीजिए टीम ने पहले bowling की। Chase में एक bowler हटाओ, एक extra batter लाओ। Batting और गहरी, pressure कम!"
+    },
+    {
+      "type": "grid",
+      "kicker": "RULE CHECK",
+      "title": "IMPACT PLAYER\n*KAR SAKTA HAI?*",
+      "cards": [
+        {
+          "icon": "🏏",
+          "title": "BATTING",
+          "stamp": "YES",
+          "ok": true
+        },
+        {
+          "icon": "🎯",
+          "title": "FULL 4 OVERS",
+          "stamp": "YES",
+          "ok": true
+        },
+        {
+          "icon": "🔁",
+          "title": "REPLACED WAPAS?",
+          "stamp": "NO",
+          "ok": false
+        },
+        {
+          "icon": "🌍",
+          "title": "OVERSEAS LIMIT",
+          "stamp": "MAX 4",
+          "ok": false
+        }
+      ],
+      "vo": "Impact Player पूरी batting कर सकता है, पूरे चार overs भी डाल सकता है। पर अगर eleven में पहले से चार overseas हैं, तो Impact Player Indian ही होगा।"
+    },
+    {
+      "type": "points",
+      "kicker": "ASAR",
+      "title": "IPL PE\n*KYA FARAK* PADA?",
+      "items": [
+        {
+          "icon": "📈",
+          "text": "BATTING *DEPTH* BADHI",
+          "sub": "Batters aur khul ke khelte hain"
+        },
+        {
+          "icon": "⚖️",
+          "text": "ALL-ROUNDERS PE *BAHAS*",
+          "sub": "Kya unka role kam ho gaya?"
+        },
+        {
+          "icon": "🧠",
+          "text": "CAPTAINS KE LIYE *EXTRA STRATEGY*",
+          "sub": "Pitch aur situation ke hisaab se"
+        }
+      ],
+      "vo": "असर? Batting depth बढ़ी, batters खुल कर खेलने लगे। पर बहस भी हुई, कि all-rounders की अहमियत कम हो रही है।"
+    },
+    {
+      "type": "cta",
+      "kicker": "AAPKI RAAY",
+      "title": "RULE RAHE\nYA *JAYE?*",
+      "button": "COMMENT KARO 👇",
+      "foot": "FOLLOW for more *IPL explainers*",
+      "vo": "आपकी राय? ये rule रहना चाहिए या हटना चाहिए? Comment में बताइए, और ऐसे ही explainers के लिए follow कीजिए!"
+    }
+  ],
+  "sfx": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "cricket-reels",
+  "private": true,
+  "description": "JSON script -> 1080x1920 cricket/IPL explainer reel with Hindi voiceover",
+  "scripts": {
+    "render": "node render.js",
+    "preview": "node render.js --preview"
+  },
+  "dependencies": { "playwright": "^1.48.0" }
+}
