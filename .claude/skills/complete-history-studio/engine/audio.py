@@ -114,8 +114,16 @@ def reverb(x, secs=2.6, wet=.35, seed=3):
     r = np.random.default_rng(seed); n = int(secs * SR); t = np.arange(n) / SR
     ir = r.standard_normal((n, 2)) * np.exp(-t * 6.9 / secs)[:, None]; ir = lp(ir, 4200); ir /= np.sqrt((ir ** 2).sum(0))
     if x.ndim == 1: x = np.stack([x, x], 1)
-    y = np.stack([fftconvolve(x[:, i], ir[:, i])[:len(x)] for i in range(2)], 1)
-    return x * (1 - wet) + y * wet * 2.2
+    # block-wise overlap-add, in place: same result as one big convolution, but long films stay within memory
+    B = 1 << 20; L = n
+    for i in range(2):
+        carry = np.zeros(L - 1)
+        for a in range(0, len(x), B):
+            blk = x[a:a + B, i].copy(); y = fftconvolve(blk, ir[:, i])
+            y[:L - 1] += carry; k = len(blk)
+            x[a:a + k, i] = blk * (1 - wet) + y[:k] * wet * 2.2
+            carry = np.zeros(L - 1); tail = y[k:]; carry[:len(tail)] = tail
+    return x
 def riser(dur=2.2, amp=.12):
     n = int(dur * SR); t = np.arange(n) / SR; x = rng.standard_normal(n); out = np.zeros(n); seg = 800
     for i in range(0, n, seg):
@@ -218,8 +226,11 @@ def epic(N, cues, cards):
     tt = np.arange(N) / SR; g = np.ones(N)
     for (a, b_) in cards: g[(tt > a - .05) & (tt < b_)] = .45          # the score stays under chapter cards, softer
     for (a, b_) in cues.get('drops', []): g[(tt > a) & (tt < b_)] = .25
-    g = lp(g, 3, 1); m *= g[:, None]; m *= np.minimum(1, tt / 2.0)[:, None]; m *= np.clip((end - tt) / 2.5, 0, 1)[:, None]
-    return m * .78
+    del tt; g = lp(g, 3, 1); m *= g[:, None]; del g
+    fi, fo = int(2.0 * SR), min(int(2.5 * SR), N)      # fades applied to the ends only: long films stay within memory
+    m[:fi] *= np.minimum(1, np.arange(min(fi, N)) / (2.0 * SR))[:, None]; m[N - fo:] *= np.linspace(1, 0, fo, endpoint=False)[:, None]
+    m *= .78
+    return m
 
 
 def track(path, N, cards, cues, ffmpeg='ffmpeg'):
@@ -317,9 +328,9 @@ def mix(vo, out, end, events, cards, mood, ffmpeg='ffmpeg', cues=None):
     tmp = os.path.join(tempfile.gettempdir(), 'hds_voice.wav')
     subprocess.run([ffmpeg, '-v', 'error', '-y', '-i', vo, '-af', 'highpass=f=72,equalizer=f=3400:t=q:w=1:g=2,acompressor=threshold=-22dB:ratio=3:attack=4:release=120:makeup=3',
                     '-ar', str(SR), '-ac', '2', tmp], check=True)
-    v, _ = sf.read(tmp); voice = np.zeros((N, 2)); place(voice, v[:N], 0.0)
-    vm = np.abs(voice).mean(1); e = lp(vm, 5, 1); e /= e.max() + 1e-9
-    duck = (1 - .62 * np.clip(e * 3.2, 0, 1))[:, None]
+    v, _ = sf.read(tmp); voice = np.zeros((N, 2)); place(voice, v[:N], 0.0); del v
+    vm = np.abs(voice).mean(1); e = lp(vm, 5, 1); del vm; e /= e.max() + 1e-9
+    duck = (1 - .62 * np.clip(e * 3.2, 0, 1)).astype(np.float32)[:, None]
     cues = cues or {}
     if cues.get('track'): music = track(cues['track'], N, cards, cues, ffmpeg); print('music: your track', os.path.basename(cues['track']))
     else: music = noir(N, cues, cards) if mood == 'noir' else epic(N, cues, cards) if mood == 'epic' else score(N, mood, cards)
@@ -335,12 +346,13 @@ def mix(vo, out, end, events, cards, mood, ffmpeg='ffmpeg', cues=None):
     tone = lp(rng.standard_normal(N), 400) * .003; fx += tone[:, None]
     if cine:
         # balance: the voice always leads. Effects sit well under it and duck further while a word is spoken.
-        fduck = (1 - .55 * np.clip(e * 3.2, 0, 1))[:, None]
-        m = voice * 1.0 + music * .28 * duck + fx * .20 * fduck
-        rms = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9)
+        fduck = (1 - .55 * np.clip(e * 3.2, 0, 1)).astype(np.float32)[:, None]
+        music *= .28; music *= duck; fx *= .20; fx *= fduck; del fduck, duck   # in place: long films stay within memory
+        rms = lambda x: 20 * np.log10(np.sqrt(np.mean(np.square(x[::7]))) + 1e-9)
         pk = lambda x: 20 * np.log10(np.abs(x).max() + 1e-9)
-        print(f'levels  voice {rms(voice):.1f} dB  music {rms(music * .28 * duck):.1f} dB  fx {rms(fx * .20 * fduck):.1f} dB (fx peak {pk(fx * .20 * fduck):.1f}, voice peak {pk(voice):.1f})')
+        print(f'levels  voice {rms(voice):.1f} dB  music {rms(music):.1f} dB  fx {rms(fx):.1f} dB (fx peak {pk(fx):.1f}, voice peak {pk(voice):.1f})')
     else:
-        m = voice * 1.0 + music * .30 * duck + fx * .5
-    m = np.tanh(m * 1.1) / np.tanh(1.1)
+        music *= .30; music *= duck; fx *= .5; del duck
+    m = voice; m += music; del music; m += fx; del fx
+    m *= 1.1; np.tanh(m, out=m); m /= np.tanh(1.1)
     sf.write(out, m.astype(np.float32), SR); print('mix', out, f'{end:.1f}s', len(seen), 'sound effects')
