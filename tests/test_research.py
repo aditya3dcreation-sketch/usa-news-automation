@@ -57,3 +57,20 @@ def test_html_to_text_drops_hidden_xbrl_header():
 def test_filing_summary_names_8k_items():
     f = filings.Filing("8-K", "2026-11-23", "2026-11-22", "x", "d.htm", ["5.02", "9.01"])
     assert f.what == "8-K: executive or director change"
+
+
+def test_dcf_matches_hand_calculation():
+    from research import dcf
+    # flat $100 revenue, 40% margin -> $40 a year; r=10%, terminal 2%
+    d = dcf.dcf(100, [0] * 5, 0.40, 0.10, 0.02)
+    annuity = sum(40 / 1.1 ** t for t in range(1, 6))
+    terminal = 40 * 1.02 / 0.08 / 1.1 ** 5
+    assert abs(d["enterprise"] - (annuity + terminal)) < 1e-9
+    assert dcf.per_share(d["enterprise"], 10, 2) == (d["enterprise"] + 10) / 2
+
+
+def test_reverse_dcf_recovers_the_growth_it_was_given():
+    from research import dcf
+    target = dcf.per_share(dcf.dcf(100, [0.12] * 5, 0.4, 0.1, 0.03)["enterprise"], 5, 1)
+    g = dcf.implied_growth(target, 100, 0.4, 0.1, 0.03, 5, 1)
+    assert abs(g - 0.12) < 1e-6

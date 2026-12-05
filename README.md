@@ -9,7 +9,7 @@ The format it follows is written up in
 | 1. Topic scout | **done** (`scout/`) |
 | 2. Research pack | **done** (`research/`) |
 | 2b. Read filings (late-filing reason, press release) | next |
-| 3. DCF engine | |
+| 3. DCF engine | **done** (`python -m research.dcf NVDA`, scenarios in `research/assumptions/`) |
 | 4. Script writer + fact checker | |
 | 5. Voiceover, visuals, thumbnail, upload | |
 
