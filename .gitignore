@@ -1,0 +1,5 @@
+# Finance Documentary Studio: render output and local tools
+build/
+__pycache__/
+*.pyc
+.claude/skills/finance-documentary-studio/bin/
