@@ -59,11 +59,11 @@ ol.plan{padding-left:1.3em;margin:0}ol.plan li{margin-bottom:10px}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:no-preference){.fill{transition:width .8s ease}}
 </style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script id="mo">new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <div id="app"></div>
-<script type="application/json" id="state">{"goal":55000,"item":"Laptop","handle":"@aapka_handle","start":"2026-12-01","big":1000,"seq":6,"sample":true,"pays":[{"id":1,"name":"Rohit Sharma","ig":"@rohit.vlogs","amt":200,"date":"2026-12-01","story":false},{"id":2,"name":"Neha","ig":"@neha_creates","amt":1500,"date":"2026-12-02","story":true},{"id":3,"name":"Aman","ig":"@aman.edits","amt":100,"date":"2026-12-03","story":false},{"id":4,"name":"Rohit Sharma","ig":"@rohit.vlogs","amt":300,"date":"2026-12-04","story":false},{"id":5,"name":"Priya","ig":"@priya.tech","amt":2000,"date":"2026-12-05","story":false},{"id":6,"name":"Sahil","ig":"@sahil_17","amt":51,"date":"2026-12-05","story":false}]}</script>
+<script type="application/json" id="state">{"goal":55000,"item":"Laptop","handle":"@aapka_handle","start":"2026-12-05","big":100,"seq":0,"sample":false,"pays":[],"saved":1796470000000}</script>
 <script id="appjs">
 {
 const SHELL = `
@@ -237,8 +237,8 @@ function commit(note) {
   timer = setTimeout(async () => {
     const json = JSON.stringify(S).replace(/</g,'\\u003c');
     const sc = '<' + '/script>';
-    const mo = document.head.querySelector('script:not([src])');
-    const head = '<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>Laptop Fund Tracker</title>\n<link rel="preconnect" href="https://fonts.googleapis.com">\n<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">\n<style id="css">' + $('css').textContent + '</style>\n<script>' + (mo ? mo.textContent : '') + sc + '\n</head>';
+    const mo = $('mo');
+    const head = '<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>Laptop Fund Tracker</title>\n<link rel="preconnect" href="https://fonts.googleapis.com">\n<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">\n<style id="css">' + $('css').textContent + '</style>\n<script id="mo">' + (mo ? mo.textContent : '') + sc + '\n</head>';
     const html = '<!DOCTYPE html>\n<html lang="hi">\n' + head +
       '\n<body>\n<div id="app"></div>\n<script type="application/json" id="state">' + json + sc + '\n<script id="appjs">' + $('appjs').textContent + sc + '\n</body>\n</html>\n';
     try { await art.publish(html); } catch(e) { $('saveinfo').textContent = e && e.code === 'conflict' ? 'Kisi aur ne bhi edit kiya, page reload ho raha hai.' : 'Save nahi hua: sirf view access hai. Data is browser me save hai.'; }
