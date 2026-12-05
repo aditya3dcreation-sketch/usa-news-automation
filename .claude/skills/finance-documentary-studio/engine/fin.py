@@ -49,15 +49,42 @@ def line(w, h=TXT, a=255):
     p = skia.Paint(AntiAlias=True, Color=col(h, a), Style=skia.Paint.kStroke_Style, StrokeWidth=w)
     p.setStrokeCap(skia.Paint.kRound_Cap); p.setStrokeJoin(skia.Paint.kRound_Join); return p
 def glow(h, a, blur): return fp(h, a, blur)
-def money(v, prefix='$', decimals=0):
-    """6000000000 -> '$6,000,000,000'"""
-    s = f'{abs(v):,.{decimals}f}'; return ('-' if v < 0 else '') + prefix + s
-def short(v, prefix='$'):
-    """6e9 -> '$6B', 5e7 -> '$50M'"""
-    a = abs(v)
-    for d, u in ((1e12, 'T'), (1e9, 'B'), (1e6, 'M'), (1e3, 'K')):
-        if a >= d: s = f'{a / d:.1f}'.rstrip('0').rstrip('.'); return ('-' if v < 0 else '') + prefix + s + u
-    return prefix + f'{a:g}'
+LANG = os.environ.get('FDS_LANG', 'en').lower()[:2]    # 'de': German films (set before importing, like FDS_VERTICAL)
+DE = LANG == 'de'
+CUR = '€' if DE else '$'                                  # default currency of fin.number and short()
+UI = {'chapter': 'KAPITEL', 'source': 'QUELLE', 'recreated': 'Zitat wörtlich, Layout nachgestellt'} if DE else \
+     {'chapter': 'CHAPTER', 'source': 'SOURCE', 'recreated': 'quoted text, layout recreated'}
+_CURS = ('$', '€', '£', '¥', 'CHF ', 'CHF')
+
+def _de_num(s):
+    """'6,100,000.5' (English grouping) -> '6.100.000,5' (German)"""
+    return s.replace(',', '\x00').replace('.', ',').replace('\x00', '.')
+
+def money(v, prefix=None, decimals=0):
+    """6000000000 -> '$6,000,000,000' (German: '6.000.000.000 €'). prefix='' for plain counts."""
+    prefix = CUR if prefix is None else prefix
+    s = f'{abs(v):,.{decimals}f}'; neg = '-' if v < 0 else ''
+    if DE:
+        s = _de_num(s)
+        if prefix in _CURS: return neg + s + ' ' + prefix.strip()      # German puts the currency after the number
+    return neg + prefix + s
+
+def short(v, prefix=None):
+    """6e9 -> '$6B', 5e7 -> '$50M' (German: '6 Mrd. €', '50 Mio. €', '1,9 Mrd. €')"""
+    prefix = CUR if prefix is None else prefix
+    a = abs(v); neg = '-' if v < 0 else ''
+    units = ((1e12, ' Bio.'), (1e9, ' Mrd.'), (1e6, ' Mio.'), (1e3, ' Tsd.')) if DE else ((1e12, 'T'), (1e9, 'B'), (1e6, 'M'), (1e3, 'K'))
+    for d, u in units:
+        if a >= d:
+            s = f'{a / d:.1f}'.rstrip('0').rstrip('.')
+            if DE:
+                s = s.replace('.', ',')
+                return neg + s + u + ((' ' + prefix.strip()) if prefix in _CURS else '')
+            return neg + prefix + s + u
+    if DE:
+        s = f'{a:g}'.replace('.', ',')
+        return neg + s + ((' ' + prefix.strip()) if prefix in _CURS else prefix)
+    return neg + prefix + f'{a:g}'
 
 
 # ================================================================ background: dark terminal with a slow grid
@@ -194,7 +221,7 @@ def chapter_card(c, t, t0, dur, num, title, sub=None):
     c.saveLayerAlpha(None, int(255 * a)); market_bg(c, t, (W / 2, H / 2), GREEN)
     u = ease_out(K(t, t0 + .05, .8))
     n = ''.join(ch for ch in num if ch.isdigit()) or num
-    lab = f'CHAPTER {int(n):02d}' if n.isdigit() else num.upper()
+    lab = f"{UI['chapter']} {int(n):02d}" if n.isdigit() else num.upper()
     text(c, lab, W / 2, 400, 34, MONO, GREEN, 'center', track=10)
     size = 220
     while tw(title.upper(), size, BEBAS, 6) > W - 200: size -= 10
@@ -554,11 +581,11 @@ def _clipping(c, s, t, build):
     # source label, bottom left (recreated clippings say so)
     b = K(t, t0 + .3, .4)
     if s.get('source') and b > 0:
-        lab = 'SOURCE'; val = s['source']; lw_ = tw(lab, 22, MONO, 3) + 24; vw = tw(val, 30, MONO) + 30; xx, yy = (70, H - 470) if V else (96, H - 78)
+        lab = UI['source']; val = s['source']; lw_ = tw(lab, 22, MONO, 3) + 24; vw = tw(val, 30, MONO) + 30; xx, yy = (70, H - 470) if V else (96, H - 78)
         c.drawRoundRect(skia.Rect(xx, yy - 42, xx + lw_, yy + 6), 6, 6, fp(GREEN, 240 * b)); text(c, lab, xx + 12, yy - 10, 22, MONO, BG, a=255 * b, track=3)
         c.drawRoundRect(skia.Rect(xx + lw_, yy - 42, xx + lw_ + vw, yy + 6), 6, 6, fp('#05080B', 225 * b)); text(c, val, xx + lw_ + 15, yy - 8, 30, MONO, TXT, a=255 * b)
         sub = s.get('note') or ''
-        if ops is not None: sub = (sub + ' · ' if sub else '') + 'quoted text, layout recreated'
+        if ops is not None: sub = (sub + ' · ' if sub else '') + UI['recreated']
         if sub: text(c, sub, xx, yy + 40, 24, MONO, '#AEB8C2', a=230 * b, shadow=.8)
 
 
@@ -625,7 +652,7 @@ class Fin(_doc.Doc):
         if ymax is not None: kw['ymax'] = ymax
         self._add(t0, 'chart', **kw)
 
-    def number(self, t0, value, prefix='$', suffix='', label=None, sub=None, dur=1.6, v0=0, decimals=0, color=GREEN):
+    def number(self, t0, value, prefix=None, suffix='', label=None, sub=None, dur=1.6, v0=0, decimals=0, color=GREEN):
         """a big counter rolling up (or down, with v0 > value) to value"""
         self._add(t0, 'number', value=value, prefix=prefix, suffix=suffix, label=label, sub=sub, dur=dur, v0=v0, decimals=decimals, color=color)
 

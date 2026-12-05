@@ -43,7 +43,7 @@ class Shot:
     def __init__(self, fn, t0, kw): self.fn, self.t0, self.kw, self.name = fn, t0, kw, fn.__name__; self.t1 = None
 
 
-def _norm(s): return re.sub(r'[^a-z0-9]+', ' ', s.lower()).strip()
+def _norm(s): return re.sub(r'[\W_]+', ' ', s.casefold()).strip()     # unicode-aware: keeps ä ö ü é, folds ß to ss (German films, FDS_LANG=de)
 
 
 class Film:
@@ -52,7 +52,7 @@ class Film:
         self.vo = os.path.join(self.dir, vo); self.mood = mood; self.shots = []
         self.build = os.path.join(self.dir, 'build'); os.makedirs(self.build, exist_ok=True)
         wp = os.path.join(self.dir, words)
-        self.words = json.load(open(wp)) if os.path.exists(wp) else []
+        self.words = json.load(open(wp, encoding='utf-8')) if os.path.exists(wp) else []
         self.end_time = (self.words[-1][1] + 1.2) if self.words else 10.0
         self.chapters = self._load_chapters()
         # searchable text: normalised words joined by spaces, with a char -> word index map

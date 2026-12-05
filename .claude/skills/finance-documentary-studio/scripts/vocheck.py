@@ -2,19 +2,23 @@
 Run it after scripts/timestamps.py whenever the user brings their own recording (ElevenLabs etc.).
 Lists every line that was skipped, added or changed, with the time in the recording, so no shot lands on words that
 were never said. The recording is the source of truth for timing: either fix the cue/shot, or ask for that line again.
-Numbers are compared loosely ("fifty million dollars" = "$50 million"), and small transcription slips are ignored."""
+Numbers are compared loosely ("fifty million dollars" = "$50 million", "fünfzig Millionen Euro" = "50 Mio. €"); works for German too, and small transcription slips are ignored."""
 import sys, re, json, difflib
 
 NUM = set('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen '
           'nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million billion trillion percent dollars '
           'dollar and point'.split())
+# German number words (FDS_LANG=de films): 'sechs Milliarden Euro' = '6 Mrd. €'
+NUM |= set(x.casefold() for x in 'null eins ein eine einen zwei drei vier fünf sechs sieben acht neun zehn elf zwölf zwanzig dreißig dreissig vierzig fünfzig sechzig '
+           'siebzig achtzig neunzig hundert tausend million millionen milliarde milliarden billion billionen prozent euro cent komma und '
+           'mio mrd tsd bio'.split())
 
 def toks(text):
     out = []
-    for w in re.findall(r"[A-Za-z$0-9][A-Za-z0-9'$.,%-]*", text):
-        n = re.sub(r"[^a-z0-9]", '', w.lower())
+    for w in re.findall(r"(?:[^\W_]|[$€])(?:[^\W_]|['$€.,%-])*", text):
+        n = re.sub(r"[\W_]", '', w.casefold())
         if not n: continue
-        isnum = any(ch.isdigit() for ch in n) or n in NUM or w.startswith('$')
+        isnum = any(ch.isdigit() for ch in n) or n in NUM or w.startswith(('$', '€')) or (n.endswith(('hundert', 'tausend', 'zig', 'ssig')) and len(n) > 6)
         if isnum and out and out[-1] == '#': continue          # a run of number words is one number
         out.append('#' if isnum else n)
     return out
@@ -22,7 +26,7 @@ def toks(text):
 script = open(sys.argv[1], encoding='utf-8').read()
 script = re.sub(r'^\s*\[(TITLE|CHAPTER):.*?\]\s*$', ' ', script, flags=re.M)
 script = re.sub(r'<[^>]+>', ' ', script)                        # ElevenLabs break tags
-words = json.load(open(sys.argv[2]))
+words = json.load(open(sys.argv[2], encoding='utf-8'))
 a = toks(script)
 b, times = [], []
 for s, e, w in words:
