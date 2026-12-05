@@ -28,7 +28,7 @@ class Config:
     elevenlabs_model: str = "eleven_multilingual_v2"
 
     # Visuals
-    user_agent: str = "HistoryStudio/0.1 (automated documentary tool)"
+    user_agent: str = "HistoryStudio/0.1 (https://github.com/aditya3dcreation-sketch/usa-news-automation; documentary pipeline)"
     font_path: str = ""
     accent_color: str = "#E8B04B"
     background_music: str = ""  # path to a royalty-free track, optional

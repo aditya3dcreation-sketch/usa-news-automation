@@ -297,11 +297,12 @@ class Commons:
             # Commons now hands out thumbnails on thumb.wikimedia.org; upload.wikimedia.org serves the
             # same path, which helps on networks that only allow the upload host.
             alt = url.replace("://thumb.wikimedia.org/", "://upload.wikimedia.org/").split("?utm_")[0]
+            resp = None
             for attempt in range(4):
                 try:
-                    resp = self.session.get(url if attempt % 2 == 0 else alt, timeout=120)
+                    resp = self.session.get(alt if attempt % 2 == 0 else url, timeout=120)
                 except requests.ConnectionError:
-                    if url == alt:
+                    if url == alt or attempt == 3:
                         raise
                     continue
                 if resp.status_code == 429:
@@ -309,6 +310,8 @@ class Commons:
                     continue
                 if resp.ok:
                     break
+            if resp is None:
+                raise requests.ConnectionError(f"could not reach {alt}")
             resp.raise_for_status()
             cached.write_bytes(resp.content)
         return cached.read_bytes()
