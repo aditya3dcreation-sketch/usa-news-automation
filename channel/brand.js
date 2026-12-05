@@ -485,3 +485,18 @@ Object.assign(ASSETS, {
     edgeVignette(ctx, 1080, 1920, 0.35);
   } },
 });
+
+// ---------- film 3: Thoughts Aren't Facts (overthinking) ----------
+Object.assign(ASSETS, {
+  thumb_overthinking: { w: 1280, h: 720, draw(ctx) {
+    const bg = ctx.createLinearGradient(0, 0, 1280, 720);
+    bg.addColorStop(0, '#3a0a2a'); bg.addColorStop(0.55, '#24082a'); bg.addColorStop(1, '#0d0a24');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, 1280, 720);
+    lightPool(ctx, 380, 380, 600, 'rgba(255,60,110,A)', 0.4);
+    noiseCloud(ctx, 360, 400, 330, 0.6, { eyes: 12, look: [900, 500], bigEye: 2.8 });
+    lightPool(ctx, 920, 560, 460, 'rgba(255,170,90,A)', 0.3);
+    bigFace(ctx, 930, 500, 1.05, { mood: 'shock', phone: false, light: 'rgba(255,90,120,1)', skin: ['#ffe2c4', '#f9d3ae', '#f6c08f'], edgeC: '#3a1f12', bags: 'rgba(110,30,90,.75)', shade: 0.05 });
+    thumbWord(ctx, '3:47 AM.', 640, 115, 170, { color: '#ffffff' });
+    edgeVignette(ctx, 1280, 720, 0.35);
+  } },
+});
