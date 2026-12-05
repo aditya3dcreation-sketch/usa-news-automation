@@ -7,10 +7,26 @@ The format it follows is written up in
 | Step | Status |
 |---|---|
 | 1. Topic scout | **done** (`scout/`) |
-| 2. Research pack | next |
+| 2. Research pack | **done** (`research/`) |
+| 2b. Read filings (late-filing reason, press release) | next |
 | 3. DCF engine | |
 | 4. Script writer + fact checker | |
 | 5. Voiceover, visuals, thumbnail, upload | |
+
+## Research pack
+
+Turns a chosen topic into a fact sheet where every number has a source.
+
+```bash
+python -m research NVDA --title "Nvidia Is Down 43% From Its High. Cheap or a Value Trap?"
+python -m research NVDA --docs   # also save filing text; needs SCOUT_USER_AGENT with your contact
+```
+
+From SEC XBRL it rebuilds 8 quarters of revenue, profit, cash flow, buybacks, receivables, inventory, debt and
+investments, adds price history and valuation (market value, P/E, P/S, FCF yield), lists the last 120 days of
+filings, and writes **tensions and red flags** automatically (customers paying slower, profit not turning into
+cash, gains on investments inside net income, debt jumps, late filings, executive changes).
+Output: `data/research/<TICKER>/<title>.md` and `.json`.
 
 ## Topic scout
 
