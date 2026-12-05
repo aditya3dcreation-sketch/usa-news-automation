@@ -1,0 +1,22 @@
+# Paste everything below the line into ElevenLabs (Text to Speech, Eleven v3 / Multilingual v2).
+# Voice: friendly playful US female (e.g. "Rachel"/"Charlotte" or similar). Stability 40, Similarity 75, Style 30, Speaker boost ON.
+# Target length: ~40-43s. If the take runs long, raise speed to 1.05-1.1.
+# Export MP3 44.1kHz -> name it voiceover.mp3
+# -------------------------------------------------------------
+That cheese tax your dog collects? <break time="0.3s" /> It's a BIGGER bill than you think.
+
+One cube of cheese can be over ten percent of a dog's whole day of calories.
+
+And it's never just one. <break time="0.2s" /> A bite of toast. A cookie crumb. A slice of holiday ham.
+
+That extra weight puts strain on their joints, and adds up fast.
+
+More than half of U.S. dogs are overweight. <break time="0.3s" /> Most owners don't notice.
+
+You don't have to cancel the cheese tax. <break time="0.2s" /> Just slow it down.
+
+Smear one teaspoon on a lick mat. Fifteen minutes of happy licking. A fraction of the calories.
+
+Same love. Way less cheese.
+
+Comment "LICK" and I'll send you the exact one, straight to your DMs.
