@@ -1,0 +1,6392 @@
+{
+ "atlas": {
+  "lon0": -12,
+  "lat0": 34,
+  "lon1": 46,
+  "lat1": 71
+ },
+ "chapter_map_center": {
+  "lon": 25,
+  "lat": 62
+ },
+ "chapter_dates": [
+  {
+   "title": "THE RIVER",
+   "dates": "1865 – 1900s"
+  },
+  {
+   "title": "RUBBER BOOTS",
+   "dates": "1898 – 1967"
+  },
+  {
+   "title": "THE CAR PHONE",
+   "dates": "1977 – 1988"
+  },
+  {
+   "title": "THE CRASH",
+   "dates": "1991 – 1992"
+  },
+  {
+   "title": "FOCUS",
+   "dates": "1992 – 1998"
+  },
+  {
+   "title": "THE KING",
+   "dates": "1996 – 2005"
+  },
+  {
+   "title": "JANUARY 9TH",
+   "dates": "2007 – 2008"
+  },
+  {
+   "title": "THE FEAR",
+   "dates": "2008 – 2010"
+  },
+  {
+   "title": "THE BURNING PLATFORM",
+   "dates": "2011 – 2013"
+  },
+  {
+   "title": "THE SALE",
+   "dates": "2013 – 2017"
+  },
+  {
+   "title": "THE OTHER NOKIA",
+   "dates": "2013 – today"
+  },
+  {
+   "title": "WHAT REMAINS",
+   "dates": "today"
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "visual": {
+    "kind": "art",
+    "request": "espoo",
+    "should_show": "espoo",
+    "detail": "",
+    "kind_label": "2013",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nokia_hq2_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Keilaniemi, Espoo, home of Nokia's headquarters",
+    "artist_and_date": "Photo: -Majestic-, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia HQ",
+     "artist": "-Majestic-",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_HQ.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Nokia_HQ.jpg/960px-Nokia_HQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 1,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 1,
+      "lon": 25,
+      "lat": 63,
+      "width_deg": 30
+     },
+     {
+      "at": 1,
+      "lon": 24.7,
+      "lat": 60.3,
+      "width_deg": 3
+     }
+    ],
+    "empire": [
+     {
+      "at": 1,
+      "year": 2010,
+      "names": [
+       "Finland"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Espoo",
+      "lon": 24.66,
+      "lat": 60.21,
+      "from": 1,
+      "until": -1
+     },
+     {
+      "name": "Helsinki",
+      "lon": 24.94,
+      "lat": 60.17,
+      "from": 1,
+      "until": -1
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 3,
+   "visual": {
+    "kind": "art",
+    "request": "ballmer",
+    "should_show": "ballmer",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_top",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "ballmer_3.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Steve Ballmer, Microsoft's CEO, 2010",
+    "artist_and_date": "Photo: Aanjhan Ranganathan, CC BY 2.0",
+    "meta": {
+     "title": "Steve Ballmer MWC 2010",
+     "artist": "Aanjhan Ranganathan",
+     "license": "CC BY 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Steve_Ballmer_MWC_2010.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Steve_Ballmer_MWC_2010.jpg/960px-Steve_Ballmer_MWC_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 5,
+   "visual": {
+    "kind": "art",
+    "request": "microsoft",
+    "should_show": "microsoft",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "microsoft_0.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "caption_line": "Microsoft's campus, Redmond",
+    "artist_and_date": "Photo: Coolcaesar, CC BY-SA 4.0",
+    "meta": {
+     "title": "Building92microsoft",
+     "artist": "Coolcaesar",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Building92microsoft.jpg/960px-Building92microsoft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 7,
+   "visual": {
+    "kind": "art",
+    "request": "chart_share",
+    "should_show": "chart_share",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_share.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia's smartphone share",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Nokia's smartphone share",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 8,
+   "visual": {
+    "kind": "art",
+    "request": "chart_value",
+    "should_show": "chart_value",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_value.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia's value, then and now",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Nokia's value, then and now",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 11,
+   "visual": {
+    "kind": "art",
+    "request": "nokia hq",
+    "should_show": "nokia hq",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nokia_hq2_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia headquarters, Espoo",
+    "artist_and_date": "Photo: Villeke, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia headquarters in Espoo",
+     "artist": "Villeke",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_headquarters_in_Espoo.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Nokia_headquarters_in_Espoo.jpg/960px-Nokia_headquarters_in_Espoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 13,
+   "visual": {
+    "kind": "art",
+    "request": "elop",
+    "should_show": "elop",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_top",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "elop_1.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Stephen Elop",
+    "artist_and_date": "Photo: Luca Sartoni, CC BY-SA 2.0",
+    "meta": {
+     "title": "Stephen Elop faceshot",
+     "artist": "Luca Sartoni",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Stephen_Elop_faceshot.png",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Stephen_Elop_faceshot.png/960px-Stephen_Elop_faceshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 15,
+   "visual": {
+    "kind": "art",
+    "request": "nokia hq",
+    "should_show": "nokia hq",
+    "detail": "the headquarters",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nokia_hq2_0.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "Nokia headquarters, Espoo",
+    "artist_and_date": "Photo: Villeke, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia headquarters in Espoo",
+     "artist": "Villeke",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_headquarters_in_Espoo.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Nokia_headquarters_in_Espoo.jpg/960px-Nokia_headquarters_in_Espoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 18,
+   "visual": {
+    "kind": "art",
+    "request": "nokia3310",
+    "should_show": "nokia3310",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nokia3310_1.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia 3310",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Nokia 3310 blue",
+     "artist": "Michael Brandtner",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_3310_blue.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nokia_3310_blue.jpg/960px-Nokia_3310_blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 20,
+   "visual": {
+    "kind": "art",
+    "request": "nokia mill",
+    "should_show": "nokia mill",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nokia_mill_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "The mill site on the Nokianvirta",
+    "artist_and_date": "Photo: kallerna, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokianvirta 3",
+     "artist": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokianvirta_3.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nokianvirta_3.jpg/330px-Nokianvirta_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 21,
+   "visual": {
+    "kind": "art",
+    "request": "rubber boots",
+    "should_show": "rubber boots",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "rubber_boots2_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokian rubber boots",
+    "artist_and_date": "Photo: Abc10, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokian Boots (2)",
+     "artist": "Abc10",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokian_Boots_(2).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Nokian_Boots_%282%29.jpg/960px-Nokian_Boots_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 22,
+   "visual": {
+    "kind": "art",
+    "request": "nokia1100",
+    "should_show": "nokia1100",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nokia1100_1.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia 1100",
+    "artist_and_date": "Photo: Georgy90, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia 1100",
+     "artist": "Georgy90",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_1100.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Nokia_1100.JPG/960px-Nokia_1100.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 23,
+   "visual": {
+    "kind": "art",
+    "request": "lumia920",
+    "should_show": "lumia920",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "lumia920_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia Lumia phones",
+    "artist_and_date": "Photo: Lumia930uploader, CC BY-SA 4.0",
+    "meta": {
+     "title": "The Nokia Lumia 920 and the Nokia Lumia 930",
+     "artist": "Lumia930uploader",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Nokia_Lumia_920_and_the_Nokia_Lumia_930.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/The_Nokia_Lumia_920_and_the_Nokia_Lumia_930.jpg/960px-The_Nokia_Lumia_920_and_the_Nokia_Lumia_930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 26,
+   "visual": {
+    "kind": "art",
+    "request": "nokia river",
+    "should_show": "nokia river",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nokia_mill_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Nokianvirta, Nokia, Finland",
+    "artist_and_date": "Photo: kallerna, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokianvirta 2",
+     "artist": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokianvirta_2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Nokianvirta_2.jpg/330px-Nokianvirta_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 28,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 28,
+      "lon": 22,
+      "lat": 58,
+      "width_deg": 50
+     },
+     {
+      "at": 30,
+      "lon": 26,
+      "lat": 63,
+      "width_deg": 24
+     }
+    ],
+    "empire": [
+     {
+      "at": 28,
+      "year": 1865,
+      "names": [
+       "Russian Empire"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Saint Petersburg",
+      "lon": 30.32,
+      "lat": 59.94,
+      "from": 28,
+      "until": -1
+     },
+     {
+      "name": "Helsinki",
+      "lon": 24.94,
+      "lat": 60.17,
+      "from": 30,
+      "until": -1
+     },
+     {
+      "name": "Stockholm",
+      "lon": 18.07,
+      "lat": 59.33,
+      "from": 28,
+      "until": -1
+     }
+    ],
+    "labels": [
+     {
+      "name": "Grand Duchy of Finland",
+      "lon": 25.5,
+      "lat": 63.5,
+      "from": 30,
+      "until": -1
+     }
+    ],
+    "routes": []
+   }
+  },
+  {
+   "start": 31,
+   "visual": {
+    "kind": "art",
+    "request": "finnish forest",
+    "should_show": "finnish forest",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "finnish_forest_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Finnish forest",
+    "artist_and_date": "Photo: kallerna, CC BY-SA 4.0",
+    "meta": {
+     "title": "Spring forest Yyteri 3",
+     "artist": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Spring_forest_Yyteri_3.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Spring_forest_Yyteri_3.jpg/960px-Spring_forest_Yyteri_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 32,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 32,
+      "lon": 24,
+      "lat": 61.3,
+      "width_deg": 4
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Tampere",
+      "lon": 23.76,
+      "lat": 61.5,
+      "from": 32,
+      "until": -1
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 33,
+   "visual": {
+    "kind": "art",
+    "request": "tammerkoski",
+    "should_show": "tammerkoski",
+    "detail": "the rapids",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "tammerkoski_3.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "caption_line": "The Tammerkoski rapids, Tampere",
+    "artist_and_date": "Photo: Pete, CC BY 2.0",
+    "meta": {
+     "title": "Tammerkoski in Tampere, Finland, 2024 July",
+     "artist": "Pete",
+     "license": "CC BY 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Tammerkoski_in_Tampere,_Finland,_2024_July.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tammerkoski_in_Tampere%2C_Finland%2C_2024_July.jpg/330px-Tammerkoski_in_Tampere%2C_Finland%2C_2024_July.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 35,
+   "visual": {
+    "kind": "art",
+    "request": "tammerkoski",
+    "should_show": "tammerkoski",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 18
+   },
+   "chosen": {
+    "file": "tammerkoski_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Tammerkoski rapids, Tampere",
+    "artist_and_date": "Photo: Pete, CC BY 2.0",
+    "meta": {
+     "title": "Tammerkoski in Tampere, Finland, 2024 July",
+     "artist": "Pete",
+     "license": "CC BY 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Tammerkoski_in_Tampere,_Finland,_2024_July.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tammerkoski_in_Tampere%2C_Finland%2C_2024_July.jpg/330px-Tammerkoski_in_Tampere%2C_Finland%2C_2024_July.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 37,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 37,
+      "lon": 23.6,
+      "lat": 61.48,
+      "width_deg": 1.4
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Tampere",
+      "lon": 23.76,
+      "lat": 61.5,
+      "from": 37,
+      "until": -1
+     },
+     {
+      "name": "Nokia",
+      "lon": 23.5,
+      "lat": 61.48,
+      "from": 37,
+      "until": -1
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 37,
+      "points": [
+       [
+        23.76,
+        61.5
+       ],
+       [
+        23.5,
+        61.48
+       ]
+      ],
+      "seconds": 2.0
+     }
+    ]
+   }
+  },
+  {
+   "start": 38,
+   "visual": {
+    "kind": "art",
+    "request": "nokia river",
+    "should_show": "nokia river",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 14
+   },
+   "chosen": {
+    "file": "nokia_mill_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Nokianvirta, Nokia, Finland",
+    "artist_and_date": "Photo: kallerna, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokianvirta 2",
+     "artist": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokianvirta_2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Nokianvirta_2.jpg/330px-Nokianvirta_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 40,
+   "visual": {
+    "kind": "art",
+    "request": "nokia mill",
+    "should_show": "nokia mill",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_left",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 10
+   },
+   "chosen": {
+    "file": "nokia_mill_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "The mill site on the Nokianvirta",
+    "artist_and_date": "Photo: kallerna, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokianvirta 3",
+     "artist": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokianvirta_3.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nokianvirta_3.jpg/330px-Nokianvirta_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 41,
+   "visual": {
+    "kind": "art",
+    "request": "marten",
+    "should_show": "marten",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "marten_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "A pine marten",
+    "artist_and_date": "Photo: Charles J. Sharp, CC BY-SA 4.0",
+    "meta": {
+     "title": "European pine marten (Martes martes) Drenthe 2",
+     "artist": "Charles J. Sharp",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:European_pine_marten_(Martes_martes)_Drenthe_2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/European_pine_marten_%28Martes_martes%29_Drenthe_2.jpg/960px-European_pine_marten_%28Martes_martes%29_Drenthe_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 43,
+   "visual": {
+    "kind": "art",
+    "request": "mechelin",
+    "should_show": "mechelin",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_top",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "mechelin_1.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Leo Mechelin",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Leo Mechelin by Gebhard",
+     "artist": "Albert Gebhard",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Leo_Mechelin_by_Gebhard.jpeg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Leo_Mechelin_by_Gebhard.jpeg/330px-Leo_Mechelin_by_Gebhard.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 46,
+   "visual": {
+    "kind": "art",
+    "request": "nokia mill",
+    "should_show": "nokia mill",
+    "detail": "the mill",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 10
+   },
+   "chosen": {
+    "file": "nokia_mill_0.jpg",
+    "focus": [
+     0.35,
+     0.4
+    ],
+    "caption_line": "The mill site on the Nokianvirta",
+    "artist_and_date": "Photo: kallerna, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokianvirta 3",
+     "artist": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokianvirta_3.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nokianvirta_3.jpg/330px-Nokianvirta_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 49,
+   "visual": {
+    "kind": "art",
+    "request": "power plant",
+    "should_show": "power plant",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "power_plant_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Melo hydropower plant, near Nokia",
+    "artist_and_date": "Photo: juhotski, CC BY-SA 3.0",
+    "meta": {
+     "title": "Melo power plant",
+     "artist": "juhotski",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Melo_power_plant.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Melo_power_plant.jpg/960px-Melo_power_plant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 50,
+   "visual": {
+    "kind": "art",
+    "request": "power plant",
+    "should_show": "power plant",
+    "detail": "the power station",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 26
+   },
+   "chosen": {
+    "file": "power_plant_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Melo hydropower plant, near Nokia",
+    "artist_and_date": "Photo: juhotski, CC BY-SA 3.0",
+    "meta": {
+     "title": "Melo power plant",
+     "artist": "juhotski",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Melo_power_plant.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Melo_power_plant.jpg/960px-Melo_power_plant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 52,
+   "visual": {
+    "kind": "art",
+    "request": "mechelin",
+    "should_show": "mechelin",
+    "detail": "the dreamer",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 24
+   },
+   "chosen": {
+    "file": "mechelin_1.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Leo Mechelin",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Leo Mechelin by Gebhard",
+     "artist": "Albert Gebhard",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Leo_Mechelin_by_Gebhard.jpeg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Leo_Mechelin_by_Gebhard.jpeg/330px-Leo_Mechelin_by_Gebhard.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 54,
+   "visual": {
+    "kind": "art",
+    "request": "nokia town",
+    "should_show": "nokia town",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nokia_town_2.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "Nokia Church, in the town of Nokia",
+    "artist_and_date": "Photo: Oktoober, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokia-kirik1",
+     "artist": "Oktoober",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia-kirik1.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Nokia-kirik1.jpg/960px-Nokia-kirik1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 56,
+   "visual": {
+    "kind": "art",
+    "request": "rubber boots",
+    "should_show": "rubber boots",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_left",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 11
+   },
+   "chosen": {
+    "file": "rubber_boots2_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokian rubber boots",
+    "artist_and_date": "Photo: Abc10, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokian Boots (2)",
+     "artist": "Abc10",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokian_Boots_(2).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Nokian_Boots_%282%29.jpg/960px-Nokian_Boots_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 57,
+   "visual": {
+    "kind": "art",
+    "request": "cable works",
+    "should_show": "cable works",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "cable_works_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Finnish Cable Works, Helsinki",
+    "artist_and_date": "Photo: Constantin Grünberg, CC BY 4.0",
+    "meta": {
+     "title": "Suomen Kaapelitehdas ja Julius Tallberg Oy-n varasto - XLVIII-1074 - hkm.HKMS000005-km0000m34v",
+     "artist": "Constantin Grünberg",
+     "license": "CC BY 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Suomen_Kaapelitehdas_ja_Julius_Tallberg_Oy-n_varasto_-_XLVIII-1074_-_hkm.HKMS000005-km0000m34v.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Suomen_Kaapelitehdas_ja_Julius_Tallberg_Oy-n_varasto_-_XLVIII-1074_-_hkm.HKMS000005-km0000m34v.jpg/960px-Suomen_Kaapelitehdas_ja_Julius_Tallberg_Oy-n_varasto_-_XLVIII-1074_-_hkm.HKMS000005-km0000m34v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 58,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 58,
+      "lon": 24.3,
+      "lat": 60.85,
+      "width_deg": 7
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Nokia",
+      "lon": 23.5,
+      "lat": 61.48,
+      "from": 58,
+      "until": -1
+     },
+     {
+      "name": "Tampere",
+      "lon": 23.76,
+      "lat": 61.5,
+      "from": 58,
+      "until": -1
+     },
+     {
+      "name": "Helsinki",
+      "lon": 24.94,
+      "lat": 60.17,
+      "from": 58,
+      "until": -1
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 58,
+      "points": [
+       [
+        23.5,
+        61.48
+       ],
+       [
+        24.94,
+        60.17
+       ]
+      ],
+      "seconds": 2.0
+     }
+    ]
+   }
+  },
+  {
+   "start": 60,
+   "visual": {
+    "kind": "art",
+    "request": "cable old",
+    "should_show": "cable old",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "cable_works_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Finnish Cable Works building, Helsinki",
+    "artist_and_date": "Photo: Novita archives, photo from 1928, CC BY-SA 2.0",
+    "meta": {
+     "title": "Novita Kaapelitehdas",
+     "artist": "Novita archives, photo from 1928",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Novita_Kaapelitehdas.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Novita_Kaapelitehdas.jpg/960px-Novita_Kaapelitehdas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 62,
+   "visual": {
+    "kind": "art",
+    "request": "nokian tyres",
+    "should_show": "nokian tyres",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nokian_tyres_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokian Tyres factory, Nokia",
+    "artist_and_date": "Photo: Vapriikin kuva-arkisto, CC BY 2.0",
+    "meta": {
+     "title": "Nokian Renkaat",
+     "artist": "Vapriikin kuva-arkisto",
+     "license": "CC BY 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokian_Renkaat.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nokian_Renkaat.jpg/960px-Nokian_Renkaat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 65,
+   "visual": {
+    "kind": "art",
+    "request": "rubber boots",
+    "should_show": "rubber boots",
+    "detail": "the boots",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 11
+   },
+   "chosen": {
+    "file": "rubber_boots2_0.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "caption_line": "Nokian rubber boots",
+    "artist_and_date": "Photo: Abc10, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokian Boots (2)",
+     "artist": "Abc10",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokian_Boots_(2).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Nokian_Boots_%282%29.jpg/960px-Nokian_Boots_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 67,
+   "visual": {
+    "kind": "art",
+    "request": "cable works",
+    "should_show": "cable works",
+    "detail": "the cable works",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 31
+   },
+   "chosen": {
+    "file": "cable_works_1.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "caption_line": "The Finnish Cable Works, Helsinki",
+    "artist_and_date": "Photo: Constantin Grünberg, CC BY 4.0",
+    "meta": {
+     "title": "Suomen Kaapelitehdas ja Julius Tallberg Oy-n varasto - XLVIII-1074 - hkm.HKMS000005-km0000m34v",
+     "artist": "Constantin Grünberg",
+     "license": "CC BY 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Suomen_Kaapelitehdas_ja_Julius_Tallberg_Oy-n_varasto_-_XLVIII-1074_-_hkm.HKMS000005-km0000m34v.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Suomen_Kaapelitehdas_ja_Julius_Tallberg_Oy-n_varasto_-_XLVIII-1074_-_hkm.HKMS000005-km0000m34v.jpg/960px-Suomen_Kaapelitehdas_ja_Julius_Tallberg_Oy-n_varasto_-_XLVIII-1074_-_hkm.HKMS000005-km0000m34v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 69,
+   "visual": {
+    "kind": "art",
+    "request": "nokia tv",
+    "should_show": "nokia tv",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nokia_tv_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Salora television, made in Finland",
+    "artist_and_date": "Photo: Ukpm, CC BY-SA 4.0",
+    "meta": {
+     "title": "Gårdskulla museo. Salora televisions",
+     "artist": "Ukpm",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:G%C3%A5rdskulla_museo._Salora_televisions.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/G%C3%A5rdskulla_museo._Salora_televisions.jpg/960px-G%C3%A5rdskulla_museo._Salora_televisions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 70,
+   "visual": {
+    "kind": "art",
+    "request": "rubber boots",
+    "should_show": "rubber boots",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 11
+   },
+   "chosen": {
+    "file": "rubber_boots2_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokian rubber boots",
+    "artist_and_date": "Photo: Abc10, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokian Boots (2)",
+     "artist": "Abc10",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokian_Boots_(2).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Nokian_Boots_%282%29.jpg/960px-Nokian_Boots_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 73,
+   "visual": {
+    "kind": "art",
+    "request": "talkman",
+    "should_show": "talkman",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "senator2_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "A Mobira Talkman handset",
+    "artist_and_date": "Photo: krystof.k (Twitter) & nmuseum, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia Talkman (front)",
+     "artist": "krystof.k (Twitter) & nmuseum",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_Talkman_(front).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Nokia_Talkman_%28front%29.jpg/960px-Nokia_Talkman_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 76,
+   "visual": {
+    "kind": "art",
+    "request": "cell tower",
+    "should_show": "cell tower",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_top",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "cell_tower_1.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "A mobile network mast",
+    "artist_and_date": "Photo: Nikolai Bulykin, CC BY-SA 4.0",
+    "meta": {
+     "title": "Орта Дересин, вышка связи",
+     "artist": "Nikolai Bulykin",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%80%D1%82%D0%B0_%D0%94%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D0%BD,_%D0%B2%D1%8B%D1%88%D0%BA%D0%B0_%D1%81%D0%B2%D1%8F%D0%B7%D0%B8.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/%D0%9E%D1%80%D1%82%D0%B0_%D0%94%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D0%BD%2C_%D0%B2%D1%8B%D1%88%D0%BA%D0%B0_%D1%81%D0%B2%D1%8F%D0%B7%D0%B8.jpg/960px-%D0%9E%D1%80%D1%82%D0%B0_%D0%94%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D0%BD%2C_%D0%B2%D1%8B%D1%88%D0%BA%D0%B0_%D1%81%D0%B2%D1%8F%D0%B7%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 78,
+   "visual": {
+    "kind": "art",
+    "request": "kairamo",
+    "should_show": "kairamo",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_top",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "kairamo_0.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Kari Kairamo, 1976",
+    "artist_and_date": "Photo: Kuvasiskot, CC BY 4.0",
+    "meta": {
+     "title": "Kari-Kairamo-1976",
+     "artist": "Kuvasiskot",
+     "license": "CC BY 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kari-Kairamo-1976.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Kari-Kairamo-1976.jpg/960px-Kari-Kairamo-1976.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 80,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 80,
+      "lon": 25,
+      "lat": 60,
+      "width_deg": 40
+     }
+    ],
+    "empire": [
+     {
+      "at": 80,
+      "year": 1960,
+      "names": [
+       "Finland"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 80,
+      "year": 1960,
+      "names": [
+       "USSR"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Helsinki",
+      "lon": 24.94,
+      "lat": 60.17,
+      "from": 80,
+      "until": -1
+     },
+     {
+      "name": "Moscow",
+      "lon": 37.62,
+      "lat": 55.75,
+      "from": 80,
+      "until": -1
+     },
+     {
+      "name": "Stockholm",
+      "lon": 18.07,
+      "lat": 59.33,
+      "from": 80,
+      "until": -1
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 81,
+   "visual": {
+    "kind": "art",
+    "request": "nokia tv",
+    "should_show": "nokia tv",
+    "detail": "the televisions",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 37
+   },
+   "chosen": {
+    "file": "nokia_tv_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Salora television, made in Finland",
+    "artist_and_date": "Photo: Ukpm, CC BY-SA 4.0",
+    "meta": {
+     "title": "Gårdskulla museo. Salora televisions",
+     "artist": "Ukpm",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:G%C3%A5rdskulla_museo._Salora_televisions.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/G%C3%A5rdskulla_museo._Salora_televisions.jpg/960px-G%C3%A5rdskulla_museo._Salora_televisions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 84,
+   "visual": {
+    "kind": "art",
+    "request": "nokia tv",
+    "should_show": "nokia tv",
+    "detail": "the electronics",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 37
+   },
+   "chosen": {
+    "file": "nokia_tv_0.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "caption_line": "A Salora television, made in Finland",
+    "artist_and_date": "Photo: Ukpm, CC BY-SA 4.0",
+    "meta": {
+     "title": "Gårdskulla museo. Salora televisions",
+     "artist": "Ukpm",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:G%C3%A5rdskulla_museo._Salora_televisions.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/G%C3%A5rdskulla_museo._Salora_televisions.jpg/960px-G%C3%A5rdskulla_museo._Salora_televisions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 86,
+   "visual": {
+    "kind": "art",
+    "request": "senator",
+    "should_show": "senator",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "senator2_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Mobira Talkman car phone, 1980s",
+    "artist_and_date": "Photo: Liftarn, CC BY-SA 3.0",
+    "meta": {
+     "title": "MobiraTalkman",
+     "artist": "Liftarn",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:MobiraTalkman.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/MobiraTalkman.jpg/960px-MobiraTalkman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 89,
+   "visual": {
+    "kind": "art",
+    "request": "senator",
+    "should_show": "senator",
+    "detail": "the handset",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 45
+   },
+   "chosen": {
+    "file": "senator2_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Mobira Talkman car phone, 1980s",
+    "artist_and_date": "Photo: Liftarn, CC BY-SA 3.0",
+    "meta": {
+     "title": "MobiraTalkman",
+     "artist": "Liftarn",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:MobiraTalkman.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/MobiraTalkman.jpg/960px-MobiraTalkman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 92,
+   "visual": {
+    "kind": "art",
+    "request": "cityman",
+    "should_show": "cityman",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "cityman_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Mobira Cityman 450",
+    "artist_and_date": "Photo: Fennoradio, CC BY-SA 3.0",
+    "meta": {
+     "title": "Mobira Cityman 450",
+     "artist": "Fennoradio",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mobira_Cityman_450.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Mobira_Cityman_450.JPG/960px-Mobira_Cityman_450.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 95,
+   "visual": {
+    "kind": "art",
+    "request": "cityman",
+    "should_show": "cityman",
+    "detail": "the Cityman",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 47
+   },
+   "chosen": {
+    "file": "cityman_0.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "Mobira Cityman 450",
+    "artist_and_date": "Photo: Fennoradio, CC BY-SA 3.0",
+    "meta": {
+     "title": "Mobira Cityman 450",
+     "artist": "Fennoradio",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mobira_Cityman_450.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Mobira_Cityman_450.JPG/960px-Mobira_Cityman_450.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 97,
+   "visual": {
+    "kind": "art",
+    "request": "gorbachev",
+    "should_show": "gorbachev",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_top",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "gorbachev_2.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Mikhail Gorbachev, 1987",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Mikhail Gorbachev 1987",
+     "artist": "White House Photo Office",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mikhail_Gorbachev_1987.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Mikhail_Gorbachev_1987.jpg/960px-Mikhail_Gorbachev_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 99,
+   "visual": {
+    "kind": "art",
+    "request": "cityman",
+    "should_show": "cityman",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 47
+   },
+   "chosen": {
+    "file": "cityman_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Mobira Cityman 450",
+    "artist_and_date": "Photo: Fennoradio, CC BY-SA 3.0",
+    "meta": {
+     "title": "Mobira Cityman 450",
+     "artist": "Fennoradio",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mobira_Cityman_450.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Mobira_Cityman_450.JPG/960px-Mobira_Cityman_450.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 101,
+   "visual": {
+    "kind": "art",
+    "request": "kairamo",
+    "should_show": "kairamo",
+    "detail": "Kairamo",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 41
+   },
+   "chosen": {
+    "file": "kairamo_0.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Kari Kairamo, 1976",
+    "artist_and_date": "Photo: Kuvasiskot, CC BY 4.0",
+    "meta": {
+     "title": "Kari-Kairamo-1976",
+     "artist": "Kuvasiskot",
+     "license": "CC BY 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kari-Kairamo-1976.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Kari-Kairamo-1976.jpg/960px-Kari-Kairamo-1976.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 104,
+   "visual": {
+    "kind": "art",
+    "request": "helsinki",
+    "should_show": "helsinki",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "helsinki_2.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "Senate Square, Helsinki",
+    "artist_and_date": "Photo: JIP, CC BY-SA 4.0",
+    "meta": {
+     "title": "Helsinki Senate Square with flowers",
+     "artist": "JIP",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Helsinki_Senate_Square_with_flowers.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Helsinki_Senate_Square_with_flowers.jpg/960px-Helsinki_Senate_Square_with_flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 106,
+   "visual": {
+    "kind": "art",
+    "request": "nokia hq",
+    "should_show": "nokia hq",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nokia_hq2_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia headquarters, Espoo",
+    "artist_and_date": "Photo: Villeke, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia headquarters in Espoo",
+     "artist": "Villeke",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_headquarters_in_Espoo.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Nokia_headquarters_in_Espoo.jpg/960px-Nokia_headquarters_in_Espoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 108,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 108,
+      "lon": 30,
+      "lat": 58,
+      "width_deg": 50
+     },
+     {
+      "at": 110,
+      "lon": 28,
+      "lat": 61,
+      "width_deg": 30
+     }
+    ],
+    "empire": [
+     {
+      "at": 108,
+      "year": 1960,
+      "names": [
+       "USSR"
+      ]
+     },
+     {
+      "at": 110,
+      "year": 1994,
+      "names": [
+       "Russia"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 108,
+      "year": 1960,
+      "names": [
+       "Finland"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Helsinki",
+      "lon": 24.94,
+      "lat": 60.17,
+      "from": 108,
+      "until": -1
+     },
+     {
+      "name": "Moscow",
+      "lon": 37.62,
+      "lat": 55.75,
+      "from": 108,
+      "until": -1
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 112,
+   "visual": {
+    "kind": "art",
+    "request": "helsinki",
+    "should_show": "helsinki",
+    "detail": "the banks",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 52
+   },
+   "chosen": {
+    "file": "helsinki_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Senate Square, Helsinki",
+    "artist_and_date": "Photo: JIP, CC BY-SA 4.0",
+    "meta": {
+     "title": "Helsinki Senate Square with flowers",
+     "artist": "JIP",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Helsinki_Senate_Square_with_flowers.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Helsinki_Senate_Square_with_flowers.jpg/960px-Helsinki_Senate_Square_with_flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 115,
+   "visual": {
+    "kind": "art",
+    "request": "nokia tv",
+    "should_show": "nokia tv",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 37
+   },
+   "chosen": {
+    "file": "nokia_tv_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Salora television, made in Finland",
+    "artist_and_date": "Photo: Ukpm, CC BY-SA 4.0",
+    "meta": {
+     "title": "Gårdskulla museo. Salora televisions",
+     "artist": "Ukpm",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:G%C3%A5rdskulla_museo._Salora_televisions.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/G%C3%A5rdskulla_museo._Salora_televisions.jpg/960px-G%C3%A5rdskulla_museo._Salora_televisions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 119,
+   "visual": {
+    "kind": "art",
+    "request": "base station",
+    "should_show": "base station",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "base_station_1.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "A Nokia GSM base station",
+    "artist_and_date": "Photo: Antti Leppänen, CC BY 4.0",
+    "meta": {
+     "title": "Nokia DE21 GSM base station Elisa Telephone Museum",
+     "artist": "Antti Leppänen",
+     "license": "CC BY 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_DE21_GSM_base_station_Elisa_Telephone_Museum.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Nokia_DE21_GSM_base_station_Elisa_Telephone_Museum.jpg/960px-Nokia_DE21_GSM_base_station_Elisa_Telephone_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 120,
+   "visual": {
+    "kind": "art",
+    "request": "holkeri",
+    "should_show": "holkeri",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_top",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "holkeri_0.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Harri Holkeri",
+    "artist_and_date": "Photo: Kuvasiskot, CC BY 4.0",
+    "meta": {
+     "title": "Harri-Holkeri-1981 (cropped)",
+     "artist": "Kuvasiskot",
+     "license": "CC BY 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Harri-Holkeri-1981_(cropped).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Harri-Holkeri-1981_%28cropped%29.jpg/960px-Harri-Holkeri-1981_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 123,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 123,
+      "lon": 10,
+      "lat": 52,
+      "width_deg": 50
+     }
+    ],
+    "empire": [
+     {
+      "at": 123,
+      "year": 1994,
+      "names": [
+       "Finland",
+       "Germany",
+       "Italy",
+       "France",
+       "Sweden",
+       "United Kingdom",
+       "Denmark",
+       "Norway"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Helsinki",
+      "lon": 24.94,
+      "lat": 60.17,
+      "from": 123,
+      "until": -1
+     },
+     {
+      "name": "Berlin",
+      "lon": 13.4,
+      "lat": 52.52,
+      "from": 124,
+      "until": -1
+     },
+     {
+      "name": "Rome",
+      "lon": 12.48,
+      "lat": 41.89,
+      "from": 124,
+      "until": -1
+     },
+     {
+      "name": "Paris",
+      "lon": 2.35,
+      "lat": 48.86,
+      "from": 124,
+      "until": -1
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 126,
+   "visual": {
+    "kind": "art",
+    "request": "ollila",
+    "should_show": "ollila",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_top",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "ollila_0.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Jorma Ollila",
+    "artist_and_date": "Photo: Soppakanuuna, CC BY-SA 3.0",
+    "meta": {
+     "title": "Jorma Ollila 2013",
+     "artist": "Soppakanuuna",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Jorma_Ollila_2013.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Jorma_Ollila_2013.jpg/960px-Jorma_Ollila_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 129,
+   "visual": {
+    "kind": "art",
+    "request": "nokia1011",
+    "should_show": "nokia1011",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nokia1011_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia 1011",
+    "artist_and_date": "Photo: Jkbw, CC BY 3.0",
+    "meta": {
+     "title": "Nokia 1011",
+     "artist": "Jkbw",
+     "license": "CC BY 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_1011.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Nokia_1011.jpg/960px-Nokia_1011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 131,
+   "visual": {
+    "kind": "art",
+    "request": "ollila",
+    "should_show": "ollila",
+    "detail": "Ollila",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 60
+   },
+   "chosen": {
+    "file": "ollila_0.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Jorma Ollila",
+    "artist_and_date": "Photo: Soppakanuuna, CC BY-SA 3.0",
+    "meta": {
+     "title": "Jorma Ollila 2013",
+     "artist": "Soppakanuuna",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Jorma_Ollila_2013.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Jorma_Ollila_2013.jpg/960px-Jorma_Ollila_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 134,
+   "visual": {
+    "kind": "art",
+    "request": "nokian tyres",
+    "should_show": "nokian tyres",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 34
+   },
+   "chosen": {
+    "file": "nokian_tyres_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokian Tyres factory, Nokia",
+    "artist_and_date": "Photo: Vapriikin kuva-arkisto, CC BY 2.0",
+    "meta": {
+     "title": "Nokian Renkaat",
+     "artist": "Vapriikin kuva-arkisto",
+     "license": "CC BY 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokian_Renkaat.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nokian_Renkaat.jpg/960px-Nokian_Renkaat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 137,
+   "visual": {
+    "kind": "art",
+    "request": "senator",
+    "should_show": "senator",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 45
+   },
+   "chosen": {
+    "file": "senator2_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Mobira Talkman car phone, 1980s",
+    "artist_and_date": "Photo: Liftarn, CC BY-SA 3.0",
+    "meta": {
+     "title": "MobiraTalkman",
+     "artist": "Liftarn",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:MobiraTalkman.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/MobiraTalkman.jpg/960px-MobiraTalkman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 139,
+   "visual": {
+    "kind": "art",
+    "request": "nokia1011",
+    "should_show": "nokia1011",
+    "detail": "the 1011",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 61
+   },
+   "chosen": {
+    "file": "nokia1011_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia 1011",
+    "artist_and_date": "Photo: Jkbw, CC BY 3.0",
+    "meta": {
+     "title": "Nokia 1011",
+     "artist": "Jkbw",
+     "license": "CC BY 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_1011.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Nokia_1011.jpg/960px-Nokia_1011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 142,
+   "visual": {
+    "kind": "art",
+    "request": "nokia2110",
+    "should_show": "nokia2110",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nokia2110_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia 2110",
+    "artist_and_date": "Photo: Soulgangsters, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokia 2110 ",
+     "artist": "Soulgangsters",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_2110_.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Nokia_2110_.jpg/960px-Nokia_2110_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 143,
+   "visual": {
+    "kind": "art",
+    "request": "tarrega",
+    "should_show": "tarrega",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_top",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "tarrega_0.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Francisco Tárrega",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Francisco Tárrega full",
+     "artist": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Francisco_T%C3%A1rrega_full.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Francisco_T%C3%A1rrega_full.jpg/960px-Francisco_T%C3%A1rrega_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 146,
+   "visual": {
+    "kind": "art",
+    "request": "nokia6110",
+    "should_show": "nokia6110",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nokia6110_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia 6110",
+    "artist_and_date": "Photo: Raimond Spekking, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokia 6110 blue-92107",
+     "artist": "Raimond Spekking",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_6110_blue-92107.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Nokia_6110_blue-92107.jpg/960px-Nokia_6110_blue-92107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 148,
+   "visual": {
+    "kind": "art",
+    "request": "nokia6110",
+    "should_show": "nokia6110",
+    "detail": "the screen",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 68
+   },
+   "chosen": {
+    "file": "nokia6110_0.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Nokia 6110",
+    "artist_and_date": "Photo: Raimond Spekking, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokia 6110 blue-92107",
+     "artist": "Raimond Spekking",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_6110_blue-92107.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Nokia_6110_blue-92107.jpg/960px-Nokia_6110_blue-92107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 151,
+   "visual": {
+    "kind": "art",
+    "request": "nokia2110",
+    "should_show": "nokia2110",
+    "detail": "the keypad",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 66
+   },
+   "chosen": {
+    "file": "nokia2110_1.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "caption_line": "Nokia 2110",
+    "artist_and_date": "Photo: Soulgangsters, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokia 2110 ",
+     "artist": "Soulgangsters",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_2110_.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Nokia_2110_.jpg/960px-Nokia_2110_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 155,
+   "visual": {
+    "kind": "art",
+    "request": "nokia6110",
+    "should_show": "nokia6110",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 68
+   },
+   "chosen": {
+    "file": "nokia6110_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia 6110",
+    "artist_and_date": "Photo: Raimond Spekking, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokia 6110 blue-92107",
+     "artist": "Raimond Spekking",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_6110_blue-92107.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Nokia_6110_blue-92107.jpg/960px-Nokia_6110_blue-92107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 157,
+   "visual": {
+    "kind": "art",
+    "request": "nokia3310",
+    "should_show": "nokia3310",
+    "detail": "the classic",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 9
+   },
+   "chosen": {
+    "file": "nokia3310_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia 3310",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Nokia 3310 blue",
+     "artist": "Michael Brandtner",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_3310_blue.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nokia_3310_blue.jpg/960px-Nokia_3310_blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 160,
+   "visual": {
+    "kind": "art",
+    "request": "nokia3310",
+    "should_show": "nokia3310",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 9
+   },
+   "chosen": {
+    "file": "nokia3310_1.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia 3310",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Nokia 3310 blue",
+     "artist": "Michael Brandtner",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_3310_blue.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nokia_3310_blue.jpg/960px-Nokia_3310_blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 165,
+   "visual": {
+    "kind": "art",
+    "request": "chart_value",
+    "should_show": "chart_value",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 5
+   },
+   "chosen": {
+    "file": "chart_value.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia's value, then and now",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Nokia's value, then and now",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 168,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 168,
+      "lon": 25,
+      "lat": 64,
+      "width_deg": 14
+     }
+    ],
+    "empire": [
+     {
+      "at": 168,
+      "year": 2000,
+      "names": [
+       "Finland"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Helsinki",
+      "lon": 24.94,
+      "lat": 60.17,
+      "from": 168,
+      "until": -1
+     },
+     {
+      "name": "Espoo",
+      "lon": 24.66,
+      "lat": 60.21,
+      "from": 168,
+      "until": -1
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 169,
+   "visual": {
+    "kind": "art",
+    "request": "chart_finland",
+    "should_show": "chart_finland",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_finland.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia's weight in Finland, 2000",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Nokia's weight in Finland, 2000",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 172,
+   "visual": {
+    "kind": "art",
+    "request": "helsinki",
+    "should_show": "helsinki",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 52
+   },
+   "chosen": {
+    "file": "helsinki_2.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "Senate Square, Helsinki",
+    "artist_and_date": "Photo: JIP, CC BY-SA 4.0",
+    "meta": {
+     "title": "Helsinki Senate Square with flowers",
+     "artist": "JIP",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Helsinki_Senate_Square_with_flowers.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Helsinki_Senate_Square_with_flowers.jpg/960px-Helsinki_Senate_Square_with_flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 174,
+   "visual": {
+    "kind": "art",
+    "request": "nokia1100",
+    "should_show": "nokia1100",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 12
+   },
+   "chosen": {
+    "file": "nokia1100_1.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia 1100",
+    "artist_and_date": "Photo: Georgy90, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia 1100",
+     "artist": "Georgy90",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_1100.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Nokia_1100.JPG/960px-Nokia_1100.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 177,
+   "visual": {
+    "kind": "art",
+    "request": "nokia1100",
+    "should_show": "nokia1100",
+    "detail": "the 1100",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 12
+   },
+   "chosen": {
+    "file": "nokia1100_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia 1100",
+    "artist_and_date": "Photo: Georgy90, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia 1100",
+     "artist": "Georgy90",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_1100.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Nokia_1100.JPG/960px-Nokia_1100.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 181,
+   "visual": {
+    "kind": "art",
+    "request": "communicator2",
+    "should_show": "communicator2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "communicator_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia 9000 Communicator, closed",
+    "artist_and_date": "Photo: textlad, CC BY 2.0",
+    "meta": {
+     "title": "Nokia Communicator 9000 Closed",
+     "artist": "textlad",
+     "license": "CC BY 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_Communicator_9000_Closed.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Nokia_Communicator_9000_Closed.jpg/960px-Nokia_Communicator_9000_Closed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 184,
+   "visual": {
+    "kind": "art",
+    "request": "communicator",
+    "should_show": "communicator",
+    "detail": "the Communicator",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "communicator_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia 9000 Communicator, 1996",
+    "artist_and_date": "Photo: textlad, CC BY 2.0",
+    "meta": {
+     "title": "Nokia Communicator 9000 Opened 01",
+     "artist": "textlad",
+     "license": "CC BY 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_Communicator_9000_Opened_01.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Nokia_Communicator_9000_Opened_01.jpg/960px-Nokia_Communicator_9000_Opened_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 187,
+   "visual": {
+    "kind": "art",
+    "request": "symbian",
+    "should_show": "symbian",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "n95_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Symbian phone: the Nokia N95",
+    "artist_and_date": "Photo: Asim18, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia N95 Front 1",
+     "artist": "Asim18",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_N95_Front_1.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Nokia_N95_Front_1.jpg/960px-Nokia_N95_Front_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 189,
+   "visual": {
+    "kind": "art",
+    "request": "nokia hq",
+    "should_show": "nokia hq",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nokia_hq2_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia headquarters, Espoo",
+    "artist_and_date": "Photo: Villeke, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia headquarters in Espoo",
+     "artist": "Villeke",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_headquarters_in_Espoo.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Nokia_headquarters_in_Espoo.jpg/960px-Nokia_headquarters_in_Espoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 192,
+   "visual": {
+    "kind": "art",
+    "request": "n95",
+    "should_show": "n95",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "n95_1.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia N95",
+    "artist_and_date": "Photo: Nokia65, CC BY-SA 4.0",
+    "meta": {
+     "title": "NokiaN95 SlideOpen",
+     "artist": "Nokia65",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:NokiaN95_SlideOpen.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/NokiaN95_SlideOpen.jpg/960px-NokiaN95_SlideOpen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 194,
+   "visual": {
+    "kind": "art",
+    "request": "jobs",
+    "should_show": "jobs",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_top",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "jobs_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Steve Jobs presents the iPhone, January 2007",
+    "artist_and_date": "Photo: Blake Patterson, CC BY 2.0",
+    "meta": {
+     "title": "Steve Jobs presents iPhone (cropped)",
+     "artist": "Blake Patterson",
+     "license": "CC BY 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_presents_iPhone_(cropped).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Steve_Jobs_presents_iPhone_%28cropped%29.jpg/960px-Steve_Jobs_presents_iPhone_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 195,
+   "visual": {
+    "kind": "art",
+    "request": "iphone",
+    "should_show": "iphone",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "iphone_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The original iPhone, 2007",
+    "artist_and_date": "Photo: Andrew from London, UK, CC BY-SA 2.0",
+    "meta": {
+     "title": "Original iPhone docked",
+     "artist": "Andrew from London, UK",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Original_iPhone_docked.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Original_iPhone_docked.jpg/960px-Original_iPhone_docked.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 198,
+   "visual": {
+    "kind": "art",
+    "request": "nokia hq",
+    "should_show": "nokia hq",
+    "detail": "Espoo",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nokia_hq2_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia headquarters, Espoo",
+    "artist_and_date": "Photo: Villeke, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia headquarters in Espoo",
+     "artist": "Villeke",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_headquarters_in_Espoo.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Nokia_headquarters_in_Espoo.jpg/960px-Nokia_headquarters_in_Espoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 199,
+   "visual": {
+    "kind": "art",
+    "request": "iphone",
+    "should_show": "iphone",
+    "detail": "the first iPhone",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 86
+   },
+   "chosen": {
+    "file": "iphone_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The original iPhone, 2007",
+    "artist_and_date": "Photo: Andrew from London, UK, CC BY-SA 2.0",
+    "meta": {
+     "title": "Original iPhone docked",
+     "artist": "Andrew from London, UK",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Original_iPhone_docked.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Original_iPhone_docked.jpg/960px-Original_iPhone_docked.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 203,
+   "visual": {
+    "kind": "art",
+    "request": "chart_2007",
+    "should_show": "chart_2007",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_2007.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Phones sold in 2007",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Phones sold in 2007",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 207,
+   "visual": {
+    "kind": "art",
+    "request": "n95",
+    "should_show": "n95",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 84
+   },
+   "chosen": {
+    "file": "n95_1.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia N95",
+    "artist_and_date": "Photo: Nokia65, CC BY-SA 4.0",
+    "meta": {
+     "title": "NokiaN95 SlideOpen",
+     "artist": "Nokia65",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:NokiaN95_SlideOpen.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/NokiaN95_SlideOpen.jpg/960px-NokiaN95_SlideOpen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 211,
+   "visual": {
+    "kind": "art",
+    "request": "iphone",
+    "should_show": "iphone",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 86
+   },
+   "chosen": {
+    "file": "iphone_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The original iPhone, 2007",
+    "artist_and_date": "Photo: Andrew from London, UK, CC BY-SA 2.0",
+    "meta": {
+     "title": "Original iPhone docked",
+     "artist": "Andrew from London, UK",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Original_iPhone_docked.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Original_iPhone_docked.jpg/960px-Original_iPhone_docked.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 214,
+   "visual": {
+    "kind": "art",
+    "request": "iphone2",
+    "should_show": "iphone2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "iphone_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The first iPhone",
+    "artist_and_date": "Photo: Carl Berkeley from Riverside California, CC BY-SA 2.0",
+    "meta": {
+     "title": "IPhone First Generation 8GB (3680480234)",
+     "artist": "Carl Berkeley from Riverside California",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:IPhone_First_Generation_8GB_(3680480234).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/IPhone_First_Generation_8GB_%283680480234%29.jpg/960px-IPhone_First_Generation_8GB_%283680480234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 215,
+   "visual": {
+    "kind": "art",
+    "request": "htc dream",
+    "should_show": "htc dream",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "htc_dream_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "T-Mobile G1 / HTC Dream, the first Android phone",
+    "artist_and_date": "Photo: Michael Oryl, CC BY-SA 2.0",
+    "meta": {
+     "title": "T-Mobile G1 launch event 2",
+     "artist": "Michael Oryl",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:T-Mobile_G1_launch_event_2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/T-Mobile_G1_launch_event_2.jpg/960px-T-Mobile_G1_launch_event_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 217,
+   "visual": {
+    "kind": "art",
+    "request": "iphone",
+    "should_show": "iphone",
+    "detail": "the iPhone",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 86
+   },
+   "chosen": {
+    "file": "iphone_2.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "The original iPhone, 2007",
+    "artist_and_date": "Photo: Andrew from London, UK, CC BY-SA 2.0",
+    "meta": {
+     "title": "Original iPhone docked",
+     "artist": "Andrew from London, UK",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Original_iPhone_docked.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Original_iPhone_docked.jpg/960px-Original_iPhone_docked.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 220,
+   "visual": {
+    "kind": "art",
+    "request": "symbian",
+    "should_show": "symbian",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 82
+   },
+   "chosen": {
+    "file": "n95_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Symbian phone: the Nokia N95",
+    "artist_and_date": "Photo: Asim18, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia N95 Front 1",
+     "artist": "Asim18",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_N95_Front_1.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Nokia_N95_Front_1.jpg/960px-Nokia_N95_Front_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 222,
+   "visual": {
+    "kind": "art",
+    "request": "nokia2110",
+    "should_show": "nokia2110",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 66
+   },
+   "chosen": {
+    "file": "nokia2110_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia 2110",
+    "artist_and_date": "Photo: Soulgangsters, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokia 2110 ",
+     "artist": "Soulgangsters",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_2110_.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Nokia_2110_.jpg/960px-Nokia_2110_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 226,
+   "visual": {
+    "kind": "art",
+    "request": "n97",
+    "should_show": "n97",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "n97_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia N97",
+    "artist_and_date": "Photo: 3dh3m, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia n97 mobile phone",
+     "artist": "3dh3m",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_n97_mobile_phone.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Nokia_n97_mobile_phone.JPG/960px-Nokia_n97_mobile_phone.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 229,
+   "visual": {
+    "kind": "art",
+    "request": "n97",
+    "should_show": "n97",
+    "detail": "the N97",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 97
+   },
+   "chosen": {
+    "file": "n97_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia N97",
+    "artist_and_date": "Photo: 3dh3m, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia n97 mobile phone",
+     "artist": "3dh3m",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_n97_mobile_phone.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Nokia_n97_mobile_phone.JPG/960px-Nokia_n97_mobile_phone.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 231,
+   "visual": {
+    "kind": "art",
+    "request": "aalto",
+    "should_show": "aalto",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nokia_hq2_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia offices, Espoo",
+    "artist_and_date": "Photo: pikkuanna, CC BY-SA 2.0",
+    "meta": {
+     "title": "Midpoint Nokia Karaportti",
+     "artist": "pikkuanna",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Midpoint_Nokia_Karaportti.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Midpoint_Nokia_Karaportti.jpg/960px-Midpoint_Nokia_Karaportti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 236,
+   "visual": {
+    "kind": "art",
+    "request": "nokia hq",
+    "should_show": "nokia hq",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nokia_hq2_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia headquarters, Espoo",
+    "artist_and_date": "Photo: Villeke, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia headquarters in Espoo",
+     "artist": "Villeke",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_headquarters_in_Espoo.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Nokia_headquarters_in_Espoo.jpg/960px-Nokia_headquarters_in_Espoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 243,
+   "visual": {
+    "kind": "art",
+    "request": "nokia hq",
+    "should_show": "nokia hq",
+    "detail": "the tower",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nokia_hq2_0.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Nokia headquarters, Espoo",
+    "artist_and_date": "Photo: Villeke, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia headquarters in Espoo",
+     "artist": "Villeke",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_headquarters_in_Espoo.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Nokia_headquarters_in_Espoo.jpg/960px-Nokia_headquarters_in_Espoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 246,
+   "visual": {
+    "kind": "art",
+    "request": "samsung",
+    "should_show": "samsung",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "samsung_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Samsung Galaxy Android phone, 2010",
+    "artist_and_date": "Photo: Ask27, CC BY-SA 3.0",
+    "meta": {
+     "title": "2010 Samsung Galaxy Reliance Mart",
+     "artist": "Ask27",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:2010_Samsung_Galaxy_Reliance_Mart.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/2010_Samsung_Galaxy_Reliance_Mart.jpg/960px-2010_Samsung_Galaxy_Reliance_Mart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 251,
+   "visual": {
+    "kind": "art",
+    "request": "vanjoki",
+    "should_show": "vanjoki",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_top",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "vanjoki_0.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Anssi Vanjoki",
+    "artist_and_date": "Photo: Soppakanuuna, CC BY-SA 3.0",
+    "meta": {
+     "title": "Anssi Vanjoki",
+     "artist": "Soppakanuuna",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Anssi_Vanjoki.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Anssi_Vanjoki.jpg/960px-Anssi_Vanjoki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 252,
+   "visual": {
+    "kind": "art",
+    "request": "finnish winter",
+    "should_show": "finnish winter",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "finnish_forest_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Finnish forest in winter",
+    "artist_and_date": "Photo: EtäKärppä, CC BY-SA 3.0",
+    "meta": {
+     "title": "Boreal forest in Finland",
+     "artist": "EtäKärppä",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Boreal_forest_in_Finland.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Boreal_forest_in_Finland.JPG/960px-Boreal_forest_in_Finland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 255,
+   "visual": {
+    "kind": "art",
+    "request": "meego",
+    "should_show": "meego",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "n9_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The N9, Nokia's MeeGo phone",
+    "artist_and_date": "Photo: zache, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia n9",
+     "artist": "zache",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_n9.jpeg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Nokia_n9.jpeg/960px-Nokia_n9.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 259,
+   "visual": {
+    "kind": "art",
+    "request": "htc dream",
+    "should_show": "htc dream",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 93
+   },
+   "chosen": {
+    "file": "htc_dream_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "T-Mobile G1 / HTC Dream, the first Android phone",
+    "artist_and_date": "Photo: Michael Oryl, CC BY-SA 2.0",
+    "meta": {
+     "title": "T-Mobile G1 launch event 2",
+     "artist": "Michael Oryl",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:T-Mobile_G1_launch_event_2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/T-Mobile_G1_launch_event_2.jpg/960px-T-Mobile_G1_launch_event_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 261,
+   "visual": {
+    "kind": "art",
+    "request": "iphone",
+    "should_show": "iphone",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 86
+   },
+   "chosen": {
+    "file": "iphone_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The original iPhone, 2007",
+    "artist_and_date": "Photo: Andrew from London, UK, CC BY-SA 2.0",
+    "meta": {
+     "title": "Original iPhone docked",
+     "artist": "Andrew from London, UK",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Original_iPhone_docked.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Original_iPhone_docked.jpg/960px-Original_iPhone_docked.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 264,
+   "visual": {
+    "kind": "art",
+    "request": "kallasvuo",
+    "should_show": "kallasvuo",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_top",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "kallasvuo_0.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Olli-Pekka Kallasvuo",
+    "artist_and_date": "Photo: Soppakanuuna, CC BY-SA 3.0",
+    "meta": {
+     "title": "Olli-Pekka Kallasvuo",
+     "artist": "Soppakanuuna",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Olli-Pekka_Kallasvuo.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Olli-Pekka_Kallasvuo.jpg/960px-Olli-Pekka_Kallasvuo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 266,
+   "visual": {
+    "kind": "art",
+    "request": "elop",
+    "should_show": "elop",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_top",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 7
+   },
+   "chosen": {
+    "file": "elop_1.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Stephen Elop",
+    "artist_and_date": "Photo: Luca Sartoni, CC BY-SA 2.0",
+    "meta": {
+     "title": "Stephen Elop faceshot",
+     "artist": "Luca Sartoni",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Stephen_Elop_faceshot.png",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Stephen_Elop_faceshot.png/960px-Stephen_Elop_faceshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 268,
+   "visual": {
+    "kind": "art",
+    "request": "elop",
+    "should_show": "elop",
+    "detail": "Elop",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 7
+   },
+   "chosen": {
+    "file": "elop_1.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Stephen Elop",
+    "artist_and_date": "Photo: Luca Sartoni, CC BY-SA 2.0",
+    "meta": {
+     "title": "Stephen Elop faceshot",
+     "artist": "Luca Sartoni",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Stephen_Elop_faceshot.png",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Stephen_Elop_faceshot.png/960px-Stephen_Elop_faceshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 269,
+   "visual": {
+    "kind": "art",
+    "request": "oil platform",
+    "should_show": "oil platform",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "oil_platform_1.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "An oil platform in the North Sea",
+    "artist_and_date": "Photo: Gary Bembridge from London, UK, CC BY 2.0",
+    "meta": {
+     "title": "North Sea Oil Rig (7573694644)",
+     "artist": "Gary Bembridge from London, UK",
+     "license": "CC BY 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:North_Sea_Oil_Rig_(7573694644).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/North_Sea_Oil_Rig_%287573694644%29.jpg/960px-North_Sea_Oil_Rig_%287573694644%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 272,
+   "visual": {
+    "kind": "art",
+    "request": "oil platform",
+    "should_show": "oil platform",
+    "detail": "the platform",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 111
+   },
+   "chosen": {
+    "file": "oil_platform_1.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "An oil platform in the North Sea",
+    "artist_and_date": "Photo: Gary Bembridge from London, UK, CC BY 2.0",
+    "meta": {
+     "title": "North Sea Oil Rig (7573694644)",
+     "artist": "Gary Bembridge from London, UK",
+     "license": "CC BY 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:North_Sea_Oil_Rig_(7573694644).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/North_Sea_Oil_Rig_%287573694644%29.jpg/960px-North_Sea_Oil_Rig_%287573694644%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 275,
+   "visual": {
+    "kind": "art",
+    "request": "nokia hq",
+    "should_show": "nokia hq",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nokia_hq2_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia headquarters, Espoo",
+    "artist_and_date": "Photo: Villeke, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia headquarters in Espoo",
+     "artist": "Villeke",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_headquarters_in_Espoo.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Nokia_headquarters_in_Espoo.jpg/960px-Nokia_headquarters_in_Espoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 277,
+   "visual": {
+    "kind": "art",
+    "request": "elop ballmer",
+    "should_show": "elop ballmer",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "elop_3.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Stephen Elop on stage under the Nokia and Microsoft logos",
+    "artist_and_date": "Photo: Maurizio Pesce from Milan, Italia, CC BY 2.0",
+    "meta": {
+     "title": "Stephen Elop, CEO of Nokia (15059664078)",
+     "artist": "Maurizio Pesce from Milan, Italia",
+     "license": "CC BY 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Stephen_Elop,_CEO_of_Nokia_(15059664078).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Stephen_Elop%2C_CEO_of_Nokia_%2815059664078%29.jpg/960px-Stephen_Elop%2C_CEO_of_Nokia_%2815059664078%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 281,
+   "visual": {
+    "kind": "art",
+    "request": "microsoft",
+    "should_show": "microsoft",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 3
+   },
+   "chosen": {
+    "file": "microsoft_0.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "caption_line": "Microsoft's campus, Redmond",
+    "artist_and_date": "Photo: Coolcaesar, CC BY-SA 4.0",
+    "meta": {
+     "title": "Building92microsoft",
+     "artist": "Coolcaesar",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Building92microsoft.jpg/960px-Building92microsoft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 283,
+   "visual": {
+    "kind": "art",
+    "request": "nokia hq",
+    "should_show": "nokia hq",
+    "detail": "the building",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nokia_hq2_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia headquarters, Espoo",
+    "artist_and_date": "Photo: Villeke, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia headquarters in Espoo",
+     "artist": "Villeke",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_headquarters_in_Espoo.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Nokia_headquarters_in_Espoo.jpg/960px-Nokia_headquarters_in_Espoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 287,
+   "visual": {
+    "kind": "art",
+    "request": "symbian",
+    "should_show": "symbian",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 82
+   },
+   "chosen": {
+    "file": "n95_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Symbian phone: the Nokia N95",
+    "artist_and_date": "Photo: Asim18, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia N95 Front 1",
+     "artist": "Asim18",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_N95_Front_1.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Nokia_N95_Front_1.jpg/960px-Nokia_N95_Front_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 292,
+   "visual": {
+    "kind": "art",
+    "request": "n9",
+    "should_show": "n9",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "n9_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia N9, 2011",
+    "artist_and_date": "Photo: Animist, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia N9",
+     "artist": "Animist",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_N9.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Nokia_N9.jpg/960px-Nokia_N9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 295,
+   "visual": {
+    "kind": "art",
+    "request": "n9",
+    "should_show": "n9",
+    "detail": "the N9",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 118
+   },
+   "chosen": {
+    "file": "n9_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia N9, 2011",
+    "artist_and_date": "Photo: Animist, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia N9",
+     "artist": "Animist",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_N9.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Nokia_N9.jpg/960px-Nokia_N9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 299,
+   "visual": {
+    "kind": "art",
+    "request": "meego",
+    "should_show": "meego",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 105
+   },
+   "chosen": {
+    "file": "n9_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The N9, Nokia's MeeGo phone",
+    "artist_and_date": "Photo: zache, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia n9",
+     "artist": "zache",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_n9.jpeg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Nokia_n9.jpeg/960px-Nokia_n9.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 300,
+   "visual": {
+    "kind": "art",
+    "request": "lumia800",
+    "should_show": "lumia800",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "lumia800_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia Lumia 800, 2011",
+    "artist_and_date": "Photo: Petar Milošević, CC BY 4.0",
+    "meta": {
+     "title": "Nokia Lumia 800 front",
+     "artist": "Petar Milošević",
+     "license": "CC BY 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_Lumia_800_front.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nokia_Lumia_800_front.jpg/960px-Nokia_Lumia_800_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 302,
+   "visual": {
+    "kind": "art",
+    "request": "lumia920",
+    "should_show": "lumia920",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 13
+   },
+   "chosen": {
+    "file": "lumia920_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia Lumia phones",
+    "artist_and_date": "Photo: Lumia930uploader, CC BY-SA 4.0",
+    "meta": {
+     "title": "The Nokia Lumia 920 and the Nokia Lumia 930",
+     "artist": "Lumia930uploader",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Nokia_Lumia_920_and_the_Nokia_Lumia_930.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/The_Nokia_Lumia_920_and_the_Nokia_Lumia_930.jpg/960px-The_Nokia_Lumia_920_and_the_Nokia_Lumia_930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 304,
+   "visual": {
+    "kind": "art",
+    "request": "samsung",
+    "should_show": "samsung",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 102
+   },
+   "chosen": {
+    "file": "samsung_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Samsung Galaxy Android phone, 2010",
+    "artist_and_date": "Photo: Ask27, CC BY-SA 3.0",
+    "meta": {
+     "title": "2010 Samsung Galaxy Reliance Mart",
+     "artist": "Ask27",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:2010_Samsung_Galaxy_Reliance_Mart.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/2010_Samsung_Galaxy_Reliance_Mart.jpg/960px-2010_Samsung_Galaxy_Reliance_Mart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 309,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 309,
+      "lon": 24,
+      "lat": 60.6,
+      "width_deg": 4
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Salo",
+      "lon": 23.13,
+      "lat": 60.38,
+      "from": 309,
+      "until": -1
+     },
+     {
+      "name": "Helsinki",
+      "lon": 24.94,
+      "lat": 60.17,
+      "from": 309,
+      "until": -1
+     },
+     {
+      "name": "Espoo",
+      "lon": 24.66,
+      "lat": 60.21,
+      "from": 309,
+      "until": -1
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 311,
+   "visual": {
+    "kind": "art",
+    "request": "finnish winter",
+    "should_show": "finnish winter",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 104
+   },
+   "chosen": {
+    "file": "finnish_forest_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Finnish forest in winter",
+    "artist_and_date": "Photo: EtäKärppä, CC BY-SA 3.0",
+    "meta": {
+     "title": "Boreal forest in Finland",
+     "artist": "EtäKärppä",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Boreal_forest_in_Finland.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Boreal_forest_in_Finland.JPG/960px-Boreal_forest_in_Finland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 312,
+   "visual": {
+    "kind": "art",
+    "request": "chart_share",
+    "should_show": "chart_share",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 4
+   },
+   "chosen": {
+    "file": "chart_share.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia's smartphone share",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Nokia's smartphone share",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 313,
+   "visual": {
+    "kind": "art",
+    "request": "elop",
+    "should_show": "elop",
+    "detail": "Elop",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 7
+   },
+   "chosen": {
+    "file": "elop_1.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Stephen Elop",
+    "artist_and_date": "Photo: Luca Sartoni, CC BY-SA 2.0",
+    "meta": {
+     "title": "Stephen Elop faceshot",
+     "artist": "Luca Sartoni",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Stephen_Elop_faceshot.png",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Stephen_Elop_faceshot.png/960px-Stephen_Elop_faceshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 317,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 317,
+      "lon": 24.7,
+      "lat": 60.3,
+      "width_deg": 3
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Espoo",
+      "lon": 24.66,
+      "lat": 60.21,
+      "from": 317,
+      "until": -1
+     },
+     {
+      "name": "Helsinki",
+      "lon": 24.94,
+      "lat": 60.17,
+      "from": 317,
+      "until": -1
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 319,
+   "visual": {
+    "kind": "art",
+    "request": "ballmer",
+    "should_show": "ballmer",
+    "detail": "Ballmer",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 2
+   },
+   "chosen": {
+    "file": "ballmer_3.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Steve Ballmer, Microsoft's CEO, 2010",
+    "artist_and_date": "Photo: Aanjhan Ranganathan, CC BY 2.0",
+    "meta": {
+     "title": "Steve Ballmer MWC 2010",
+     "artist": "Aanjhan Ranganathan",
+     "license": "CC BY 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Steve_Ballmer_MWC_2010.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Steve_Ballmer_MWC_2010.jpg/960px-Steve_Ballmer_MWC_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 320,
+   "visual": {
+    "kind": "art",
+    "request": "elop ballmer",
+    "should_show": "elop ballmer",
+    "detail": "the deal",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 114
+   },
+   "chosen": {
+    "file": "elop_3.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Stephen Elop on stage under the Nokia and Microsoft logos",
+    "artist_and_date": "Photo: Maurizio Pesce from Milan, Italia, CC BY 2.0",
+    "meta": {
+     "title": "Stephen Elop, CEO of Nokia (15059664078)",
+     "artist": "Maurizio Pesce from Milan, Italia",
+     "license": "CC BY 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Stephen_Elop,_CEO_of_Nokia_(15059664078).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Stephen_Elop%2C_CEO_of_Nokia_%2815059664078%29.jpg/960px-Stephen_Elop%2C_CEO_of_Nokia_%2815059664078%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 322,
+   "visual": {
+    "kind": "art",
+    "request": "microsoft",
+    "should_show": "microsoft",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 3
+   },
+   "chosen": {
+    "file": "microsoft_0.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "caption_line": "Microsoft's campus, Redmond",
+    "artist_and_date": "Photo: Coolcaesar, CC BY-SA 4.0",
+    "meta": {
+     "title": "Building92microsoft",
+     "artist": "Coolcaesar",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Building92microsoft.jpg/960px-Building92microsoft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 324,
+   "visual": {
+    "kind": "art",
+    "request": "chart_microsoft",
+    "should_show": "chart_microsoft",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_microsoft.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Microsoft's Nokia deal",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Microsoft's Nokia deal",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 327,
+   "visual": {
+    "kind": "art",
+    "request": "lumia920",
+    "should_show": "lumia920",
+    "detail": "the Lumia",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 13
+   },
+   "chosen": {
+    "file": "lumia920_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia Lumia phones",
+    "artist_and_date": "Photo: Lumia930uploader, CC BY-SA 4.0",
+    "meta": {
+     "title": "The Nokia Lumia 920 and the Nokia Lumia 930",
+     "artist": "Lumia930uploader",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Nokia_Lumia_920_and_the_Nokia_Lumia_930.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/The_Nokia_Lumia_920_and_the_Nokia_Lumia_930.jpg/960px-The_Nokia_Lumia_920_and_the_Nokia_Lumia_930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 329,
+   "visual": {
+    "kind": "art",
+    "request": "hmd3310",
+    "should_show": "hmd3310",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "hmd3310_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "The new Nokia 3310, 2017",
+    "artist_and_date": "Photo: Pixabay user bijutoha, CC0",
+    "meta": {
+     "title": "Nokia 3310 2017",
+     "artist": "Pixabay user bijutoha",
+     "license": "CC0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_3310_2017.png",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Nokia_3310_2017.png/960px-Nokia_3310_2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 330,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 330,
+      "lon": 13,
+      "lat": 48,
+      "width_deg": 52
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Barcelona",
+      "lon": 2.17,
+      "lat": 41.39,
+      "from": 330,
+      "until": -1
+     },
+     {
+      "name": "Helsinki",
+      "lon": 24.94,
+      "lat": 60.17,
+      "from": 330,
+      "until": -1
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 330,
+      "points": [
+       [
+        24.94,
+        60.17
+       ],
+       [
+        2.17,
+        41.39
+       ]
+      ],
+      "seconds": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "start": 331,
+   "visual": {
+    "kind": "art",
+    "request": "mwc",
+    "should_show": "mwc",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "mwc_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Mobile World Congress, Barcelona",
+    "artist_and_date": "Photo: Ian Hughes, CC BY 2.0",
+    "meta": {
+     "title": "MWC 2019 (46296915385)",
+     "artist": "Ian Hughes",
+     "license": "CC BY 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:MWC_2019_(46296915385).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/MWC_2019_%2846296915385%29.jpg/960px-MWC_2019_%2846296915385%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 333,
+   "visual": {
+    "kind": "art",
+    "request": "nokia3310",
+    "should_show": "nokia3310",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 9
+   },
+   "chosen": {
+    "file": "nokia3310_1.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia 3310",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Nokia 3310 blue",
+     "artist": "Michael Brandtner",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_3310_blue.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nokia_3310_blue.jpg/960px-Nokia_3310_blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 335,
+   "visual": {
+    "kind": "art",
+    "request": "hmd3310",
+    "should_show": "hmd3310",
+    "detail": "the new 3310",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 134
+   },
+   "chosen": {
+    "file": "hmd3310_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The new Nokia 3310, 2017",
+    "artist_and_date": "Photo: Pixabay user bijutoha, CC0",
+    "meta": {
+     "title": "Nokia 3310 2017",
+     "artist": "Pixabay user bijutoha",
+     "license": "CC0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_3310_2017.png",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Nokia_3310_2017.png/960px-Nokia_3310_2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 338,
+   "visual": {
+    "kind": "art",
+    "request": "holkeri",
+    "should_show": "holkeri",
+    "detail": "the first call",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 58
+   },
+   "chosen": {
+    "file": "holkeri_0.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "Harri Holkeri",
+    "artist_and_date": "Photo: Kuvasiskot, CC BY 4.0",
+    "meta": {
+     "title": "Harri-Holkeri-1981 (cropped)",
+     "artist": "Kuvasiskot",
+     "license": "CC BY 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Harri-Holkeri-1981_(cropped).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Harri-Holkeri-1981_%28cropped%29.jpg/960px-Harri-Holkeri-1981_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 340,
+   "visual": {
+    "kind": "art",
+    "request": "base station",
+    "should_show": "base station",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 57
+   },
+   "chosen": {
+    "file": "base_station_1.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "A Nokia GSM base station",
+    "artist_and_date": "Photo: Antti Leppänen, CC BY 4.0",
+    "meta": {
+     "title": "Nokia DE21 GSM base station Elisa Telephone Museum",
+     "artist": "Antti Leppänen",
+     "license": "CC BY 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_DE21_GSM_base_station_Elisa_Telephone_Museum.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Nokia_DE21_GSM_base_station_Elisa_Telephone_Museum.jpg/960px-Nokia_DE21_GSM_base_station_Elisa_Telephone_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 342,
+   "visual": {
+    "kind": "art",
+    "request": "base station",
+    "should_show": "base station",
+    "detail": "the antennas",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 57
+   },
+   "chosen": {
+    "file": "base_station_1.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "A Nokia GSM base station",
+    "artist_and_date": "Photo: Antti Leppänen, CC BY 4.0",
+    "meta": {
+     "title": "Nokia DE21 GSM base station Elisa Telephone Museum",
+     "artist": "Antti Leppänen",
+     "license": "CC BY 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_DE21_GSM_base_station_Elisa_Telephone_Museum.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Nokia_DE21_GSM_base_station_Elisa_Telephone_Museum.jpg/960px-Nokia_DE21_GSM_base_station_Elisa_Telephone_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 344,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 344,
+      "lon": 15,
+      "lat": 54,
+      "width_deg": 42
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Espoo",
+      "lon": 24.66,
+      "lat": 60.21,
+      "from": 344,
+      "until": -1
+     },
+     {
+      "name": "Munich",
+      "lon": 11.58,
+      "lat": 48.14,
+      "from": 344,
+      "until": -1
+     },
+     {
+      "name": "Paris",
+      "lon": 2.35,
+      "lat": 48.86,
+      "from": 345,
+      "until": -1
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 344,
+      "points": [
+       [
+        24.66,
+        60.21
+       ],
+       [
+        11.58,
+        48.14
+       ]
+      ],
+      "seconds": 2.0
+     },
+     {
+      "at": 345,
+      "points": [
+       [
+        24.66,
+        60.21
+       ],
+       [
+        2.35,
+        48.86
+       ]
+      ],
+      "seconds": 2.0
+     }
+    ]
+   }
+  },
+  {
+   "start": 346,
+   "visual": {
+    "kind": "art",
+    "request": "bell labs",
+    "should_show": "bell labs",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "bell_labs_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia Bell Labs, Murray Hill, New Jersey",
+    "artist_and_date": "Photo: Ckaack, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokia Bell Labs Murray Hill, NJ",
+     "artist": "Ckaack",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_Bell_Labs_Murray_Hill,_NJ.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Nokia_Bell_Labs_Murray_Hill%2C_NJ.jpg/960px-Nokia_Bell_Labs_Murray_Hill%2C_NJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 348,
+   "visual": {
+    "kind": "art",
+    "request": "transistor",
+    "should_show": "transistor",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "transistor_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A replica of the first working transistor, Bell Labs 1947",
+    "artist_and_date": "Photo: Mister rf, CC BY-SA 4.0",
+    "meta": {
+     "title": "A replica of the first working transistor 02",
+     "artist": "Mister rf",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:A_replica_of_the_first_working_transistor_02.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_replica_of_the_first_working_transistor_02.jpg/960px-A_replica_of_the_first_working_transistor_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 350,
+   "visual": {
+    "kind": "art",
+    "request": "bell labs",
+    "should_show": "bell labs",
+    "detail": "the lab",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 143
+   },
+   "chosen": {
+    "file": "bell_labs_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia Bell Labs, Murray Hill, New Jersey",
+    "artist_and_date": "Photo: Ckaack, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokia Bell Labs Murray Hill, NJ",
+     "artist": "Ckaack",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_Bell_Labs_Murray_Hill,_NJ.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Nokia_Bell_Labs_Murray_Hill%2C_NJ.jpg/960px-Nokia_Bell_Labs_Murray_Hill%2C_NJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 352,
+   "visual": {
+    "kind": "art",
+    "request": "nokia hq",
+    "should_show": "nokia hq",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nokia_hq2_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia headquarters, Espoo",
+    "artist_and_date": "Photo: Villeke, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia headquarters in Espoo",
+     "artist": "Villeke",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_headquarters_in_Espoo.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Nokia_headquarters_in_Espoo.jpg/960px-Nokia_headquarters_in_Espoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 354,
+   "visual": {
+    "kind": "art",
+    "request": "cell tower",
+    "should_show": "cell tower",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 40
+   },
+   "chosen": {
+    "file": "cell_tower_1.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "A mobile network mast",
+    "artist_and_date": "Photo: Nikolai Bulykin, CC BY-SA 4.0",
+    "meta": {
+     "title": "Орта Дересин, вышка связи",
+     "artist": "Nikolai Bulykin",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%80%D1%82%D0%B0_%D0%94%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D0%BD,_%D0%B2%D1%8B%D1%88%D0%BA%D0%B0_%D1%81%D0%B2%D1%8F%D0%B7%D0%B8.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/%D0%9E%D1%80%D1%82%D0%B0_%D0%94%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D0%BD%2C_%D0%B2%D1%8B%D1%88%D0%BA%D0%B0_%D1%81%D0%B2%D1%8F%D0%B7%D0%B8.jpg/960px-%D0%9E%D1%80%D1%82%D0%B0_%D0%94%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D0%BD%2C_%D0%B2%D1%8B%D1%88%D0%BA%D0%B0_%D1%81%D0%B2%D1%8F%D0%B7%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 356,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 356,
+      "lon": 25,
+      "lat": 64,
+      "width_deg": 14
+     }
+    ],
+    "empire": [
+     {
+      "at": 356,
+      "year": 2010,
+      "names": [
+       "Finland"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Helsinki",
+      "lon": 24.94,
+      "lat": 60.17,
+      "from": 356,
+      "until": -1
+     },
+     {
+      "name": "Salo",
+      "lon": 23.13,
+      "lat": 60.38,
+      "from": 356,
+      "until": -1
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 357,
+   "visual": {
+    "kind": "art",
+    "request": "finnish winter",
+    "should_show": "finnish winter",
+    "detail": "winter",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 104
+   },
+   "chosen": {
+    "file": "finnish_forest_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Finnish forest in winter",
+    "artist_and_date": "Photo: EtäKärppä, CC BY-SA 3.0",
+    "meta": {
+     "title": "Boreal forest in Finland",
+     "artist": "EtäKärppä",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Boreal_forest_in_Finland.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Boreal_forest_in_Finland.JPG/960px-Boreal_forest_in_Finland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 361,
+   "visual": {
+    "kind": "art",
+    "request": "slush",
+    "should_show": "slush",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "slush_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Slush, the Helsinki start-up event",
+    "artist_and_date": "Photo: Lina Fredrika, CC BY-SA 4.0",
+    "meta": {
+     "title": "Slush 2019",
+     "artist": "Lina Fredrika",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Slush_2019.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Slush_2019.jpg/960px-Slush_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 364,
+   "visual": {
+    "kind": "art",
+    "request": "helsinki",
+    "should_show": "helsinki",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 52
+   },
+   "chosen": {
+    "file": "helsinki_2.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "Senate Square, Helsinki",
+    "artist_and_date": "Photo: JIP, CC BY-SA 4.0",
+    "meta": {
+     "title": "Helsinki Senate Square with flowers",
+     "artist": "JIP",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Helsinki_Senate_Square_with_flowers.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Helsinki_Senate_Square_with_flowers.jpg/960px-Helsinki_Senate_Square_with_flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 366,
+   "visual": {
+    "kind": "art",
+    "request": "nokia hq",
+    "should_show": "nokia hq",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nokia_hq2_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia headquarters, Espoo",
+    "artist_and_date": "Photo: Villeke, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia headquarters in Espoo",
+     "artist": "Villeke",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_headquarters_in_Espoo.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Nokia_headquarters_in_Espoo.jpg/960px-Nokia_headquarters_in_Espoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 369,
+   "visual": {
+    "kind": "art",
+    "request": "communicator",
+    "should_show": "communicator",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 81
+   },
+   "chosen": {
+    "file": "communicator_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia 9000 Communicator, 1996",
+    "artist_and_date": "Photo: textlad, CC BY 2.0",
+    "meta": {
+     "title": "Nokia Communicator 9000 Opened 01",
+     "artist": "textlad",
+     "license": "CC BY 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_Communicator_9000_Opened_01.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Nokia_Communicator_9000_Opened_01.jpg/960px-Nokia_Communicator_9000_Opened_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 371,
+   "visual": {
+    "kind": "art",
+    "request": "symbian",
+    "should_show": "symbian",
+    "detail": "Symbian",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 82
+   },
+   "chosen": {
+    "file": "n95_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Symbian phone: the Nokia N95",
+    "artist_and_date": "Photo: Asim18, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia N95 Front 1",
+     "artist": "Asim18",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_N95_Front_1.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Nokia_N95_Front_1.jpg/960px-Nokia_N95_Front_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 372,
+   "visual": {
+    "kind": "art",
+    "request": "nokia2110",
+    "should_show": "nokia2110",
+    "detail": "the keypad",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 66
+   },
+   "chosen": {
+    "file": "nokia2110_1.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "caption_line": "Nokia 2110",
+    "artist_and_date": "Photo: Soulgangsters, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokia 2110 ",
+     "artist": "Soulgangsters",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_2110_.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Nokia_2110_.jpg/960px-Nokia_2110_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 373,
+   "visual": {
+    "kind": "art",
+    "request": "nokia1100",
+    "should_show": "nokia1100",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 12
+   },
+   "chosen": {
+    "file": "nokia1100_1.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia 1100",
+    "artist_and_date": "Photo: Georgy90, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia 1100",
+     "artist": "Georgy90",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_1100.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Nokia_1100.JPG/960px-Nokia_1100.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 374,
+   "visual": {
+    "kind": "art",
+    "request": "finnish winter",
+    "should_show": "finnish winter",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 104
+   },
+   "chosen": {
+    "file": "finnish_forest_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Finnish forest in winter",
+    "artist_and_date": "Photo: EtäKärppä, CC BY-SA 3.0",
+    "meta": {
+     "title": "Boreal forest in Finland",
+     "artist": "EtäKärppä",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Boreal_forest_in_Finland.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Boreal_forest_in_Finland.JPG/960px-Boreal_forest_in_Finland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 375,
+   "visual": {
+    "kind": "art",
+    "request": "elop",
+    "should_show": "elop",
+    "detail": "the CEO",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 7
+   },
+   "chosen": {
+    "file": "elop_1.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Stephen Elop",
+    "artist_and_date": "Photo: Luca Sartoni, CC BY-SA 2.0",
+    "meta": {
+     "title": "Stephen Elop faceshot",
+     "artist": "Luca Sartoni",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Stephen_Elop_faceshot.png",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Stephen_Elop_faceshot.png/960px-Stephen_Elop_faceshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 378,
+   "visual": {
+    "kind": "art",
+    "request": "espoo",
+    "should_show": "espoo",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "nokia_hq2_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Keilaniemi, Espoo, home of Nokia's headquarters",
+    "artist_and_date": "Photo: -Majestic-, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokia HQ",
+     "artist": "-Majestic-",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_HQ.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Nokia_HQ.jpg/960px-Nokia_HQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 381,
+   "visual": {
+    "kind": "art",
+    "request": "nokia3310",
+    "should_show": "nokia3310",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 9
+   },
+   "chosen": {
+    "file": "nokia3310_1.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Nokia 3310",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Nokia 3310 blue",
+     "artist": "Michael Brandtner",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_3310_blue.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nokia_3310_blue.jpg/960px-Nokia_3310_blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 383,
+   "visual": {
+    "kind": "art",
+    "request": "nokia river",
+    "should_show": "nokia river",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 14
+   },
+   "chosen": {
+    "file": "nokia_mill_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Nokianvirta, Nokia, Finland",
+    "artist_and_date": "Photo: kallerna, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokianvirta 2",
+     "artist": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokianvirta_2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Nokianvirta_2.jpg/330px-Nokianvirta_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 384,
+   "visual": {
+    "kind": "art",
+    "request": "nokia mill",
+    "should_show": "nokia mill",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 10
+   },
+   "chosen": {
+    "file": "nokia_mill_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "The mill site on the Nokianvirta",
+    "artist_and_date": "Photo: kallerna, CC BY-SA 4.0",
+    "meta": {
+     "title": "Nokianvirta 3",
+     "artist": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokianvirta_3.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nokianvirta_3.jpg/330px-Nokianvirta_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 385,
+   "visual": {
+    "kind": "art",
+    "request": "rubber boots",
+    "should_show": "rubber boots",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 11
+   },
+   "chosen": {
+    "file": "rubber_boots2_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokian rubber boots",
+    "artist_and_date": "Photo: Abc10, CC BY-SA 3.0",
+    "meta": {
+     "title": "Nokian Boots (2)",
+     "artist": "Abc10",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokian_Boots_(2).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Nokian_Boots_%282%29.jpg/960px-Nokian_Boots_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 386,
+   "visual": {
+    "kind": "art",
+    "request": "nokia3310",
+    "should_show": "nokia3310",
+    "detail": "the 3310",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 9
+   },
+   "chosen": {
+    "file": "nokia3310_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Nokia 3310",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Nokia 3310 blue",
+     "artist": "Michael Brandtner",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nokia_3310_blue.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nokia_3310_blue.jpg/960px-Nokia_3310_blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 387,
+   "visual": {
+    "kind": "art",
+    "request": "cell tower",
+    "should_show": "cell tower",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 40
+   },
+   "chosen": {
+    "file": "cell_tower_1.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "A mobile network mast",
+    "artist_and_date": "Photo: Nikolai Bulykin, CC BY-SA 4.0",
+    "meta": {
+     "title": "Орта Дересин, вышка связи",
+     "artist": "Nikolai Bulykin",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%80%D1%82%D0%B0_%D0%94%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D0%BD,_%D0%B2%D1%8B%D1%88%D0%BA%D0%B0_%D1%81%D0%B2%D1%8F%D0%B7%D0%B8.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/%D0%9E%D1%80%D1%82%D0%B0_%D0%94%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D0%BD%2C_%D0%B2%D1%8B%D1%88%D0%BA%D0%B0_%D1%81%D0%B2%D1%8F%D0%B7%D0%B8.jpg/960px-%D0%9E%D1%80%D1%82%D0%B0_%D0%94%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D0%BD%2C_%D0%B2%D1%8B%D1%88%D0%BA%D0%B0_%D1%81%D0%B2%D1%8F%D0%B7%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  }
+ ],
+ "overlays": [
+  {
+   "type": "year_title",
+   "start": 0,
+   "end": 2,
+   "text1": "September 3rd · Espoo, Finland",
+   "text2": "",
+   "text3": "",
+   "year": 2013,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 4,
+   "end": 4,
+   "text1": "Microsoft buys Nokia's phones",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 6,
+   "end": 6,
+   "text1": "€5.4 billion",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "note",
+   "start": 11,
+   "end": 16,
+   "text1": "The legend",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 18,
+   "end": 18,
+   "text1": "Everything in six years",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "title_card",
+   "start": 19,
+   "end": 19,
+   "text1": "The rise and fall of",
+   "text2": "Nokia",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "timeline",
+   "start": 24,
+   "end": 27,
+   "text1": "",
+   "text2": "",
+   "text3": "",
+   "year": 1865,
+   "year_to": 2025,
+   "eras": [
+    {
+     "from_year": 1865,
+     "to_year": 1967,
+     "name": "Paper and rubber"
+    },
+    {
+     "from_year": 1967,
+     "to_year": 1992,
+     "name": "Everything"
+    },
+    {
+     "from_year": 1992,
+     "to_year": 2007,
+     "name": "Phones"
+    },
+    {
+     "from_year": 2007,
+     "to_year": 2013,
+     "name": "The fall"
+    },
+    {
+     "from_year": 2013,
+     "to_year": 2025,
+     "name": "Networks"
+    }
+   ]
+  },
+  {
+   "type": "year_title",
+   "start": 28,
+   "end": 28,
+   "text1": "A Finnish river",
+   "text2": "",
+   "text3": "",
+   "year": 1865,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 33,
+   "end": 34,
+   "text1": "Fredrik",
+   "text2": "Idestam",
+   "text3": "Mining engineer, founder of Nokia",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 39,
+   "end": 40,
+   "text1": "The river gives the name",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "note",
+   "start": 41,
+   "end": 42,
+   "text1": "Probably",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 43,
+   "end": 44,
+   "text1": "Nokia Ab",
+   "text2": "",
+   "text3": "",
+   "year": 1871,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 45,
+   "end": 47,
+   "text1": "Leo",
+   "text2": "Mechelin",
+   "text3": "Co-founder",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 51,
+   "end": 53,
+   "text1": "Stay with what works · or push into the new",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 60,
+   "end": 61,
+   "text1": "Nokia Corporation",
+   "text2": "",
+   "text3": "",
+   "year": 1967,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 62,
+   "end": 62,
+   "text1": "Almost everything",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 71,
+   "end": 71,
+   "text1": "For wet feet · not for phones",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 78,
+   "end": 79,
+   "text1": "Kari",
+   "text2": "Kairamo",
+   "text3": "Chief executive, 1977–1988",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 80,
+   "end": 80,
+   "text1": "Go global · or disappear",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 86,
+   "end": 88,
+   "text1": "The Mobira Senator",
+   "text2": "",
+   "text3": "",
+   "year": 1982,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 89,
+   "end": 89,
+   "text1": "About 10 kg",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 92,
+   "end": 94,
+   "text1": "The Mobira Cityman",
+   "text2": "",
+   "text3": "",
+   "year": 1987,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 95,
+   "end": 95,
+   "text1": "About 800 g · 24,000 marks",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 97,
+   "end": 97,
+   "text1": "Mikhail",
+   "text2": "Gorbachev",
+   "text3": "Soviet leader",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 98,
+   "end": 99,
+   "text1": "The Gorba",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 105,
+   "end": 105,
+   "text1": "December",
+   "text2": "",
+   "text3": "",
+   "year": 1988,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 108,
+   "end": 108,
+   "text1": "The Soviet Union collapses",
+   "text2": "",
+   "text3": "",
+   "year": 1991,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 114,
+   "end": 114,
+   "text1": "Unemployment towards 20%",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 120,
+   "end": 121,
+   "text1": "July 1st · the first GSM call",
+   "text2": "",
+   "text3": "",
+   "year": 1991,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 120,
+   "end": 120,
+   "text1": "Harri",
+   "text2": "Holkeri",
+   "text3": "Prime minister of Finland",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 123,
+   "end": 124,
+   "text1": "GSM",
+   "text2": "one standard for many countries",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 130,
+   "end": 130,
+   "text1": "Jorma",
+   "text2": "Ollila",
+   "text3": "Chief executive from 1992",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 132,
+   "end": 132,
+   "text1": "Telecoms",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 139,
+   "end": 140,
+   "text1": "The Nokia 1011",
+   "text2": "",
+   "text3": "",
+   "year": 1992,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 142,
+   "end": 142,
+   "text1": "The Nokia 2110",
+   "text2": "",
+   "text3": "",
+   "year": 1994,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 143,
+   "end": 144,
+   "text1": "Francisco",
+   "text2": "Tárrega",
+   "text3": "Composer · Gran Vals, 1902",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 146,
+   "end": 146,
+   "text1": "The Nokia 6110",
+   "text2": "",
+   "text3": "",
+   "year": 1997,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 148,
+   "end": 148,
+   "text1": "Snake",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 151,
+   "end": 154,
+   "text1": "Simple · tough · long battery · cheap",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 155,
+   "end": 156,
+   "text1": "Number one in the world",
+   "text2": "",
+   "text3": "",
+   "year": 1998,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 160,
+   "end": 160,
+   "text1": "The Nokia 3310",
+   "text2": "",
+   "text3": "",
+   "year": 2000,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 164,
+   "end": 164,
+   "text1": "More than 100 million sold",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 166,
+   "end": 167,
+   "text1": "~$250 billion",
+   "text2": "the most valuable company in Europe",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 174,
+   "end": 175,
+   "text1": "The Nokia 1100",
+   "text2": "",
+   "text3": "",
+   "year": 2003,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 176,
+   "end": 177,
+   "text1": "250 million+",
+   "text2": "the best-selling phone ever",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 178,
+   "end": 180,
+   "text1": "The billionth phone",
+   "text2": "",
+   "text3": "",
+   "year": 2005,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 184,
+   "end": 186,
+   "text1": "The Nokia 9000 Communicator",
+   "text2": "",
+   "text3": "",
+   "year": 1996,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "note",
+   "start": 188,
+   "end": 188,
+   "text1": "According to people who worked there",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 194,
+   "end": 194,
+   "text1": "January 9th · San Francisco",
+   "text2": "",
+   "text3": "",
+   "year": 2007,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 194,
+   "end": 195,
+   "text1": "Steve",
+   "text2": "Jobs",
+   "text3": "Apple",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 207,
+   "end": 208,
+   "text1": "The Nokia N95",
+   "text2": "",
+   "text3": "",
+   "year": 2007,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 211,
+   "end": 212,
+   "text1": "Not a phone · a computer",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 214,
+   "end": 215,
+   "text1": "App Store · Android",
+   "text2": "",
+   "text3": "",
+   "year": 2008,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 216,
+   "end": 219,
+   "text1": "Two problems",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 226,
+   "end": 226,
+   "text1": "The Nokia N97",
+   "text2": "",
+   "text3": "",
+   "year": 2009,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 232,
+   "end": 233,
+   "text1": "Timo Vuori",
+   "text2": "& Quy Huy",
+   "text3": "Aalto University · INSEAD",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 236,
+   "end": 236,
+   "text1": "Fear",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 240,
+   "end": 241,
+   "text1": "Delays became small delays",
+   "text2": "problems became challenges",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 243,
+   "end": 244,
+   "text1": "Not blind · flinching",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 251,
+   "end": 251,
+   "text1": "Anssi",
+   "text2": "Vanjoki",
+   "text3": "Nokia executive",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "note",
+   "start": 251,
+   "end": 254,
+   "text1": "Reported",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 264,
+   "end": 265,
+   "text1": "Olli-Pekka",
+   "text2": "Kallasvuo",
+   "text3": "Chief executive, 2006–2010",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 267,
+   "end": 267,
+   "text1": "Stephen",
+   "text2": "Elop",
+   "text3": "Chief executive from September 2010",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 274,
+   "end": 274,
+   "text1": "\"We too, are standing on a burning platform\"",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 277,
+   "end": 279,
+   "text1": "February 11th · Windows Phone",
+   "text2": "",
+   "text3": "",
+   "year": 2011,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 282,
+   "end": 282,
+   "text1": "Shares fell ~14%",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 285,
+   "end": 285,
+   "text1": "Elopocalypse",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 293,
+   "end": 293,
+   "text1": "The Nokia N9",
+   "text2": "",
+   "text3": "",
+   "year": 2011,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 300,
+   "end": 301,
+   "text1": "The Lumia range",
+   "text2": "",
+   "text3": "",
+   "year": 2011,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 307,
+   "end": 308,
+   "text1": "Few apps · few buyers · few apps",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "note",
+   "start": 313,
+   "end": 314,
+   "text1": "No evidence",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 318,
+   "end": 319,
+   "text1": "Microsoft buys the phones",
+   "text2": "",
+   "text3": "",
+   "year": 2013,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 319,
+   "end": 319,
+   "text1": "€5.44 billion",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 321,
+   "end": 322,
+   "text1": "The deal closes",
+   "text2": "",
+   "text3": "",
+   "year": 2014,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 329,
+   "end": 329,
+   "text1": "HMD Global",
+   "text2": "",
+   "text3": "",
+   "year": 2016,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 330,
+   "end": 330,
+   "text1": "The 3310 returns",
+   "text2": "",
+   "text3": "",
+   "year": 2017,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 335,
+   "end": 336,
+   "text1": "Nokia lost · The end",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 341,
+   "end": 342,
+   "text1": "The invisible business",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 344,
+   "end": 344,
+   "text1": "Nokia Siemens Networks bought out",
+   "text2": "",
+   "text3": "",
+   "year": 2013,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 345,
+   "end": 345,
+   "text1": "Alcatel-Lucent · ~€15.6 billion",
+   "text2": "",
+   "text3": "",
+   "year": 2016,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 347,
+   "end": 347,
+   "text1": "Bell Labs",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 353,
+   "end": 353,
+   "text1": "4G · 5G",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 365,
+   "end": 365,
+   "text1": "So what is the lesson?",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 370,
+   "end": 370,
+   "text1": "Afraid to break what made it great",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "note",
+   "start": 375,
+   "end": 378,
+   "text1": "The legend",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 387,
+   "end": 388,
+   "text1": "Still here · just not in your pocket",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  }
+ ],
+ "music": {
+  "calm": [
+   [
+    0,
+    2
+   ],
+   [
+    11,
+    17
+   ],
+   [
+    28,
+    36
+   ],
+   [
+    105,
+    107
+   ],
+   [
+    356,
+    364
+   ],
+   [
+    375,
+    382
+   ]
+  ],
+  "pulse": [
+   [
+    18,
+    27
+   ],
+   [
+    119,
+    130
+   ],
+   [
+    139,
+    156
+   ],
+   [
+    160,
+    180
+   ],
+   [
+    194,
+    206
+   ],
+   [
+    268,
+    291
+   ],
+   [
+    319,
+    327
+   ]
+  ],
+  "hits": [
+   5,
+   18,
+   105,
+   121,
+   156,
+   194,
+   236,
+   274,
+   282,
+   319,
+   347,
+   388
+  ],
+  "drops": [
+   [
+    13,
+    16
+   ],
+   [
+    105,
+    106
+   ],
+   [
+    273,
+    274
+   ],
+   [
+    376,
+    377
+   ]
+  ]
+ }
+}
