@@ -28,6 +28,7 @@ h1{font-size:clamp(32px,5vw,48px)}h2{font-size:clamp(24px,3vw,32px)}h3{font-size
 .reel svg{width:100%;height:auto;margin:6px 0}
 .reel .amt{font:400 22px "Archivo Black";white-space:nowrap}
 .reel .names{font-size:14px;line-height:1.45;margin-top:auto;background:#0003;border-radius:12px;padding:10px 12px}
+.reel .upi{font:400 clamp(15px,4.4vw,19px) "Archivo Black";background:#fff;color:#c41f1b;border-radius:10px;padding:8px 10px;text-align:center;overflow-wrap:anywhere}
 .reel .foot{font-size:13px;opacity:.85;text-align:center}
 .story{background:linear-gradient(160deg,#ffc93c,#ff8a3c);color:#1d1916;justify-content:center;text-align:center}
 .story .big{font-size:clamp(34px,9vw,46px);overflow-wrap:anywhere}
@@ -63,7 +64,7 @@ ol.plan{padding-left:1.3em;margin:0}ol.plan li{margin-bottom:10px}
 </head>
 <body>
 <div id="app"></div>
-<script type="application/json" id="state">{"goal":60000,"item":"Laptop","handle":"@aapka_handle","start":"2026-12-05","big":100,"seq":0,"sample":false,"pays":[],"saved":1796600000000}</script>
+<script type="application/json" id="state">{"goal":60000,"item":"Laptop","handle":"@aapka_handle","start":"2026-12-05","big":100,"upi":"adityacreation@slc","seq":0,"sample":false,"pays":[],"saved":1796700000000}</script>
 <script id="appjs">
 {
 const SHELL = `
@@ -98,6 +99,7 @@ const SHELL = `
         <label>Aapka Instagram<input id="shandle"></label>
         <label>Series start date<input id="sstart" type="date"></label>
         <label>Special story kab (₹ ya zyada)<input id="sbig" type="number" min="1"></label>
+        <label>UPI ID<input id="supi" autocapitalize="off" spellcheck="false"></label>
       </div>
       <div class="bar"><button id="ssave" class="pri sm" type="button">Save settings</button><button id="clrsample" class="sm" type="button">Sample data hatao</button></div>
     </details>
@@ -133,7 +135,7 @@ const SHELL = `
       <li><b>Aaj kya kiya (10 sec):</b> aaj ka kaam dikhao: script likhi, phone se shoot kiya, thumbnail banaya. Log tabhi support karte hain jab mehnat dikhe.</li>
       <li><b>Shoutout (10 sec):</b> aaj ke supporters ke naam. Dobara support karne walon ko alag thank you.</li>
       <li><b>Progress card (5 sec):</b> upar wala reel card. Total supporters aur goal ka %.</li>
-      <li><b>CTA (5 sec):</b> "₹10 bhi bahut hai. UPI ID bio me hai. Naam kal ki reel me aayega."</li>
+      <li><b>CTA (5 sec):</b> "₹10 bhi bahut hai. UPI ID screen par aur caption me hai. Naam kal ki reel me aayega." UPI ID 3–4 second screen par bade akshar me rakho.</li>
     </ol>
   </div>
   <div>
@@ -196,7 +198,7 @@ function render() {
     ${laptop(pct)}
     <div class="amt">${inr(raised)} <span style="opacity:.75;font-size:16px">/ ${inr(S.goal)}</span></div>
     <div class="names">${tNames.length ? '<b>Aaj thank you:</b> ' + tNames.slice(0,6).map(g=>esc(who(g))).join(', ') + (tNames.length>6 ? ` +${tNames.length-6} aur` : '') : 'Aaj ka pehla supporter aap ban sakte ho.'}</div>
-    <div class="foot">${esc(S.handle)} · UPI ID bio me</div>`;
+    <div class="upi">${S.upi ? 'UPI: ' + esc(S.upi) : 'UPI ID Settings me daalo'}</div><div class="foot">${esc(S.handle)}</div>`;
   const repeat = ppl.filter(g=>g.pays.length>1).length;
   $('stats').innerHTML = [[inr(raised),'jama hua'],[inr(Math.max(0,S.goal-raised)),'aur chahiye'],[ppl.length,'total supporters'],[repeat,'dobara support kiya'],[tp.length,'aaj ke payments']]
     .map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${s}</span></div>`).join('');
@@ -210,11 +212,11 @@ function render() {
   const upto = S.pays.filter(p=>p.date<=cd), uptoPpl = new Set(upto.map(keyOf)).size, uptoAmt = upto.reduce((a,p)=>a+p.amt,0);
   $('cap').value = `Day ${dayNo(cd)} – ${S.item} fund 💻\n\n` + (lines.length ? `Aaj ke supporters:\n${lines.join('\n')}\n\n` : `Aaj koi payment nahi aaya, par kaam jaari hai.\n\n`) +
     `Ab tak ${uptoPpl} log support kar chuke hain.\n${inr(uptoAmt)} / ${inr(S.goal)} jama (${Math.round(uptoAmt/S.goal*100)}%)\n\n` +
-    `Aap bhi chhota sa support kar sakte ho. UPI ID bio me hai, aur aapka naam kal ki reel me aayega.\n\n#youtubejourney #laptopfund #day${dayNo(cd)}`;
+    `Aap bhi chhota sa support kar sakte ho 🙏\nUPI ID: ${S.upi || '(Settings me UPI ID daalo)'}\nAapka naam kal ki reel me aayega.\n\n#youtubejourney #laptopfund #day${dayNo(cd)}`;
   // stories
   const bigs = S.pays.filter(p=>p.amt>=S.big).sort((a,b)=>(a.story-b.story)||b.date.localeCompare(a.date));
   $('bignote').textContent = `${inr(S.big)} ya usse zyada ek saath dene walon ki special story. ${bigs.filter(p=>!p.story).length} story abhi baaki hai.`;
-  $('stories').innerHTML = bigs.length ? bigs.map(p=>`<div><div class="reel story"><div class="lab">SPECIAL THANK YOU</div><div class="big">${esc(p.ig||p.name)}</div><div class="amt">${inr(p.amt)}</div><div class="lab">ne ${esc(S.item)} fund me support kiya 💛</div><div class="foot">Day ${dayNo(p.date)} · ${esc(S.handle)}</div></div>
+  $('stories').innerHTML = bigs.length ? bigs.map(p=>`<div><div class="reel story"><div class="lab">SPECIAL THANK YOU</div><div class="big">${esc(p.ig||p.name)}</div><div class="amt">${inr(p.amt)}</div><div class="lab">ne ${esc(S.item)} fund me support kiya 💛</div><div class="foot">Day ${dayNo(p.date)} · ${esc(S.handle)}${S.upi ? '<br>UPI: ' + esc(S.upi) : ''}</div></div>
     <div class="bar">${p.story ? '<span class="tag">Story lag gayi</span>' : `<button class="sm pri" data-story="${p.id}">Story lag gayi ✓</button>`}</div></div>`).join('') : '<p class="empty">Abhi koi bada payment nahi aaya.</p>';
   // table
   const q = ($('q').value||'').toLowerCase();
@@ -226,7 +228,7 @@ function render() {
   $('undo').disabled = !prev;
 }
 
-function fillSettings(){ $('sgoal').value=S.goal; $('sitem').value=S.item; $('shandle').value=S.handle; $('sstart').value=S.start; $('sbig').value=S.big; }
+function fillSettings(){ $('sgoal').value=S.goal; $('sitem').value=S.item; $('shandle').value=S.handle; $('sstart').value=S.start; $('sbig').value=S.big; $('supi').value=S.upi||''; }
 
 function commit(note) {
   S.saved = Date.now();
@@ -258,7 +260,7 @@ $('f').addEventListener('submit', e => {
   $('fname').value = ''; $('fig').value = ''; $('famt').value = ''; $('fname').focus();
 });
 $('undo').addEventListener('click', () => { if (!prev) return; S = JSON.parse(prev); prev = null; fillSettings(); commit('Last change undo ho gaya.'); });
-$('ssave').addEventListener('click', () => change(() => { S.goal = Math.max(1, +$('sgoal').value||S.goal); S.item = $('sitem').value.trim()||'Laptop'; S.handle = $('shandle').value.trim(); S.start = $('sstart').value||S.start; S.big = Math.max(1, +$('sbig').value||S.big); }, 'Settings save ho gayi.'));
+$('ssave').addEventListener('click', () => change(() => { S.goal = Math.max(1, +$('sgoal').value||S.goal); S.item = $('sitem').value.trim()||'Laptop'; S.handle = $('shandle').value.trim(); S.upi = $('supi').value.trim().replace(/\s+/g,''); S.start = $('sstart').value||S.start; S.big = Math.max(1, +$('sbig').value||S.big); }, 'Settings save ho gayi.'));
 $('clrsample').addEventListener('click', () => change(() => { S.pays = []; S.sample = false; S.start = today(); $('sstart').value = S.start; }, 'Sample data hat gaya. Ab apna pehla payment add karo.'));
 $('q').addEventListener('input', render);
 $('cday').addEventListener('change', render);
