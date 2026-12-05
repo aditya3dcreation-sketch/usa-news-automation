@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laptop Fund Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style id="css">
+/* VOICE: warm, hopeful creator diary; honest numbers, no hype
+   IDEA: a reel cover / story card you screenshot every day
+   PICTURE: 9:16 reel card with a laptop whose screen fills up as money comes in
+   COLOUR and TYPE: tomato red field, warm paper, sunny yellow accent; Archivo Black + Inter
+   LAYOUT: reel card + add-payment form first; then shoutouts, stories, supporters, plan */
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ef,#16120f);--ink:light-dark(#1d1916,#f6efe6);--mut:light-dark(#6d635a,#b5a99c);--card:light-dark(#fff,#221c18);--line:light-dark(#e8ded2,#3a312a);--red:#e5322d;--yel:#ffc93c;--redsoft:light-dark(#fde4e1,#3b1a17)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Archivo Black",Inter,sans-serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(32px,5vw,48px)}h2{font-size:clamp(24px,3vw,32px)}h3{font-size:18px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--red);color:#fff}.top p{margin:0;max-width:62ch;opacity:.92}
+.grid{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.reel{aspect-ratio:9/16;width:100%;max-width:360px;border-radius:22px;background:linear-gradient(170deg,#ff4b3e,#c41f1b 70%,#8f1512);color:#fff;padding:26px 22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 18px 40px #0004;position:relative;overflow:hidden}
+.reel .day{font:400 15px "Archivo Black";background:var(--yel);color:#1d1916;align-self:flex-start;padding:4px 12px;border-radius:99px}
+.reel .big{font:400 clamp(56px,16vw,84px)/0.9 "Archivo Black"}
+.reel .lab{font-weight:700;font-size:15px;opacity:.95}
+.reel svg{width:100%;height:auto;margin:6px 0}
+.reel .amt{font:400 22px "Archivo Black";white-space:nowrap}
+.reel .names{font-size:14px;line-height:1.45;margin-top:auto;background:#0003;border-radius:12px;padding:10px 12px}
+.reel .foot{font-size:13px;opacity:.85;text-align:center}
+.story{background:linear-gradient(160deg,#ffc93c,#ff8a3c);color:#1d1916;justify-content:center;text-align:center}
+.story .big{font-size:clamp(34px,9vw,46px);overflow-wrap:anywhere}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+form .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:12px}
+label{display:block;font-size:14px;font-weight:600;color:var(--mut)}
+input,select{display:block;width:100%;margin-top:4px;font:16px Inter,sans-serif;padding:10px 12px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+input:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+button{font:700 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.pri{background:var(--red);border-color:var(--red);color:#fff}
+button.sm{min-height:36px;padding:0 12px;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:18px 0}
+.stat{border-top:3px solid var(--red);padding-top:8px}.stat b{display:block;font:400 clamp(22px,3vw,30px) "Archivo Black";white-space:nowrap}.stat span{font-size:14px;color:var(--mut)}
+.note{font-size:14px;color:var(--mut);margin:8px 0 0}
+.msg{min-height:1.5em;font-weight:600;color:var(--red);margin-top:8px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
+textarea{width:100%;min-height:190px;font:15px/1.5 Inter,sans-serif;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:13px;color:var(--mut)}
+td.n,th.n{text-align:right;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;background:var(--redsoft);color:var(--red);margin-left:4px;white-space:nowrap}
+.stories{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.stories>div{flex:0 0 220px;scroll-snap-align:start}
+.stories .reel{max-width:220px;padding:18px 14px}
+.empty{color:var(--mut);padding:14px 0}
+ol.plan{padding-left:1.3em;margin:0}ol.plan li{margin-bottom:10px}
+.alt{background:var(--card);border-block:1px solid var(--line)}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}.reel{margin:0 auto}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.fill{transition:width .8s ease}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div id="app"></div>
+<script type="application/json" id="state">{"goal":55000,"item":"Laptop","handle":"@aapka_handle","start":"2026-12-01","big":1000,"seq":6,"sample":true,"pays":[{"id":1,"name":"Rohit Sharma","ig":"@rohit.vlogs","amt":200,"date":"2026-12-01","story":false},{"id":2,"name":"Neha","ig":"@neha_creates","amt":1500,"date":"2026-12-02","story":true},{"id":3,"name":"Aman","ig":"@aman.edits","amt":100,"date":"2026-12-03","story":false},{"id":4,"name":"Rohit Sharma","ig":"@rohit.vlogs","amt":300,"date":"2026-12-04","story":false},{"id":5,"name":"Priya","ig":"@priya.tech","amt":2000,"date":"2026-12-05","story":false},{"id":6,"name":"Sahil","ig":"@sahil_17","amt":51,"date":"2026-12-05","story":false}]}</script>
+<script id="appjs">
+{
+const SHELL = `
+<header class="band top"><div class="wrap">
+  <h1>Laptop Fund: Day-by-day tracker</h1>
+  <p>Har payment yahan add karo. Reel card, shoutout caption aur special story apne aap ban jayenge. Ek hi insaan dobara pay kare to uska total jud jata hai.</p>
+</div></header>
+<main>
+<section class="band"><div class="wrap grid">
+  <div><div class="reel" id="reel"></div><p class="note" style="text-align:center">Is card ka screenshot lo aur reel ke end me lagao.</p></div>
+  <div>
+    <div class="panel">
+      <h2>Naya support add karo</h2>
+      <form id="f" autocomplete="off">
+        <div class="row">
+          <label>Naam<input id="fname" required placeholder="Jaise: Priya"></label>
+          <label>Instagram ID<input id="fig" placeholder="@username"></label>
+        </div>
+        <div class="row">
+          <label>Amount (₹)<input id="famt" type="number" min="1" step="1" required inputmode="numeric"></label>
+          <label>Date<input id="fdate" type="date" required></label>
+        </div>
+        <div class="bar"><button class="pri" type="submit">Add karo</button><button type="button" id="undo" class="sm">Undo</button></div>
+        <div class="msg" id="msg" role="status"></div>
+      </form>
+    </div>
+    <div class="stats" id="stats"></div>
+    <details class="panel"><summary><b>Settings</b> (goal, start date, special story limit)</summary>
+      <div class="row" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:12px">
+        <label>Goal (₹)<input id="sgoal" type="number" min="1"></label>
+        <label>Kya lena hai<input id="sitem"></label>
+        <label>Aapka Instagram<input id="shandle"></label>
+        <label>Series start date<input id="sstart" type="date"></label>
+        <label>Special story kab (₹ ya zyada)<input id="sbig" type="number" min="1"></label>
+      </div>
+      <div class="bar"><button id="ssave" class="pri sm" type="button">Save settings</button><button id="clrsample" class="sm" type="button">Sample data hatao</button></div>
+    </details>
+    <p class="note" id="saveinfo"></p>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap two">
+  <div>
+    <h2>Aaj ka shoutout caption</h2>
+    <div class="bar"><label style="flex:1">Kis din ka<input id="cday" type="date"></label></div>
+    <textarea id="cap" aria-label="Caption"></textarea>
+    <div class="bar"><button id="copy" class="pri sm" type="button">Caption copy karo</button><span class="note" id="copied"></span></div>
+  </div>
+  <div>
+    <h2>Special stories</h2>
+    <p class="note" id="bignote"></p>
+    <div class="stories" id="stories"></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Sabhi supporters</h2>
+  <div class="bar"><input id="q" placeholder="Naam ya ID search karo" style="max-width:320px" aria-label="Search"></div>
+  <div class="scroll"><table class="stack"><thead><tr><th>#</th><th>Supporter</th><th class="n">Total</th><th class="n">Kitni baar</th><th>Payments</th><th></th></tr></thead><tbody id="tb"></tbody></table></div>
+</div></section>
+
+<section class="band alt"><div class="wrap two">
+  <div>
+    <h2>Daily reel ka format (30–45 sec)</h2>
+    <ol class="plan">
+      <li><b>Hook (0–3 sec):</b> "Day 12 — laptop ke liye ₹18,400 jama ho gaye!" Screen par bada number.</li>
+      <li><b>Aaj kya kiya (10 sec):</b> aaj ka kaam dikhao: script likhi, phone se shoot kiya, thumbnail banaya. Log tabhi support karte hain jab mehnat dikhe.</li>
+      <li><b>Shoutout (10 sec):</b> aaj ke supporters ke naam. Dobara support karne walon ko alag thank you.</li>
+      <li><b>Progress card (5 sec):</b> upar wala reel card. Total supporters aur goal ka %.</li>
+      <li><b>CTA (5 sec):</b> "₹10 bhi bahut hai. UPI ID bio me hai. Naam kal ki reel me aayega."</li>
+    </ol>
+  </div>
+  <div>
+    <h2>Series plan</h2>
+    <ol class="plan">
+      <li><b>Day 1:</b> apni kahani. Abhi kis device par kaam karte ho, YouTube par kya banana hai, laptop kyon chahiye, kitne ka hai (model aur price dikhao).</li>
+      <li><b>Har din:</b> upar wala format. Same time par post karo taki log wait karein.</li>
+      <li><b>25%, 50%, 75%:</b> milestone reel, top 3 supporters ko thank you.</li>
+      <li><b>Goal pura:</b> laptop kharidne ki bill aur unboxing reel, sabhi supporters ki list ek video me.</li>
+      <li><b>Uske baad:</b> laptop par bani pehli YouTube video ka reel. Ye trust banata hai.</li>
+    </ol>
+  </div>
+</div></section>
+</main>`;
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inr = n => '₹' + Math.round(n).toLocaleString('en-IN');
+const today = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0'); };
+const dnum = s => { const [y,m,d] = s.split('-').map(Number); return Date.UTC(y,m-1,d)/864e5; };
+const fmtD = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y,m-1,d).toLocaleDateString('en-IN',{day:'numeric',month:'short'}); };
+
+let S = JSON.parse($('state').textContent);
+try { const L = JSON.parse(localStorage.getItem('laptopFund') || 'null'); if (L && (L.saved||0) > (S.saved||0)) S = L; } catch(e) {}
+let prev = null, art = null, timer = null;
+
+document.body.querySelector('#app').innerHTML = SHELL;
+
+const keyOf = p => (p.ig && p.ig.trim() ? p.ig.trim().toLowerCase().replace(/^@?/,'@') : 'n:' + p.name.trim().toLowerCase());
+const dayNo = d => Math.max(1, dnum(d) - dnum(S.start) + 1);
+
+function people() {
+  const m = new Map();
+  for (const p of [...S.pays].sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id)) {
+    const k = keyOf(p);
+    if (!m.has(k)) m.set(k, {k, name:p.name, ig:p.ig, total:0, pays:[]});
+    const g = m.get(k); g.total += p.amt; g.pays.push(p); if (p.ig) g.ig = p.ig; g.name = p.name;
+  }
+  return [...m.values()].sort((a,b)=>b.total-a.total);
+}
+const who = g => g.ig ? g.ig : g.name;
+
+function laptop(pct) {
+  const w = Math.round(196 * Math.min(1, pct));
+  return `<svg viewBox="0 0 240 150" role="img" aria-label="Laptop ${Math.round(pct*100)}% funded">
+    <rect x="18" y="6" width="204" height="122" rx="10" fill="#1d1916"/>
+    <rect x="22" y="10" width="196" height="112" rx="6" fill="#ffffff22"/>
+    <rect x="22" y="10" width="${w}" height="112" rx="6" fill="#ffc93c"/>
+    <text x="120" y="78" text-anchor="middle" font-family="Archivo Black,sans-serif" font-size="34" fill="${pct>0.45?'#1d1916':'#fff'}">${Math.round(pct*100)}%</text>
+    <path d="M4 130h232l-10 14H14z" fill="#2b2420"/><rect x="100" y="130" width="40" height="5" rx="2" fill="#4a3f38"/></svg>`;
+}
+
+function render() {
+  const ppl = people(), raised = S.pays.reduce((a,p)=>a+p.amt,0), pct = raised / S.goal;
+  const t = today(), tp = S.pays.filter(p=>p.date===t);
+  const tNames = [...new Set(tp.map(p=>keyOf(p)))].map(k=>ppl.find(g=>g.k===k));
+  $('reel').innerHTML = `<div class="day">DAY ${dayNo(t)}</div>
+    <div class="lab">${esc(S.item)} ke liye ab tak</div>
+    <div class="big">${ppl.length}</div><div class="lab">log support kar chuke hain</div>
+    ${laptop(pct)}
+    <div class="amt">${inr(raised)} <span style="opacity:.75;font-size:16px">/ ${inr(S.goal)}</span></div>
+    <div class="names">${tNames.length ? '<b>Aaj thank you:</b> ' + tNames.slice(0,6).map(g=>esc(who(g))).join(', ') + (tNames.length>6 ? ` +${tNames.length-6} aur` : '') : 'Aaj ka pehla supporter aap ban sakte ho.'}</div>
+    <div class="foot">${esc(S.handle)} · UPI ID bio me</div>`;
+  const repeat = ppl.filter(g=>g.pays.length>1).length;
+  $('stats').innerHTML = [[inr(raised),'jama hua'],[inr(Math.max(0,S.goal-raised)),'aur chahiye'],[ppl.length,'total supporters'],[repeat,'dobara support kiya'],[tp.length,'aaj ke payments']]
+    .map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${s}</span></div>`).join('');
+  // caption
+  const cd = $('cday').value || t, cp = S.pays.filter(p=>p.date===cd);
+  const seen = new Set();
+  const lines = cp.map(p=>keyOf(p)).filter(k=>!seen.has(k)&&seen.add(k)).map(k=>{
+    const g = ppl.find(x=>x.k===k), dayAmt = cp.filter(p=>keyOf(p)===k).reduce((a,p)=>a+p.amt,0), before = g.pays.filter(p=>p.date<cd).length;
+    return `🙏 ${who(g)} – ${inr(dayAmt)}` + (before ? ` (dobara support! total ${inr(g.pays.filter(p=>p.date<=cd).reduce((a,p)=>a+p.amt,0))})` : '');
+  });
+  const upto = S.pays.filter(p=>p.date<=cd), uptoPpl = new Set(upto.map(keyOf)).size, uptoAmt = upto.reduce((a,p)=>a+p.amt,0);
+  $('cap').value = `Day ${dayNo(cd)} – ${S.item} fund 💻\n\n` + (lines.length ? `Aaj ke supporters:\n${lines.join('\n')}\n\n` : `Aaj koi payment nahi aaya, par kaam jaari hai.\n\n`) +
+    `Ab tak ${uptoPpl} log support kar chuke hain.\n${inr(uptoAmt)} / ${inr(S.goal)} jama (${Math.round(uptoAmt/S.goal*100)}%)\n\n` +
+    `Aap bhi chhota sa support kar sakte ho. UPI ID bio me hai, aur aapka naam kal ki reel me aayega.\n\n#youtubejourney #laptopfund #day${dayNo(cd)}`;
+  // stories
+  const bigs = S.pays.filter(p=>p.amt>=S.big).sort((a,b)=>(a.story-b.story)||b.date.localeCompare(a.date));
+  $('bignote').textContent = `${inr(S.big)} ya usse zyada ek saath dene walon ki special story. ${bigs.filter(p=>!p.story).length} story abhi baaki hai.`;
+  $('stories').innerHTML = bigs.length ? bigs.map(p=>`<div><div class="reel story"><div class="lab">SPECIAL THANK YOU</div><div class="big">${esc(p.ig||p.name)}</div><div class="amt">${inr(p.amt)}</div><div class="lab">ne ${esc(S.item)} fund me support kiya 💛</div><div class="foot">Day ${dayNo(p.date)} · ${esc(S.handle)}</div></div>
+    <div class="bar">${p.story ? '<span class="tag">Story lag gayi</span>' : `<button class="sm pri" data-story="${p.id}">Story lag gayi ✓</button>`}</div></div>`).join('') : '<p class="empty">Abhi koi bada payment nahi aaya.</p>';
+  // table
+  const q = ($('q').value||'').toLowerCase();
+  const rows = ppl.map((g,i)=>({g,i})).filter(({g})=>!q || (g.name+' '+(g.ig||'')).toLowerCase().includes(q));
+  $('tb').innerHTML = rows.length ? rows.map(({g,i})=>`<tr><td>${i+1}</td><td><b>${esc(g.name)}</b> ${g.ig?`<span class="note">${esc(g.ig)}</span>`:''}${g.pays.length>1?'<span class="tag">Repeat</span>':''}${g.pays.some(p=>p.amt>=S.big)?'<span class="tag">Special</span>':''}</td><td class="n"><b>${inr(g.total)}</b></td><td class="n">${g.pays.length}</td>
+    <td>${g.pays.map(p=>`<span style="white-space:nowrap">${inr(p.amt)} · ${fmtD(p.date)} <button class="sm" style="min-height:28px;padding:0 6px" data-del="${p.id}" aria-label="Delete payment">×</button></span>`).join('<br>')}</td><td></td></tr>`).join('')
+    : `<tr><td colspan="6" class="empty">${S.pays.length?'Koi match nahi.':'Abhi koi supporter nahi. Upar form se pehla payment add karo.'}</td></tr>`;
+  $('clrsample').hidden = !S.sample;
+  $('undo').disabled = !prev;
+}
+
+function fillSettings(){ $('sgoal').value=S.goal; $('sitem').value=S.item; $('shandle').value=S.handle; $('sstart').value=S.start; $('sbig').value=S.big; }
+
+function commit(note) {
+  S.saved = Date.now();
+  try { localStorage.setItem('laptopFund', JSON.stringify(S)); } catch(e) {}
+  render(); if (note) $('msg').textContent = note;
+  if (!art) return;
+  clearTimeout(timer);
+  timer = setTimeout(async () => {
+    const json = JSON.stringify(S).replace(/</g,'\\u003c');
+    const sc = '<' + '/script>';
+    const mo = document.head.querySelector('script:not([src])');
+    const head = '<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>Laptop Fund Tracker</title>\n<link rel="preconnect" href="https://fonts.googleapis.com">\n<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">\n<style id="css">' + $('css').textContent + '</style>\n<script>' + (mo ? mo.textContent : '') + sc + '\n</head>';
+    const html = '<!DOCTYPE html>\n<html lang="hi">\n' + head +
+      '\n<body>\n<div id="app"></div>\n<script type="application/json" id="state">' + json + sc + '\n<script id="appjs">' + $('appjs').textContent + sc + '\n</body>\n</html>\n';
+    try { await art.publish(html); } catch(e) { $('saveinfo').textContent = e && e.code === 'conflict' ? 'Kisi aur ne bhi edit kiya, page reload ho raha hai.' : 'Save nahi hua: sirf view access hai. Data is browser me save hai.'; }
+  }, 900);
+}
+const change = (fn, note) => { prev = JSON.stringify(S); fn(); commit(note); };
+
+$('fdate').value = today(); $('cday').value = today(); fillSettings();
+$('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const name = $('fname').value.trim(), amt = Math.round(+$('famt').value), date = $('fdate').value;
+  let ig = $('fig').value.trim().replace(/\s+/g,''); if (ig && ig[0] !== '@') ig = '@' + ig;
+  if (!name || !(amt > 0) || !date) { $('msg').textContent = 'Naam, amount aur date bharo.'; return; }
+  const p = {id: ++S.seq, name, ig, amt, date, story:false};
+  const old = people().find(g=>g.k===keyOf(p));
+  change(() => S.pays.push(p), old ? `${who(old)} ne dobara support kiya! Ab total ${inr(old.total+amt)}.` : `${ig||name} add ho gaya.` + (amt>=S.big?' Special story banegi.':''));
+  $('fname').value = ''; $('fig').value = ''; $('famt').value = ''; $('fname').focus();
+});
+$('undo').addEventListener('click', () => { if (!prev) return; S = JSON.parse(prev); prev = null; fillSettings(); commit('Last change undo ho gaya.'); });
+$('ssave').addEventListener('click', () => change(() => { S.goal = Math.max(1, +$('sgoal').value||S.goal); S.item = $('sitem').value.trim()||'Laptop'; S.handle = $('shandle').value.trim(); S.start = $('sstart').value||S.start; S.big = Math.max(1, +$('sbig').value||S.big); }, 'Settings save ho gayi.'));
+$('clrsample').addEventListener('click', () => change(() => { S.pays = []; S.sample = false; S.start = today(); $('sstart').value = S.start; }, 'Sample data hat gaya. Ab apna pehla payment add karo.'));
+$('q').addEventListener('input', render);
+$('cday').addEventListener('change', render);
+document.addEventListener('click', e => {
+  const st = e.target.closest('[data-story]'), dl = e.target.closest('[data-del]');
+  if (st) change(() => { S.pays.find(p=>p.id==st.dataset.story).story = true; }, 'Story done mark ho gayi.');
+  if (dl) change(() => { S.pays = S.pays.filter(p=>p.id!=dl.dataset.del); }, 'Payment delete hua. Galti hui ho to Undo dabao.');
+});
+$('copy').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText($('cap').value); $('copied').textContent = 'Copy ho gaya'; }
+  catch(e) { $('cap').select(); $('copied').textContent = 'Text select hai, ab Ctrl+C / long-press karke copy karo'; }
+});
+render();
+$('saveinfo').textContent = 'Save ho raha hai sirf is browser me…';
+if (window.claude && claude.use) claude.use('artifact').then(a => { art = a; $('saveinfo').textContent = a ? 'Har change page me hi save hota hai, kisi bhi device se khulega.' : 'Data sirf is browser me save hai.'; });
+else $('saveinfo').textContent = 'Data sirf is browser me save hai.';
+}
+</script>
+</body>
+</html>
