@@ -1,0 +1,44 @@
+{
+  "brand": "PAISA BREAKDOWN",
+  "hero": "🏍️",
+  "currency": "₹",
+  "number_style": "IN",
+  "approx_word": "APPROX",
+  "voice": { "engine": "kokoro", "voice": "hm_omega", "lang": "hi", "speed": 1.05,
+             "_edge_alternative": "engine=edge, voice=hi-IN-MadhurNeural" },
+  "intro": {
+    "title_lines": ["LADAKH BIKE TRIP", "KITNA KHARCHA?"],
+    "subtitle": "Manali - Leh - Manali | 9 Din",
+    "say": "दोस्तों, बाइक पे लद्दाख जाना है? तो पूरा खर्चा कितना आएगा? चलो, एक एक करके देखते हैं।"
+  },
+  "items": [
+    { "name": "Bike Rent (9 Din)", "icon": "🏍️", "price": 16000, "note": "Himalayan 450 ~ ₹1,800/day",
+      "say": "सबसे पहले, हिमालयन बाइक का नौ दिन का किराया, लगभग सोलह हज़ार रुपये।" },
+    { "name": "Petrol", "icon": "⛽", "price": 7000, "note": "~1,600 km ride",
+      "say": "सोलह सौ किलोमीटर का पेट्रोल, लगभग सात हज़ार।" },
+    { "name": "Stay (Homestay + Camps)", "bill_name": "Stay", "icon": "⛺", "price": 10000,
+      "say": "होमस्टे और कैंप में रुकना, लगभग दस हज़ार।" },
+    { "name": "Khana-Peena", "icon": "🍜", "price": 6000, "note": "Maggi points included 😉",
+      "say": "खाना पीना, मैगी पॉइंट्स मिलाके, लगभग छह हज़ार।" },
+    { "name": "Riding Gear (Rent)", "icon": "🧤", "price": 3000, "note": "Jacket, gloves, knee guards",
+      "say": "राइडिंग जैकेट, ग्लव्स और नी गार्ड किराए पे, लगभग तीन हज़ार।" },
+    { "name": "Permits + Fees", "icon": "📄", "price": 1000,
+      "say": "इनर लाइन परमिट और एंट्री फीस, लगभग एक हज़ार।" },
+    { "name": "Emergency Buffer", "icon": "🔧", "price": 5000, "note": "Puncture, mechanic, extra night",
+      "say": "और इमरजेंसी के लिए, पांच हज़ार अलग से रखो।" }
+  ],
+  "total": {
+    "label": "Ladakh Trip (1 Rider)",
+    "say": "तो कुल मिलाकर, लद्दाख बाइक ट्रिप का खर्चा, लगभग अड़तालीस हज़ार रुपये।"
+  },
+  "outro": {
+    "cta": "COMMENT",
+    "text": "Comment \"LADAKH\" for full route plan\nFollow for more breakdowns",
+    "say": "अगर आप भी लद्दाख जाना चाहते हो, तो कमेंट में लिखो लद्दाख। और ऐसे ही वीडियो के लिए फॉलो करो।"
+  },
+  "upload": {
+    "title": "Ladakh Bike Trip ka TOTAL kharcha? 🏍️ ₹48,000 breakdown",
+    "description": "Manali - Leh - Manali 9 din bike trip ka approx kharcha: bike rent, petrol, stay, khana, gear, permits. Prices approx hain, season ke hisaab se badal sakte hain.",
+    "hashtags": ["#ladakh", "#ladakhbiketrip", "#himalayan450", "#travelbudget", "#shorts", "#reels"]
+  }
+}

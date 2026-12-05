@@ -1,0 +1,45 @@
+{
+  "brand": "REAL COST BREAKDOWN",
+  "hero": "🐕",
+  "currency": "$",
+  "number_style": "US",
+  "approx_word": "APPROX",
+  "voice": { "engine": "kokoro", "voice": "am_michael", "lang": "en-us", "speed": 1.08,
+             "_edge_alternative": "engine=edge, voice=en-US-GuyNeural" },
+  "intro": {
+    "title_lines": ["OWNING A DOG", "IN THE USA"],
+    "subtitle": "The real first-year cost",
+    "say": "Thinking about getting a dog? Here's what the first year actually costs in America."
+  },
+  "items": [
+    { "name": "Adoption Fee", "icon": "🐶", "price": 300, "note": "Shelter / rescue",
+      "say": "First, the adoption fee. About three hundred dollars." },
+    { "name": "Vet Visits + Vaccines", "bill_name": "Vet + Vaccines", "icon": "💉", "price": 700,
+      "note": "Checkups, shots, spay / neuter",
+      "say": "Vet visits, vaccines and spay or neuter. Around seven hundred." },
+    { "name": "Food + Treats", "icon": "🦴", "price": 650,
+      "say": "Food and treats for a medium dog. Roughly six fifty." },
+    { "name": "Crate, Bed + Leash", "bill_name": "Supplies", "icon": "🛏️", "price": 350,
+      "say": "Crate, bed, leash and toys. About three fifty." },
+    { "name": "Pet Insurance", "icon": "🛡️", "price": 550, "note": "~$45 / month",
+      "say": "Pet insurance. Around five fifty a year." },
+    { "name": "Training Classes", "bill_name": "Training", "icon": "🎓", "price": 250,
+      "say": "Basic training classes. Two fifty." },
+    { "name": "Grooming", "icon": "✂️", "price": 400,
+      "say": "And grooming. About four hundred dollars." }
+  ],
+  "total": {
+    "label": "Dog - Year One",
+    "say": "So your first year with a dog costs about thirty two hundred dollars."
+  },
+  "outro": {
+    "cta": "COMMENT",
+    "text": "Comment \"CAT\" for the cat version\nFollow for more real costs",
+    "say": "Want the cat version? Comment cat below, and follow for more real cost breakdowns."
+  },
+  "upload": {
+    "title": "What a dog REALLY costs in year one 🐕 ($3,200 breakdown)",
+    "description": "First-year cost of owning a dog in the US: adoption, vet & vaccines, food, supplies, insurance, training and grooming. Approximate national averages; your city may differ.",
+    "hashtags": ["#dogs", "#dogowner", "#costofliving", "#personalfinance", "#shorts", "#reels"]
+  }
+}

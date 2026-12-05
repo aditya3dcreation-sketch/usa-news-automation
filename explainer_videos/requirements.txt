@@ -1,0 +1,5 @@
+pillow>=10
+numpy
+soundfile
+kokoro-onnx      # offline TTS (English + Hindi)
+edge-tts         # optional: Microsoft neural voices (internet needed)
