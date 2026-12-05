@@ -29,6 +29,10 @@ RAMPS = {
     'pcb':    ['#0c2418', '#163e2a', '#22603e', '#3c8c5c'],
     'cut':    ['#4a1010', '#7a1c1c', '#b03028', '#d85040'],
     'case':   ['#30364a', '#555f7a', '#8d99b6', '#d6def0'],
+    'tooth':  ['#8a7f6a', '#c8bfa8', '#ece6d6', '#ffffff'],
+    'gum':    ['#5a1a2a', '#a03050', '#d86080', '#f4a0b0'],
+    'hose':   ['#14161e', '#22252f', '#343846', '#4c5164'],
+    'air':    ['#3a6ae0', '#5a8af0', '#8ab0ff', '#d0e0ff'],
 }
 MAT_NAMES = list(RAMPS.keys())
 MAT = {n: i for i, n in enumerate(MAT_NAMES)}
