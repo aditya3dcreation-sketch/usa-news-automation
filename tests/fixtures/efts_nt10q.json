@@ -1,0 +1,312 @@
+{
+ "took": 28,
+ "timed_out": false,
+ "_shards": {
+  "total": 50,
+  "successful": 50,
+  "skipped": 0,
+  "failed": 0
+ },
+ "hits": {
+  "total": {
+   "value": 9,
+   "relation": "eq"
+  },
+  "max_score": null,
+  "hits": [
+   {
+    "_index": "edgar_file",
+    "_id": "0001045810-26-000095:q3fy27nt10-q.htm",
+    "_score": null,
+    "_source": {
+     "ciks": [
+      "0001045810"
+     ],
+     "period_ending": "2026-12-04",
+     "file_num": [
+      "000-23985"
+     ],
+     "display_names": [
+      "NVIDIA CORP  (NVDA)  (CIK 0001045810)"
+     ],
+     "xsl": null,
+     "sequence": 1,
+     "root_forms": [
+      "NT 10-Q"
+     ],
+     "file_date": "2026-12-04",
+     "biz_states": [
+      "CA"
+     ],
+     "sics": [
+      "3674"
+     ],
+     "form": "NT 10-Q",
+     "adsh": "0001045810-26-000095",
+     "film_num": [
+      "261627714"
+     ],
+     "biz_locations": [
+      "Santa Clara, CA"
+     ],
+     "file_type": "NT 10-Q",
+     "ma_i_individual": null,
+     "file_description": "NT 10-Q",
+     "inc_states": [
+      "DE"
+     ],
+     "items": []
+    },
+    "sort": [
+     1796342400000,
+     "0001045810-26-000095:q3fy27nt10-q.htm"
+    ]
+   },
+   {
+    "_index": "edgar_file",
+    "_id": "0002159541-26-000035:atc-nt10q.htm",
+    "_score": null,
+    "_source": {
+     "ciks": [
+      "0001347491"
+     ],
+     "period_ending": "2026-07-31",
+     "file_num": [
+      "001-43427"
+     ],
+     "display_names": [
+      "ALEXANDER TECH CORP  (CIK 0001347491)"
+     ],
+     "xsl": null,
+     "sequence": 1,
+     "root_forms": [
+      "NT 10-Q"
+     ],
+     "file_date": "2026-12-03",
+     "biz_states": [
+      "CA"
+     ],
+     "sics": [
+      "6770"
+     ],
+     "form": "NT 10-Q",
+     "adsh": "0002159541-26-000035",
+     "film_num": [
+      "261622046"
+     ],
+     "biz_locations": [
+      "San Jose, CA"
+     ],
+     "file_type": "NT 10-Q",
+     "ma_i_individual": null,
+     "file_description": "NT 10-Q",
+     "inc_states": [
+      "DE"
+     ],
+     "items": []
+    },
+    "sort": [
+     1796256000000,
+     "0002159541-26-000035:atc-nt10q.htm"
+    ]
+   }
+  ]
+ },
+ "aggregations": {
+  "entity_filter": {
+   "doc_count_error_upper_bound": 0,
+   "sum_other_doc_count": 0,
+   "buckets": [
+    {
+     "key": "AI Era Corp.  (AERA)  (CIK 0001605331)",
+     "doc_count": 1
+    },
+    {
+     "key": "ALEXANDER TECH CORP  (CIK 0001347491)",
+     "doc_count": 1
+    },
+    {
+     "key": "HARBOR DIVERSIFIED, INC.  (CIK 0000899394)",
+     "doc_count": 1
+    },
+    {
+     "key": "NVIDIA CORP  (NVDA)  (CIK 0001045810)",
+     "doc_count": 1
+    },
+    {
+     "key": "Nex Neo Tech Inc.  (CIK 0002091438)",
+     "doc_count": 1
+    },
+    {
+     "key": "OXO, Inc  (CIK 0002107170)",
+     "doc_count": 1
+    },
+    {
+     "key": "Pineapple Financial Inc.  (PTIV)  (CIK 0001938109)",
+     "doc_count": 1
+    },
+    {
+     "key": "Sky Century Investment, Inc.  (SKYI)  (CIK 0001555017)",
+     "doc_count": 1
+    },
+    {
+     "key": "SolarWindow Technologies, Inc.  (WNDW)  (CIK 0001071840)",
+     "doc_count": 1
+    }
+   ]
+  },
+  "sic_filter": {
+   "doc_count_error_upper_bound": 0,
+   "sum_other_doc_count": 0,
+   "buckets": [
+    {
+     "key": "2860",
+     "doc_count": 1
+    },
+    {
+     "key": "3674",
+     "doc_count": 1
+    },
+    {
+     "key": "4512",
+     "doc_count": 1
+    },
+    {
+     "key": "6199",
+     "doc_count": 1
+    },
+    {
+     "key": "6770",
+     "doc_count": 1
+    },
+    {
+     "key": "6794",
+     "doc_count": 1
+    },
+    {
+     "key": "7374",
+     "doc_count": 1
+    },
+    {
+     "key": "8741",
+     "doc_count": 1
+    },
+    {
+     "key": "8742",
+     "doc_count": 1
+    }
+   ]
+  },
+  "form_filter": {
+   "doc_count_error_upper_bound": 0,
+   "sum_other_doc_count": 0,
+   "buckets": [
+    {
+     "key": "NT 10-K",
+     "doc_count": 6
+    },
+    {
+     "key": "NT 10-Q",
+     "doc_count": 3
+    }
+   ]
+  },
+  "biz_states_filter": {
+   "doc_count_error_upper_bound": 0,
+   "sum_other_doc_count": 0,
+   "buckets": [
+    {
+     "key": "CA",
+     "doc_count": 4
+    },
+    {
+     "key": "AZ",
+     "doc_count": 1
+    },
+    {
+     "key": "WI",
+     "doc_count": 1
+    }
+   ]
+  }
+ },
+ "query": {
+  "_source": {
+   "exclude": [
+    "doc_text"
+   ]
+  },
+  "query": {
+   "bool": {
+    "must": [],
+    "must_not": [],
+    "should": [],
+    "filter": [
+     {
+      "terms": {
+       "root_forms": [
+        "NT 10-Q",
+        "NT 10-K"
+       ]
+      }
+     },
+     {
+      "term": {
+       "sequence": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "range": {
+       "file_date": {
+        "gte": "2026-11-20",
+        "lte": "2026-12-05"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "from": 0,
+  "size": 100,
+  "aggregations": {
+   "form_filter": {
+    "terms": {
+     "field": "root_forms",
+     "size": 30
+    }
+   },
+   "entity_filter": {
+    "terms": {
+     "field": "display_names.raw",
+     "size": 30
+    }
+   },
+   "sic_filter": {
+    "terms": {
+     "field": "sics",
+     "size": 30
+    }
+   },
+   "biz_states_filter": {
+    "terms": {
+     "field": "biz_states",
+     "size": 30
+    }
+   }
+  },
+  "sort": [
+   {
+    "file_date": {
+     "order": "desc"
+    }
+   },
+   {
+    "_id": {
+     "order": "desc"
+    }
+   }
+  ]
+ }
+}

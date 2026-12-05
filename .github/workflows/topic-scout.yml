@@ -1,0 +1,33 @@
+name: Topic scout
+
+on:
+  schedule:
+    # 13:17 UTC = 8:17am New York (winter): after the morning news, before the US open.
+    - cron: "17 13 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Days of news and filings to look back"
+        default: "2"
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - run: python -m pytest -q tests
+      - name: Run scout
+        env:
+          # Repo Settings > Secrets and variables > Actions > Variables: SCOUT_USER_AGENT
+          # e.g. "MyChannel research you@example.com" (SEC asks for a contact).
+          SCOUT_USER_AGENT: ${{ vars.SCOUT_USER_AGENT }}
+        run: python -m scout --days "${{ inputs.days || '2' }}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: topics-${{ github.run_id }}
+          path: output/
