@@ -9,7 +9,7 @@ from .xbrl import LABELS
 
 TABLE_METRICS = ["revenue", "gross_profit", "operating_income", "net_income", "investment_gains",
                  "operating_cash_flow", "capex", "free_cash_flow", "buybacks", "receivables", "inventory",
-                 "long_term_debt", "equity_investments", "private_stakes"]
+                 "long_term_debt", "backlog", "purchase_commitments", "equity_investments", "private_stakes"]
 
 
 def to_markdown(p: Pack, title: str | None = None) -> str:

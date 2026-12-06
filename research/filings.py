@@ -22,7 +22,7 @@ ITEM_NAMES = {
     "1.01": "major agreement signed", "1.05": "cybersecurity incident", "2.02": "earnings results",
     "2.03": "new debt", "2.05": "restructuring or layoffs", "2.06": "impairment",
     "3.01": "delisting notice", "4.01": "auditor change", "4.02": "past financials unreliable",
-    "5.02": "executive or director change", "7.01": "Reg FD disclosure", "8.01": "other event",
+    "5.02": "executive or director change", "5.07": "shareholder vote results", "7.01": "Reg FD disclosure", "8.01": "other event",
 }
 KEY_FORMS = {"NT 10-Q", "NT 10-K", "8-K", "10-Q", "10-K", "10-Q/A", "10-K/A", "20-F", "6-K"}
 

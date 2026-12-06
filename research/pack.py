@@ -144,7 +144,8 @@ def build(ticker: str, docs_dir=None, news_days: int = 7, log=print) -> Pack:
             pack.add(f"{k}_ttm", f"{xbrl.LABELS[k]}, last 4 reported quarters ({ttm[0].end} to {ttm[-1].end})",
                      sum(x.value for x in ttm) / B, "$B", f"sum of 4 quarters, latest {ttm[-1].source}")
 
-    for k in ("cash", "short_term_investments", "receivables", "inventory", "long_term_debt", "equity_investments",
+    for k in ("cash", "short_term_investments", "receivables", "inventory", "long_term_debt", "short_term_debt",
+              "backlog", "purchase_commitments", "lease_liabilities", "equity_investments",
               "private_stakes", "private_markups"):
         p, prev, yago = last(k), back(k, 80, 100), back(k, 350, 380)
         if not p:
@@ -227,7 +228,7 @@ def build(ticker: str, docs_dir=None, news_days: int = 7, log=print) -> Pack:
         q_ni = next((x for x in m["net_income"] if x.end == g.end), None)
         if q_ni and g.value > 0 and g.value / q_ni.value > 0.1:
             pack.flags.append(f"Quarter ended {g.end}: ${g.value / B:.1f}B of the ${q_ni.value / B:.1f}B net income "
-                              f"({g.value / q_ni.value * 100:.0f}%) was gains on investments, not from selling chips.")
+                              f"({g.value / q_ni.value * 100:.0f}%) was gains on investments, not from the main business.")
     if ni and ocf and ni.end == ocf.end and ocf.value < ni.value * 0.6:
         pack.flags.append(f"Profit is not turning into cash: quarter ended {ni.end} net income ${ni.value / B:.1f}B "
                           f"but operating cash flow only ${ocf.value / B:.1f}B.")
@@ -240,7 +241,26 @@ def build(ticker: str, docs_dir=None, news_days: int = 7, log=print) -> Pack:
             pack.flags.append(f"${ps.value / B:.1f}B is in private companies with no market price; "
                               f"${mk.value / B:.1f}B of that value comes from NVIDIA marking them up.")
     bb, fcf = pack.get("buybacks_ttm"), pack.get("free_cash_flow_ttm")
-    if bb and fcf and bb.value > fcf.value * 0.8:
+    capex_t, rev_t, ocf_t = pack.get("capex_ttm"), pack.get("revenue_ttm"), pack.get("operating_cash_flow_ttm")
+    if fcf and fcf.value < 0:
+        pack.flags.append(f"Burning cash: free cash flow was ${fcf.value:.1f}B over the last 4 quarters "
+                          f"(operating cash ${ocf_t.value:.1f}B minus capital spending ${capex_t.value:.1f}B)."
+                          if ocf_t and capex_t else f"Burning cash: free cash flow ${fcf.value:.1f}B over the last 4 quarters.")
+    if capex_t and rev_t and capex_t.value > rev_t.value * 0.5:
+        pack.flags.append(f"Capital spending (${capex_t.value:.1f}B) was {capex_t.value / rev_t.value * 100:.0f}% of revenue "
+                          f"(${rev_t.value:.1f}B) over the last 4 quarters.")
+    bl = last("backlog")
+    if bl and rev_t:
+        pack.add("backlog_years", "Signed contracts divided by yearly revenue", bl.value / B / rev_t.value, "x",
+                 f"backlog from {bl.source} / revenue last 4 quarters")
+    pc, pc_p = last("purchase_commitments"), back("purchase_commitments", 80, 100)
+    if pc and pc_p and pc.value > pc_p.value * 1.5:
+        pack.flags.append(f"Purchase commitments jumped from ${pc_p.value / B:.1f}B to ${pc.value / B:.1f}B in one quarter.")
+    std = last("short_term_debt")
+    if debt and std and debt.end == std.end:
+        pack.add("total_debt", f"Total debt at {debt.end} (long-term + due within a year)", (debt.value + std.value) / B,
+                 "$B", f"{debt.source}")
+    if bb and fcf and fcf.value > 0 and bb.value > fcf.value * 0.8:
         pack.flags.append(f"Buybacks (${bb.value:.1f}B) used {bb.value / fcf.value * 100:.0f}% of free cash flow "
                           f"(${fcf.value:.1f}B) over the last 4 quarters.")
     for f in fl:
