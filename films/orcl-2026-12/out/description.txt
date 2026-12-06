@@ -1,0 +1,22 @@
+On September 10, 2025, Oracle jumped 36% in a day on a giant pile of signed AI contracts. That was the top. The stock is now 70% lower, even though those contracts grew to $664 billion, more than nine years of revenue.
+
+The problem is the bill. Over the last four quarters Oracle spent $75.7 billion on data centers, more than its $71.8 billion of revenue, and its free cash flow was negative $28.7 billion. Debt is now $125.3 billion. I look at who might have signed those contracts, at Oracle's 83% fall in the dot-com bust, and value the stock in four scenarios with a simple DCF.
+
+Chapters
+0:00 The best day, and the top
+1:08 The promise
+2:08 Number 1: The bill
+3:21 Number 2: The debt
+4:16 Number 3: Who signed?
+5:01 We've seen this before
+5:48 What is Oracle worth?
+7:09 Cheap or the next casualty?
+
+Sources
+- Oracle SEC filings: 10-Q filed Sep 11, 2026 and earlier 10-Q/10-K (via SEC XBRL)
+- Share prices: Yahoo Finance daily and monthly closes (split-adjusted)
+- Valuation: my own DCF model; the scenarios are assumptions, not forecasts
+
+Charts and graphics made for this video. Narration uses a synthetic (AI-generated) voice.
+
+Educational commentary, not personalized investment advice.

@@ -1,0 +1,827 @@
+{
+ "title": "Oracle Spent More Than It Earned on AI. Here's the Problem.",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "data": {
+  "price": "price_orcl_5y.json",
+  "dotcom": "price_orcl_dotcom.json"
+ },
+ "allowed_numbers": [
+  "36",
+  "10",
+  "45.47",
+  "7.92",
+  "83",
+  "17",
+  "2017",
+  "3.3",
+  "235",
+  "20",
+  "4.0"
+ ],
+ "scenes": [
+  {
+   "say": "On September 10th, 2025, Oracle's stock jumped 36% in a single day. Oracle had just told Wall Street about an enormous pile of signed contracts, and investors decided Oracle was the next great AI winner.",
+   "visual": {
+    "type": "line",
+    "series": "price",
+    "from": "2025-06-01",
+    "to": "2025-10-31",
+    "title": "Oracle share price, 2025",
+    "draw": 3.0,
+    "c": "green",
+    "markers": [
+     {
+      "date": "2025-09-09",
+      "label": "$241.51",
+      "c": "muted",
+      "pos": "below"
+     },
+     {
+      "date": "2025-09-10",
+      "label": "+36% in one day",
+      "c": "green"
+     }
+    ],
+    "source": "Yahoo Finance daily closes"
+   },
+   "chapter_label": null,
+   "chapter": "The best day, and the top"
+  },
+  {
+   "say": "That day, Oracle closed at $328.33. It never closed higher. Today the stock is $97.52. That's 70% lower, and about $698 billion of market value, gone.",
+   "visual": {
+    "type": "line",
+    "series": "price",
+    "from": "2025-06-01",
+    "title": "Since that day",
+    "red_from": "2025-09-10",
+    "draw": 3.5,
+    "markers": [
+     {
+      "date": "2025-09-10",
+      "label": "$328.33",
+      "c": "amber"
+     },
+     {
+      "date": "2026-12-04",
+      "label": "$97.52  (-70%)",
+      "c": "red",
+      "pos": "below"
+     }
+    ],
+    "source": "Yahoo Finance daily closes; market value = price x 3.02B shares (10-Q)"
+   },
+   "chapter_label": null
+  },
+  {
+   "say": "And here is the strange part. Those contracts didn't disappear. They kept growing. Today Oracle says it has $664 billion of work signed and not yet delivered.",
+   "visual": {
+    "type": "stat",
+    "kicker": "Signed contracts not yet delivered",
+    "value": "$664B",
+    "c": "green",
+    "label": "remaining performance obligations, August 31, 2026",
+    "source": "Oracle 10-Q filed Sep 11, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": null
+  },
+  {
+   "say": "So why is the stock down 70%? I went through Oracle's filings, and the answer isn't in the contracts. It's in what Oracle has to spend to deliver them. In my last video, I asked whether Nvidia's customers can keep paying. Oracle is one of the companies that has to find that money.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "ORACLE",
+      "c": "white",
+      "size": 120,
+      "w": "black"
+     },
+     {
+      "t": "$664B of promises.",
+      "c": "green",
+      "size": 110,
+      "w": "black"
+     },
+     {
+      "t": "Who pays the bill?",
+      "c": "red",
+      "size": 110,
+      "w": "black"
+     }
+    ],
+    "stagger": 1.0
+   },
+   "chapter_label": null
+  },
+  {
+   "say": "Let's start with the promise. In the quarter that ended in May 2025, Oracle's signed but undelivered contracts were $137.8 billion. Three months later, $455.3 billion. By August 2026, $664 billion.",
+   "visual": {
+    "type": "bars",
+    "title": "Signed contracts not yet delivered",
+    "labels": [
+     "Nov '24",
+     "Feb '25",
+     "May '25",
+     "Aug '25",
+     "Nov '25",
+     "Feb '26",
+     "May '26",
+     "Aug '26"
+    ],
+    "values": [
+     97.3,
+     130.2,
+     137.8,
+     455.3,
+     523.3,
+     552.6,
+     638.0,
+     664.0
+    ],
+    "c": "green",
+    "highlight": [
+     2,
+     3,
+     7
+    ],
+    "callout": "3.3x in one quarter",
+    "callout_c": "green",
+    "source": "Oracle 10-Q filed Sep 11, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "The promise",
+   "chapter": "The promise"
+  },
+  {
+   "say": "To put that in perspective: over the last four reported quarters, Oracle's revenue was $71.8 billion. The backlog is 9.3 times that. On paper, Oracle has almost a decade of sales already signed.",
+   "visual": {
+    "type": "stat",
+    "kicker": "Backlog vs. a year of revenue",
+    "value": "9.3x",
+    "c": "green",
+    "label": "$664 billion of contracts against $71.8 billion of yearly revenue",
+    "source": "Oracle 10-Q filed Sep 11, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "The promise"
+  },
+  {
+   "say": "Revenue is growing too. In the quarter that ended in August, it was $19.3 billion, up 29.6% from a year earlier. If the story stopped here, this would be one of the best stories in tech.",
+   "visual": {
+    "type": "bars",
+    "title": "Revenue per quarter",
+    "labels": [
+     "Nov '24",
+     "Feb '25",
+     "May '25",
+     "Aug '25",
+     "Nov '25",
+     "Feb '26",
+     "May '26",
+     "Aug '26"
+    ],
+    "values": [
+     14.1,
+     14.1,
+     15.9,
+     14.9,
+     16.1,
+     17.2,
+     19.2,
+     19.3
+    ],
+    "c": "green",
+    "highlight": [
+     3,
+     7
+    ],
+    "source": "Oracle 10-Q filed Sep 11, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "The promise"
+  },
+  {
+   "say": "But a contract is a promise to pay later. And to deliver this one, Oracle has to pay first.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "A contract is a promise",
+      "c": "white",
+      "size": 96
+     },
+     {
+      "t": "to pay later.",
+      "c": "white",
+      "size": 96
+     },
+     {
+      "t": "Oracle has to pay first.",
+      "c": "red",
+      "size": 96,
+      "w": "black"
+     }
+    ]
+   },
+   "chapter_label": "The promise"
+  },
+  {
+   "say": "Number one: the bill. Over the last four quarters, Oracle spent $75.7 billion on data centers and equipment. Its revenue over the same four quarters was $71.8 billion. Oracle spent more building than it took in from every customer it has.",
+   "visual": {
+    "type": "bars",
+    "title": "Last 4 quarters",
+    "labels": [
+     "Revenue",
+     "Capital spending"
+    ],
+    "values": [
+     71.8,
+     75.7
+    ],
+    "c": "red",
+    "highlight": [
+     1
+    ],
+    "callout": "Spending > revenue",
+    "source": "Oracle 10-Q filed Sep 11, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "1. The bill",
+   "chapter": "Number 1: The bill"
+  },
+  {
+   "say": "And it's speeding up. In late 2024, Oracle spent $4.0 billion a quarter on capital projects. In the quarter that ended in August, $28.5 billion. That's up 235% from a year earlier.",
+   "visual": {
+    "type": "bars",
+    "title": "Capital spending per quarter",
+    "labels": [
+     "Nov '24",
+     "Feb '25",
+     "May '25",
+     "Aug '25",
+     "Nov '25",
+     "Feb '26",
+     "May '26",
+     "Aug '26"
+    ],
+    "values": [
+     4.0,
+     5.9,
+     9.1,
+     8.5,
+     12.0,
+     18.6,
+     16.5,
+     28.5
+    ],
+    "c": "red",
+    "highlight": [
+     0,
+     7
+    ],
+    "callout": "+235% in a year",
+    "source": "Oracle 10-Q filed Sep 11, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "1. The bill"
+  },
+  {
+   "say": "So even though Oracle's business brought in $46.9 billion of operating cash over the last four quarters, after paying for all that building, its free cash flow was negative $28.7 billion. Oracle is not making cash right now. It's burning it.",
+   "visual": {
+    "type": "stat",
+    "kicker": "Free cash flow, last 4 quarters",
+    "value": "-$28.7B",
+    "c": "red",
+    "label": "$46.9 billion of operating cash minus $75.7 billion of capital spending",
+    "source": "Oracle 10-Q filed Sep 11, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "1. The bill"
+  },
+  {
+   "say": "On profit, Oracle still looks fine. It earned $18.9 billion over the last four quarters, and the stock trades at 15.6 times that. But profit counts a data center a little at a time. Cash pays for it all up front.",
+   "visual": {
+    "type": "split",
+    "title": "Profit vs. cash",
+    "left": {
+     "head": "Profit: $18.9B",
+     "items": [
+      "15.6x earnings",
+      "Looks cheap"
+     ]
+    },
+    "right": {
+     "head": "Free cash: -$28.7B",
+     "items": [
+      "Spending more than revenue",
+      "Burning cash"
+     ]
+    },
+    "right_delay": 3.0,
+    "source": "Oracle 10-Q filed Sep 11, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "1. The bill"
+  },
+  {
+   "say": "Number two: where the money comes from. When a company spends more than it brings in, it borrows. A year ago, Oracle's long-term debt was $82.2 billion. Today, Oracle owes $125.3 billion in total.",
+   "visual": {
+    "type": "bars",
+    "title": "Long-term debt",
+    "labels": [
+     "Nov '24",
+     "Feb '25",
+     "May '25",
+     "Aug '25",
+     "Nov '25",
+     "Feb '26",
+     "May '26",
+     "Aug '26"
+    ],
+    "values": [
+     80.5,
+     88.1,
+     85.3,
+     82.2,
+     100.0,
+     124.7,
+     122.3,
+     117.7
+    ],
+    "c": "red",
+    "highlight": [
+     3,
+     6,
+     7
+    ],
+    "callout": "Total debt: $125.3B",
+    "source": "Oracle 10-Q filed Sep 11, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "2. The debt",
+   "chapter": "Number 2: The debt"
+  },
+  {
+   "say": "And that's only the debt on the balance sheet. Oracle's lease obligations more than doubled in a year, from $16.3 billion to $34.6 billion. And its purchase commitments, money it has promised to spend, jumped from $13.3 billion to $34.1 billion in a single quarter.",
+   "visual": {
+    "type": "bars",
+    "title": "Promises Oracle has made",
+    "labels": [
+     "Leases, a year ago",
+     "Leases, Aug '26",
+     "Commitments, May '26",
+     "Commitments, Aug '26"
+    ],
+    "values": [
+     16.3,
+     34.6,
+     13.3,
+     34.1
+    ],
+    "c": "amber",
+    "highlight": [
+     1,
+     3
+    ],
+    "source": "Oracle 10-Q filed Sep 11, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "2. The debt"
+  },
+  {
+   "say": "Oracle does have $36.4 billion of cash, up from $10.4 billion a year ago. But a lot of that is borrowed money, waiting to be spent on the next data center.",
+   "visual": {
+    "type": "stat",
+    "kicker": "Cash on hand, August 31, 2026",
+    "value": "$36.4B",
+    "c": "amber",
+    "label": "against $125.3 billion of debt",
+    "source": "Oracle 10-Q filed Sep 11, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "2. The debt"
+  },
+  {
+   "say": "Number three, and this is the one I can't answer from the numbers: who signed those contracts? The figures I pulled from Oracle's filings show how big the backlog is. They don't show who it's with.",
+   "visual": {
+    "type": "doc",
+    "form": "FORM 10-Q",
+    "sub": "REMAINING PERFORMANCE OBLIGATIONS",
+    "fields": [
+     [
+      "Registrant",
+      "ORACLE CORP"
+     ],
+     [
+      "Quarter ended",
+      "August 31, 2026"
+     ],
+     [
+      "Amount",
+      "$664.0 billion"
+     ],
+     [
+      "Customers",
+      "?"
+     ]
+    ],
+    "note": "Who signed, and can they pay?",
+    "source": "Oracle 10-Q filed Sep 11, 2026 (SEC XBRL)"
+   },
+   "chapter_label": "3. Who signed?",
+   "chapter": "Number 3: Who signed?"
+  },
+  {
+   "say": "And it matters. If $664 billion is spread across thousands of companies, it's a fortress. If a big share comes from a handful of AI companies that are themselves spending more than they earn, then Oracle's backlog is only as strong as their ability to keep raising money.",
+   "visual": {
+    "type": "split",
+    "title": "$664B of backlog is...",
+    "left": {
+     "head": "A fortress",
+     "items": [
+      "if it's spread across thousands of customers"
+     ]
+    },
+    "right": {
+     "head": "A risk",
+     "items": [
+      "if a few AI companies, still burning cash, signed most of it"
+     ]
+    },
+    "right_delay": 3.5
+   },
+   "chapter_label": "3. Who signed?"
+  },
+  {
+   "say": "That's the same question from the Nvidia video, one step down the chain. Nvidia sells the chips. Oracle buys them, borrows to build, and waits to get paid by the companies renting them.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "Nvidia sells the chips.",
+      "c": "white",
+      "size": 80
+     },
+     {
+      "t": "Oracle borrows to build.",
+      "c": "amber",
+      "size": 80
+     },
+     {
+      "t": "Who pays Oracle?",
+      "c": "red",
+      "size": 110,
+      "w": "black"
+     }
+    ],
+    "stagger": 1.4
+   },
+   "chapter_label": "3. Who signed?"
+  },
+  {
+   "say": "Oracle has been here before. In the middle of 2000, at the height of the dot-com boom, Oracle's stock closed a month at $45.47, adjusted for splits. By early 2002, it was $7.92. An 83% fall.",
+   "visual": {
+    "type": "line",
+    "series": "dotcom",
+    "from": "1998-01-01",
+    "to": "2004-12-31",
+    "title": "Oracle, 1998 to 2004 (monthly)",
+    "red_from": "2000-06-01",
+    "draw": 4.0,
+    "markers": [
+     {
+      "date": "2000-06-01",
+      "label": "$45.47",
+      "c": "amber"
+     },
+     {
+      "date": "2002-03-01",
+      "label": "$7.92  (-83%)",
+      "c": "red",
+      "pos": "below"
+     }
+    ],
+    "source": "Yahoo Finance monthly closes (split-adjusted)"
+   },
+   "chapter_label": "We've seen this before",
+   "chapter": "We've seen this before"
+  },
+  {
+   "say": "Oracle survived. It kept growing. But the stock didn't close a month above that 2000 high until 2017. Seventeen years. The internet was real. The price people paid for it in 2000 was the problem.",
+   "visual": {
+    "type": "line",
+    "series": "dotcom",
+    "from": "1998-01-01",
+    "title": "...and how long it took",
+    "draw": 5.0,
+    "c": "white",
+    "markers": [
+     {
+      "date": "2000-06-01",
+      "label": "2000 high: $45.47",
+      "c": "amber"
+     },
+     {
+      "date": "2017-06-01",
+      "label": "Back above: 2017",
+      "c": "green"
+     }
+    ],
+    "source": "Yahoo Finance monthly closes (split-adjusted)"
+   },
+   "chapter_label": "We've seen this before"
+  },
+  {
+   "say": "AI is real too. The question for Oracle isn't whether AI demand exists. It's whether the cash comes back fast enough to pay for what Oracle is building today.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "AI is real.",
+      "c": "green",
+      "size": 110,
+      "w": "black"
+     },
+     {
+      "t": "Does the cash come back",
+      "c": "white",
+      "size": 80
+     },
+     {
+      "t": "fast enough?",
+      "c": "amber",
+      "size": 110,
+      "w": "black"
+     }
+    ],
+    "stagger": 1.3
+   },
+   "chapter_label": "We've seen this before"
+  },
+  {
+   "say": "So let's put a number on it. I built a simple discounted cash flow model with a 10% discount rate. Because Oracle is still building, I assume its free cash flow stays negative at first, then recovers as the spending slows.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "What is Oracle worth?",
+      "c": "white",
+      "size": 110,
+      "w": "black"
+     },
+     {
+      "t": "Discounted cash flow · 10% discount rate",
+      "c": "muted",
+      "size": 48,
+      "w": "semibold"
+     },
+     {
+      "t": "Cash flow negative first, then recovering",
+      "c": "muted",
+      "size": 48,
+      "w": "semibold"
+     }
+    ],
+    "source": "Author's DCF model (assumptions, not data); inputs from Oracle SEC filings"
+   },
+   "chapter_label": "What is Oracle worth?",
+   "chapter": "What is Oracle worth?"
+  },
+  {
+   "say": "If big customers cut or delay their contracts, and Oracle is left with data centers and debt, the model gives a value below zero, because the debt is worth more than the business. So, about $0 for shareholders. If the contracts arrive years late, about $15 a share. If most of the backlog turns into revenue over five years, about $82. And if it all arrives on time with strong margins, about $163.",
+   "visual": {
+    "type": "table",
+    "title": "Value per share in four futures",
+    "columns": [
+     "Scenario",
+     "What happens",
+     "Value / share"
+    ],
+    "widths": [
+     300,
+     1000,
+     400
+    ],
+    "big_col": 2,
+    "rows": [
+     {
+      "cells": [
+       "Bust",
+       "Customers cut or delay contracts",
+       "$0"
+      ],
+      "c": "red"
+     },
+     {
+      "cells": [
+       "Slow",
+       "Contracts arrive years late",
+       "$15"
+      ],
+      "c": "amber"
+     },
+     {
+      "cells": [
+       "Base",
+       "Most of the backlog becomes revenue",
+       "$82"
+      ],
+      "c": "white"
+     },
+     {
+      "cells": [
+       "Bull",
+       "On time, with strong margins",
+       "$163"
+      ],
+      "c": "green"
+     }
+    ],
+    "row_times": [
+     1.0,
+     9.6,
+     12.6,
+     16.4
+    ],
+    "price_line": "Today: $97.52",
+    "source": "Author's DCF model (assumptions, not data); inputs from Oracle SEC filings"
+   },
+   "chapter_label": "What is Oracle worth?"
+  },
+  {
+   "say": "Even starting from the latest quarter times four, the base case is about $91. Today's price of $97.52 sits a little above my base case.",
+   "visual": {
+    "type": "table",
+    "title": "Starting from the latest quarter x 4 ($77B)",
+    "columns": [
+     "Scenario",
+     "Value / share"
+    ],
+    "widths": [
+     700,
+     600
+    ],
+    "big_col": 1,
+    "rows": [
+     {
+      "cells": [
+       "Bust",
+       "$0"
+      ],
+      "c": "red"
+     },
+     {
+      "cells": [
+       "Slow",
+       "$19"
+      ],
+      "c": "amber"
+     },
+     {
+      "cells": [
+       "Base",
+       "$91"
+      ],
+      "c": "white"
+     },
+     {
+      "cells": [
+       "Bull",
+       "$178"
+      ],
+      "c": "green"
+     }
+    ],
+    "row_times": [
+     1.6,
+     2.4,
+     3.2,
+     4.0
+    ],
+    "price_line": "Today: $97.52",
+    "source": "Author's DCF model (assumptions, not data); inputs from Oracle SEC filings"
+   },
+   "chapter_label": "What is Oracle worth?"
+  },
+  {
+   "say": "Here's the cleanest way to say it. At $97.52, the market is assuming Oracle's revenue grows about 21.8% a year for five years, and that free cash flow swings from burning money to keeping 20 cents of every sales dollar. That can happen. But it all has to go right.",
+   "visual": {
+    "type": "stat",
+    "kicker": "What today's price assumes",
+    "value": "+21.8% / yr",
+    "c": "amber",
+    "label": "revenue growth for 5 years, and free cash flow turning from negative to a 20% margin",
+    "source": "Author's DCF model (assumptions, not data); inputs from Oracle SEC filings (reverse DCF)"
+   },
+   "chapter_label": "What is Oracle worth?"
+  },
+  {
+   "say": "So, is Oracle cheap after a 70% fall? On profit, it looks cheap: 15.6 times earnings. On cash, it's a bet that $664 billion of promises turn into money before the debt comes due.",
+   "visual": {
+    "type": "split",
+    "title": "Is Oracle cheap?",
+    "left": {
+     "head": "On profit: maybe",
+     "items": [
+      "15.6x earnings",
+      "$664B of signed contracts"
+     ]
+    },
+    "right": {
+     "head": "On cash: a bet",
+     "items": [
+      "-$28.7B free cash flow",
+      "$125.3B of debt"
+     ]
+    },
+    "right_delay": 2.6
+   },
+   "chapter_label": "Cheap or the next casualty?",
+   "chapter": "Cheap or the next casualty?"
+  },
+  {
+   "say": "It's not a dying business. It's a good business that has borrowed against the future. If the future arrives on time, today's price could look cheap. If it arrives late, the debt doesn't wait.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "A good business",
+      "c": "white",
+      "size": 90
+     },
+     {
+      "t": "that borrowed against the future.",
+      "c": "amber",
+      "size": 76
+     },
+     {
+      "t": "The debt doesn't wait.",
+      "c": "red",
+      "size": 100,
+      "w": "black"
+     }
+    ],
+    "stagger": 1.3
+   },
+   "chapter_label": "Cheap or the next casualty?"
+  },
+  {
+   "say": "Here are the two numbers I'd watch in Oracle's next report. One: free cash flow. As long as it's negative, Oracle keeps needing new money. Two: spending against backlog. If capital spending keeps climbing faster than the contracts, the bill is growing faster than the promise.",
+   "visual": {
+    "type": "list",
+    "title": "The 2 numbers I'd watch",
+    "items": [
+     {
+      "t": "Free cash flow: -$28.7B",
+      "sub": "As long as it's negative, Oracle keeps needing new money."
+     },
+     {
+      "t": "Spending vs. backlog",
+      "sub": "If spending grows faster than contracts, the bill grows faster than the promise."
+     }
+    ],
+    "item_times": [
+     1.0,
+     8.5
+    ]
+   },
+   "chapter_label": "Cheap or the next casualty?"
+  },
+  {
+   "say": "If you watched the Nvidia video, this is the next link in the same chain. Tell me which company you want me to follow next. This is educational commentary, not investment advice. See you in the next one.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "Which company next?",
+      "c": "white",
+      "size": 100,
+      "w": "black"
+     },
+     {
+      "t": "Tell me in the comments.",
+      "c": "amber",
+      "size": 64,
+      "w": "semibold"
+     },
+     {
+      "t": "Educational commentary, not investment advice.",
+      "c": "muted",
+      "size": 36,
+      "w": "medium"
+     }
+    ]
+   },
+   "chapter_label": null,
+   "hold": 1.0
+  }
+ ],
+ "thumbnail": {
+  "series": "price",
+  "from": "2025-07-01",
+  "lines": [
+   [
+    "ORACLE IS",
+    "black"
+   ],
+   [
+    "BURNING CASH",
+    "red"
+   ]
+  ],
+  "badge": "-70%"
+ },
+ "description": "On September 10, 2025, Oracle jumped 36% in a day on a giant pile of signed AI contracts. That was the top. The stock is now 70% lower, even though those contracts grew to $664 billion, more than nine years of revenue.\n\nThe problem is the bill. Over the last four quarters Oracle spent $75.7 billion on data centers, more than its $71.8 billion of revenue, and its free cash flow was negative $28.7 billion. Debt is now $125.3 billion. I look at who might have signed those contracts, at Oracle's 83% fall in the dot-com bust, and value the stock in four scenarios with a simple DCF.",
+ "description_footer": "Sources\n- Oracle SEC filings: 10-Q filed Sep 11, 2026 and earlier 10-Q/10-K (via SEC XBRL)\n- Share prices: Yahoo Finance daily and monthly closes (split-adjusted)\n- Valuation: my own DCF model; the scenarios are assumptions, not forecasts\n\nCharts and graphics made for this video. Narration uses a synthetic (AI-generated) voice.\n\nEducational commentary, not personalized investment advice."
+}

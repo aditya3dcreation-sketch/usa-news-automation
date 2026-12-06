@@ -1,0 +1,78 @@
+{
+  "_note": "Assumptions, not data. Oracle is still building data centers, so the free cash flow margin is negative at first and recovers as spending slows. One margin per year.",
+  "discount_rate": 0.1,
+  "scenarios": {
+    "bust": {
+      "story": "Big AI customers cut or delay contracts; Oracle is left with data centers and debt",
+      "growth": [
+        0.05,
+        0.0,
+        0.03,
+        0.03,
+        0.03
+      ],
+      "fcf_margin": [
+        -0.3,
+        -0.1,
+        0.02,
+        0.06,
+        0.08
+      ],
+      "terminal_growth": 0.02
+    },
+    "slow": {
+      "story": "Contracts arrive, but years later than planned",
+      "growth": [
+        0.15,
+        0.12,
+        0.1,
+        0.08,
+        0.05
+      ],
+      "fcf_margin": [
+        -0.25,
+        -0.1,
+        0.05,
+        0.12,
+        0.15
+      ],
+      "terminal_growth": 0.02
+    },
+    "base": {
+      "story": "Most of the $664B backlog turns into revenue over 5 years",
+      "growth": [
+        0.3,
+        0.25,
+        0.2,
+        0.12,
+        0.08
+      ],
+      "fcf_margin": [
+        -0.25,
+        0.0,
+        0.1,
+        0.16,
+        0.2
+      ],
+      "terminal_growth": 0.03
+    },
+    "bull": {
+      "story": "Backlog converts on time and AI cloud earns software-like margins",
+      "growth": [
+        0.4,
+        0.35,
+        0.25,
+        0.15,
+        0.1
+      ],
+      "fcf_margin": [
+        -0.2,
+        0.05,
+        0.15,
+        0.22,
+        0.26
+      ],
+      "terminal_growth": 0.03
+    }
+  }
+}

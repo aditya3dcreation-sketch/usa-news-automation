@@ -1,0 +1,412 @@
+1
+00:00:00,000 --> 00:00:05,534
+On September 10th, 2025, Oracle's stock jumped 36% in a single day.
+
+2
+00:00:05,534 --> 00:00:16,683
+Oracle had just told Wall Street about an enormous pile of signed contracts, and investors decided Oracle was the next great AI winner.
+
+3
+00:00:17,133 --> 00:00:21,304
+That day, Oracle closed at $328.33.
+
+4
+00:00:21,304 --> 00:00:24,045
+It never closed higher.
+
+5
+00:00:24,045 --> 00:00:27,143
+Today the stock is $97.52.
+
+6
+00:00:27,143 --> 00:00:34,650
+That's 70% lower, and about $698 billion of market value, gone.
+
+7
+00:00:35,100 --> 00:00:37,467
+And here is the strange part.
+
+8
+00:00:37,467 --> 00:00:40,160
+Those contracts didn't disappear.
+
+9
+00:00:40,160 --> 00:00:41,629
+They kept growing.
+
+10
+00:00:41,629 --> 00:00:47,750
+Today Oracle says it has $664 billion of work signed and not yet delivered.
+
+11
+00:00:48,200 --> 00:00:50,240
+So why is the stock down 70%?
+
+12
+00:00:50,240 --> 00:00:55,234
+I went through Oracle's filings, and the answer isn't in the contracts.
+
+13
+00:00:55,234 --> 00:00:58,680
+It's in what Oracle has to spend to deliver them.
+
+14
+00:00:58,680 --> 00:01:03,533
+In my last video, I asked whether Nvidia's customers can keep paying.
+
+15
+00:01:03,533 --> 00:01:07,683
+Oracle is one of the companies that has to find that money.
+
+16
+00:01:08,133 --> 00:01:11,265
+Let's start with the promise.
+
+17
+00:01:11,265 --> 00:01:22,172
+In the quarter that ended in May 2025, Oracle's signed but undelivered contracts were $137.8 billion.
+
+18
+00:01:22,172 --> 00:01:25,952
+Three months later, $455.3 billion.
+
+19
+00:01:25,952 --> 00:01:29,083
+By August 2026, $664 billion.
+
+20
+00:01:29,533 --> 00:01:38,292
+To put that in perspective: over the last four reported quarters, Oracle's revenue was $71.8 billion.
+
+21
+00:01:38,292 --> 00:01:40,893
+The backlog is 9.3 times that.
+
+22
+00:01:40,893 --> 00:01:46,183
+On paper, Oracle has almost a decade of sales already signed.
+
+23
+00:01:46,633 --> 00:01:48,519
+Revenue is growing too.
+
+24
+00:01:48,519 --> 00:01:55,733
+In the quarter that ended in August, it was $19.3 billion, up 29.6% from a year earlier.
+
+25
+00:01:55,733 --> 00:02:01,717
+If the story stopped here, this would be one of the best stories in tech.
+
+26
+00:02:02,167 --> 00:02:04,892
+But a contract is a promise to pay later.
+
+27
+00:02:04,892 --> 00:02:08,150
+And to deliver this one, Oracle has to pay first.
+
+28
+00:02:08,600 --> 00:02:10,335
+Number one: the bill.
+
+29
+00:02:10,335 --> 00:02:17,441
+Over the last four quarters, Oracle spent $75.7 billion on data centers and equipment.
+
+30
+00:02:17,441 --> 00:02:22,233
+Its revenue over the same four quarters was $71.8 billion.
+
+31
+00:02:22,233 --> 00:02:28,017
+Oracle spent more building than it took in from every customer it has.
+
+32
+00:02:28,467 --> 00:02:30,406
+And it's speeding up.
+
+33
+00:02:30,406 --> 00:02:36,873
+In late 2024, Oracle spent $4.0 billion a quarter on capital projects.
+
+34
+00:02:36,873 --> 00:02:41,584
+In the quarter that ended in August, $28.5 billion.
+
+35
+00:02:41,584 --> 00:02:44,817
+That's up 235% from a year earlier.
+
+36
+00:02:45,267 --> 00:03:00,094
+So even though Oracle's business brought in $46.9 billion of operating cash over the last four quarters, after paying for all that building, its free cash flow was negative $28.7 billion.
+
+37
+00:03:00,094 --> 00:03:02,948
+Oracle is not making cash right now.
+
+38
+00:03:02,948 --> 00:03:04,217
+It's burning it.
+
+39
+00:03:04,667 --> 00:03:07,455
+On profit, Oracle still looks fine.
+
+40
+00:03:07,455 --> 00:03:14,864
+It earned $18.9 billion over the last four quarters, and the stock trades at 15.6 times that.
+
+41
+00:03:14,864 --> 00:03:18,927
+But profit counts a data center a little at a time.
+
+42
+00:03:18,927 --> 00:03:21,317
+Cash pays for it all up front.
+
+43
+00:03:21,767 --> 00:03:25,286
+Number two: where the money comes from.
+
+44
+00:03:25,286 --> 00:03:30,430
+When a company spends more than it brings in, it borrows.
+
+45
+00:03:30,430 --> 00:03:35,303
+A year ago, Oracle's long-term debt was $82.2 billion.
+
+46
+00:03:35,303 --> 00:03:39,183
+Today, Oracle owes $125.3 billion in total.
+
+47
+00:03:39,633 --> 00:03:43,601
+And that's only the debt on the balance sheet.
+
+48
+00:03:43,601 --> 00:03:51,536
+Oracle's lease obligations more than doubled in a year, from $16.3 billion to $34.6 billion.
+
+49
+00:03:51,536 --> 00:04:02,317
+And its purchase commitments, money it has promised to spend, jumped from $13.3 billion to $34.1 billion in a single quarter.
+
+50
+00:04:02,767 --> 00:04:09,142
+Oracle does have $36.4 billion of cash, up from $10.4 billion a year ago.
+
+51
+00:04:09,142 --> 00:04:16,217
+But a lot of that is borrowed money, waiting to be spent on the next data center.
+
+52
+00:04:16,667 --> 00:04:22,652
+Number three, and this is the one I can't answer from the numbers: who signed those contracts?
+
+53
+00:04:22,652 --> 00:04:27,173
+The figures I pulled from Oracle's filings show how big the backlog is.
+
+54
+00:04:27,173 --> 00:04:29,083
+They don't show who it's with.
+
+55
+00:04:29,533 --> 00:04:30,586
+And it matters.
+
+56
+00:04:30,586 --> 00:04:35,711
+If $664 billion is spread across thousands of companies, it's a fortress.
+
+57
+00:04:35,711 --> 00:04:48,417
+If a big share comes from a handful of AI companies that are themselves spending more than they earn, then Oracle's backlog is only as strong as their ability to keep raising money.
+
+58
+00:04:48,867 --> 00:04:53,804
+That's the same question from the Nvidia video, one step down the chain.
+
+59
+00:04:53,804 --> 00:04:55,382
+Nvidia sells the chips.
+
+60
+00:04:55,382 --> 00:05:01,417
+Oracle buys them, borrows to build, and waits to get paid by the companies renting them.
+
+61
+00:05:01,867 --> 00:05:04,774
+Oracle has been here before.
+
+62
+00:05:04,774 --> 00:05:17,130
+In the middle of 2000, at the height of the dot-com boom, Oracle's stock closed a month at $45.47, adjusted for splits.
+
+63
+00:05:17,130 --> 00:05:20,037
+By early 2002, it was $7.92.
+
+64
+00:05:20,037 --> 00:05:21,283
+An 83% fall.
+
+65
+00:05:21,733 --> 00:05:23,001
+Oracle survived.
+
+66
+00:05:23,001 --> 00:05:24,268
+It kept growing.
+
+67
+00:05:24,268 --> 00:05:29,575
+But the stock didn't close a month above that 2000 high until 2017.
+
+68
+00:05:29,575 --> 00:05:30,843
+Seventeen years.
+
+69
+00:05:30,843 --> 00:05:32,585
+The internet was real.
+
+70
+00:05:32,585 --> 00:05:36,783
+The price people paid for it in 2000 was the problem.
+
+71
+00:05:37,233 --> 00:05:38,315
+AI is real too.
+
+72
+00:05:38,315 --> 00:05:42,281
+The question for Oracle isn't whether AI demand exists.
+
+73
+00:05:42,281 --> 00:05:48,483
+It's whether the cash comes back fast enough to pay for what Oracle is building today.
+
+74
+00:05:48,933 --> 00:05:50,908
+So let's put a number on it.
+
+75
+00:05:50,908 --> 00:05:55,775
+I built a simple discounted cash flow model with a 10% discount rate.
+
+76
+00:05:55,775 --> 00:06:04,450
+Because Oracle is still building, I assume its free cash flow stays negative at first, then recovers as the spending slows.
+
+77
+00:06:04,900 --> 00:06:18,234
+If big customers cut or delay their contracts, and Oracle is left with data centers and debt, the model gives a value below zero, because the debt is worth more than the business.
+
+78
+00:06:18,234 --> 00:06:20,469
+So, about $0 for shareholders.
+
+79
+00:06:20,469 --> 00:06:24,491
+If the contracts arrive years late, about $15 a share.
+
+80
+00:06:24,491 --> 00:06:29,631
+If most of the backlog turns into revenue over five years, about $82.
+
+81
+00:06:29,631 --> 00:06:34,250
+And if it all arrives on time with strong margins, about $163.
+
+82
+00:06:34,700 --> 00:06:42,065
+Even starting from the latest quarter times four, the base case is about $91.
+
+83
+00:06:42,065 --> 00:06:47,517
+Today's price of $97.52 sits a little above my base case.
+
+84
+00:06:47,967 --> 00:06:50,683
+Here's the cleanest way to say it.
+
+85
+00:06:50,683 --> 00:07:05,382
+At $97.52, the market is assuming Oracle's revenue grows about 21.8% a year for five years, and that free cash flow swings from burning money to keeping 20 cents of every sales dollar.
+
+86
+00:07:05,382 --> 00:07:06,660
+That can happen.
+
+87
+00:07:06,660 --> 00:07:08,817
+But it all has to go right.
+
+88
+00:07:09,267 --> 00:07:12,669
+So, is Oracle cheap after a 70% fall?
+
+89
+00:07:12,669 --> 00:07:16,991
+On profit, it looks cheap: 15.6 times earnings.
+
+90
+00:07:16,991 --> 00:07:25,450
+On cash, it's a bet that $664 billion of promises turn into money before the debt comes due.
+
+91
+00:07:25,900 --> 00:07:27,590
+It's not a dying business.
+
+92
+00:07:27,590 --> 00:07:31,359
+It's a good business that has borrowed against the future.
+
+93
+00:07:31,359 --> 00:07:35,387
+If the future arrives on time, today's price could look cheap.
+
+94
+00:07:35,387 --> 00:07:38,117
+If it arrives late, the debt doesn't wait.
+
+95
+00:07:38,567 --> 00:07:42,525
+Here are the two numbers I'd watch in Oracle's next report.
+
+96
+00:07:42,525 --> 00:07:43,867
+One: free cash flow.
+
+97
+00:07:43,867 --> 00:07:47,692
+As long as it's negative, Oracle keeps needing new money.
+
+98
+00:07:47,692 --> 00:07:49,705
+Two: spending against backlog.
+
+99
+00:07:49,705 --> 00:07:56,817
+If capital spending keeps climbing faster than the contracts, the bill is growing faster than the promise.
+
+100
+00:07:57,267 --> 00:08:02,237
+If you watched the Nvidia video, this is the next link in the same chain.
+
+101
+00:08:02,237 --> 00:08:05,573
+Tell me which company you want me to follow next.
+
+102
+00:08:05,573 --> 00:08:09,249
+This is educational commentary, not investment advice.
+
+103
+00:08:09,249 --> 00:08:10,883
+See you in the next one.
+

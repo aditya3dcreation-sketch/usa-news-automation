@@ -177,7 +177,7 @@ def scene_line(spec, t, dur, data):
     vals = [r[1] for r in rows]
     lo, hi = min(vals), max(vals)
     pad = (hi - lo) * 0.12 or 1
-    lo, hi = (0 if spec.get("zero") else lo - pad), hi + pad
+    lo, hi = (0 if spec.get("zero") else max(0, lo - pad) if lo >= 0 else lo - pad), hi + pad
 
     def xy(i, v):
         return L + (R - L) * i / (len(rows) - 1), B - (B - T) * (v - lo) / (hi - lo)
