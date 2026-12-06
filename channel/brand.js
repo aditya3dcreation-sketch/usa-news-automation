@@ -310,6 +310,7 @@ function bigFace(ctx, cx, cy, s, { mood = 'rotting', light = PAL.feed, phone = t
   ctx.save(); ctx.translate(cx, cy); ctx.scale(s, s);
   if (hoodie) { rr(ctx, -230, 170, 460, 400, 170); fill(ctx, PAL.hoodieDark); rr(ctx, -215, 180, 430, 380, 160); fill(ctx, PAL.hoodie);
     const g0 = ctx.createLinearGradient(0, 180, 0, 500); g0.addColorStop(0, 'rgba(0,0,0,.0)'); g0.addColorStop(1, 'rgba(0,0,0,.55)'); ctx.fillStyle = g0; ctx.fill(); }
+  if (mood === 'anxious') for (const sd of [-1, 1]) { line(ctx, [[sd * 190, 330], [sd * 250, 120], [sd * 215, -30]]); stroke(ctx, PAL.hoodieDark, 96); line(ctx, [[sd * 190, 330], [sd * 250, 120], [sd * 215, -30]]); stroke(ctx, PAL.hoodie, 80); }
   // hair
   for (const [a, b, c, d] of [[-50, -170, -80, -250], [0, -178, 8, -270], [46, -170, 84, -240]]) { line(ctx, [[a, b], [c, d]]); stroke(ctx, PAL.hair, 22); }
   // head
@@ -328,16 +329,17 @@ function bigFace(ctx, cx, cy, s, { mood = 'rotting', light = PAL.feed, phone = t
   const eyeY = -10;
   for (const sd of [-1, 1]) {
     const ex = sd * 80;
-    if (mood === 'rotting' || mood === 'cry') { // dark bags
+    if (mood === 'rotting' || mood === 'cry' || mood === 'anxious') { // dark bags
       ctx.beginPath(); ctx.ellipse(ex, eyeY + 42, 58, 24, 0, 0, Math.PI * 2); fill(ctx, bags);
     }
     // eye white
-    ctx.beginPath(); ctx.ellipse(ex, eyeY, 52, mood === 'shock' ? 50 : 40, 0, 0, Math.PI * 2); fill(ctx, mood === 'rotting' ? '#f6dede' : '#ffffff'); stroke(ctx, '#3a2f2a', 5);
-    if (mood === 'rotting') for (let i = 0; i < 4; i++) { const a = (i / 4) * Math.PI + 0.3; line(ctx, [[ex + Math.cos(a) * 50 * sd, eyeY + Math.sin(a) * 16], [ex + Math.cos(a) * 30 * sd, eyeY + Math.sin(a) * 10]]); stroke(ctx, '#e0485a', 2.5); }
+    ctx.beginPath(); ctx.ellipse(ex, eyeY, 52, mood === 'shock' ? 50 : mood === 'anxious' ? 46 : 40, 0, 0, Math.PI * 2); fill(ctx, mood === 'rotting' || mood === 'anxious' ? '#f6dede' : '#ffffff'); stroke(ctx, '#3a2f2a', 5);
+    if (mood === 'rotting' || mood === 'anxious') for (let i = 0; i < 4; i++) { const a = (i / 4) * Math.PI + 0.3; line(ctx, [[ex + Math.cos(a) * 50 * sd, eyeY + Math.sin(a) * 16], [ex + Math.cos(a) * 30 * sd, eyeY + Math.sin(a) * 10]]); stroke(ctx, '#e0485a', 2.5); }
     // pupil (looking down at phone)
-    const py = mood === 'shock' ? eyeY : eyeY + 14;
-    circle(ctx, ex + (mood === 'angry' ? 0 : sd * -6), py, mood === 'shock' ? 13 : 17); fill(ctx, '#15110f');
-    circle(ctx, ex + (mood === 'angry' ? 6 : 0), py - 6, 5); fill(ctx, '#bff6ff');
+    const py = mood === 'shock' ? eyeY : mood === 'anxious' ? eyeY - 12 : eyeY + 14;
+    const pxo = mood === 'angry' ? 0 : mood === 'anxious' ? -22 : sd * -6;
+    circle(ctx, ex + pxo, py, mood === 'shock' || mood === 'anxious' ? 13 : 17); fill(ctx, '#15110f');
+    circle(ctx, ex + pxo + (mood === 'angry' ? 6 : 0), py - 5, 4.5); fill(ctx, '#bff6ff');
     // eyelid
     ctx.save(); ctx.beginPath(); ctx.ellipse(ex, eyeY, 54, mood === 'shock' ? 52 : 42, 0, 0, Math.PI * 2); ctx.clip();
     const lid = mood === 'rotting' ? 0.55 : mood === 'angry' ? 0.45 : mood === 'cry' ? 0.3 : 0;
@@ -348,16 +350,23 @@ function bigFace(ctx, cx, cy, s, { mood = 'rotting', light = PAL.feed, phone = t
     // brows
     if (mood === 'angry') { line(ctx, [[ex - 52 * sd, eyeY - 36], [ex + 50 * sd, eyeY - 76]]); stroke(ctx, '#2b2320', 18); }
     else if (mood === 'shock') { line(ctx, [[ex - 40, eyeY - 82], [ex + 40, eyeY - 88]]); stroke(ctx, '#2b2320', 12); }
+    else if (mood === 'anxious') { ctx.beginPath(); ctx.moveTo(ex + 50 * sd, eyeY - 62); ctx.quadraticCurveTo(ex, eyeY - 74, ex - 46 * sd, eyeY - 100); stroke(ctx, '#2b2320', 13); }
     else { line(ctx, [[ex - 44 * sd, eyeY - 76], [ex + 44 * sd, eyeY - 56]]); stroke(ctx, '#2b2320', 12); }
   }
   // mouth
   if (mood === 'rotting') { ctx.beginPath(); ctx.ellipse(10, 105, 34, 16, -0.08, 0, Math.PI * 2); fill(ctx, '#3a1f22'); }
   if (mood === 'angry') { rr(ctx, -50, 92, 100, 34, 12); fill(ctx, '#fff'); stroke(ctx, '#2b2320', 6); line(ctx, [[-50, 109], [50, 109]]); stroke(ctx, '#2b2320', 4); }
   if (mood === 'shock') { ctx.beginPath(); ctx.ellipse(0, 112, 36, 46, 0, 0, Math.PI * 2); fill(ctx, '#3a1f22'); }
+  if (mood === 'anxious') { ctx.beginPath(); ctx.moveTo(-58, 112); for (let i = 1; i <= 8; i++) ctx.lineTo(-58 + i * 14.5, 112 + (i % 2 ? -11 : 9)); stroke(ctx, '#2b2320', 8);
+    for (const [x, y, k] of [[-118, -112, 0.8], [132, -120, 0.65]]) { ctx.beginPath(); ctx.moveTo(x, y - 54 * k); ctx.quadraticCurveTo(x + 26 * k, y - 10 * k, x, y); ctx.quadraticCurveTo(x - 26 * k, y - 10 * k, x, y - 54 * k); fill(ctx, 'rgba(160,230,255,.9)'); } }
   if (mood === 'cry') { ctx.beginPath(); ctx.moveTo(-46, 122); ctx.quadraticCurveTo(0, 82, 46, 122); stroke(ctx, '#2b2320', 9);
     for (const sd of [-1, 1]) { ctx.beginPath(); ctx.moveTo(sd * 96, 20); ctx.quadraticCurveTo(sd * 110, 80, sd * 98, 140); stroke(ctx, 'rgba(140,220,255,.9)', 12); } }
   // sweat drop
   if (mood === 'rotting' || mood === 'shock') { ctx.beginPath(); ctx.moveTo(170, -110); ctx.quadraticCurveTo(196, -66, 170, -56); ctx.quadraticCurveTo(144, -66, 170, -110); fill(ctx, 'rgba(160,230,255,.9)'); }
+  if (mood === 'anxious') for (const sd of [-1, 1]) {
+    ctx.beginPath(); ctx.ellipse(sd * 205, -30, 52, 70, sd * 0.2, 0, Math.PI * 2); fill(ctx, skin[1]); stroke(ctx, edgeC, 6);
+    for (let f = 0; f < 3; f++) { line(ctx, [[sd * (180 - 6 * f), -78 + f * 30], [sd * 150, -70 + f * 30]]); stroke(ctx, edgeC, 5); }
+  }
   // phone + hands
   if (phone) {
     ctx.save(); ctx.translate(150, 290); ctx.rotate(-0.25);
@@ -510,7 +519,7 @@ Object.assign(ASSETS, {
     lightPool(ctx, 380, 450, 600, 'rgba(255,60,110,A)', 0.4);
     noiseCloud(ctx, 370, 470, 300, 0.6, { eyes: 12, look: [900, 520], bigEye: 2.8 });
     lightPool(ctx, 930, 600, 460, 'rgba(255,170,90,A)', 0.3);
-    bigFace(ctx, 950, 540, 0.98, { mood: 'shock', phone: false, light: 'rgba(255,90,120,1)', skin: ['#ffe2c4', '#f9d3ae', '#f6c08f'], edgeC: '#3a1f12', bags: 'rgba(110,30,90,.75)', shade: 0.05 });
+    bigFace(ctx, 950, 545, 0.95, { mood: 'anxious', phone: false, light: 'rgba(255,90,120,1)', skin: ['#ffe2c4', '#f9d3ae', '#f6c08f'], edgeC: '#3a1f12', bags: 'rgba(110,30,90,.75)', shade: 0.05 });
     thumbWord(ctx, 'OVERTHINKING.', 640, 110, 160, { color: '#ffffff', maxW: 1200 });
     edgeVignette(ctx, 1280, 720, 0.35);
   } },
