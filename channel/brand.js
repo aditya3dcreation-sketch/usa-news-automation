@@ -500,3 +500,18 @@ Object.assign(ASSETS, {
     edgeVignette(ctx, 1280, 720, 0.35);
   } },
 });
+
+// film 3, version B: the topic word itself
+Object.assign(ASSETS, {
+  thumb_overthinking2: { w: 1280, h: 720, draw(ctx) {
+    const bg = ctx.createLinearGradient(0, 0, 1280, 720);
+    bg.addColorStop(0, '#4a0b30'); bg.addColorStop(0.55, '#2a0a34'); bg.addColorStop(1, '#0d0a24');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, 1280, 720);
+    lightPool(ctx, 380, 450, 600, 'rgba(255,60,110,A)', 0.4);
+    noiseCloud(ctx, 370, 470, 300, 0.6, { eyes: 12, look: [900, 520], bigEye: 2.8 });
+    lightPool(ctx, 930, 600, 460, 'rgba(255,170,90,A)', 0.3);
+    bigFace(ctx, 950, 540, 0.98, { mood: 'shock', phone: false, light: 'rgba(255,90,120,1)', skin: ['#ffe2c4', '#f9d3ae', '#f6c08f'], edgeC: '#3a1f12', bags: 'rgba(110,30,90,.75)', shade: 0.05 });
+    thumbWord(ctx, 'OVERTHINKING.', 640, 110, 160, { color: '#ffffff', maxW: 1200 });
+    edgeVignette(ctx, 1280, 720, 0.35);
+  } },
+});

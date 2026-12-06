@@ -1,7 +1,7 @@
 # Upload kit — THOUGHTS AREN'T FACTS (film #3, overthinking)
 
 Video: `out/overthinking.mp4` (3:02, 1920×1080, 30 fps). Render: `node engine/render.js films/overthinking/film.js --out out/overthinking.mp4`
-Thumbnail: `channel/assets/thumb_overthinking.png` — "3:47 AM." (title se alag)
+Thumbnail: `channel/assets/thumb_overthinking2.png` — "OVERTHINKING." (main) · backup: `thumb_overthinking.png` — "3:47 AM."
 
 ## Title
 1. **Thoughts Aren't Facts.** ← recommended
