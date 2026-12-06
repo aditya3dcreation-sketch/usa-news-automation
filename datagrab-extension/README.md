@@ -38,6 +38,7 @@ lib/plan.js            Free limits + Lemon Squeezy license
 lib/config.js          ← price / checkout / limits yahan edit karo
 icons/make_icons.py    icons dobara banane ke liye
 test/                  local test pages (ZIP mein mat daalo)
+store-assets/          Web Store ke screenshots (1280×800) + promo tile (ZIP mein mat daalo)
 CHROMEWEBSTORE.md      store listing copy, permission justifications, checklist
 PRIVACY.md             privacy policy (kahin public host karo)
 ```
@@ -45,6 +46,12 @@ PRIVACY.md             privacy policy (kahin public host karo)
 ## Store par publish
 ```
 cd datagrab-extension
-zip -r ../datagrab-1.0.0.zip . -x "test/*" "icons/make_icons.py" "*.md"
+zip -r ../datagrab-1.0.0.zip . -x "test/*" "store-assets/*" "icons/make_icons.py" "*.md"
 ```
 Phir https://chrome.google.com/webstore/devconsole ($5 one-time fee) par upload karo. `CHROMEWEBSTORE.md` se sab text copy-paste karo.
+
+## Website (landing page)
+`../datagrab-site/` mein ready hai: `index.html` (landing page), `privacy.html` (Web Store ke liye privacy URL).
+1. `datagrab-site/site.js` mein 4 cheezein bharo: Chrome Web Store link, checkout link, support email, price.
+2. Free hosting: https://app.netlify.com/drop par `datagrab-site` folder drag-drop karo (ya GitHub Pages / Cloudflare Pages).
+3. Milne wala `.../privacy.html` link Web Store form ke "Privacy policy URL" mein daalo.

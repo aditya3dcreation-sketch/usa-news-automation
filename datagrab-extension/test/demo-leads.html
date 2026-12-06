@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Expo 2026 – Exhibitor Directory</title>
+<style>body{margin:0;font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1f2937;background:#fff}
+.top{background:#064e3b;color:#fff;padding:14px 32px;font-weight:700;font-size:18px}.wrap{padding:22px 32px}
+h1{margin:0 0 14px;font-size:22px}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #e5e7eb}
+th{background:#f0fdf4;font-size:13px;color:#065f46}a{color:#047857}</style></head><body>
+<div class="top">Expo 2026 · Bengaluru</div><div class="wrap"><h1>Exhibitor Directory</h1>
+<table><thead><tr><th>Company</th><th>Category</th><th>Contact</th><th>Email</th><th>City</th><th>Booth</th></tr></thead><tbody id="b"></tbody></table></div>
+<script>
+const rows=[['Nimbus Robotics','Automation','Priya Nair','priya@nimbus.example','Bengaluru','A-12'],['GreenLeaf Foods','FMCG','Arjun Mehta','arjun@greenleaf.example','Pune','B-04'],['Kaveri Textiles','Apparel','Sneha Rao','sneha@kaveri.example','Coimbatore','C-21'],['BluePeak SaaS','Software','Rohan Gupta','rohan@bluepeak.example','Hyderabad','A-07'],['SolarGrid India','Energy','Meera Iyer','meera@solargrid.example','Chennai','D-15'],['UrbanNest Homes','Real Estate','Vikram Shah','vikram@urbannest.example','Mumbai','B-18'],['MediCore Labs','Healthcare','Ananya Das','ananya@medicore.example','Kolkata','C-02'],['SwiftCart','E-commerce','Karan Malhotra','karan@swiftcart.example','Delhi','A-30'],['AquaPure Tech','Water','Divya Menon','divya@aquapure.example','Kochi','D-09'],['TerraBuild','Construction','Sahil Verma','sahil@terrabuild.example','Jaipur','B-11']];
+const b=document.getElementById('b');rows.forEach(r=>b.insertAdjacentHTML('beforeend',`<tr><td><a href="https://${r[0].toLowerCase().replace(/ /g,'')}.example">${r[0]}</a></td>${r.slice(1).map(x=>`<td>${x}</td>`).join('')}</tr>`));
+</script></body></html>

@@ -41,6 +41,18 @@
     return k + Math.min(root.querySelectorAll('img, a[href]').length, 6) * 0.5;
   };
 
+  // Text of an element with spaces between separate pieces (cells, spans).
+  const textPreview = (el, max = 80) => {
+    const parts = [];
+    let len = 0;
+    const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    while (w.nextNode() && len < max) {
+      const t = clean(w.currentNode.nodeValue);
+      if (t) { parts.push(t); len += t.length + 1; }
+    }
+    return parts.join(' ').slice(0, max);
+  };
+
   // ---------- Detection ----------
 
   function findTables() {
@@ -115,7 +127,7 @@
         index: i,
         type: c.type,
         count: c.items.length,
-        preview: clean(c.items[0].textContent).slice(0, 70),
+        preview: textPreview(c.items[0]),
       })),
     };
   }
@@ -156,7 +168,11 @@
         if (clean(el.alt)) push(`${path}|alt`, clean(el.alt));
       }
     };
-    const isInlineOnly = (el) => [...el.children].every((c) => INLINE.has(c.tagName) && isInlineOnly(c));
+    // Inline children without their own class (e.g. "₹<b>499</b>") belong to the
+    // same value; a classed child (e.g. <span class="old-price">) is its own field.
+    const isInlineOnly = (el) => [...el.children].every(
+      (c) => INLINE.has(c.tagName) && !c.getAttribute('class') && isInlineOnly(c),
+    );
 
     const walk = (node, path) => {
       for (const ch of node.childNodes) {

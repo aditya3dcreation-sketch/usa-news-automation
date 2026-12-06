@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Trailhead Outfitters – Running Shoes</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1f2937;background:#f8fafc}
+.top{background:#0f172a;color:#fff;padding:14px 32px;display:flex;align-items:center;gap:28px}
+.top b{font-size:18px}.top nav a{color:#cbd5e1;text-decoration:none;margin-right:18px}
+.wrap{padding:22px 32px}h1{margin:0 0 4px;font-size:22px}.sub{color:#64748b;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px}
+.ph{height:120px;border-radius:8px;margin-bottom:10px;display:flex;align-items:center;justify-content:center;font-size:44px}
+.card h3{margin:0 0 4px;font-size:14px}.price{font-weight:700;font-size:15px}.old{color:#94a3b8;text-decoration:line-through;font-weight:400;font-size:12px;margin-left:6px}
+.rating{color:#f59e0b;font-size:12px}.seller{color:#64748b;font-size:12px}.card a{color:inherit;text-decoration:none}
+</style></head><body>
+<div class="top"><b>Trailhead Outfitters</b><nav><a href="#">Men</a><a href="#">Women</a><a href="#">Kids</a><a href="#">Sale</a></nav></div>
+<div class="wrap"><h1>Running Shoes</h1><p class="sub">248 results</p><div class="grid" id="g"></div></div>
+<script>
+const names=['AeroStride 5','CloudPace Pro','TrailBlazer GTX','Velocity Knit','UrbanRun Lite','Summit Grip X','FlexFoam 3','Marathon Elite','SprintAir 2','RidgeRunner','PulseRun Max','ZenStep Comfort','HyperGlide 7','StreetFlex','PeakTrail 4','SwiftLine'];
+const brands=['Nordwind','Kestrel','Altura','Bravo Sports'];
+const colors=['#dbeafe','#fce7f3','#dcfce7','#fef3c7','#ede9fe','#ffedd5'];
+const g=document.getElementById('g');
+names.forEach((n,i)=>{const p=2499+i*350, o=Math.round(p*1.35/10)*10;
+g.insertAdjacentHTML('beforeend',`<div class="card"><a class="product-link" href="https://trailhead.example/p/${n.toLowerCase().replace(/ /g,'-')}">
+<div class="ph" style="background:linear-gradient(135deg,${colors[i%6]},#fff)"></div><h3 class="product-name">${n}</h3></a>
+<div class="price">₹${p.toLocaleString('en-IN')}<span class="old">₹${o.toLocaleString('en-IN')}</span></div>
+<div class="rating">${'★'.repeat(4)}${i%3?'★':'☆'} <span style="color:#64748b">(${(i*137)%900+40})</span></div>
+<div class="seller">${brands[i%4]}</div></div>`)});
+</script></body></html>

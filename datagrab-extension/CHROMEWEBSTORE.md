@@ -1,6 +1,6 @@
 # Chrome Web Store Listing — DataGrab
 
-> Last Updated: 2026-12-04
+> Last Updated: 2026-12-06
 
 ## Store Listing
 
@@ -40,10 +40,10 @@ Support: YOUR-SUPPORT-EMAIL
 | Asset | Dimensions | Status | Filename |
 |-------|-----------|--------|----------|
 | Store Icon | 128×128 PNG | ✅ Ready | icons/icon-128.png |
-| Screenshot 1 | 1280×800 | ⬜ Not created | Product page with highlighted cards + popup preview |
-| Screenshot 2 | 1280×800 | ⬜ Not created | Google Sheet after "Copy for Sheets" paste |
-| Screenshot 3 | 1280×800 | ⬜ Not created | HTML table export with column chips |
-| Small Promo Tile | 440×280 | ⬜ Not created | |
+| Screenshot 1 | 1280×800 | ✅ Ready | store-assets/screenshot-1.png (product page + popup) |
+| Screenshot 2 | 1280×800 | ✅ Ready | store-assets/screenshot-2.png (pasted into a spreadsheet) |
+| Screenshot 3 | 1280×800 | ✅ Ready | store-assets/screenshot-3.png (directory table → lead list) |
+| Small Promo Tile | 440×280 | ✅ Ready | store-assets/promo-tile-440x280.png |
 
 ## Permissions Justification
 
@@ -71,7 +71,7 @@ Support: YOUR-SUPPORT-EMAIL
 - [x] Data is NOT used for creditworthiness or lending purposes
 
 ## Privacy Policy
-**URL:** host `PRIVACY.md` publicly (GitHub Pages / Notion) and paste the link here.
+**URL:** `https://YOUR-SITE/privacy.html` — the landing page in `datagrab-site/` already includes it.
 
 ## Distribution
 Visibility: Public · Regions: All
@@ -82,10 +82,11 @@ Publisher Name: ______ · Contact Email: ______ · Support: ______
 ## Pre-publish checklist
 - [ ] `lib/config.js`: CHECKOUT_URL, PRODUCT_ID, PRICE_LABEL filled in
 - [ ] PRIVACY.md hosted, support email filled in
-- [ ] 1–3 screenshots at 1280×800
-- [ ] ZIP excludes test/, *.md, icons/make_icons.py
+- [x] 3 screenshots at 1280×800 + promo tile (store-assets/)
+- [ ] datagrab-site/site.js: Chrome Web Store link, checkout link, support email
+- [ ] ZIP excludes test/, store-assets/, *.md, icons/make_icons.py
 
 ## Version History
 | Version | Date | Notes |
 |---------|------|-------|
-| 1.0.0 | 2026-12-04 | First release: auto-detect lists/tables, CSV, copy for Sheets, JSON & auto-scroll (Pro), Lemon Squeezy licensing |
+| 1.0.0 | 2026-12-06 | First release: auto-detect lists/tables, CSV, copy for Sheets, JSON & auto-scroll (Pro), Lemon Squeezy licensing |
