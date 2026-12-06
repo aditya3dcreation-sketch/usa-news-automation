@@ -3,3 +3,7 @@ data/
 __pycache__/
 *.pyc
 .pytest_cache/
+films/*/out/video.mp4
+films/*/out/clips/
+films/*/out/narration.wav
+films/*/.tts/

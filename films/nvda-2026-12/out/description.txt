@@ -1,0 +1,24 @@
+Nvidia is 42% below its October high and trades at about 17 times earnings. On profit, it looks cheap. But in the quarter that ended in July 2026, it reported $59.7 billion of net income and collected only $24.1 billion of cash from operations. Customers owe it $63.1 billion, up 55% in one quarter, and 27% of its April-quarter profit came from gains on investments. On December 4, Nvidia told the SEC its quarterly report would be late.
+
+I go through four numbers that don't fit the cheap story, look back at Nvidia's 65% fall in 2022, and value the stock with a simple DCF in four scenarios: about $30 a share in a bust, $60 if growth stops, $112 in a base case and $165 in a bull case.
+
+Chapters
+0:00 The late notice
+1:15 The machine
+1:56 Number 1: The cash gap
+3:10 Number 2: Profit from investments
+4:21 Number 3: The balance sheet
+5:14 Number 4: The late filing
+6:06 We've seen this before
+6:55 What is Nvidia worth?
+8:21 Cheap or value trap?
+
+Sources
+- NVIDIA SEC filings: 10-Q filed Aug 26, 2026 and earlier 10-Q/10-K (via SEC XBRL), NT 10-Q filed Dec 4, 2026, 8-K filings of Nov 12 and Nov 23, 2026
+- Share prices: Yahoo Finance daily closes (split-adjusted)
+- Headlines: MarketWatch, Dec 4-5, 2026
+- Valuation: my own DCF model; the scenarios are assumptions, not forecasts
+
+Charts and graphics made for this video. Narration uses a synthetic (AI-generated) voice.
+
+Educational commentary, not personalized investment advice.

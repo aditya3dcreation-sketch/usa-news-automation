@@ -1,0 +1,976 @@
+{
+ "title": "Nvidia Is Down 42% From Its High. Cheap or a Value Trap?",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "data": {
+  "price": "price_nvda_5y.json"
+ },
+ "allowed_numbers": [
+  "7.8",
+  "6.4",
+  "4",
+  "6",
+  "20",
+  "56.6",
+  "100",
+  "27",
+  "2"
+ ],
+ "scenes": [
+  {
+   "say": "On December 4th, Nvidia sent the SEC a form most investors never see. Form 12b-25. Notification of late filing. In plain English: our quarterly report will not be ready on time.",
+   "visual": {
+    "type": "doc",
+    "fields": [
+     [
+      "Registrant",
+      "NVIDIA CORP"
+     ],
+     [
+      "Form type",
+      "NT 10-Q"
+     ],
+     [
+      "Filed",
+      "December 4, 2026"
+     ],
+     [
+      "SEC file no.",
+      "000-23985"
+     ]
+    ],
+    "note": "The quarterly report will not be filed on time.",
+    "source": "SEC EDGAR: NVIDIA NT 10-Q filed Dec 4, 2026 (accession 0001045810-26-000095)"
+   },
+   "chapter_label": null,
+   "chapter": "The late notice"
+  },
+  {
+   "say": "That day, the stock fell 7.8%, to $138.81. Chip stocks as a group fell 6.4% with it.",
+   "visual": {
+    "type": "line",
+    "series": "price",
+    "from": "2026-08-01",
+    "title": "Nvidia share price",
+    "red_from": "2026-10-06",
+    "draw": 3.5,
+    "markers": [
+     {
+      "date": "2026-12-04",
+      "label": "$138.81",
+      "c": "red",
+      "pos": "below"
+     }
+    ],
+    "source": "Yahoo Finance daily closes; PHLX Semiconductor Index"
+   },
+   "chapter_label": null
+  },
+  {
+   "say": "Two months earlier, on October 6th, Nvidia closed at $239.24. Since then, it has lost 42%. That's about $2.4 trillion of market value, gone.",
+   "visual": {
+    "type": "line",
+    "series": "price",
+    "from": "2026-08-01",
+    "title": "From the top",
+    "red_from": "2026-10-06",
+    "draw": 2.0,
+    "markers": [
+     {
+      "date": "2026-10-06",
+      "label": "$239.24 high",
+      "c": "amber"
+     },
+     {
+      "date": "2026-12-04",
+      "label": "-42%",
+      "c": "red",
+      "pos": "below"
+     }
+    ],
+    "source": "Yahoo Finance daily closes; market value = price x 24.1B shares (10-Q)"
+   },
+   "chapter_label": null
+  },
+  {
+   "say": "And here is the strange part. Measured by profit, Nvidia now trades at about 17 times earnings. That's the price of a slow, boring company. Nvidia's sales doubled in a single year.",
+   "visual": {
+    "type": "stat",
+    "kicker": "Price to earnings, last 4 quarters",
+    "value": "17x",
+    "c": "green",
+    "label": "Revenue up 106% from a year earlier",
+    "source": "Market value / net income, last 4 reported quarters (NVIDIA 10-Q, 10-K)"
+   },
+   "chapter_label": null
+  },
+  {
+   "say": "So which is it? The deal of the decade, or a value trap? I went through Nvidia's filings line by line, and I found four numbers that don't fit the cheap story. By the end, I'll show you what the stock is worth in four different futures, and the two numbers I'd watch next.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "NVIDIA",
+      "c": "white",
+      "size": 120,
+      "w": "black"
+     },
+     {
+      "t": "CHEAP?",
+      "c": "green",
+      "size": 150,
+      "w": "black"
+     },
+     {
+      "t": "OR VALUE TRAP?",
+      "c": "red",
+      "size": 150,
+      "w": "black"
+     }
+    ],
+    "stagger": 0.9
+   },
+   "chapter_label": null
+  },
+  {
+   "say": "First, let's be fair to Nvidia, because the business is extraordinary. In the quarter that ended in October 2024, it brought in $35.1 billion of revenue. In the quarter that ended in July 2026, $96.2 billion.",
+   "visual": {
+    "type": "bars",
+    "title": "Revenue per quarter",
+    "labels": [
+     "Oct '24",
+     "Jan '25",
+     "Apr '25",
+     "Jul '25",
+     "Oct '25",
+     "Jan '26",
+     "Apr '26",
+     "Jul '26"
+    ],
+    "values": [
+     35.1,
+     39.3,
+     44.1,
+     46.7,
+     57.0,
+     68.1,
+     81.6,
+     96.2
+    ],
+    "c": "green",
+    "highlight": [
+     0,
+     7
+    ],
+    "source": "NVIDIA 10-Q filed Aug 26, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "The machine",
+   "chapter": "The machine"
+  },
+  {
+   "say": "Over the last four reported quarters, revenue was $303 billion, and net income was $192.9 billion. Few companies have ever reported profit on that scale.",
+   "visual": {
+    "type": "stat",
+    "kicker": "Net income, last 4 reported quarters",
+    "value": "$192.9B",
+    "c": "green",
+    "label": "on $303 billion of revenue",
+    "source": "NVIDIA 10-Q filed Aug 26, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "The machine"
+  },
+  {
+   "say": "But profit on paper and cash in the bank are not the same thing. And this is where the story starts to change.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "Profit on paper",
+      "c": "white",
+      "size": 96
+     },
+     {
+      "t": "is not",
+      "c": "muted",
+      "size": 72,
+      "w": "semibold"
+     },
+     {
+      "t": "cash in the bank",
+      "c": "amber",
+      "size": 96
+     }
+    ]
+   },
+   "chapter_label": "The machine"
+  },
+  {
+   "say": "Number one: the cash gap. In the quarter that ended in July, Nvidia reported $59.7 billion of net income. But the cash that actually came in from running the business was only $24.1 billion.",
+   "visual": {
+    "type": "bars",
+    "title": "Net income vs. cash from operations",
+    "labels": [
+     "Oct '25",
+     "Jan '26",
+     "Apr '26",
+     "Jul '26"
+    ],
+    "series": [
+     {
+      "name": "Net income",
+      "values": [
+       31.9,
+       43.0,
+       58.3,
+       59.7
+      ],
+      "c": "green"
+     },
+     {
+      "name": "Operating cash flow",
+      "values": [
+       23.8,
+       36.2,
+       50.3,
+       24.1
+      ],
+      "c": "amber"
+     }
+    ],
+    "callout": "$59.7B profit, $24.1B cash",
+    "source": "NVIDIA 10-Q filed Aug 26, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "1. The cash gap",
+   "chapter": "Number 1: The cash gap"
+  },
+  {
+   "say": "The quarter before, operating cash flow was $50.3 billion. In three months, it fell by 52%, while profit held steady.",
+   "visual": {
+    "type": "stat",
+    "kicker": "Operating cash flow, quarter ended July 2026",
+    "value": "-52%",
+    "c": "red",
+    "label": "from $50.3 billion to $24.1 billion in one quarter",
+    "source": "NVIDIA 10-Q filed Aug 26, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "1. The cash gap"
+  },
+  {
+   "say": "So where did the money go? Look at this line: money customers owe Nvidia. A year ago, it was $27.8 billion. In April, $40.7 billion. By July, $63.1 billion. That's up 55% in a single quarter, while sales grew 18%.",
+   "visual": {
+    "type": "bars",
+    "title": "Money customers owe Nvidia (receivables)",
+    "labels": [
+     "Oct '24",
+     "Jan '25",
+     "Apr '25",
+     "Jul '25",
+     "Oct '25",
+     "Jan '26",
+     "Apr '26",
+     "Jul '26"
+    ],
+    "values": [
+     17.7,
+     23.1,
+     22.1,
+     27.8,
+     33.4,
+     38.5,
+     40.7,
+     63.1
+    ],
+    "c": "red",
+    "highlight": [
+     3,
+     6,
+     7
+    ],
+    "callout": "+55% in one quarter",
+    "source": "NVIDIA 10-Q filed Aug 26, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "1. The cash gap"
+  },
+  {
+   "say": "Another way to see it: Nvidia used to wait about 45 days to get paid. Now it waits about 60. Picture a shop that keeps selling more, but lets customers pay later and later. The sales look great. The cash register doesn't.",
+   "visual": {
+    "type": "stat",
+    "kicker": "Days to collect from customers",
+    "value": "45 → 60",
+    "c": "red",
+    "label": "receivables divided by quarterly revenue, times 91 days",
+    "source": "NVIDIA 10-Q filed Aug 26, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "1. The cash gap"
+  },
+  {
+   "say": "That doesn't mean customers won't pay. But it does mean Nvidia is carrying more of its customers' risk than it used to.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "Nvidia is carrying more",
+      "c": "white",
+      "size": 88
+     },
+     {
+      "t": "of its customers' risk",
+      "c": "red",
+      "size": 88
+     }
+    ]
+   },
+   "chapter_label": "1. The cash gap"
+  },
+  {
+   "say": "Number two: not all of the profit came from selling chips. In the quarter that ended in April, $15.9 billion of Nvidia's $58.3 billion of net income, 27%, was gains on investments. In July, another $7.8 billion.",
+   "visual": {
+    "type": "bars",
+    "title": "Gains on investments inside net income",
+    "labels": [
+     "Oct '24",
+     "Jan '25",
+     "Apr '25",
+     "Jul '25",
+     "Oct '25",
+     "Jan '26",
+     "Apr '26",
+     "Jul '26"
+    ],
+    "values": [
+     0.0,
+     0.7,
+     -0.2,
+     2.2,
+     1.4,
+     5.5,
+     15.9,
+     7.8
+    ],
+    "c": "amber",
+    "highlight": [
+     6,
+     7
+    ],
+    "callout": "27% of April-quarter profit",
+    "callout_c": "amber",
+    "source": "NVIDIA 10-Q filed Aug 26, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "2. Profit from investments",
+   "chapter": "Number 2: Profit from investments"
+  },
+  {
+   "say": "Nvidia has become a big investor. A year ago, it held $3.8 billion of stakes in private companies. By July, $47.9 billion. Add its stakes in listed companies, and the total is $90.7 billion.",
+   "visual": {
+    "type": "bars",
+    "title": "Nvidia's stakes in private companies",
+    "labels": [
+     "Oct '24",
+     "Jan '25",
+     "Apr '25",
+     "Jul '25",
+     "Oct '25",
+     "Jan '26",
+     "Apr '26",
+     "Jul '26"
+    ],
+    "values": [
+     2.2,
+     3.4,
+     3.2,
+     3.8,
+     8.2,
+     22.3,
+     42.3,
+     47.9
+    ],
+    "c": "blue",
+    "highlight": [
+     3,
+     7
+    ],
+    "callout": "$90.7B in all stakes",
+    "callout_c": "blue",
+    "source": "NVIDIA 10-Q filed Aug 26, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "2. Profit from investments"
+  },
+  {
+   "say": "Private companies don't have a market price. Under the accounting rules, Nvidia marks a stake up when that company raises money at a higher price. So far, those markups add up to $9.1 billion.",
+   "visual": {
+    "type": "stat",
+    "kicker": "Markups on private stakes so far",
+    "value": "$9.1B",
+    "c": "amber",
+    "label": "of value with no market price behind it",
+    "source": "NVIDIA 10-Q filed Aug 26, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "2. Profit from investments"
+  },
+  {
+   "say": "Here's the question every analyst asks. When a chip company invests in the AI build-out, how much of that money comes back as chip orders? The filings I've read don't answer that stake by stake. And that is exactly the problem.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "How much of that money",
+      "c": "white",
+      "size": 84
+     },
+     {
+      "t": "comes back as",
+      "c": "muted",
+      "size": 64,
+      "w": "semibold"
+     },
+     {
+      "t": "chip orders?",
+      "c": "amber",
+      "size": 110,
+      "w": "black"
+     }
+    ]
+   },
+   "chapter_label": "2. Profit from investments"
+  },
+  {
+   "say": "Number three: the balance sheet. For at least seven quarters in a row, Nvidia's long-term debt sat at $8.5 billion. Then, in one quarter, it jumped to $33.4 billion.",
+   "visual": {
+    "type": "bars",
+    "title": "Long-term debt",
+    "labels": [
+     "Oct '24",
+     "Jan '25",
+     "Apr '25",
+     "Jul '25",
+     "Oct '25",
+     "Jan '26",
+     "Apr '26",
+     "Jul '26"
+    ],
+    "values": [
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     33.4
+    ],
+    "c": "red",
+    "highlight": [
+     7
+    ],
+    "callout": "4x in one quarter",
+    "source": "NVIDIA 10-Q filed Aug 26, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "3. The balance sheet",
+   "chapter": "Number 3: The balance sheet"
+  },
+  {
+   "say": "At the same time, inventory, products and parts not yet sold, rose to $31.6 billion, more than double the $15.0 billion of a year earlier. And over the last four quarters, Nvidia spent $55.3 billion buying back its own shares.",
+   "visual": {
+    "type": "bars",
+    "title": "Inventory",
+    "labels": [
+     "Oct '24",
+     "Jan '25",
+     "Apr '25",
+     "Jul '25",
+     "Oct '25",
+     "Jan '26",
+     "Apr '26",
+     "Jul '26"
+    ],
+    "values": [
+     7.7,
+     10.1,
+     11.3,
+     15.0,
+     19.8,
+     21.4,
+     25.8,
+     31.6
+    ],
+    "c": "amber",
+    "highlight": [
+     3,
+     7
+    ],
+    "callout": "2x in a year",
+    "callout_c": "amber",
+    "source": "NVIDIA 10-Q filed Aug 26, 2026 and earlier 10-Q/10-K filings (SEC XBRL)"
+   },
+   "chapter_label": "3. The balance sheet"
+  },
+  {
+   "say": "None of these is a disaster on its own. Nvidia still has more cash and short-term investments, $56.6 billion, than long-term debt. But put them together, and you get a company working its balance sheet much harder than a year ago.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "Not a disaster.",
+      "c": "green",
+      "size": 96
+     },
+     {
+      "t": "But a balance sheet",
+      "c": "white",
+      "size": 84
+     },
+     {
+      "t": "working much harder.",
+      "c": "amber",
+      "size": 84
+     }
+    ]
+   },
+   "chapter_label": "3. The balance sheet"
+  },
+  {
+   "say": "Which brings us back to the late notice. A company files Form 12b-25 when it can't file its report on time. Sometimes the reason is boring. Sometimes it isn't. Either way, the newest full numbers, the ones in this video, are older than they should be. The last full report covers the quarter that ended in July.",
+   "visual": {
+    "type": "doc",
+    "fields": [
+     [
+      "Registrant",
+      "NVIDIA CORP"
+     ],
+     [
+      "Form type",
+      "NT 10-Q"
+     ],
+     [
+      "Filed",
+      "December 4, 2026"
+     ],
+     [
+      "Last 10-Q",
+      "Quarter ended Jul 26, 2026"
+     ]
+    ],
+    "note": "Newer audited numbers: not filed yet.",
+    "source": "SEC EDGAR: NVIDIA NT 10-Q filed Dec 4, 2026 (accession 0001045810-26-000095)"
+   },
+   "chapter_label": "4. The late filing",
+   "chapter": "Number 4: The late filing"
+  },
+  {
+   "say": "And it isn't happening in a quiet month. In November, Nvidia filed two notices about changes to its leadership. And this week, MarketWatch reported that Washington wants Jensen Huang out, and that in House testimony he said I do not recall more than 100 times.",
+   "visual": {
+    "type": "headlines",
+    "title": "This week's headlines",
+    "items": [
+     {
+      "t": "Nvidia's stock falls further as 10-Q filing is delayed",
+      "src": "MarketWatch · Dec 4"
+     },
+     {
+      "t": "Washington wants Jensen Huang out at Nvidia. Wall Street is betting he survives.",
+      "src": "MarketWatch · Dec 5"
+     },
+     {
+      "t": "Jensen Huang said 'I do not recall' more than 100 times in House testimony",
+      "src": "MarketWatch · Dec 5"
+     }
+    ],
+    "source": "MarketWatch; NVIDIA 8-K filings (Item 5.02) of Nov 12 and Nov 23, 2026"
+   },
+   "chapter_label": "4. The late filing"
+  },
+  {
+   "say": "I'm not going to guess what the report will say. But a late filing plus leadership changes is exactly when investors stop paying for the future, and start asking for proof.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "Investors stop paying",
+      "c": "white",
+      "size": 88
+     },
+     {
+      "t": "for the future",
+      "c": "white",
+      "size": 88
+     },
+     {
+      "t": "and start asking for proof.",
+      "c": "amber",
+      "size": 88
+     }
+    ]
+   },
+   "chapter_label": "4. The late filing"
+  },
+  {
+   "say": "If this feels familiar, it should. In December 2021, Nvidia closed at $32.43, adjusted for later share splits. Ten months later, it was $11.23. A 65% fall.",
+   "visual": {
+    "type": "line",
+    "series": "price",
+    "from": "2021-12-01",
+    "to": "2023-03-31",
+    "title": "Nvidia, 2021 to 2022",
+    "red_from": "2021-12-07",
+    "draw": 4.0,
+    "markers": [
+     {
+      "date": "2021-12-07",
+      "label": "$32.43",
+      "c": "amber"
+     },
+     {
+      "date": "2022-10-14",
+      "label": "$11.23  (-65%)",
+      "c": "red",
+      "pos": "below"
+     }
+    ],
+    "source": "Yahoo Finance daily closes (split-adjusted)"
+   },
+   "chapter_label": "We've seen this before",
+   "chapter": "We've seen this before"
+  },
+  {
+   "say": "Back then, gaming demand collapsed and crypto miners stopped buying. People called it the end of the story. Instead, it was the start. From that low, the stock rose more than 20 times to its peak in October.",
+   "visual": {
+    "type": "line",
+    "series": "price",
+    "from": "2021-12-01",
+    "title": "...and then",
+    "draw": 5.0,
+    "c": "green",
+    "markers": [
+     {
+      "date": "2022-10-14",
+      "label": "$11.23",
+      "c": "red",
+      "pos": "below"
+     },
+     {
+      "date": "2026-10-06",
+      "label": "$239.24",
+      "c": "green"
+     }
+    ],
+    "source": "Yahoo Finance daily closes (split-adjusted)"
+   },
+   "chapter_label": "We've seen this before"
+  },
+  {
+   "say": "The lesson from 2022 isn't buy every crash. It's that Nvidia's price follows one thing: whether its customers keep buying. In 2022, they stopped. Today, they're still buying. The question is whether they can keep paying.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "2022: customers stopped buying.",
+      "c": "muted",
+      "size": 72,
+      "w": "bold"
+     },
+     {
+      "t": "2026: they're still buying.",
+      "c": "white",
+      "size": 72,
+      "w": "bold"
+     },
+     {
+      "t": "Can they keep paying?",
+      "c": "amber",
+      "size": 104,
+      "w": "black"
+     }
+    ],
+    "stagger": 1.6
+   },
+   "chapter_label": "We've seen this before"
+  },
+  {
+   "say": "So let's put a number on it. I built a simple discounted cash flow model. It adds up the cash Nvidia could make over the next five years and beyond, and converts it into today's dollars. I use a 10% discount rate, and I start from the last four quarters of revenue, $303 billion.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "What is Nvidia worth?",
+      "c": "white",
+      "size": 110,
+      "w": "black"
+     },
+     {
+      "t": "Discounted cash flow · 10% discount rate",
+      "c": "muted",
+      "size": 48,
+      "w": "semibold"
+     },
+     {
+      "t": "Starting revenue: $303B (last 4 quarters)",
+      "c": "muted",
+      "size": 48,
+      "w": "semibold"
+     }
+    ],
+    "source": "Author's DCF model (assumptions, not data); inputs from NVIDIA SEC filings"
+   },
+   "chapter_label": "What is Nvidia worth?",
+   "chapter": "What is Nvidia worth?"
+  },
+  {
+   "say": "In a bust, where AI customers cut orders by about a third for a year, I get about $30 a share. If growth simply stops and revenue stays flat, about $60. If growth slows every year but stays positive, about $112. And if AI spending keeps climbing for five more years, about $165.",
+   "visual": {
+    "type": "table",
+    "title": "Value per share in four futures",
+    "columns": [
+     "Scenario",
+     "Revenue, next 5 years",
+     "Cash margin",
+     "Value / share"
+    ],
+    "widths": [
+     330,
+     700,
+     300,
+     370
+    ],
+    "big_col": 3,
+    "rows": [
+     {
+      "cells": [
+       "Bust",
+       "-35%, -10%, then +5% a year",
+       "30%",
+       "$30"
+      ],
+      "c": "red"
+     },
+     {
+      "cells": [
+       "Flat",
+       "No growth",
+       "40%",
+       "$60"
+      ],
+      "c": "amber"
+     },
+     {
+      "cells": [
+       "Base",
+       "+25%, +15%, +10%, +7%, +5%",
+       "40%",
+       "$112"
+      ],
+      "c": "white"
+     },
+     {
+      "cells": [
+       "Bull",
+       "+40%, +25%, +15%, +10%, +8%",
+       "45%",
+       "$165"
+      ],
+      "c": "green"
+     }
+    ],
+    "row_times": [
+     0.8,
+     5.2,
+     9.6,
+     13.8
+    ],
+    "price_line": "Today: $138.81",
+    "source": "Author's DCF model (assumptions, not data); inputs from NVIDIA SEC filings"
+   },
+   "chapter_label": "What is Nvidia worth?"
+  },
+  {
+   "say": "If you start instead from the latest quarter times four, every number moves up: $38, $76, $142, and $210. Even then, today's $138.81 sits right around the middle case.",
+   "visual": {
+    "type": "table",
+    "title": "Starting from the latest quarter x 4 ($385B)",
+    "columns": [
+     "Scenario",
+     "Value / share"
+    ],
+    "widths": [
+     700,
+     600
+    ],
+    "big_col": 1,
+    "rows": [
+     {
+      "cells": [
+       "Bust",
+       "$38"
+      ],
+      "c": "red"
+     },
+     {
+      "cells": [
+       "Flat",
+       "$76"
+      ],
+      "c": "amber"
+     },
+     {
+      "cells": [
+       "Base",
+       "$142"
+      ],
+      "c": "white"
+     },
+     {
+      "cells": [
+       "Bull",
+       "$210"
+      ],
+      "c": "green"
+     }
+    ],
+    "row_times": [
+     2.0,
+     2.8,
+     3.6,
+     4.4
+    ],
+    "price_line": "Today: $138.81 ≈ base case",
+    "source": "Author's DCF model (assumptions, not data); inputs from NVIDIA SEC filings"
+   },
+   "chapter_label": "What is Nvidia worth?"
+  },
+  {
+   "say": "Here's the cleanest way to say it. At $138.81, the market is assuming Nvidia's revenue grows about 18% a year for the next five years, with 40 cents of every sales dollar turning into free cash. That's not a crazy assumption. But it's not a bargain-bin price either.",
+   "visual": {
+    "type": "stat",
+    "kicker": "What today's price assumes",
+    "value": "+18% / yr",
+    "c": "amber",
+    "label": "revenue growth for 5 years, with a 40% free cash flow margin",
+    "source": "Author's DCF model (assumptions, not data); inputs from NVIDIA SEC filings (reverse DCF)"
+   },
+   "chapter_label": "What is Nvidia worth?"
+  },
+  {
+   "say": "So, is Nvidia cheap? On profit, yes. 17 times earnings. On cash, it's priced for strong growth. And if growth stops, the math points much lower.",
+   "visual": {
+    "type": "split",
+    "title": "Is Nvidia cheap?",
+    "left": {
+     "head": "On profit: YES",
+     "items": [
+      "17x earnings",
+      "Revenue up 106% in a year"
+     ]
+    },
+    "right": {
+     "head": "On cash: NO",
+     "items": [
+      "Price assumes ~18% growth a year",
+      "Flat growth: about $60 a share"
+     ]
+    },
+    "right_delay": 2.6
+   },
+   "chapter_label": "Cheap or value trap?",
+   "chapter": "Cheap or value trap?"
+  },
+  {
+   "say": "It's not a value trap in the classic sense, a dying business that only looks cheap. It's something more modern: a great business whose recent profit includes money it hasn't collected yet, and gains on companies it invested in.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "Not a classic value trap.",
+      "c": "white",
+      "size": 84
+     },
+     {
+      "t": "A great business with",
+      "c": "muted",
+      "size": 64,
+      "w": "semibold"
+     },
+     {
+      "t": "uncollected profit",
+      "c": "amber",
+      "size": 96,
+      "w": "black"
+     },
+     {
+      "t": "and investment gains.",
+      "c": "amber",
+      "size": 96,
+      "w": "black"
+     }
+    ],
+    "stagger": 1.2
+   },
+   "chapter_label": "Cheap or value trap?"
+  },
+  {
+   "say": "So here are the two numbers I'd watch when the late report finally arrives. One: days to get paid. It went from 45 to 60. If it keeps rising, the cash gap is getting worse. Two: how much of the profit comes from investment gains instead of selling chips. If that share grows, 17 times earnings is less cheap than it looks.",
+   "visual": {
+    "type": "list",
+    "title": "The 2 numbers I'd watch",
+    "items": [
+     {
+      "t": "Days to get paid: 45 → 60",
+      "sub": "If it keeps rising, the cash gap is getting worse."
+     },
+     {
+      "t": "Profit from investment gains: 27% in April",
+      "sub": "If that share grows, 17x earnings is less cheap than it looks."
+     }
+    ],
+    "item_times": [
+     1.0,
+     9.5
+    ]
+   },
+   "chapter_label": "Cheap or value trap?"
+  },
+  {
+   "say": "If you want me to run the same numbers on another company, tell me which one in the comments. This is educational commentary, not investment advice. See you in the next one.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "Which company next?",
+      "c": "white",
+      "size": 100,
+      "w": "black"
+     },
+     {
+      "t": "Tell me in the comments.",
+      "c": "amber",
+      "size": 64,
+      "w": "semibold"
+     },
+     {
+      "t": "Educational commentary, not investment advice.",
+      "c": "muted",
+      "size": 36,
+      "w": "medium"
+     }
+    ]
+   },
+   "chapter_label": null,
+   "hold": 1.0
+  }
+ ],
+ "thumbnail": {
+  "series": "price",
+  "from": "2026-03-01",
+  "lines": [
+   [
+    "NVIDIA:",
+    "black"
+   ],
+   [
+    "CHEAP OR TRAP?",
+    "red"
+   ]
+  ],
+  "badge": "-42%"
+ },
+ "description": "Nvidia is 42% below its October high and trades at about 17 times earnings. On profit, it looks cheap. But in the quarter that ended in July 2026, it reported $59.7 billion of net income and collected only $24.1 billion of cash from operations. Customers owe it $63.1 billion, up 55% in one quarter, and 27% of its April-quarter profit came from gains on investments. On December 4, Nvidia told the SEC its quarterly report would be late.\n\nI go through four numbers that don't fit the cheap story, look back at Nvidia's 65% fall in 2022, and value the stock with a simple DCF in four scenarios: about $30 a share in a bust, $60 if growth stops, $112 in a base case and $165 in a bull case.",
+ "description_footer": "Sources\n- NVIDIA SEC filings: 10-Q filed Aug 26, 2026 and earlier 10-Q/10-K (via SEC XBRL), NT 10-Q filed Dec 4, 2026, 8-K filings of Nov 12 and Nov 23, 2026\n- Share prices: Yahoo Finance daily closes (split-adjusted)\n- Headlines: MarketWatch, Dec 4-5, 2026\n- Valuation: my own DCF model; the scenarios are assumptions, not forecasts\n\nCharts and graphics made for this video. Narration uses a synthetic (AI-generated) voice.\n\nEducational commentary, not personalized investment advice."
+}

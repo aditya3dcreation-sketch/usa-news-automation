@@ -1,0 +1,1602 @@
+{
+  "ticker": "NVDA",
+  "company": "NVIDIA CORP",
+  "title": "Nvidia Is Down 43% From Its High. Cheap or a Value Trap?",
+  "generated": "2026-12-05T21:11:03.375729+00:00",
+  "facts": [
+    {
+      "id": "revenue_q",
+      "label": "Revenue, quarter ended 2026-07-26",
+      "value": 96.221,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "revenue_qoq",
+      "label": "Revenue change vs previous quarter",
+      "value": 17.896220057587463,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-05-20 (accession 0001045810-26-000052)",
+      "note": "signed"
+    },
+    {
+      "id": "revenue_yoy",
+      "label": "Revenue change vs a year earlier (2025-07-27)",
+      "value": 105.85114348672526,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": "signed"
+    },
+    {
+      "id": "revenue_ttm",
+      "label": "Revenue, last 4 reported quarters (2025-10-26 to 2026-07-26)",
+      "value": 302.969,
+      "unit": "$B",
+      "source": "sum of 4 quarters, latest 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "gross_profit_q",
+      "label": "Gross profit, quarter ended 2026-07-26",
+      "value": 72.142,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "gross_profit_qoq",
+      "label": "Gross profit change vs previous quarter",
+      "value": 17.961966741337875,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-05-20 (accession 0001045810-26-000052)",
+      "note": "signed"
+    },
+    {
+      "id": "gross_profit_yoy",
+      "label": "Gross profit change vs a year earlier (2025-07-27)",
+      "value": 113.10371311257495,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": "signed"
+    },
+    {
+      "id": "gross_profit_ttm",
+      "label": "Gross profit, last 4 reported quarters (2025-10-26 to 2026-07-26)",
+      "value": 226.241,
+      "unit": "$B",
+      "source": "sum of 4 quarters, latest 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "operating_income_q",
+      "label": "Operating income, quarter ended 2026-07-26",
+      "value": 63.734,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "operating_income_qoq",
+      "label": "Operating income change vs previous quarter",
+      "value": 19.04886431560071,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-05-20 (accession 0001045810-26-000052)",
+      "note": "signed"
+    },
+    {
+      "id": "operating_income_yoy",
+      "label": "Operating income change vs a year earlier (2025-07-27)",
+      "value": 124.0998593530239,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": "signed"
+    },
+    {
+      "id": "operating_income_ttm",
+      "label": "Operating income, last 4 reported quarters (2025-10-26 to 2026-07-26)",
+      "value": 197.579,
+      "unit": "$B",
+      "source": "sum of 4 quarters, latest 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "net_income_q",
+      "label": "Net income, quarter ended 2026-07-26",
+      "value": 59.688,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "net_income_qoq",
+      "label": "Net income change vs previous quarter",
+      "value": 2.343924143961873,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-05-20 (accession 0001045810-26-000052)",
+      "note": "signed"
+    },
+    {
+      "id": "net_income_yoy",
+      "label": "Net income change vs a year earlier (2025-07-27)",
+      "value": 125.90265687684506,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": "signed"
+    },
+    {
+      "id": "net_income_ttm",
+      "label": "Net income, last 4 reported quarters (2025-10-26 to 2026-07-26)",
+      "value": 192.879,
+      "unit": "$B",
+      "source": "sum of 4 quarters, latest 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "investment_gains_q",
+      "label": "Gains on investments (inside net income), quarter ended 2026-07-26",
+      "value": 7.771,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "investment_gains_qoq",
+      "label": "Gains on investments (inside net income) change vs previous quarter",
+      "value": -51.236194779116474,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-05-20 (accession 0001045810-26-000052)",
+      "note": "signed"
+    },
+    {
+      "id": "investment_gains_yoy",
+      "label": "Gains on investments (inside net income) change vs a year earlier (2025-07-27)",
+      "value": 245.83889630618603,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": "signed"
+    },
+    {
+      "id": "investment_gains_ttm",
+      "label": "Gains on investments (inside net income), last 4 reported quarters (2025-10-26 to 2026-07-26)",
+      "value": 30.552,
+      "unit": "$B",
+      "source": "sum of 4 quarters, latest 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "operating_cash_flow_q",
+      "label": "Operating cash flow, quarter ended 2026-07-26",
+      "value": 24.077,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "operating_cash_flow_qoq",
+      "label": "Operating cash flow change vs previous quarter",
+      "value": -52.17503575401239,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-05-20 (accession 0001045810-26-000052)",
+      "note": "signed"
+    },
+    {
+      "id": "operating_cash_flow_yoy",
+      "label": "Operating cash flow change vs a year earlier (2025-07-27)",
+      "value": 56.7002928734136,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": "signed"
+    },
+    {
+      "id": "operating_cash_flow_ttm",
+      "label": "Operating cash flow, last 4 reported quarters (2025-10-26 to 2026-07-26)",
+      "value": 134.36,
+      "unit": "$B",
+      "source": "sum of 4 quarters, latest 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "capex_q",
+      "label": "Capital spending, quarter ended 2026-07-26",
+      "value": 2.677,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "capex_qoq",
+      "label": "Capital spending change vs previous quarter",
+      "value": 52.36198064883324,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-05-20 (accession 0001045810-26-000052)",
+      "note": "signed"
+    },
+    {
+      "id": "capex_yoy",
+      "label": "Capital spending change vs a year earlier (2025-07-27)",
+      "value": 41.266490765171504,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": "signed"
+    },
+    {
+      "id": "capex_ttm",
+      "label": "Capital spending, last 4 reported quarters (2025-10-26 to 2026-07-26)",
+      "value": 7.354,
+      "unit": "$B",
+      "source": "sum of 4 quarters, latest 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "free_cash_flow_q",
+      "label": "Free cash flow, quarter ended 2026-07-26",
+      "value": 21.4,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "free_cash_flow_qoq",
+      "label": "Free cash flow change vs previous quarter",
+      "value": -55.95529668429826,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-05-20 (accession 0001045810-26-000052)",
+      "note": "signed"
+    },
+    {
+      "id": "free_cash_flow_yoy",
+      "label": "Free cash flow change vs a year earlier (2025-07-27)",
+      "value": 58.871566443949504,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": "signed"
+    },
+    {
+      "id": "free_cash_flow_ttm",
+      "label": "Free cash flow, last 4 reported quarters (2025-10-26 to 2026-07-26)",
+      "value": 127.006,
+      "unit": "$B",
+      "source": "sum of 4 quarters, latest 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "buybacks_q",
+      "label": "Share buybacks, quarter ended 2026-07-26",
+      "value": 19.732,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "buybacks_qoq",
+      "label": "Share buybacks change vs previous quarter",
+      "value": 2.1748135874067875,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-05-20 (accession 0001045810-26-000052)",
+      "note": "signed"
+    },
+    {
+      "id": "buybacks_yoy",
+      "label": "Share buybacks change vs a year earlier (2025-07-27)",
+      "value": 103.00411522633746,
+      "unit": "%",
+      "source": "computed from 10-Q filed 2026-08-26 (accession 0001045810-26-000075) and 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": "signed"
+    },
+    {
+      "id": "buybacks_ttm",
+      "label": "Share buybacks, last 4 reported quarters (2025-10-26 to 2026-07-26)",
+      "value": 55.315,
+      "unit": "$B",
+      "source": "sum of 4 quarters, latest 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "cash",
+      "label": "Cash at 2026-07-26",
+      "value": 22.443,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "cash_prev",
+      "label": "Cash at 2026-04-26",
+      "value": 13.237,
+      "unit": "$B",
+      "source": "10-Q filed 2026-05-20 (accession 0001045810-26-000052)",
+      "note": ""
+    },
+    {
+      "id": "cash_yago",
+      "label": "Cash at 2025-07-27",
+      "value": 11.639,
+      "unit": "$B",
+      "source": "10-Q filed 2025-08-27 (accession 0001045810-25-000209)",
+      "note": ""
+    },
+    {
+      "id": "short_term_investments",
+      "label": "Short-term investments at 2026-07-26",
+      "value": 34.143,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "short_term_investments_prev",
+      "label": "Short-term investments at 2026-04-26",
+      "value": 37.098,
+      "unit": "$B",
+      "source": "10-Q filed 2026-05-20 (accession 0001045810-26-000052)",
+      "note": ""
+    },
+    {
+      "id": "receivables",
+      "label": "Money customers owe (receivables) at 2026-07-26",
+      "value": 63.059,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "receivables_prev",
+      "label": "Money customers owe (receivables) at 2026-04-26",
+      "value": 40.71,
+      "unit": "$B",
+      "source": "10-Q filed 2026-05-20 (accession 0001045810-26-000052)",
+      "note": ""
+    },
+    {
+      "id": "receivables_yago",
+      "label": "Money customers owe (receivables) at 2025-07-27",
+      "value": 27.808,
+      "unit": "$B",
+      "source": "10-Q filed 2025-08-27 (accession 0001045810-25-000209)",
+      "note": ""
+    },
+    {
+      "id": "inventory",
+      "label": "Inventory at 2026-07-26",
+      "value": 31.575,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "inventory_prev",
+      "label": "Inventory at 2026-04-26",
+      "value": 25.797,
+      "unit": "$B",
+      "source": "10-Q filed 2026-05-20 (accession 0001045810-26-000052)",
+      "note": ""
+    },
+    {
+      "id": "inventory_yago",
+      "label": "Inventory at 2025-07-27",
+      "value": 14.962,
+      "unit": "$B",
+      "source": "10-Q filed 2025-08-27 (accession 0001045810-25-000209)",
+      "note": ""
+    },
+    {
+      "id": "long_term_debt",
+      "label": "Long-term debt at 2026-07-26",
+      "value": 33.366,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "long_term_debt_prev",
+      "label": "Long-term debt at 2026-04-26",
+      "value": 8.47,
+      "unit": "$B",
+      "source": "10-Q filed 2026-05-20 (accession 0001045810-26-000052)",
+      "note": ""
+    },
+    {
+      "id": "long_term_debt_yago",
+      "label": "Long-term debt at 2025-07-27",
+      "value": 8.466,
+      "unit": "$B",
+      "source": "10-Q filed 2025-08-27 (accession 0001045810-25-000209)",
+      "note": ""
+    },
+    {
+      "id": "equity_investments",
+      "label": "Stakes in listed companies (market value) at 2026-07-26",
+      "value": 42.783,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "equity_investments_prev",
+      "label": "Stakes in listed companies (market value) at 2026-04-26",
+      "value": 30.237,
+      "unit": "$B",
+      "source": "10-Q filed 2026-05-20 (accession 0001045810-26-000052)",
+      "note": ""
+    },
+    {
+      "id": "private_stakes",
+      "label": "Stakes in private companies (book value) at 2026-07-26",
+      "value": 47.898,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "private_stakes_prev",
+      "label": "Stakes in private companies (book value) at 2026-04-26",
+      "value": 42.336,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "private_stakes_yago",
+      "label": "Stakes in private companies (book value) at 2025-07-27",
+      "value": 3.799,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "private_markups",
+      "label": "Total markups on private stakes so far at 2026-07-26",
+      "value": 9.1,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "private_markups_prev",
+      "label": "Total markups on private stakes so far at 2026-04-26",
+      "value": 5.3,
+      "unit": "$B",
+      "source": "10-Q filed 2026-05-20 (accession 0001045810-26-000052)",
+      "note": ""
+    },
+    {
+      "id": "private_markups_yago",
+      "label": "Total markups on private stakes so far at 2025-07-27",
+      "value": 0.661,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "shares",
+      "label": "Shares outstanding at 2026-08-21",
+      "value": 24.1,
+      "unit": "B shares",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "price",
+      "label": "Share price (2026-12-04)",
+      "value": 138.81,
+      "unit": "$",
+      "source": "Yahoo Finance daily closes, as of 2026-12-04",
+      "note": ""
+    },
+    {
+      "id": "peak",
+      "label": "5-year closing high (2026-10-06)",
+      "value": 239.24000549316406,
+      "unit": "$",
+      "source": "Yahoo Finance daily closes, as of 2026-12-04",
+      "note": ""
+    },
+    {
+      "id": "drawdown",
+      "label": "Below the closing high",
+      "value": 41.97876742484596,
+      "unit": "%",
+      "source": "Yahoo Finance daily closes, as of 2026-12-04",
+      "note": ""
+    },
+    {
+      "id": "drawdown_intraday",
+      "label": "Below the 52-week intraday high ($243.37)",
+      "value": 42.96338907835806,
+      "unit": "%",
+      "source": "Yahoo Finance daily closes, as of 2026-12-04",
+      "note": ""
+    },
+    {
+      "id": "one_year",
+      "label": "Change over the last year",
+      "value": -24.30472444980826,
+      "unit": "%",
+      "source": "Yahoo Finance daily closes, as of 2026-12-04",
+      "note": "signed"
+    },
+    {
+      "id": "five_year",
+      "label": "Change since 2021-12-06",
+      "value": 362.13002952304095,
+      "unit": "%",
+      "source": "Yahoo Finance daily closes, as of 2026-12-04",
+      "note": "signed"
+    },
+    {
+      "id": "prior_crash",
+      "label": "Biggest earlier fall in 5 years: 2021-12-07 high to 2022-10-14 low",
+      "value": 65.37761470061383,
+      "unit": "%",
+      "source": "Yahoo Finance daily closes, as of 2026-12-04",
+      "note": "$32.43 to $11.23"
+    },
+    {
+      "id": "market_cap",
+      "label": "Market value (price x shares outstanding)",
+      "value": 3345.321,
+      "unit": "$B",
+      "source": "computed: Yahoo Finance daily closes, as of 2026-12-04; shares from 10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    },
+    {
+      "id": "value_lost",
+      "label": "Market value lost since the high (same share count)",
+      "value": 2420.363132385254,
+      "unit": "$B",
+      "source": "computed from the two prices above",
+      "note": ""
+    },
+    {
+      "id": "pe",
+      "label": "Price to earnings (last 4 quarters)",
+      "value": 17.34414321932403,
+      "unit": "x",
+      "source": "market value / Net income, last 4 reported quarters (2025-10-26 to 2026-07-26)",
+      "note": ""
+    },
+    {
+      "id": "ps",
+      "label": "Price to sales (last 4 quarters)",
+      "value": 11.041793054734972,
+      "unit": "x",
+      "source": "market value / Revenue, last 4 reported quarters (2025-10-26 to 2026-07-26)",
+      "note": ""
+    },
+    {
+      "id": "fcf_yield",
+      "label": "Free cash flow yield (FCF / market value)",
+      "value": 3.7965265515626156,
+      "unit": "%",
+      "source": "computed",
+      "note": ""
+    },
+    {
+      "id": "dso",
+      "label": "Days to collect from customers (2026-07-26)",
+      "value": 59.63738684902464,
+      "unit": "days",
+      "source": "receivables / quarterly revenue x 91",
+      "note": "previous quarter 45 days"
+    },
+    {
+      "id": "all_stakes",
+      "label": "All stakes in other companies at 2026-07-26 (listed + private)",
+      "value": 90.681,
+      "unit": "$B",
+      "source": "10-Q filed 2026-08-26 (accession 0001045810-26-000075)",
+      "note": ""
+    }
+  ],
+  "flags": [
+    "Customers owe a lot more: receivables +55% in one quarter vs revenue +18% (collection time 45 -> 60 days).",
+    "Long-term debt jumped from $8.5B to $33.4B in one quarter.",
+    "Stakes in listed companies grew from $12.9B (2026-01-25) to $42.8B (2026-07-26). Check whether these are customers (circular money).",
+    "Quarter ended 2026-04-26: $15.9B of the $58.3B net income (27%) was gains on investments, not from selling chips.",
+    "Quarter ended 2026-07-26: $7.8B of the $59.7B net income (13%) was gains on investments, not from selling chips.",
+    "Profit is not turning into cash: quarter ended 2026-07-26 net income $59.7B but operating cash flow only $24.1B.",
+    "$47.9B is in private companies with no market price; $9.1B of that value comes from NVIDIA marking them up.",
+    "NT 10-Q: quarterly report will be late (filed 2026-12-04). Read the reason in Part IV of the notice.",
+    "8-K: executive or director change (filed 2026-11-23).",
+    "8-K: executive or director change (filed 2026-11-12)."
+  ],
+  "gaps": [
+    "Latest financials in SEC data are for the quarter ended 2026-07-26. The next report is late (NT filed 2026-12-04); newer numbers exist only in the earnings press release (8-K item 2.02 exhibit 99.1), which is unaudited.",
+    "Filing documents not downloaded: rerun with --docs to read the notices and press releases.",
+    "Analyst consensus (number of analysts, average target, ratings): not collected yet, add by hand from a source you can cite.",
+    "Customer concentration and purchase commitments: read the latest 10-Q notes (concentration of revenue, commitments)."
+  ],
+  "quarters": {
+    "revenue": [
+      [
+        "2024-07-28",
+        30.04,
+        "10-Q filed 2025-08-27 (accession 0001045810-25-000209)"
+      ],
+      [
+        "2024-10-27",
+        35.082,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2025-01-26",
+        39.331,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2025-04-27",
+        44.062,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2025-07-27",
+        46.743,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2025-10-26",
+        57.006,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        68.127,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2026-04-26",
+        81.615,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        96.221,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "gross_profit": [
+      [
+        "2024-07-28",
+        22.574,
+        "10-Q filed 2025-08-27 (accession 0001045810-25-000209)"
+      ],
+      [
+        "2024-10-27",
+        26.156,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2025-01-26",
+        28.723,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2025-04-27",
+        26.668,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2025-07-27",
+        33.853,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2025-10-26",
+        41.849,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        51.093,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2026-04-26",
+        61.157,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        72.142,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "operating_income": [
+      [
+        "2024-07-28",
+        18.642,
+        "10-Q filed 2025-08-27 (accession 0001045810-25-000209)"
+      ],
+      [
+        "2024-10-27",
+        21.869,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2025-01-26",
+        24.034,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2025-04-27",
+        21.638,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2025-07-27",
+        28.44,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2025-10-26",
+        36.01,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        44.299,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2026-04-26",
+        53.536,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        63.734,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "net_income": [
+      [
+        "2024-07-28",
+        16.599,
+        "10-Q filed 2025-08-27 (accession 0001045810-25-000209)"
+      ],
+      [
+        "2024-10-27",
+        19.309,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2025-01-26",
+        22.091,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2025-04-27",
+        18.775,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2025-07-27",
+        26.422,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2025-10-26",
+        31.91,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        42.96,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2026-04-26",
+        58.321,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        59.688,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "rnd": [
+      [
+        "2024-07-28",
+        3.09,
+        "10-Q filed 2025-08-27 (accession 0001045810-25-000209)"
+      ],
+      [
+        "2024-10-27",
+        3.39,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2025-01-26",
+        3.714,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2025-04-27",
+        3.989,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2025-07-27",
+        4.291,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2025-10-26",
+        4.705,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        5.512,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2026-04-26",
+        6.321,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        7.054,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "operating_cash_flow": [
+      [
+        "2024-07-28",
+        14.488,
+        "10-Q filed 2025-08-27 (accession 0001045810-25-000209)"
+      ],
+      [
+        "2024-10-27",
+        17.627,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2025-01-26",
+        16.629,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2025-04-27",
+        27.414,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2025-07-27",
+        15.365,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2025-10-26",
+        23.751,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        36.188,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2026-04-26",
+        50.344,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        24.077,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "capex": [
+      [
+        "2024-07-28",
+        0.977,
+        "10-Q filed 2025-08-27 (accession 0001045810-25-000209)"
+      ],
+      [
+        "2024-10-27",
+        0.813,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2025-01-26",
+        1.077,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2025-04-27",
+        1.227,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2025-07-27",
+        1.895,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2025-10-26",
+        1.636,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        1.284,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2026-04-26",
+        1.757,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        2.677,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "buybacks": [
+      [
+        "2024-07-28",
+        7.158,
+        "10-Q filed 2025-08-27 (accession 0001045810-25-000209)"
+      ],
+      [
+        "2024-10-27",
+        10.997,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2025-01-26",
+        7.811,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2025-04-27",
+        14.095,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2025-07-27",
+        9.72,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2025-10-26",
+        12.456,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        3.815,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2026-04-26",
+        19.312,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        19.732,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "investment_gains": [
+      [
+        "2024-07-28",
+        0.195,
+        "10-Q filed 2025-08-27 (accession 0001045810-25-000209)"
+      ],
+      [
+        "2024-10-27",
+        0.038,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2025-01-26",
+        0.728,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2025-04-27",
+        -0.175,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2025-07-27",
+        2.247,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2025-10-26",
+        1.353,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        5.492,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2026-04-26",
+        15.936,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        7.771,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "cash": [
+      [
+        "2024-07-28",
+        8.563,
+        "10-Q filed 2024-08-28 (accession 0001045810-24-000264)"
+      ],
+      [
+        "2024-10-27",
+        9.107,
+        "10-Q filed 2024-11-20 (accession 0001045810-24-000316)"
+      ],
+      [
+        "2025-01-26",
+        8.589,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2025-04-27",
+        15.234,
+        "10-Q filed 2025-05-28 (accession 0001045810-25-000116)"
+      ],
+      [
+        "2025-07-27",
+        11.639,
+        "10-Q filed 2025-08-27 (accession 0001045810-25-000209)"
+      ],
+      [
+        "2025-10-26",
+        11.486,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        10.605,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2026-04-26",
+        13.237,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        22.443,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "short_term_investments": [
+      [
+        "2026-01-25",
+        39.065,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2026-04-26",
+        37.098,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        34.143,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "receivables": [
+      [
+        "2024-07-28",
+        14.132,
+        "10-Q filed 2024-08-28 (accession 0001045810-24-000264)"
+      ],
+      [
+        "2024-10-27",
+        17.693,
+        "10-Q filed 2024-11-20 (accession 0001045810-24-000316)"
+      ],
+      [
+        "2025-01-26",
+        23.065,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2025-04-27",
+        22.132,
+        "10-Q filed 2025-05-28 (accession 0001045810-25-000116)"
+      ],
+      [
+        "2025-07-27",
+        27.808,
+        "10-Q filed 2025-08-27 (accession 0001045810-25-000209)"
+      ],
+      [
+        "2025-10-26",
+        33.391,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        38.466,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2026-04-26",
+        40.71,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        63.059,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "inventory": [
+      [
+        "2024-07-28",
+        6.675,
+        "10-Q filed 2024-08-28 (accession 0001045810-24-000264)"
+      ],
+      [
+        "2024-10-27",
+        7.654,
+        "10-Q filed 2024-11-20 (accession 0001045810-24-000316)"
+      ],
+      [
+        "2025-01-26",
+        10.08,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2025-04-27",
+        11.333,
+        "10-Q filed 2025-05-28 (accession 0001045810-25-000116)"
+      ],
+      [
+        "2025-07-27",
+        14.962,
+        "10-Q filed 2025-08-27 (accession 0001045810-25-000209)"
+      ],
+      [
+        "2025-10-26",
+        19.784,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        21.403,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2026-04-26",
+        25.797,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        31.575,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "long_term_debt": [
+      [
+        "2024-07-28",
+        8.461,
+        "10-Q filed 2024-08-28 (accession 0001045810-24-000264)"
+      ],
+      [
+        "2024-10-27",
+        8.462,
+        "10-Q filed 2024-11-20 (accession 0001045810-24-000316)"
+      ],
+      [
+        "2025-01-26",
+        8.463,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2025-04-27",
+        8.464,
+        "10-Q filed 2025-05-28 (accession 0001045810-25-000116)"
+      ],
+      [
+        "2025-07-27",
+        8.466,
+        "10-Q filed 2025-08-27 (accession 0001045810-25-000209)"
+      ],
+      [
+        "2025-10-26",
+        8.467,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        8.468,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2026-04-26",
+        8.47,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        33.366,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "equity_investments": [
+      [
+        "2021-01-31",
+        0.0,
+        "10-Q filed 2021-08-20 (accession 0001045810-21-000131)"
+      ],
+      [
+        "2021-05-02",
+        0.133,
+        "10-Q filed 2021-05-26 (accession 0001045810-21-000064)"
+      ],
+      [
+        "2021-08-01",
+        0.128,
+        "10-Q filed 2021-08-20 (accession 0001045810-21-000131)"
+      ],
+      [
+        "2026-01-25",
+        12.886,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2026-04-26",
+        30.237,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        42.783,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "private_stakes": [
+      [
+        "2024-07-28",
+        1.819,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2024-10-27",
+        2.237,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2025-01-26",
+        3.387,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2025-04-27",
+        3.24,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2025-07-27",
+        3.799,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2025-10-26",
+        8.187,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        22.251,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2026-04-26",
+        42.336,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2026-07-26",
+        47.898,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "private_markups": [
+      [
+        "2024-07-28",
+        0.362,
+        "10-Q filed 2025-08-27 (accession 0001045810-25-000209)"
+      ],
+      [
+        "2024-10-27",
+        0.374,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2025-01-26",
+        1.1,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2025-04-27",
+        0.396,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2025-07-27",
+        0.661,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2025-10-26",
+        1.4,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        2.7,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2026-04-26",
+        5.3,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        9.1,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "total_assets": [
+      [
+        "2024-07-28",
+        85.227,
+        "10-Q filed 2024-08-28 (accession 0001045810-24-000264)"
+      ],
+      [
+        "2024-10-27",
+        96.013,
+        "10-Q filed 2024-11-20 (accession 0001045810-24-000316)"
+      ],
+      [
+        "2025-01-26",
+        111.601,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2025-04-27",
+        125.254,
+        "10-Q filed 2025-05-28 (accession 0001045810-25-000116)"
+      ],
+      [
+        "2025-07-27",
+        140.74,
+        "10-Q filed 2025-08-27 (accession 0001045810-25-000209)"
+      ],
+      [
+        "2025-10-26",
+        161.148,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        206.803,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2026-04-26",
+        259.474,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        320.272,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ],
+    "free_cash_flow": [
+      [
+        "2024-07-28",
+        13.511,
+        "10-Q filed 2025-08-27 (accession 0001045810-25-000209)"
+      ],
+      [
+        "2024-10-27",
+        16.814,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2025-01-26",
+        15.552,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2025-04-27",
+        26.187,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2025-07-27",
+        13.47,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ],
+      [
+        "2025-10-26",
+        22.115,
+        "10-Q filed 2025-11-19 (accession 0001045810-25-000230)"
+      ],
+      [
+        "2026-01-25",
+        34.904,
+        "10-K filed 2026-02-25 (accession 0001045810-26-000021)"
+      ],
+      [
+        "2026-04-26",
+        48.587,
+        "10-Q filed 2026-05-20 (accession 0001045810-26-000052)"
+      ],
+      [
+        "2026-07-26",
+        21.4,
+        "10-Q filed 2026-08-26 (accession 0001045810-26-000075)"
+      ]
+    ]
+  },
+  "filings": [
+    {
+      "form": "NT 10-Q",
+      "filed": "2026-12-04",
+      "period": "2026-12-04",
+      "accession": "0001045810-26-000095",
+      "primary_doc": "q3fy27nt10-q.htm",
+      "items": [],
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "text_file": null,
+      "exhibits": [],
+      "what": "NT 10-Q: quarterly report will be late"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-23",
+      "period": "2026-11-22",
+      "accession": "0001045810-26-000090",
+      "primary_doc": "nvda-20261122.htm",
+      "items": [
+        "5.02",
+        "9.01"
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+      "text_file": null,
+      "exhibits": [],
+      "what": "8-K: executive or director change"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-17",
+      "period": "2026-11-17",
+      "accession": "0001045810-26-000088",
+      "primary_doc": "nvda-20261117.htm",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+      "text_file": null,
+      "exhibits": [],
+      "what": "8-K: earnings results"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-12",
+      "period": "2026-11-11",
+      "accession": "0001045810-26-000082",
+      "primary_doc": "nvda-20261111.htm",
+      "items": [
+        "5.02",
+        "9.01"
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "text_file": null,
+      "exhibits": [],
+      "what": "8-K: executive or director change"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-09-03",
+      "period": "2026-09-02",
+      "accession": "0001045810-26-000078",
+      "primary_doc": "nvda-20260902.htm",
+      "items": [
+        "8.01"
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+      "text_file": null,
+      "exhibits": [],
+      "what": "8-K: other event"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-26",
+      "period": "2026-07-26",
+      "accession": "0001045810-26-000075",
+      "primary_doc": "nvda-20260726.htm",
+      "items": [],
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+      "text_file": null,
+      "exhibits": [],
+      "what": "10-Q: quarterly report"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-26",
+      "period": "2026-08-26",
+      "accession": "0001045810-26-000073",
+      "primary_doc": "nvda-20260826.htm",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/nvda-20260826.htm",
+      "text_file": null,
+      "exhibits": [],
+      "what": "8-K: earnings results"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-17",
+      "period": "2026-08-17",
+      "accession": "0001045810-26-000069",
+      "primary_doc": "nvda-20260817.htm",
+      "items": [
+        "1.01",
+        "2.03",
+        "7.01"
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm",
+      "text_file": null,
+      "exhibits": [],
+      "what": "8-K: major agreement signed, new debt, Reg FD disclosure"
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
+      "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+      "published": "2026-12-05T18:01:00+00:00",
+      "publisher": "MarketWatch Top Stories"
+    },
+    {
+      "title": "Washington wants Jensen Huang out at Nvidia. Wall Street is betting he survives.",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=24c84720-e749-4982-98d6-4b3abd9a51ec&mod=mw_rss_bulletins",
+      "published": "2026-12-05T17:00:17+00:00",
+      "publisher": "MarketWatch Bulletins"
+    },
+    {
+      "title": "Jensen Huang said \u2018I do not recall\u2019 more than 100 times in House testimony",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=2e745b4e-481a-48eb-8519-6f9fa8139bdb&mod=mw_rss_bulletins",
+      "published": "2026-12-05T00:45:59+00:00",
+      "publisher": "MarketWatch Bulletins"
+    },
+    {
+      "title": "Nvidia\u2019s stock falls further as 10-Q filing is delayed",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e1aa941f-1997-46bf-a383-ed815d8e6fc0&mod=mw_rss_bulletins",
+      "published": "2026-12-04T22:32:50+00:00",
+      "publisher": "MarketWatch Bulletins"
+    }
+  ]
+}

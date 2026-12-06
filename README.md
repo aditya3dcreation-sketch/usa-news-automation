@@ -10,8 +10,25 @@ The format it follows is written up in
 | 2. Research pack | **done** (`research/`) |
 | 2b. Read filings (late-filing reason, press release) | next |
 | 3. DCF engine | **done** (`python -m research.dcf NVDA`, scenarios in `research/assumptions/`) |
-| 4. Script writer + fact checker | |
-| 5. Voiceover, visuals, thumbnail, upload | |
+| 4. Script + number fact check | **done** (`films/<name>/script.json`, checked by `film.build`) |
+| 5. Voiceover, visuals, thumbnail | **done** (`python -m film.build films/nvda-2026-12`) |
+| 6. Upload | next |
+
+## Film builder
+
+```bash
+pip install pillow numpy num2words kokoro-onnx soundfile
+# voice model (Apache-2.0) from Hugging Face into /home/user/models:
+#   https://huggingface.co/fastrtc/kokoro-onnx  ->  kokoro-v1.0.onnx, voices-v1.0.bin
+python -m film.build films/nvda-2026-12 --check     # fact check only
+python -m film.build films/nvda-2026-12             # full 1080p video
+```
+
+A film is a folder with `script.json` (each scene: narration + visual) and its data files. The builder
+checks every number in the narration against the fact sheet and DCF, voices each scene with Kokoro (runs
+locally), renders charts, SEC form cards, headline cards and tables with Pillow, and writes
+`out/video.mp4`, `subtitles.srt`, `thumbnail.png`, `description.txt` (with chapters) and `factcheck.txt`.
+Scene types are in `film/engine.py`.
 
 ## Research pack
 
