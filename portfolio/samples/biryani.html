@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zafraan Biryani Kitchen — Demo</title>
+<meta name="claude:search" content="A demo restaurant website for an imaginary Hyderabadi biryani kitchen. It shows a menu with prices, today's specials, timings, location and a WhatsApp order builder. Deep maroon and saffron with a drawn handi of biryani.">
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: warm, hungry, proud of old-city cooking.
+IDEA: a handi lid lifted off a pot of dum biryani.
+PICTURE: big copper handi with saffron rice and steam.
+COLOUR and TYPE: maroon #3a0d0d, saffron #f6c453, copper #c8743a; Yatra One + Mukta.
+LAYOUT: hero, menu tabs, order builder, timings and location, footer.
+*/
+:root{color-scheme:dark;--bg:#2a0909;--ink:#fff3dc;--mute:#e0c39a;--saf:#f6c453;--cop:#c8743a;--card:#3a0f0f;--line:#5a1e1e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Yatra One",serif;font-weight:400;line-height:1.08;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(36px,6vw,58px);color:var(--saf)}h2{font-size:clamp(28px,4vw,40px);color:var(--saf)}h3{font-size:21px}
+.demo{background:var(--saf);color:#2a0909;text-align:center;font-size:14px;padding:6px 12px}.demo a{color:inherit;font-weight:600}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:14px max(5vw,16px)}
+nav b{font-family:"Yatra One";font-size:24px;color:var(--saf)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
+.hero p{color:var(--mute);font-size:19px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:#25d366;color:#08300f;font:600 17px Mukta,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--saf);border:2px solid var(--saf)}
+.btn:focus-visible,button:focus-visible{outline:3px solid var(--saf);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+svg{width:100%;height:auto;display:block}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.tabs button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 16px Mukta,sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--saf);color:#2a0909;border-color:var(--saf)}
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px dashed var(--line)}
+.item small{display:block;color:var(--mute);font-size:14px}
+.item .p{white-space:nowrap;font-weight:600;color:var(--saf)}
+.add{width:44px;height:44px;border-radius:50%;border:1px solid var(--saf);background:transparent;color:var(--saf);font-size:22px;cursor:pointer}
+.veg{color:#7fd17f;font-size:13px}.nv{color:#ff8a7a;font-size:13px}
+.order{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:24px}
+.order ul{list-style:none;padding:0;margin:0 0 10px}.order li{display:flex;justify-content:space-between;gap:10px;padding:4px 0}
+.total{font-size:20px;font-weight:600;text-align:right}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.box p{margin:0;color:var(--mute)}
+footer{padding:22px max(5vw,16px);color:var(--mute);font-size:15px;border-top:1px solid var(--line)}
+#msg{white-space:pre-wrap;background:#1d0606;border-radius:10px;padding:12px;margin-top:10px;display:none}
+@media(max-width:700px){.hero,.menu,.info{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.steam{animation:rise 3s ease-in-out infinite}.steam:nth-child(2){animation-delay:1s}.steam:nth-child(3){animation-delay:2s}@keyframes rise{0%{opacity:0;transform:translateY(10px)}50%{opacity:.8}100%{opacity:0;transform:translateY(-20px)}}}
+</style>
+</head>
+<body>
+<div class="demo">Demo website for an imaginary restaurant · designed by <a href="../index.html">Ashok Bishnoi</a></div>
+<nav><b>Zafraan</b><a class="btn ghost" href="#menu">See menu</a></nav>
+
+<header class="band"><div class="wrap hero">
+  <div>
+    <h1>Slow-cooked dum biryani, the old-city way.</h1>
+    <p>Basmati rice, saffron and tender meat sealed in a handi and cooked on slow fire for hours. Dine in, take away, or order on WhatsApp — Tolichowki, Hyderabad.</p>
+    <div class="row"><a class="btn" href="#order">Order on WhatsApp</a><a class="btn ghost" href="#visit">Timings & location</a></div>
+  </div>
+  <svg viewBox="0 0 420 340" role="img" aria-label="A copper handi of saffron biryani with steam rising">
+    <defs><radialGradient id="pot" cx=".35" cy=".35"><stop offset="0" stop-color="#f0a46a"/><stop offset="1" stop-color="#7c3a17"/></radialGradient>
+    <radialGradient id="rice" cx=".5" cy=".4"><stop offset="0" stop-color="#fff4cf"/><stop offset=".6" stop-color="#f6c453"/><stop offset="1" stop-color="#d88a1c"/></radialGradient></defs>
+    <circle cx="210" cy="180" r="160" fill="#3a0f0f"/>
+    <g fill="none" stroke="#f6dca0" stroke-width="6" stroke-linecap="round"><path class="steam" d="M160 90c-14-20 14-30 0-52"/><path class="steam" d="M210 80c-14-20 14-30 0-52"/><path class="steam" d="M260 90c-14-20 14-30 0-52"/></g>
+    <ellipse cx="210" cy="300" rx="150" ry="18" fill="#1a0505"/>
+    <path d="M70 150c0 90 50 150 140 150s140-60 140-150z" fill="url(#pot)"/>
+    <ellipse cx="210" cy="150" rx="146" ry="34" fill="#9b4a1f"/>
+    <ellipse cx="210" cy="146" rx="130" ry="26" fill="url(#rice)"/>
+    <g fill="#fff"><circle cx="160" cy="140" r="4"/><circle cx="200" cy="134" r="3"/><circle cx="250" cy="146" r="4"/><circle cx="230" cy="136" r="3"/></g>
+    <g fill="#5b8f2a"><path d="M180 142l10-8 4 10z"/><path d="M240 140l10-6 2 10z"/></g>
+    <path d="M70 200h280" stroke="#f6c453" stroke-width="4" opacity=".6"/>
+    <path d="M60 170c-30 0-30 30 0 30M360 170c30 0 30 30 0 30" fill="none" stroke="#7c3a17" stroke-width="10"/>
+  </svg>
+</div></header>
+
+<section class="band" id="menu" style="background:var(--card)"><div class="wrap">
+  <h2>Menu</h2>
+  <div class="tabs" id="tabs"></div>
+  <div class="menu" id="list"></div>
+</div></section>
+
+<section class="band" id="order"><div class="wrap">
+  <h2>Build your WhatsApp order</h2>
+  <p style="color:var(--mute)">Tap + on any dish in the menu. Your order appears here, ready to send.</p>
+  <div class="order">
+    <ul id="cart"><li style="color:var(--mute)">No items yet.</li></ul>
+    <div class="total" id="tot">₹0</div>
+    <div class="row"><button class="btn" id="send">Prepare WhatsApp message</button><button class="btn ghost" id="clr">Clear</button></div>
+    <div id="msg" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="band" id="visit" style="background:var(--card)"><div class="wrap">
+  <h2>Visit us</h2>
+  <div class="info">
+    <div class="box"><h3>Timings</h3><p>Every day, 12:00 pm – 11:30 pm<br>Biryani fresh from the handi at 1 pm and 8 pm</p></div>
+    <div class="box"><h3>Location</h3><p>Tolichowki main road, Hyderabad<br>(demo address)</p></div>
+    <div class="box"><h3>Call / WhatsApp</h3><p>Restaurant number goes here</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Zafraan Biryani Kitchen is an imaginary restaurant. Website designed by <a href="../index.html" style="color:var(--saf)">Ashok Bishnoi</a>, Hyderabad.</div></footer>
+
+<script>
+{
+  const M={
+    'Biryani':[['Chicken Dum Biryani','Full plate, with mirchi ka salan & raita',280,0],['Mutton Dum Biryani','Kacchi style, slow cooked',380,0],['Veg Dum Biryani','Seasonal vegetables, paneer',220,1],['Egg Biryani','Two boiled eggs, masala rice',200,0],['Family Pack (Chicken)','Serves 4',999,0]],
+    'Starters':[['Chicken 65','Hyderabadi classic',240,0],['Apollo Fish','Spicy boneless fish',290,0],['Paneer 65','Crispy, curry-leaf tadka',220,1]],
+    'Curries & Breads':[['Mutton Haleem','Seasonal',260,0],['Butter Chicken','With rumali roti',300,0],['Rumali Roti','Per piece',25,1]],
+    'Desserts':[['Double ka Meetha','Bread pudding, dry fruits',110,1],['Qubani ka Meetha','Apricot dessert with cream',140,1],['Irani Chai','Per cup',30,1]]
+  };
+  const cart={};const tabs=document.getElementById('tabs'),list=document.getElementById('list');
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const show=k=>{
+    tabs.innerHTML=Object.keys(M).map(t=>`<button aria-pressed="${t===k}" data-t="${esc(t)}">${esc(t)}</button>`).join('');
+    list.innerHTML=M[k].map(([n,d,p,v],i)=>`<div class="item"><div><b>${esc(n)}</b> <span class="${v?'veg':'nv'}">${v?'● veg':'● non-veg'}</span><small>${esc(d)}</small></div><span class="p">₹${p}</span><button class="add" aria-label="Add ${esc(n)}" data-k="${esc(k)}" data-i="${i}">+</button></div>`).join('');
+  };
+  const draw=()=>{
+    const e=Object.entries(cart);let t=0;
+    document.getElementById('cart').innerHTML=e.length?e.map(([n,[q,p]])=>{t+=q*p;return `<li><span>${q} × ${esc(n)}</span><span>₹${q*p}</span></li>`}).join(''):'<li style="color:var(--mute)">No items yet.</li>';
+    document.getElementById('tot').textContent='₹'+t.toLocaleString('en-IN');return t;
+  };
+  tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.t)});
+  list.addEventListener('click',e=>{const b=e.target.closest('.add');if(!b)return;const [n,,p]=M[b.dataset.k][b.dataset.i];cart[n]=[(cart[n]?.[0]||0)+1,p];draw();b.textContent='✓';setTimeout(()=>b.textContent='+',700)});
+  document.getElementById('clr').addEventListener('click',()=>{for(const k in cart)delete cart[k];draw();document.getElementById('msg').style.display='none'});
+  document.getElementById('send').addEventListener('click',()=>{const t=draw(),m=document.getElementById('msg');m.style.display='block';m.textContent=t?'Hi Zafraan, I would like to order:\n'+Object.entries(cart).map(([n,[q]])=>`${q} × ${n}`).join('\n')+`\nTotal: ₹${t}`:'Add some dishes from the menu first.'});
+  show('Biryani');
+}
+</script>
+</body>
+</html>

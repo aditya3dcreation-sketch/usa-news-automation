@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sopaan Academy — Demo</title>
+<meta name="claude:search" content="A demo coaching centre website for an imaginary tuition academy in Hyderabad. Parents see courses, batch timings, fees and can request a free demo class. Royal blue and marigold with a drawn staircase of books leading to a graduation cap.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: trustworthy, encouraging, clear for parents.
+IDEA: sopaan means steps — a staircase of books climbing to success.
+PICTURE: stacked books as stairs, a student climbing, cap at the top.
+COLOUR and TYPE: white, royal blue #1d3a8a, marigold #f2a516; Poppins + Mukta.
+LAYOUT: hero, course cards, batch timetable, fees, demo-class form, footer.
+*/
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1426);--ink:light-dark(#111a33,#eef1fb);--mute:light-dark(#525d78,#aab3cc);--bl:light-dark(#1d3a8a,#7f9cf0);--mg:#f2a516;--card:light-dark(#f2f5fd,#18203a);--line:light-dark(#dbe2f5,#2a3456)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Poppins,sans-serif;line-height:1.1;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(26px,3.6vw,36px)}h3{font-size:20px}
+.demo{background:var(--mg);color:#111a33;text-align:center;font-size:14px;padding:6px 12px}.demo a{color:inherit;font-weight:600}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:14px max(5vw,16px)}
+nav b{font-family:Poppins;font-size:22px;color:var(--bl)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
+.hero p{color:var(--mute);font-size:19px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;background:var(--mg);color:#111a33;font:600 17px Mukta,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--bl);border:2px solid var(--bl)}
+.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--bl);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+svg{width:100%;height:auto;display:block}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;color:var(--mute)}.facts b{color:var(--ink)}
+.c4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card p{margin:0;color:var(--mute)}.card .fee{margin-top:10px;font-weight:600;white-space:nowrap;color:var(--bl)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{font-size:14px;color:var(--mute)}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;background:var(--card);border:1px solid var(--line)}
+.pill.few{background:#fff1d6;color:#7a4b00;border-color:#f2c46a}
+form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 18px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+label{font-weight:600;margin-top:10px;display:block}
+input,select{width:100%;font:16px Mukta,sans-serif;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+.full{grid-column:1/-1}
+#out{white-space:pre-wrap;border:1px dashed var(--bl);border-radius:10px;padding:12px;display:none}
+footer{padding:22px max(5vw,16px);color:var(--mute);font-size:15px;border-top:1px solid var(--line)}
+@media(max-width:900px){.c4{grid-template-columns:repeat(2,minmax(0,1fr))}form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.hero,.c4,form{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.climb{animation:up 2.4s ease-in-out infinite alternate}@keyframes up{from{transform:translate(0,0)}to{transform:translate(8px,-6px)}}}
+</style>
+</head>
+<body>
+<div class="demo">Demo website for an imaginary coaching centre · designed by <a href="../index.html">Ashok Bishnoi</a></div>
+<nav><b>Sopaan Academy</b><a class="btn" href="#demo">Free demo class</a></nav>
+
+<header class="band"><div class="wrap hero">
+  <div>
+    <h1>One step at a time, to the marks your child deserves.</h1>
+    <p>Maths and Science coaching for Classes 6–10 (CBSE & State Board) and foundation for JEE/NEET. Small batches of 15, weekly tests, and monthly updates for parents — Dilsukhnagar, Hyderabad.</p>
+    <div class="row"><a class="btn" href="#demo">Book a free demo class</a><a class="btn ghost" href="#batches">See batch timings</a></div>
+    <div class="facts"><span><b>15</b> students per batch</span><span><b>Weekly</b> tests</span><span><b>Monthly</b> parent meeting</span></div>
+  </div>
+  <svg viewBox="0 0 420 340" role="img" aria-label="A staircase made of books with a student climbing toward a graduation cap">
+    <rect width="420" height="340" rx="24" fill="#e8eeff"/>
+    <g>
+      <rect x="40" y="270" width="340" height="40" rx="4" fill="#1d3a8a"/><rect x="40" y="270" width="340" height="8" fill="#2c4ea8"/>
+      <rect x="110" y="225" width="270" height="45" rx="4" fill="#f2a516"/><rect x="110" y="225" width="270" height="8" fill="#ffc24a"/>
+      <rect x="180" y="180" width="200" height="45" rx="4" fill="#d6246e"/><rect x="180" y="180" width="200" height="8" fill="#e8558f"/>
+      <rect x="250" y="135" width="130" height="45" rx="4" fill="#12a3a8"/><rect x="250" y="135" width="130" height="8" fill="#3cc2c6"/>
+      <g fill="#fff" opacity=".6"><rect x="48" y="286" width="60" height="4"/><rect x="118" y="241" width="60" height="4"/><rect x="188" y="196" width="60" height="4"/><rect x="258" y="151" width="60" height="4"/></g>
+    </g>
+    <g transform="translate(320 70)"><path d="M0 30l40-18 40 18-40 18z" fill="#111a33"/><path d="M20 40v18c0 8 40 8 40 0V40" fill="#111a33"/><path d="M76 32v26" stroke="#f2a516" stroke-width="4"/><circle cx="76" cy="60" r="5" fill="#f2a516"/></g>
+    <g transform="translate(196 116)"><g class="climb"><circle cx="20" cy="12" r="12" fill="#8a5a3c"/><path d="M8 26h24l4 30H4z" fill="#f2a516"/><path d="M10 56l-6 8M30 56l10 8" stroke="#111a33" stroke-width="6" stroke-linecap="round"/><rect x="28" y="30" width="16" height="20" rx="2" fill="#1d3a8a"/></g></g>
+  </svg>
+</div></header>
+
+<section class="band" style="background:var(--card)"><div class="wrap">
+  <h2>Courses</h2>
+  <div class="c4" id="courses"></div>
+</div></section>
+
+<section class="band" id="batches"><div class="wrap">
+  <h2>Batch timings</h2>
+  <div class="scroll"><table><thead><tr><th>Class</th><th>Subject</th><th>Days</th><th>Time</th><th>Seats</th></tr></thead><tbody id="bt"></tbody></table></div>
+  <p style="color:var(--mute);font-size:14px">Timings and fees are for this demo only.</p>
+</div></section>
+
+<section class="band" id="demo" style="background:var(--card)"><div class="wrap">
+  <h2>Book a free demo class</h2>
+  <form id="f">
+    <div><label for="p">Parent's name</label><input id="p" required></div>
+    <div><label for="s">Student's name</label><input id="s" required></div>
+    <div><label for="c">Class</label><select id="c"><option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 10</option><option>JEE/NEET Foundation</option></select></div>
+    <div class="full row"><button class="btn" type="submit">Prepare request message</button></div>
+    <div class="full" id="out" aria-live="polite"></div>
+  </form>
+</div></section>
+
+<footer><div class="wrap">Sopaan Academy is an imaginary coaching centre. Website designed by <a href="../index.html" style="color:var(--bl)">Ashok Bishnoi</a>, Hyderabad.</div></footer>
+
+<script>
+{
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const C=[['Classes 6–8','Maths & Science basics, homework help, concept videos.','₹1,800 / month'],['Class 9','Strong foundation for board year, chapter tests.','₹2,200 / month'],['Class 10 Boards','Full syllabus, 5 mock board exams, revision camp.','₹2,800 / month'],['JEE / NEET Foundation','Physics, Chemistry, Maths/Biology for Classes 8–10.','₹3,500 / month']];
+  const B=[['Class 6–8','Maths','Mon · Wed · Fri','5:00 – 6:00 pm',6],['Class 6–8','Science','Tue · Thu · Sat','5:00 – 6:00 pm',4],['Class 9','Maths + Science','Mon – Fri','6:15 – 7:30 pm',3],['Class 10','Maths + Science','Mon – Sat','7:30 – 9:00 pm',2],['Foundation','PCM / PCB','Sat · Sun','10:00 am – 1:00 pm',8]];
+  document.getElementById('courses').innerHTML=C.map(([t,d,f])=>`<div class="card"><h3>${esc(t)}</h3><p>${esc(d)}</p><div class="fee">${esc(f)}</div></div>`).join('');
+  document.getElementById('bt').innerHTML=B.map(([c,s,d,t,n])=>`<tr><td>${esc(c)}</td><td>${esc(s)}</td><td>${esc(d)}</td><td>${esc(t)}</td><td><span class="pill ${n<=3?'few':''}">${n} left</span></td></tr>`).join('');
+  document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const v=id=>document.getElementById(id).value;const o=document.getElementById('out');o.style.display='block';o.textContent=`Hello Sopaan Academy, I am ${v('p')}. I'd like a free demo class for ${v('s')} (${v('c')}).\n\nSend this message on WhatsApp to confirm a time.`});
+}
+</script>
+</body>
+</html>

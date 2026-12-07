@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashok Bishnoi — Websites for Local Businesses</title>
+<meta name="claude:search" content="A portfolio website for a Hyderabad web designer who builds simple websites for local shops, salons, restaurants and coaching centres. Visitors see sample work, clear price packages, how the process works and how to get in touch. Bright bangle-pink and turquoise poster style with a drawn street of shopfronts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: friendly, direct, local — a neighbour who builds websites, not an agency.
+IDEA: a street of Hyderabad shopfronts, each one getting its own signboard online.
+PICTURE: drawn row of shops (biryani, salon, coaching) with phones showing their sites.
+COLOUR and TYPE: white ground, ink #16121c, bangle pink #d6246e, turquoise #12a3a8; Baloo 2 + Mukta.
+LAYOUT: hero with street picture, work cards, prices, steps, contact band.
+*/
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141017);--ink:light-dark(#16121c,#f3eef5);--mute:light-dark(#5b5363,#b9afc0);--pink:#d6246e;--teal:#12a3a8;--card:light-dark(#fbf5f8,#1f1823);--line:light-dark(#eadde4,#33283a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(34px,5.4vw,52px)}h2{font-size:clamp(28px,3.6vw,38px)}h3{font-size:22px}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding:16px max(5vw,16px);border-bottom:1px solid var(--line)}
+nav b{font-family:"Baloo 2";font-size:22px}nav b span{color:var(--pink)}
+nav .links{display:flex;flex-wrap:wrap;gap:6px 20px}nav .links a{text-decoration:none;color:var(--mute)}nav .links a:hover{color:var(--pink)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:center}
+.hero p{font-size:19px;color:var(--mute);max-width:34em}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--pink);color:#fff;text-decoration:none;font-weight:600;border:0;font:inherit;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.fig{position:relative;min-height:360px}.fig svg{width:100%;height:auto;display:block}
+.pink{background:var(--pink);color:#fff}.pink .mute{color:#ffe3ee}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .shot{aspect-ratio:16/10;display:block}
+.card .in{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card p{margin:0;color:var(--mute)}
+.tag{font-size:13px;font-weight:600;color:var(--teal)}
+.card a.more{margin-top:auto;font-weight:600;color:var(--pink);text-decoration:none}
+.price{font-family:"Baloo 2";font-size:40px;line-height:1;white-space:nowrap}
+.price small{font-size:16px;font-family:Mukta;color:var(--mute)}
+.card ul{margin:6px 0 0;padding-left:1.1em}.card li{margin:3px 0}
+.card.best{border:2px solid var(--pink)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:26px}
+.step b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--pink);font-family:"Baloo 2";font-size:22px;margin-bottom:10px}
+.step p{margin:0}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.box dt{font-size:14px;color:var(--mute)}.box dd{margin:0 0 14px;font-size:19px;font-weight:600}
+.fill{color:var(--pink);font-weight:600}
+label{display:block;font-weight:600;margin:12px 0 4px}
+input,textarea,select{width:100%;font:16px Mukta,sans-serif;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-offset:1px}
+#out{margin-top:14px;padding:14px;border-radius:10px;background:var(--bg);border:1px dashed var(--pink);white-space:pre-wrap;display:none}
+footer{padding:24px max(5vw,16px);color:var(--mute);font-size:15px;border-top:1px solid var(--line)}
+.note{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.grid3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.hero,.contact{grid-template-columns:minmax(0,1fr)}.grid3,.steps{grid-template-columns:minmax(0,1fr)}.fig{min-height:0}}
+@media(prefers-reduced-motion:no-preference){.sign{animation:glow 3s ease-in-out infinite alternate}@keyframes glow{from{opacity:.75}to{opacity:1}}}
+</style>
+</head>
+<body>
+<nav>
+  <b>Ashok<span>.</span>Bishnoi</b>
+  <div class="links"><a href="#work">Work</a><a href="#prices">Prices</a><a href="#how">How it works</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="band"><div class="wrap hero">
+  <div>
+    <h1>Your shop deserves a website as good as your service.</h1>
+    <p>I'm Ashok, a web designer in Hyderabad. I build simple, fast, mobile-friendly websites for local businesses — restaurants, salons, coaching centres, clinics and shops — so customers can find you on Google and message you on WhatsApp in one tap.</p>
+    <div class="row"><a class="btn" href="#contact">Get a free sample for your shop</a><a class="btn alt" href="#work">See my work</a></div>
+  </div>
+  <div class="fig" aria-label="Drawing of three Hyderabad shopfronts, each with a phone showing its website">
+    <svg viewBox="0 0 560 380" role="img">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe2ee"/><stop offset="1" stop-color="#d9f4f4"/></linearGradient>
+        <symbol id="phone" viewBox="0 0 60 110"><rect width="60" height="110" rx="10" fill="#16121c"/><rect x="5" y="10" width="50" height="88" rx="4" fill="#fff"/><rect x="22" y="3" width="16" height="3" rx="1.5" fill="#3a3140"/></symbol>
+      </defs>
+      <rect width="560" height="380" rx="24" fill="url(#sky)"/>
+      <circle cx="470" cy="70" r="34" fill="#ffd27a"/>
+      <path d="M40 120h40v-22l20-18 20 18v22h40" fill="none" stroke="#e9b9cc" stroke-width="6"/>
+      <rect x="0" y="318" width="560" height="62" fill="#c9bfcf"/><rect x="0" y="318" width="560" height="6" fill="#ab9fb3"/>
+      <!-- shop 1 biryani -->
+      <g><rect x="30" y="150" width="160" height="170" fill="#f6c453"/><rect x="30" y="150" width="160" height="10" fill="#e0a92e"/>
+        <rect class="sign" x="42" y="168" width="136" height="34" rx="6" fill="#7a1f1f"/><text x="110" y="191" text-anchor="middle" fill="#ffe6a6" font-family="Baloo 2,sans-serif" font-size="17">BIRYANI</text>
+        <path d="M30 212h160l-12 22H42z" fill="#d6246e"/><path d="M58 212l-6 22M86 212l-2 22M114 212l2 22M142 212l6 22" stroke="#fff" stroke-width="5"/>
+        <rect x="52" y="244" width="52" height="76" fill="#5a3b2a"/><rect x="118" y="248" width="56" height="44" fill="#fff6dc"/></g>
+      <!-- shop 2 salon -->
+      <g><rect x="200" y="120" width="160" height="200" fill="#12a3a8"/><rect x="200" y="120" width="160" height="10" fill="#0d8589"/>
+        <rect class="sign" x="212" y="140" width="136" height="34" rx="17" fill="#fff"/><text x="280" y="163" text-anchor="middle" fill="#d6246e" font-family="Baloo 2,sans-serif" font-size="17">SALON</text>
+        <ellipse cx="280" cy="232" rx="34" ry="42" fill="#e9fbfb" stroke="#0d8589" stroke-width="5"/>
+        <rect x="252" y="284" width="56" height="36" fill="#0b6e72"/></g>
+      <!-- shop 3 coaching -->
+      <g><rect x="370" y="160" width="160" height="160" fill="#efe9f3"/><rect x="370" y="160" width="160" height="10" fill="#cfc4d8"/>
+        <rect class="sign" x="382" y="178" width="136" height="34" rx="6" fill="#16121c"/><text x="450" y="201" text-anchor="middle" fill="#fff" font-family="Baloo 2,sans-serif" font-size="16">CLASSES</text>
+        <rect x="392" y="224" width="116" height="56" fill="#2f5d50"/><text x="450" y="258" text-anchor="middle" fill="#fff" font-family="Mukta,sans-serif" font-size="16">a²+b²=c²</text>
+        <rect x="430" y="288" width="40" height="32" fill="#7a6a85"/></g>
+      <!-- phones -->
+      <g transform="translate(118 222) rotate(-6)"><use href="#phone" width="60" height="110"/><rect x="5" y="10" width="50" height="30" fill="#7a1f1f"/><rect x="10" y="48" width="40" height="5" rx="2" fill="#e0a92e"/><rect x="10" y="58" width="30" height="5" rx="2" fill="#ddd"/><rect x="10" y="80" width="40" height="12" rx="6" fill="#25d366"/></g>
+      <g transform="translate(300 214) rotate(5)"><use href="#phone" width="60" height="110"/><rect x="5" y="10" width="50" height="30" fill="#d6246e"/><rect x="10" y="48" width="40" height="5" rx="2" fill="#12a3a8"/><rect x="10" y="58" width="30" height="5" rx="2" fill="#ddd"/><rect x="10" y="80" width="40" height="12" rx="6" fill="#25d366"/></g>
+      <g transform="translate(476 232) rotate(-4)"><use href="#phone" width="54" height="99"/></g>
+    </svg>
+  </div>
+</div></header>
+
+<section class="band" id="work" style="background:var(--card)"><div class="wrap">
+  <h2>Sample work</h2>
+  <p class="note">These are demo websites I designed for imaginary Hyderabad businesses, to show what your website could look like. Tap any one to open it.</p>
+  <div class="grid3">
+    <article class="card">
+      <svg class="shot" viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="#2a0f0f"/><circle cx="240" cy="110" r="60" fill="#f6c453"/><ellipse cx="240" cy="130" rx="70" ry="22" fill="#7a1f1f"/><rect x="24" y="60" width="130" height="16" rx="4" fill="#ffe6a6"/><rect x="24" y="84" width="100" height="10" rx="4" fill="#c9a35a"/><rect x="24" y="120" width="90" height="26" rx="13" fill="#25d366"/></svg>
+      <div class="in"><span class="tag">Restaurant</span><h3>Zafraan Biryani Kitchen</h3><p>Menu with prices, today's specials, order on WhatsApp, location and timings.</p><a class="more" href="samples/biryani.html">Open demo →</a></div>
+    </article>
+    <article class="card">
+      <svg class="shot" viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="#fff0f6"/><ellipse cx="230" cy="100" rx="56" ry="70" fill="#fff" stroke="#d6246e" stroke-width="8"/><rect x="24" y="60" width="120" height="16" rx="4" fill="#16121c"/><rect x="24" y="84" width="96" height="10" rx="4" fill="#12a3a8"/><rect x="24" y="120" width="96" height="26" rx="13" fill="#d6246e"/></svg>
+      <div class="in"><span class="tag">Beauty salon</span><h3>Aaina Beauty Studio</h3><p>Services and price list, bridal packages, and a simple appointment request form.</p><a class="more" href="samples/salon.html">Open demo →</a></div>
+    </article>
+    <article class="card">
+      <svg class="shot" viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="#eef3ff"/><rect x="180" y="40" width="116" height="120" rx="8" fill="#1d3a8a"/><text x="238" y="108" text-anchor="middle" fill="#fff" font-size="22" font-family="sans-serif">π r²</text><rect x="24" y="60" width="130" height="16" rx="4" fill="#1d3a8a"/><rect x="24" y="84" width="100" height="10" rx="4" fill="#f2a516"/><rect x="24" y="120" width="96" height="26" rx="13" fill="#f2a516"/></svg>
+      <div class="in"><span class="tag">Coaching centre</span><h3>Sopaan Academy</h3><p>Courses, batch timings, fees, and a free demo-class booking form for parents.</p><a class="more" href="samples/coaching.html">Open demo →</a></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band" id="prices"><div class="wrap">
+  <h2>Simple, honest prices</h2>
+  <p class="note">One-time price. Domain (yourshop.in) and hosting costs are paid by you directly, usually ₹800–₹1,500 a year — I'll set it up for you.</p>
+  <div class="grid3">
+    <article class="card"><div class="in"><span class="tag">Starter</span><div class="price">₹3,999</div><p>Best for a small shop that just needs to be online.</p>
+      <ul><li>1-page website</li><li>WhatsApp and call buttons</li><li>Google Maps location</li><li>Works on all phones</li><li>Ready in 3–4 days</li></ul></div></article>
+    <article class="card best"><div class="in"><span class="tag">Business · most chosen</span><div class="price">₹7,999</div><p>For restaurants, salons and clinics with a menu or price list.</p>
+      <ul><li>Up to 5 pages</li><li>Menu / services with prices</li><li>Booking or enquiry form</li><li>Photo gallery</li><li>Google Business profile setup</li><li>Ready in 7 days</li></ul></div></article>
+    <article class="card"><div class="in"><span class="tag">Plus</span><div class="price">₹12,999</div><p>For businesses that want to grow online.</p>
+      <ul><li>Everything in Business</li><li>English + Hindi/Telugu text</li><li>Basic Google search setup (SEO)</li><li>1 month of free changes</li><li>Ready in 10 days</li></ul></div></article>
+  </div>
+</div></section>
+
+<section class="band pink" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div class="step"><b>1</b><h3>We talk</h3><p class="mute">A 10-minute call or visit. You tell me about your shop.</p></div>
+    <div class="step"><b>2</b><h3>Free preview</h3><p class="mute">I make a first look of your homepage. You pay only if you like it.</p></div>
+    <div class="step"><b>3</b><h3>Build</h3><p class="mute">50% advance, then I build the full site with your photos and prices.</p></div>
+    <div class="step"><b>4</b><h3>Go live</h3><p class="mute">Site goes online, you pay the remaining 50%. Customers start finding you.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="contact"><div class="wrap contact">
+  <div>
+    <h2>Let's put your shop online</h2>
+    <p>Message me on WhatsApp or fill the form — I reply the same day.</p>
+    <dl class="box">
+      <dt>Name</dt><dd>Ashok Bishnoi</dd>
+      <dt>Location</dt><dd>Hyderabad, Telangana</dd>
+      <dt>WhatsApp</dt><dd class="fill">Add your number here</dd>
+      <dt>Email</dt><dd class="fill">Add your email here</dd>
+    </dl>
+  </div>
+  <form class="box" id="f">
+    <h3>Tell me about your business</h3>
+    <label for="n">Your name</label><input id="n" required autocomplete="name">
+    <label for="b">Business name</label><input id="b" required>
+    <label for="t">Type of business</label>
+    <select id="t"><option>Restaurant / food</option><option>Salon / beauty</option><option>Coaching / tuition</option><option>Clinic / doctor</option><option>Shop / store</option><option>Other</option></select>
+    <label for="m">What do you need?</label><textarea id="m" rows="3" placeholder="e.g. a website with my menu and WhatsApp order button"></textarea>
+    <div class="row"><button class="btn" type="submit">Prepare my message</button></div>
+    <div id="out" aria-live="polite"></div>
+  </form>
+</div></section>
+
+<footer><div class="wrap">© 2026 Ashok Bishnoi · Websites for local businesses in Hyderabad</div></footer>
+
+<script>
+{
+  const f=document.getElementById('f'),out=document.getElementById('out');
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    const v=id=>document.getElementById(id).value.trim();
+    out.style.display='block';
+    out.textContent=`Hi Ashok, I'm ${v('n')} from ${v('b')} (${v('t')}).\n${v('m')||'I would like a website for my business.'}\n\nCopy this message and send it on WhatsApp.`;
+  });
+}
+</script>
+</body>
+</html>
