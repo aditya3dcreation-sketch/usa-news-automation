@@ -5,8 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Neon Flip Dash</title>
 <meta name="claude:search" content="A neon synthwave endless runner game where you tap or press space to flip gravity between the floor and ceiling, dodging spikes, blocks and spinning saws while collecting coins. Includes power-ups, a skins shop and high scores. Similar to one-tap gravity-flip arcade runners.">
+<!-- SDK-TAG-START -->
 <!-- CrazyGames SDK v3 (game also works without it, e.g. when testing locally) -->
 <script src="https://sdk.crazygames.com/crazygames-sdk-v3.js"></script>
+<!-- SDK-TAG-END -->
 <style>
   *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
   html,body{width:100%;height:100%;overflow:hidden;background:#07021a;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#fff;touch-action:none}
@@ -108,6 +110,7 @@
 <script>
 "use strict";
 /* ===================== CrazyGames SDK wrapper ===================== */
+/* SDK-ADAPTER-START */
 const SDKW = {
   sdk:null, ok:false, env:'none',
   async init(){
@@ -126,7 +129,7 @@ const SDKW = {
   gameplayStart(){ if(this.playing) return; this.playing=true; this.call(s=>s.game.gameplayStart()); },
   gameplayStop(){ if(!this.playing) return; this.playing=false; this.call(s=>s.game.gameplayStop()); },
   happytime(){ this.call(s=>s.game.happytime()); },
-  // resolves 'ok' | 'error' | 'nosdk'
+  // resolves 'ok' | 'error' | 'skipped' | 'nosdk'  (reward is given for 'ok' and 'nosdk')
   ad(type){
     return new Promise(res=>{
       if(!this.ok){ res('nosdk'); return; }
@@ -139,9 +142,15 @@ const SDKW = {
         });
       }catch(e){ fin('error'); }
     });
+  },
+  // platform settings (CrazyGames can force-mute the game)
+  hooks(){
+    if(!this.ok) return;
+    try{ const st=this.sdk.game.settings; if(st&&st.muteAudio){ save.muted=true; }
+      this.sdk.game.addSettingsChangeListener&&this.sdk.game.addSettingsChangeListener(ns=>{ if(typeof ns.muteAudio==='boolean'){ save.muted=ns.muteAudio; Snd.apply(); updateMuteUI(); } }); }catch(e){}
   }
 };
-
+/* SDK-ADAPTER-END */
 /* ===================== Save data ===================== */
 const KEY='neonflipdash_v1';
 let save={best:0,coins:0,owned:['cyan'],skin:'cyan',muted:false,tut:false};
@@ -344,7 +353,7 @@ function showOver(){
 }
 async function revive(){
   Snd.click(); const r=await SDKW.ad('rewarded');
-  if(r==='error'){ toast('Ad not available right now'); return; }
+  if(!adRewardOk(r)) return;
   G.revived=true; $('reviveBtn').disabled=true;
   G.obs=G.obs.filter(o=>o.x-G.dist+PX<PX-80||o.x-G.dist+PX>PX+W*.9);
   G.nextX=Math.max(G.nextX,G.dist+W*.9);
@@ -353,7 +362,7 @@ async function revive(){
 }
 async function doubleCoins(){
   Snd.click(); const r=await SDKW.ad('rewarded');
-  if(r==='error'){ toast('Ad not available right now'); return; }
+  if(!adRewardOk(r)) return;
   G.doubled=true; save.coins+=G.runCoins; writeSave(); $('doubleBtn').disabled=true;
   $('overCoins').textContent=G.runCoins*2; Snd.power(); toast('Coins doubled! +'+G.runCoins);
 }
@@ -379,10 +388,11 @@ function renderShop(){
 }
 async function freeCoins(){
   Snd.click(); const r=await SDKW.ad('rewarded');
-  if(r==='error'){ toast('Ad not available right now'); return; }
+  if(!adRewardOk(r)) return;
   save.coins+=60; writeSave(); renderShop(); Snd.power(); toast('+60 coins!');
 }
 
+function adRewardOk(r){ if(r==='ok'||r==='nosdk') return true; toast(r==='skipped'?'Watch the full ad to get the reward':'Ad not available right now'); return false; }
 function updateMuteUI(){ $('muteBtn').textContent=save.muted?'✕':'♪'; $('pauseMute').textContent='Sound: '+(save.muted?'Off':'On'); }
 function toggleMute(){ save.muted=!save.muted; Snd.init(); Snd.apply(); writeSave(); updateMuteUI(); if(!save.muted) Snd.click(); }
 function updateHud(){ $('hudScore').textContent=G.score; $('hudCoins').textContent=G.runCoins; }
@@ -616,8 +626,7 @@ function frame(now){
   await SDKW.init();
   SDKW.loadingStart();
   loadSave();
-  if(SDKW.ok){ try{ const st=SDKW.sdk.game.settings; if(st&&st.muteAudio){ save.muted=true; }
-    SDKW.sdk.game.addSettingsChangeListener&&SDKW.sdk.game.addSettingsChangeListener(ns=>{ if(typeof ns.muteAudio==='boolean'){ save.muted=ns.muteAudio; Snd.apply(); updateMuteUI(); } }); }catch(e){} }
+  SDKW.hooks();
   SDKW.loadingStop();
   goMenu();
 })();

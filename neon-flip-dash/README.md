@@ -36,3 +36,34 @@ SDK ke bina (local test) bhi game chalta hai.
    stats (playtime, retention) par "Full Launch" milta hai — wahan se ad revenue share milta hai.
 
 Tip: description me likhein "One-tap gravity flip runner. Dodge neon spikes & saws, collect coins, unlock skins!"
+
+---
+
+# Playgama version
+
+Playgama ke liye alag build hai jisme **Playgama Bridge SDK** laga hai (CrazyGames SDK ki jagah):
+
+- `neon-flip-dash-playgama.zip` → isi ko Playgama par upload karein (andar `index.html` + `playgama-bridge-config.json`)
+- `playgama/` → wahi files unzipped (local test ke liye)
+
+Bridge integration:
+| Feature | Code |
+|---|---|
+| Init | `bridge.initialize()` |
+| Loading khatam | `bridge.platform.sendMessage('game_ready')` |
+| Gameplay | `gameplay_started` / `gameplay_stopped` messages |
+| Interstitial | Retry par `bridge.advertisement.showInterstitial()` (min 60 sec gap) |
+| Rewarded | Revive, 2x Coins, +60 coins → `showRewarded()`; reward sirf `rewarded` state aane par |
+| Save | `bridge.storage.get/set` |
+| Platform pause / audio | `pause_state_changed`, `audio_state_changed` events |
+
+**Game code badalne ke baad** Playgama build dobara banayein:
+`python3 build/build-playgama.py`
+
+## Playgama par upload kaise karein
+1. https://developer.playgama.com par sign up / login karein.
+2. "Add game" → HTML5 → `neon-flip-dash-playgama.zip` upload karein.
+3. Title, description, category (Arcade / Casual / Runner), aur `covers/` folder ki images daalein.
+4. Orientation: Landscape. Controls: Tap / Click / Space = flip gravity.
+5. Playgama ke test/QA preview me ads aur save check karein, phir moderation ke liye submit karein.
+6. Submit karte waqt aap aur platforms (Yandex, Poki, etc.) bhi chun sakte hain — Bridge SDK unhe bhi support karta hai.
