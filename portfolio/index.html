@@ -74,7 +74,7 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:15px;border-top:1p
   <div>
     <h1>Your shop deserves a website as good as your service.</h1>
     <p>I'm Ashok, a web designer in Hyderabad. I build simple, fast, mobile-friendly websites for local businesses — restaurants, salons, coaching centres, clinics and shops — so customers can find you on Google and message you on WhatsApp in one tap.</p>
-    <div class="row"><a class="btn" href="#contact">Get a free sample for your shop</a><a class="btn alt" href="#work">See my work</a></div>
+    <div class="row"><a class="btn" href="https://wa.me/917861077400">WhatsApp me</a><a class="btn alt" href="#contact">Get a free sample for your shop</a></div>
   </div>
   <div class="fig" aria-label="Drawing of three Hyderabad shopfronts, each with a phone showing its website">
     <svg viewBox="0 0 560 380" role="img">
@@ -158,8 +158,8 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:15px;border-top:1p
     <dl class="box">
       <dt>Name</dt><dd>Ashok Bishnoi</dd>
       <dt>Location</dt><dd>Hyderabad, Telangana</dd>
-      <dt>WhatsApp</dt><dd class="fill">Add your number here</dd>
-      <dt>Email</dt><dd class="fill">Add your email here</dd>
+      <dt>WhatsApp / Call</dt><dd><a href="https://wa.me/917861077400">+91 78610 77400</a></dd>
+      <dt>Email</dt><dd><a href="mailto:adityashau2992@gmail.com">adityashau2992@gmail.com</a></dd>
     </dl>
   </div>
   <form class="box" id="f">
@@ -183,7 +183,8 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:15px;border-top:1p
     e.preventDefault();
     const v=id=>document.getElementById(id).value.trim();
     out.style.display='block';
-    out.textContent=`Hi Ashok, I'm ${v('n')} from ${v('b')} (${v('t')}).\n${v('m')||'I would like a website for my business.'}\n\nCopy this message and send it on WhatsApp.`;
+    out.textContent=`Hi Ashok, I'm ${v('n')} from ${v('b')} (${v('t')}).\n${v('m')||'I would like a website for my business.'}`;
+    const a=document.createElement('a');a.className='btn';a.style.marginTop='12px';a.textContent='Send on WhatsApp';a.href='https://wa.me/917861077400?text='+encodeURIComponent(out.textContent);out.append('\n',a);
   });
 }
 </script>
