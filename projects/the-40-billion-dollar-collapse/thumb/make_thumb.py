@@ -74,14 +74,22 @@ def box(x, y, text, font, padx, pady, fill=(8, 8, 8)):
     d.rectangle((x, y, x + (r - l) + 2 * padx, y + (b - t) + 2 * pady), fill=fill, outline=(255, 255, 255), width=3)
     d.text((x + padx - l, y + pady - t), text, font=font, fill=(255, 255, 255))
     return y + (b - t) + 2 * pady
-y = box(30, 28, 'DO KWON', F1, 20, 14)
-y = box(30, y + 10, 'TERRA · LUNA', F2, 12, 8)
-box(30, H - 120, '$40 BILLION GONE', F2, 14, 10, fill=(170, 14, 10))
-# red arrow falling across Finland
-pts = [(250, 250), (330, 340), (370, 305), (470, 520)]
-d.line(pts, fill=(255, 255, 255), width=22, joint='curve'); d.line(pts, fill=(214, 26, 22), width=14, joint='curve')
+F0 = ImageFont.truetype('/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf', 96)
+F3 = ImageFont.truetype('/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf', 26)
+# crash line: a price chart falling hard across the map, May 7th to May 13th
+pts = [(40, 330), (110, 318), (165, 345), (215, 330), (265, 395), (300, 380), (350, 480), (385, 465), (440, 590), (520, 650)]
+d.line(pts, fill=(255, 255, 255), width=20, joint='curve'); d.line(pts, fill=(214, 26, 22), width=12, joint='curve')
 x1, y1 = pts[-1]; ang = math.atan2(y1 - pts[-2][1], x1 - pts[-2][0])
-tip = [(x1 + 34 * math.cos(ang), y1 + 34 * math.sin(ang)), (x1 + 30 * math.cos(ang + 2.3), y1 + 30 * math.sin(ang + 2.3)), (x1 + 30 * math.cos(ang - 2.3), y1 + 30 * math.sin(ang - 2.3))]
+tip = [(x1 + 40 * math.cos(ang), y1 + 40 * math.sin(ang)), (x1 + 34 * math.cos(ang + 2.3), y1 + 34 * math.sin(ang + 2.3)), (x1 + 34 * math.cos(ang - 2.3), y1 + 34 * math.sin(ang - 2.3))]
 d.polygon(tip, fill=(214, 26, 22), outline=(255, 255, 255), width=4)
+def tag(x, y, text):
+    l, t, r, b = d.textbbox((0, 0), text, font=F3)
+    d.rectangle((x, y, x + r - l + 16, y + b - t + 12), fill=(8, 8, 8)); d.text((x + 8 - l, y + 6 - t), text, font=F3, fill=(255, 255, 255))
+tag(40, 360, 'DAY 1'); tag(470, 560, 'DAY 7')
+# text: the number, the time, the man
+y = box(30, 26, '$40 BILLION', F0, 20, 14)
+y = box(30, y + 10, 'IN 7 DAYS', F1, 16, 10, fill=(170, 14, 10))
+F4 = ImageFont.truetype('/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf', 44)
+box(W - 300, H - 96, 'ONE MAN', F4, 16, 10)
 img.save(F + 'film/thumbnail.jpg', quality=93)
 print('saved')

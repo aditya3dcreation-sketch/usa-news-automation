@@ -1,8 +1,8 @@
-# Upload kit: Do Kwon and the $40 Billion Collapse
+# Upload kit: How One Man Erased $40 Billion in a Week
 
 ## Titles
-1. Do Kwon and the $40 Billion Collapse
-2. How One Man Erased $40 Billion in a Week
+1. How One Man Erased $40 Billion in a Week
+2. Do Kwon and the $40 Billion Collapse
 3. The Crypto King Who Ran: The Terra-Luna Story
 
 ## Description
