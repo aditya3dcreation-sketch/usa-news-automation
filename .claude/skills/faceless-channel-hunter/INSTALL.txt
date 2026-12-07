@@ -1,0 +1,32 @@
+FACELESS CHANNEL HUNTER — INSTALLATION
+
+Claude Code project install:
+1. Extract this ZIP.
+2. Copy the `faceless-channel-hunter` folder into your project's `.claude/skills/` directory.
+3. The final path should be `.claude/skills/faceless-channel-hunter/SKILL.md`.
+4. Restart or reopen the Claude Code session if the skill does not appear.
+5. Invoke it with `/faceless-channel-hunter` or ask Claude Code to discover new faceless YouTube channels.
+
+Personal install:
+Copy the folder to `~/.claude/skills/faceless-channel-hunter/`.
+
+Research access:
+- The skill can use available browser/search tools.
+- For more systematic YouTube discovery and metadata, configure a YouTube Data API v3 key or connect an appropriate YouTube research MCP tool.
+- Do not paste API keys into chat or commit them to Git. Store secrets in environment variables or a local untracked `.env` file.
+- The skill does not include an API key and does not promise exhaustive YouTube coverage.
+
+Hard filters:
+- Channel created within the last 15 days.
+- Earliest public video at least 72 hours old.
+- No maximum video count, minimum views, or minimum subscribers.
+- All countries and the eight approved faceless formats.
+- Discover maximum feasible candidates, then rank up to 50 verified channels.
+
+Bundled script (scripts/fch.py):
+- Python 3.9+, standard library only.
+- Set YOUTUBE_API_KEY in the environment or in a local .env (see .env.example in the repo root).
+  Create the key in Google Cloud Console -> APIs & Services -> enable "YouTube Data API v3" -> Credentials.
+- Default daily quota is 10,000 units; each search.list call costs 100 units.
+- Outputs and subscriber snapshots are written to ./fch-data/ (git-ignored).
+- Tests: python3 -m unittest discover -s .claude/skills/faceless-channel-hunter/tests
