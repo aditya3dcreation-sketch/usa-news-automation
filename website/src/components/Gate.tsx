@@ -14,7 +14,12 @@ export default function Gate({ onOpen }: { onOpen: () => void }) {
   const logo = useRef<LogoHandle>(null);
 
   useEffect(() => {
-    const seen = sessionStorage.getItem("mausam-intro") === "1";
+    let seen = false;
+    try {
+      seen = sessionStorage.getItem("mausam-intro") === "1";
+    } catch {
+      /* storage blocked */
+    }
     const reduced = VIEW.reduced || matchMedia("(prefers-reduced-motion: reduce)").matches;
     const speed = seen ? 1.8 : 1;
     const o = { v: 0 };
@@ -30,7 +35,11 @@ export default function Gate({ onOpen }: { onOpen: () => void }) {
       if (status.current) status.current.textContent = t;
     };
     const open = () => {
-      sessionStorage.setItem("mausam-intro", "1");
+      try {
+        sessionStorage.setItem("mausam-intro", "1");
+      } catch {
+        /* storage blocked */
+      }
       onOpen();
       const g = gate.current;
       if (g) gsap.to(g, { clipPath: "inset(0% 0% 100% 0%)", duration: reduced ? 0.3 : 0.95, ease: "expo.inOut" });
