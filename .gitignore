@@ -1,0 +1,6 @@
+node_modules/
+documentary/build/
+documentary/voices/*.onnx
+documentary/voices/*.onnx.json
+output/
+__pycache__/

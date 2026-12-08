@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<title>US Elections – 3D Hindi Documentary</title>
+<style>
+  @font-face { font-family: "Deva"; font-weight: 400; src: url(node_modules/@fontsource/noto-sans-devanagari/files/noto-sans-devanagari-devanagari-400-normal.woff2); }
+  @font-face { font-family: "Deva"; font-weight: 700; src: url(node_modules/@fontsource/noto-sans-devanagari/files/noto-sans-devanagari-devanagari-700-normal.woff2); }
+  @font-face { font-family: "Deva"; font-weight: 800; src: url(node_modules/@fontsource/noto-sans-devanagari/files/noto-sans-devanagari-devanagari-800-normal.woff2); }
+  @font-face { font-family: "Pop"; font-weight: 400; src: url(node_modules/@fontsource/poppins/files/poppins-latin-400-normal.woff2); }
+  @font-face { font-family: "Pop"; font-weight: 700; src: url(node_modules/@fontsource/poppins/files/poppins-latin-700-normal.woff2); }
+  @font-face { font-family: "Pop"; font-weight: 800; src: url(node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2); }
+  :root { --red: #e63946; --blue: #3a86ff; --gold: #ffc43d; --ink: #f4f6fb; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: #050913; }
+  body { font-family: "Pop", "Deva", sans-serif; color: var(--ink); }
+  #gl { position: absolute; inset: 0; }
+  #ui { position: absolute; inset: 0; pointer-events: none; }
+  .abs { position: absolute; }
+  .vignette { inset: 0; background: radial-gradient(ellipse at center, transparent 55%, rgba(0,0,0,.65) 100%); }
+  /* channel bug */
+  #bug { left: 56px; top: 44px; display: flex; align-items: stretch; font-weight: 800; letter-spacing: .04em; }
+  #bug .a { background: var(--red); padding: 8px 16px; font-size: 26px; }
+  #bug .b { background: rgba(10,18,40,.85); padding: 8px 18px; font-size: 24px; font-family: "Deva"; font-weight: 700; border: 1px solid rgba(255,255,255,.15); border-left: 0; }
+  #clock { right: 56px; top: 50px; font-size: 22px; font-weight: 700; opacity: .85; font-family: "Pop"; }
+  #clock span { color: var(--red); }
+  /* lower third */
+  #lt { left: 56px; right: 56px; bottom: 150px; height: 84px; display: flex; overflow: hidden; }
+  #lt .tag { background: var(--red); font-family: "Deva"; font-weight: 800; font-size: 30px; padding: 0 28px; display: flex; align-items: center; white-space: nowrap; }
+  #lt .head { flex: 1; background: linear-gradient(90deg, rgba(10,22,52,.95), rgba(10,22,52,.75)); font-family: "Deva"; font-weight: 700; font-size: 40px; display: flex; align-items: center; padding: 0 30px; white-space: nowrap; border-top: 3px solid var(--gold); }
+  #sub { left: 0; right: 0; bottom: 64px; text-align: center; font-family: "Deva"; font-weight: 700; font-size: 36px; }
+  #sub span { background: rgba(0,0,0,.6); padding: 8px 22px; border-radius: 6px; }
+  #ticker { left: 0; right: 0; bottom: 0; height: 44px; background: #0b1530; border-top: 2px solid var(--red); overflow: hidden; font-family: "Deva"; font-size: 24px; font-weight: 700; display: flex; align-items: center; }
+  #ticker .lab { background: var(--gold); color: #111; height: 100%; display: flex; align-items: center; padding: 0 18px; z-index: 2; position: relative; }
+  #ticker .run { white-space: nowrap; position: absolute; left: 0; }
+  #fade { inset: 0; background: #000; }
+  .big { font-family: "Deva"; font-weight: 800; text-shadow: 0 6px 30px rgba(0,0,0,.6); }
+  .num { font-family: "Pop"; font-weight: 800; }
+  .label3d { transform: translate(-50%, -100%); text-align: center; white-space: nowrap; }
+  .chip { display: inline-block; padding: 8px 20px; border-radius: 40px; font-family: "Deva"; font-weight: 700; font-size: 30px; }
+</style>
+<script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js" } }</script>
+</head>
+<body>
+<canvas id="gl" width="1920" height="1080"></canvas>
+<div id="ui">
+  <div class="abs vignette"></div>
+  <div id="layer"></div>
+  <div id="bug" class="abs"><div class="a">USA</div><div class="b">न्यूज़ डॉक्यूमेंट्री</div></div>
+  <div id="clock" class="abs"><span>●</span> विशेष रिपोर्ट</div>
+  <div id="lt" class="abs"><div class="tag">चुनाव 2026</div><div class="head" id="headline"></div></div>
+  <div id="sub" class="abs"><span id="subtxt"></span></div>
+  <div id="ticker" class="abs"><div class="lab">ताज़ा</div><div class="run" id="run"></div></div>
+  <div id="fade" class="abs"></div>
+</div>
+<script type="module">
+import * as THREE from "three";
+
+// ---------- helpers ----------
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const ease = t => (t = clamp(t), t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const back = t => { t = clamp(t); const c = 1.9; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
+const win = (u, a, b) => clamp((u - a) / (b - a));          // 0..1 over [a,b]
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const $ = id => document.getElementById(id);
+const layer = $("layer");
+function el(html, style = "") { const d = document.createElement("div"); d.className = "abs"; d.style.cssText = style; d.innerHTML = html; layer.appendChild(d); return d; }
+const C = { red: 0xe63946, blue: 0x3a86ff, gold: 0xffc43d, white: 0xf4f6fb, navy: 0x0b1530 };
+
+const TL = await (await fetch("build/timeline.json")).json();
+
+// ---------- renderer ----------
+const renderer = new THREE.WebGLRenderer({ canvas: $("gl"), antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(1920, 1080, false);
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.outputColorSpace = THREE.SRGBColorSpace;
+const camera = new THREE.PerspectiveCamera(40, 1920 / 1080, 0.1, 400);
+const world = new THREE.Scene();
+world.background = new THREE.Color(0x050913);
+world.fog = new THREE.Fog(0x050913, 30, 90);
+world.add(new THREE.HemisphereLight(0x9bb8ff, 0x0a0f20, 1.1));
+const key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(6, 10, 8); world.add(key);
+const rim = new THREE.PointLight(C.red, 40, 40); rim.position.set(-8, 4, -6); world.add(rim);
+const rim2 = new THREE.PointLight(C.blue, 40, 40); rim2.position.set(8, 3, -6); world.add(rim2);
+
+// background stars (shared)
+{
+  const r = rng(7), n = 1800, pos = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) { const th = r() * Math.PI * 2, ph = Math.acos(2 * r() - 1), R = 60 + r() * 60;
+    pos.set([R * Math.sin(ph) * Math.cos(th), R * Math.cos(ph), R * Math.sin(ph) * Math.sin(th)], i * 3); }
+  const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+  world.add(new THREE.Points(g, new THREE.PointsMaterial({ color: 0x8fb0ff, size: 0.25, transparent: true, opacity: .7, fog: false })));
+}
+function floorGrid() {
+  const g = new THREE.GridHelper(80, 80, 0x1e3a7a, 0x10224a); g.material.transparent = true; g.material.opacity = .55; return g;
+}
+const project = (v) => { camera.updateMatrixWorld(); const p = v.clone().project(camera); return { x: (p.x + 1) / 2 * 1920, y: (1 - p.y) / 2 * 1080 }; };
+function placeAt(div, v3) { const p = project(v3); div.style.left = p.x + "px"; div.style.top = p.y + "px"; }
+const std = (color, extra = {}) => new THREE.MeshStandardMaterial({ color, roughness: .45, metalness: .25, ...extra });
+
+// ---------- scenes ----------
+const S = {};
+
+// 1. INTRO – globe with US pin
+S.intro = (() => {
+  const g = new THREE.Group();
+  const globe = new THREE.Group(); g.add(globe);
+  globe.add(new THREE.Mesh(new THREE.SphereGeometry(2, 96, 64), std(0x0f2a66, { emissive: 0x061436, roughness: .7 })));
+  // lat/long lines
+  const lines = [];
+  for (let lat = -75; lat <= 75; lat += 15) for (let lon = 0; lon < 360; lon += 3) lines.push([lat, lon], [lat, lon + 3]);
+  for (let lon = 0; lon < 360; lon += 20) for (let lat = -90; lat < 90; lat += 3) lines.push([lat, lon], [lat + 3, lon]);
+  const ll = (lat, lon, r) => { const ph = (90 - lat) * Math.PI / 180, th = (lon + 180) * Math.PI / 180;
+    return new THREE.Vector3(-r * Math.sin(ph) * Math.cos(th), r * Math.cos(ph), r * Math.sin(ph) * Math.sin(th)); };
+  const lp = new Float32Array(lines.length * 3); lines.forEach(([a, b], i) => lp.set(ll(a, b, 2.01).toArray(), i * 3));
+  const lg = new THREE.BufferGeometry(); lg.setAttribute("position", new THREE.BufferAttribute(lp, 3));
+  globe.add(new THREE.LineSegments(lg, new THREE.LineBasicMaterial({ color: 0x3a86ff, transparent: true, opacity: .35 })));
+  // dotted surface
+  const n = 2600, dp = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) { const y = 1 - (i / (n - 1)) * 2, r = Math.sqrt(1 - y * y), th = i * 2.39996; dp.set([Math.cos(th) * r * 2.03, y * 2.03, Math.sin(th) * r * 2.03], i * 3); }
+  const dg = new THREE.BufferGeometry(); dg.setAttribute("position", new THREE.BufferAttribute(dp, 3));
+  globe.add(new THREE.Points(dg, new THREE.PointsMaterial({ color: 0x9cc2ff, size: .03, transparent: true, opacity: .8 })));
+  // atmosphere
+  g.add(new THREE.Mesh(new THREE.SphereGeometry(2.25, 64, 48), new THREE.MeshBasicMaterial({ color: 0x3a86ff, transparent: true, opacity: .12, side: THREE.BackSide, blending: THREE.AdditiveBlending })));
+  // US pin
+  const usPos = ll(39, -98, 2.0), pin = new THREE.Group(); pin.position.copy(usPos); pin.lookAt(usPos.clone().multiplyScalar(2)); globe.add(pin);
+  const stick = new THREE.Mesh(new THREE.CylinderGeometry(.015, .015, .5, 12), new THREE.MeshBasicMaterial({ color: C.red })); stick.rotation.x = Math.PI / 2; stick.position.z = .25; pin.add(stick);
+  const head = new THREE.Mesh(new THREE.SphereGeometry(.07, 24, 16), new THREE.MeshBasicMaterial({ color: C.red })); head.position.z = .5; pin.add(head);
+  const rings = [0, 1, 2].map(() => { const m = new THREE.Mesh(new THREE.RingGeometry(.1, .13, 48), new THREE.MeshBasicMaterial({ color: C.red, transparent: true, side: THREE.DoubleSide })); m.position.z = .005; pin.add(m); return m; });
+  const title = el(`<div class="big" style="font-size:84px;line-height:1.25">अमेरिकी चुनाव</div><div class="big" style="font-size:40px;color:#ffc43d">कैसे काम करता है दुनिया का सबसे चर्चित लोकतंत्र</div>`, "left:120px;top:250px;width:900px");
+  const usLabel = el(`<div class="chip" style="background:rgba(230,57,70,.9)">संयुक्त राज्य अमेरिका</div>`, ""); usLabel.classList.add("label3d");
+  return { group: g, divs: [title, usLabel], update(u, d) {
+    const p = u / d;
+    globe.rotation.set(lerp(.15, .55, ease(win(u, 0, 4.5))), lerp(-2.6, .08, ease(win(u, 0, 4.5))) + u * .02, 0);
+    g.position.x = lerp(0, 1.6, ease(win(u, 1, 4)));
+    camera.position.set(0, .3, lerp(11, 6.6, ease(win(u, 0, 5)))); camera.lookAt(g.position.x * .55, 0, 0);
+    const pinIn = back(win(u, 3.2, 4));
+    pin.scale.setScalar(Math.max(.001, pinIn));
+    rings.forEach((m, i) => { const k = ((u * .7 + i / 3) % 1); m.scale.setScalar(1 + k * 5); m.material.opacity = (1 - k) * .8 * pinIn; });
+    title.style.opacity = win(u, .6, 1.6); title.style.transform = `translateY(${(1 - easeOut(win(u, .6, 1.6))) * 40}px)`;
+    usLabel.style.opacity = win(u, 4, 4.6); head.updateWorldMatrix(true, false);
+    placeAt(usLabel, head.getWorldPosition(new THREE.Vector3()).add(new THREE.Vector3(0, .25, 0)));
+  } };
+})();
+
+// 2. ELECTORAL COLLEGE – hemicycle of 538 seats
+S.electoral = (() => {
+  const g = new THREE.Group(); g.add(floorGrid());
+  const rows = 10, seats = [], total = 538;
+  const radii = Array.from({ length: rows }, (_, i) => 3 + i * .55), sumR = radii.reduce((a, b) => a + b);
+  let left = total;
+  radii.forEach((R, i) => { const k = i === rows - 1 ? left : Math.round(total * R / sumR); left -= k;
+    for (let j = 0; j < k; j++) { const a = Math.PI - (j + .5) / k * Math.PI; seats.push({ a, R }); } });
+  seats.sort((p, q) => q.a - p.a);
+  const geo = new THREE.BoxGeometry(.26, .26, .26), mat = std(0xffffff, { roughness: .35 });
+  const mesh = new THREE.InstancedMesh(geo, mat, total); g.add(mesh);
+  const tmp = new THREE.Object3D(), col = new THREE.Color();
+  // majority line
+  const line = new THREE.Mesh(new THREE.BoxGeometry(.06, 1, .06), new THREE.MeshBasicMaterial({ color: C.gold })); line.position.set(0, 0, -5.6); g.add(line);
+  const counter = el(`<div class="num" style="font-size:150px;line-height:1"><span id="cnt">0</span></div><div class="big" style="font-size:40px">इलेक्टोरल वोट</div>`, "left:50%;top:150px;transform:translateX(-50%);text-align:center");
+  const chip = el(`<div class="chip" style="background:#ffc43d;color:#111;font-size:38px">जीत के लिए: <b class="num">270</b></div>`, "");
+  chip.classList.add("label3d");
+  return { group: g, divs: [counter, chip], update(u, d) {
+    const fill = ease(win(u, .8, 6.5)) * total;
+    seats.forEach((s, i) => { const k = clamp(fill - i, 0, 1), sc = back(k);
+      tmp.position.set(Math.cos(s.a) * s.R, .13 + (1 - k) * 2, -Math.sin(s.a) * s.R * .95);
+      tmp.scale.setScalar(Math.max(.0001, sc)); tmp.rotation.y = -s.a + Math.PI / 2; tmp.updateMatrix(); mesh.setMatrixAt(i, tmp.matrix);
+      const maj = u > 7 && i < 270; col.set(maj ? C.gold : 0x4f7fd6).lerp(new THREE.Color(0xffffff), maj ? .05 : .1);
+      mesh.setColorAt(i, col); });
+    mesh.instanceMatrix.needsUpdate = true; mesh.instanceColor.needsUpdate = true;
+    const lh = Math.max(.001, easeOut(win(u, 6.6, 7.4)) * 2.2); line.scale.set(1, lh, 1); line.position.y = lh / 2;
+    const a = lerp(-.35, .35, ease(u / d));
+    camera.position.set(Math.sin(a * .5) * 17, lerp(11, 9, ease(u / d)), Math.cos(a * .5) * 15); camera.lookAt(0, 1.8, -2.6);
+    document.getElementById("cnt").textContent = Math.round(fill);
+    counter.style.opacity = win(u, .3, 1);
+    chip.style.opacity = win(u, 6.8, 7.4); chip.style.left = '50%'; chip.style.top = '400px';
+    chip.style.transform = `translate(-50%,0) scale(${lerp(.6, 1, back(win(u, 6.8, 7.5)))})`;
+  } };
+})();
+
+// 3. STATES – 3D bar chart
+S.states = (() => {
+  const g = new THREE.Group(); g.add(floorGrid());
+  const data = [["कैलिफ़ोर्निया", 54, C.gold], ["टेक्सस", 40, C.red], ["फ़्लोरिडा", 30, C.blue], ["न्यूयॉर्क", 28, 0x8ecae6]];
+  const bars = data.map(([name, v, c], i) => {
+    const m = new THREE.Mesh(new THREE.BoxGeometry(1.6, 1, 1.6), std(c, { emissive: c, emissiveIntensity: .15 }));
+    m.position.x = (i - 1.5) * 2.7; g.add(m);
+    const lab = el(`<div class="num" style="font-size:64px">${v}</div>`, ""); lab.classList.add("label3d");
+    const nm = el(`<div class="big" style="font-size:34px">${name}</div>`, ""); nm.style.transform = "translate(-50%, 10px)"; nm.style.whiteSpace = "nowrap";
+    return { m, v, lab, nm };
+  });
+  const head = el(`<div class="big" style="font-size:44px">राज्य की आबादी = ज़्यादा इलेक्टोरल वोट</div>`, "left:50%;top:120px;transform:translateX(-50%);white-space:nowrap");
+  return { group: g, divs: [head, ...bars.flatMap(b => [b.lab, b.nm])], update(u, d) {
+    camera.position.set(lerp(-2.5, 2.5, ease(u / d)), 5, 16); camera.lookAt(0, 2, 0);
+    head.style.opacity = win(u, .2, .9);
+    bars.forEach((b, i) => { const k = easeOut(win(u, 1 + i * 1.6, 2.6 + i * 1.6)), h = Math.max(.001, b.v / 54 * 4.6 * k);
+      b.m.scale.y = h; b.m.position.y = h / 2;
+      b.lab.querySelector("div").textContent = Math.round(b.v * k);
+      b.lab.style.opacity = k > .02 ? 1 : 0; placeAt(b.lab, new THREE.Vector3(b.m.position.x, h + .15, 0));
+      b.nm.style.opacity = win(u, .8 + i * 1.6, 1.3 + i * 1.6); placeAt(b.nm, new THREE.Vector3(b.m.position.x, 0, 1.1)); });
+  } };
+})();
+
+// 4. CONGRESS – capitol + seat blocks
+S.congress = (() => {
+  const g = new THREE.Group(); g.add(floorGrid());
+  const cap = new THREE.Group(); g.add(cap);
+  const white = std(0xe8edf5, { roughness: .6, metalness: .05 });
+  const base = new THREE.Mesh(new THREE.BoxGeometry(5, .8, 2), white); base.position.y = .4; cap.add(base);
+  const wingL = new THREE.Mesh(new THREE.BoxGeometry(1.6, .6, 1.6), white); wingL.position.set(-3.2, .3, 0); cap.add(wingL);
+  const wingR = wingL.clone(); wingR.position.x = 3.2; cap.add(wingR);
+  for (let i = 0; i < 8; i++) { const c = new THREE.Mesh(new THREE.CylinderGeometry(.08, .08, .9, 12), white); c.position.set(-1.4 + i * .4, 1.25, .85); cap.add(c); }
+  const roof = new THREE.Mesh(new THREE.BoxGeometry(3.4, .18, 1.9), white); roof.position.y = 1.79; cap.add(roof);
+  const drum = new THREE.Mesh(new THREE.CylinderGeometry(.85, .95, .9, 40), white); drum.position.y = 2.3; cap.add(drum);
+  const dome = new THREE.Mesh(new THREE.SphereGeometry(.9, 48, 24, 0, Math.PI * 2, 0, Math.PI / 2), white); dome.position.y = 2.75; cap.add(dome);
+  const lantern = new THREE.Mesh(new THREE.CylinderGeometry(.12, .15, .45, 16), white); lantern.position.y = 3.85; cap.add(lantern);
+  const glow = new THREE.PointLight(C.gold, 25, 10); glow.position.set(0, 3, 2.5); cap.add(glow);
+  function block(n, cols, x, color, highlight) {
+    const m = new THREE.InstancedMesh(new THREE.SphereGeometry(.09, 12, 8), std(0xffffff), n); g.add(m);
+    const rowsN = Math.ceil(n / cols), info = [];
+    for (let i = 0; i < n; i++) { const r = Math.floor(i / cols), c = i % cols; info.push(new THREE.Vector3(x + (c - (cols - 1) / 2) * .24, .12, (r - (rowsN - 1) / 2) * .24 + 1.6)); }
+    return { m, info, n, color, highlight };
+  }
+  const house = block(435, 29, -7.2, C.blue, () => true);
+  const senR = rng(3), senHi = new Set(); while (senHi.size < 33) senHi.add(Math.floor(senR() * 100));
+  const senate = block(100, 10, 7.2, C.red, i => senHi.has(i));
+  const tmp = new THREE.Object3D(), col = new THREE.Color();
+  const lH = el(`<div class="num" style="font-size:80px;color:#6ea8ff">435</div><div class="big" style="font-size:36px">हाउस — हर 2 साल, सभी सीटें</div>`, "text-align:center"); lH.classList.add("label3d");
+  const lS = el(`<div class="num" style="font-size:80px;color:#ff6b75">100</div><div class="big" style="font-size:36px">सीनेट — हर 2 साल, ~1/3 सीटें</div>`, "text-align:center"); lS.classList.add("label3d");
+  return { group: g, divs: [lH, lS], update(u, d) {
+    const a = lerp(-.25, .25, ease(u / d));
+    camera.position.set(Math.sin(a) * 23, lerp(10, 8, ease(u / d)), Math.cos(a) * 23); camera.lookAt(0, 0.6, 0);
+    cap.scale.setScalar(Math.max(.001, back(win(u, .2, 1.4))));
+    [[house, 2.2], [senate, 6.5]].forEach(([b, t0]) => {
+      for (let i = 0; i < b.n; i++) { const k = back(win(u, t0 + i / b.n * 1.5, t0 + .4 + i / b.n * 1.5));
+        tmp.position.copy(b.info[i]); tmp.scale.setScalar(Math.max(.0001, k)); tmp.updateMatrix(); b.m.setMatrixAt(i, tmp.matrix);
+        const on = b.highlight(i) && u > t0 + 2.2, pulse = on ? .5 + .5 * Math.sin(u * 6) : 0;
+        col.set(on ? b.color : 0x3b4766).lerp(new THREE.Color(0xffffff), pulse * .45); b.m.setColorAt(i, col); }
+      b.m.instanceMatrix.needsUpdate = true; b.m.instanceColor.needsUpdate = true; });
+    lH.style.opacity = win(u, 2.4, 3); placeAt(lH, new THREE.Vector3(-7.2, .6, -.6));
+    lS.style.opacity = win(u, 6.7, 7.3); placeAt(lS, new THREE.Vector3(8, .6, .2));
+  } };
+})();
+
+// 5. TIMELINE – election calendar
+S.timeline = (() => {
+  const g = new THREE.Group(); g.add(floorGrid());
+  const track = new THREE.Mesh(new THREE.BoxGeometry(26, .06, .12), new THREE.MeshBasicMaterial({ color: 0x3a86ff })); track.position.y = .03; g.add(track);
+  const items = [
+    { x: -8, year: "2024", txt: "राष्ट्रपति चुनाव", c: 0x5a6788 },
+    { x: 0, year: "2026", txt: "मिडटर्म — 3 नवंबर", c: C.gold },
+    { x: 8, year: "2028", txt: "राष्ट्रपति चुनाव — 7 नवंबर", c: C.red }
+  ].map((it, i) => {
+    const grp = new THREE.Group(); grp.position.x = it.x; g.add(grp);
+    const box = new THREE.Mesh(new THREE.BoxGeometry(1.4, 1.4, 1.4), std(it.c, { emissive: it.c, emissiveIntensity: .2 })); box.position.y = .7; grp.add(box);
+    const slot = new THREE.Mesh(new THREE.BoxGeometry(.8, .05, .14), new THREE.MeshBasicMaterial({ color: 0x050913 })); slot.position.y = 1.43; grp.add(slot);
+    const ring = new THREE.Mesh(new THREE.RingGeometry(1.1, 1.2, 64), new THREE.MeshBasicMaterial({ color: it.c, transparent: true, side: THREE.DoubleSide })); ring.rotation.x = -Math.PI / 2; ring.position.y = .02; grp.add(ring);
+    const lab = el(`<div class="num" style="font-size:72px;color:#${it.c.toString(16).padStart(6, "0")}">${it.year}</div><div class="big" style="font-size:36px">${it.txt}</div>`, "text-align:center"); lab.classList.add("label3d");
+    return { ...it, grp, box, ring, lab, t0: .4 + i * 2.6 };
+  });
+  const check = el(`<div class="chip" style="background:#2a9d8f">✓ संपन्न</div>`, ""); check.classList.add("label3d");
+  const next = el(`<div class="chip" style="background:#e63946">अगला बड़ा चुनाव</div>`, ""); next.classList.add("label3d");
+  return { group: g, divs: [...items.map(i => i.lab), check, next], update(u, d) {
+    const cx = lerp(-6, 6, ease(win(u, 0, d - 1)));
+    camera.position.set(cx, 4.2, 10.5); camera.lookAt(cx * .9, 1, 0);
+    track.scale.x = Math.max(.001, easeOut(win(u, 0, 1.5)));
+    items.forEach((it, i) => { const k = back(win(u, it.t0, it.t0 + .8));
+      it.grp.scale.setScalar(Math.max(.001, k)); it.box.rotation.y = u * .4 + i;
+      const rk = (u * .6 + i * .3) % 1; it.ring.scale.setScalar(1 + rk * 1.5); it.ring.material.opacity = (1 - rk) * (i === 0 ? .2 : .9) * k;
+      it.lab.style.opacity = win(u, it.t0 + .3, it.t0 + .9); placeAt(it.lab, new THREE.Vector3(it.x, 2.3, 0)); });
+    check.style.opacity = win(u, 3.6, 4.2); placeAt(check, new THREE.Vector3(0, -.2, 1.6));
+    next.style.opacity = win(u, 6.2, 6.8) * (.75 + .25 * Math.sin(u * 5)); placeAt(next, new THREE.Vector3(8, -.2, 1.6));
+  } };
+})();
+
+// 6. OUTRO – ballot box
+S.outro = (() => {
+  const g = new THREE.Group(); g.add(floorGrid());
+  const box = new THREE.Group(); g.add(box);
+  const body = new THREE.Mesh(new THREE.BoxGeometry(2.6, 2.4, 2.6), std(0x1d3f8f, { emissive: 0x0b1f55, roughness: .3 })); body.position.y = 1.2; box.add(body);
+  const lid = new THREE.Mesh(new THREE.BoxGeometry(2.8, .2, 2.8), std(0xe8edf5)); lid.position.y = 2.5; box.add(lid);
+  const slot = new THREE.Mesh(new THREE.BoxGeometry(1.4, .22, .16), new THREE.MeshBasicMaterial({ color: 0x020408 })); slot.position.y = 2.52; box.add(slot);
+  const stripe = new THREE.Mesh(new THREE.BoxGeometry(2.62, .3, 2.62), std(C.red)); stripe.position.y = 1.6; box.add(stripe);
+  const paper = new THREE.Mesh(new THREE.BoxGeometry(1.1, 1.5, .02), new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: .9 })); g.add(paper);
+  const tick = new THREE.Mesh(new THREE.BoxGeometry(.35, .08, .025), new THREE.MeshBasicMaterial({ color: C.blue })); tick.position.set(0, .1, .0); paper.add(tick);
+  // confetti
+  const r = rng(11), n = 220, conf = new THREE.InstancedMesh(new THREE.PlaneGeometry(.12, .07), new THREE.MeshBasicMaterial({ side: THREE.DoubleSide }), n); g.add(conf);
+  const cd = Array.from({ length: n }, () => ({ x: (r() - .5) * 14, z: (r() - .5) * 8 - 2, y0: 9 + r() * 6, sp: 1.2 + r() * 1.4, rot: r() * 6, c: [C.red, C.blue, C.gold, C.white][Math.floor(r() * 4)] }));
+  cd.forEach((c, i) => conf.setColorAt(i, new THREE.Color(c.c)));
+  const tmp = new THREE.Object3D();
+  const end = el(`<div class="big" style="font-size:76px">हर वोट मायने रखता है</div><div class="big" style="font-size:40px;color:#ffc43d;margin-top:10px">ऐसी ही ख़बरों के लिए — जुड़े रहिए</div>`, "left:50%;top:140px;transform:translateX(-50%);text-align:center;white-space:nowrap");
+  return { group: g, divs: [end], update(u, d) {
+    camera.position.set(Math.sin(u * .12) * 2, 3.6, 10); camera.lookAt(0, 1.8, 0);
+    box.rotation.y = -.5 + u * .08;
+    const drop = ease(win(u, .6, 2.6));
+    paper.position.set(0, lerp(7, 2.2, drop), 0); paper.rotation.set(0, box.rotation.y, lerp(.6, 0, drop));
+    paper.visible = u < 2.7;
+    end.style.opacity = win(u, 2.6, 3.4); end.style.transform = `translateX(-50%) scale(${lerp(.85, 1, easeOut(win(u, 2.6, 3.4)))})`;
+    const cu = Math.max(0, u - 2.6);
+    cd.forEach((c, i) => { tmp.position.set(c.x + Math.sin(cu * 2 + i) * .3, c.y0 - cu * c.sp * 2.2, c.z); tmp.rotation.set(cu * 3 + c.rot, cu * 2 + i, 0);
+      tmp.scale.setScalar(u > 2.6 ? 1 : .0001); tmp.updateMatrix(); conf.setMatrixAt(i, tmp.matrix); });
+    conf.instanceMatrix.needsUpdate = true;
+  } };
+})();
+
+Object.values(S).forEach(s => { world.add(s.group); s.group.visible = false; s.divs.forEach(d => d.style.opacity = 0); });
+
+// ticker text
+$("run").textContent = "  •  ".repeat(1) + TL.scenes.map(s => s.subtitle).join("   •   ") + "   •   " + TL.scenes.map(s => s.subtitle).join("   •   ");
+
+const FADE = .35;
+window.renderAt = (t) => {
+  let idx = TL.scenes.findIndex(s => t >= s.start && t < s.start + s.duration); if (idx < 0) idx = TL.scenes.length - 1;
+  const sc = TL.scenes[idx], u = t - sc.start, d = sc.duration;
+  Object.entries(S).forEach(([id, s]) => { const on = id === sc.id; s.group.visible = on; if (!on) s.divs.forEach(x => x.style.opacity = 0); });
+  S[sc.id].update(u, d);
+  // overlays
+  $("headline").textContent = sc.headline;
+  const lt = easeOut(win(u, .25, .8)); $("lt").style.clipPath = `inset(0 ${(1 - lt) * 100}% 0 0)`;
+  $("subtxt").textContent = sc.subtitle;
+  $("sub").style.opacity = (t >= sc.voStart - .1 && t < sc.voStart + sc.voDuration + .4) ? 1 : 0;
+  $("run").style.transform = `translateX(${1920 - ((t * 140) % 6000)}px)`;
+  // fades: in at start of each scene, out at very end
+  const fi = idx === 0 ? 1 - win(u, 0, .8) : 1 - win(u, 0, FADE);
+  const fo = idx === TL.scenes.length - 1 ? win(u, d - 1, d) : win(u, d - FADE * .6, d);
+  $("fade").style.opacity = Math.max(fi, fo);
+  renderer.render(world, camera);
+};
+await document.fonts.ready;
+await Promise.all([...document.fonts].map(f => f.load()));
+window.renderAt(0);
+window.SCENE_READY = true;
+</script>
+</body>
+</html>
