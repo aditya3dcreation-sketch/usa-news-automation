@@ -1,0 +1,4485 @@
+{
+ "atlas": {
+  "lon0": -20,
+  "lat0": -36,
+  "lon1": 52,
+  "lat1": 38
+ },
+ "chapter_map_center": {
+  "lon": 11,
+  "lat": 6
+ },
+ "chapter_dates": [
+  {
+   "title": "MARKET DAY",
+   "dates": "August 21st, 1986"
+  },
+  {
+   "title": "THE RIVER OF GAS",
+   "dates": "that night"
+  },
+  {
+   "title": "THE WARNING",
+   "dates": "1984 – 1986"
+  },
+  {
+   "title": "THE SODA-BOTTLE LAKE",
+   "dates": "the science"
+  },
+  {
+   "title": "DEFUSING THE LAKE",
+   "dates": "1990s – 2019"
+  },
+  {
+   "title": "THE FRAGILE WALL",
+   "dates": "today"
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "visual": {
+    "kind": "art",
+    "request": "fog",
+    "should_show": "fog",
+    "detail": "",
+    "kind_label": "1986",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "fog_valley_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Morning mist in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Morning_in_the_valley.jpg/960px-Morning_in_the_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 1,
+   "visual": {
+    "kind": "art",
+    "request": "fog2",
+    "should_show": "fog2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "fog_valley_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Mist lying low in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the Izborsko-Malskaya valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_Izborsko-Malskaya_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Morning_in_the_Izborsko-Malskaya_valley.jpg/960px-Morning_in_the_Izborsko-Malskaya_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 3,
+   "visual": {
+    "kind": "art",
+    "request": "oku3",
+    "should_show": "oku3",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "oku_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Crater lake country, northwestern Cameroon",
+    "artist_and_date": "Photo: Ericjoelmanej, CC BY-SA 4.0",
+    "meta": {
+     "title": "Lake Oku aerial view of Northern part",
+     "artist": "Ericjoelmanej",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Oku_aerial_view_of_Northern_part.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Lake_Oku_aerial_view_of_Northern_part.jpg/960px-Lake_Oku_aerial_view_of_Northern_part.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 5,
+   "visual": {
+    "kind": "art",
+    "request": "hut",
+    "should_show": "hut",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "cameroon_village_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A traditional house, western Cameroon",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Case à la chefferie de Bana",
+     "artist": "Uploaded by Tatoute",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Case_%C3%A0_la_chefferie_de_Bana.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Case_%C3%A0_la_chefferie_de_Bana.jpg/960px-Case_%C3%A0_la_chefferie_de_Bana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 6,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 6,
+      "lon": 18,
+      "lat": 4,
+      "width_deg": 70
+     },
+     {
+      "at": 7,
+      "lon": 11,
+      "lat": 6,
+      "width_deg": 14
+     }
+    ],
+    "empire": [
+     {
+      "at": 6,
+      "year": 1986,
+      "names": [
+       "Cameroon"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Lake Nyos",
+      "lon": 10.3,
+      "lat": 6.44,
+      "from": 7,
+      "until": 7
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 8,
+   "visual": {
+    "kind": "art",
+    "request": "waterfall",
+    "should_show": "waterfall",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "waterfall_cameroon_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A waterfall in western Cameroon",
+    "artist_and_date": "Photo: KLO.J, CC BY 2.0",
+    "meta": {
+     "title": "Chutes de la Métchié-2",
+     "artist": "KLO.J",
+     "license": "CC BY 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Chutes_de_la_M%C3%A9tchi%C3%A9-2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Chutes_de_la_M%C3%A9tchi%C3%A9-2.jpg/960px-Chutes_de_la_M%C3%A9tchi%C3%A9-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 9,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 10,
+   "visual": {
+    "kind": "art",
+    "request": "cattle",
+    "should_show": "cattle",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "cattle_cameroon_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Cattle near Misaje, northwestern Cameroon",
+    "artist_and_date": "Photo: Jeff the quiet, CC0",
+    "meta": {
+     "title": "Cattle near Misaje Cameroon",
+     "artist": "Jeff the quiet",
+     "license": "CC0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Cattle_near_Misaje_Cameroon.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cattle_near_Misaje_Cameroon.jpg/960px-Cattle_near_Misaje_Cameroon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 12,
+   "visual": {
+    "kind": "art",
+    "request": "dead cattle",
+    "should_show": "dead cattle",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "dead_cattle_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Dead cattle",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "20111110-OC-AMW-0037 - Flickr - USDAgov",
+     "artist": "U.S. Department of Agriculture",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:20111110-OC-AMW-0037_-_Flickr_-_USDAgov.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/20111110-OC-AMW-0037_-_Flickr_-_USDAgov.jpg/960px-20111110-OC-AMW-0037_-_Flickr_-_USDAgov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 13,
+   "visual": {
+    "kind": "art",
+    "request": "hut",
+    "should_show": "hut",
+    "detail": "the huts",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 3
+   },
+   "chosen": {
+    "file": "cameroon_village_1.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "A traditional house, western Cameroon",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Case à la chefferie de Bana",
+     "artist": "Uploaded by Tatoute",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Case_%C3%A0_la_chefferie_de_Bana.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Case_%C3%A0_la_chefferie_de_Bana.jpg/960px-Case_%C3%A0_la_chefferie_de_Bana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 14,
+   "visual": {
+    "kind": "art",
+    "request": "oku",
+    "should_show": "oku",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "oku_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Lake Oku, a crater lake in the same highlands",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake Oku Cameroon",
+     "artist": "No machine-readable author provided. Nickaj assumed (based on copyright claims).",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Oku_Cameroon.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Lake_Oku_Cameroon.jpg/960px-Lake_Oku_Cameroon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 15,
+   "visual": {
+    "kind": "art",
+    "request": "dead cattle2",
+    "should_show": "dead cattle2",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "dead_cattle_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A dead cow",
+    "artist_and_date": "Photo: CIAT, CC BY-SA 2.0",
+    "meta": {
+     "title": "NP Kenya 211011 33 (6269482237)",
+     "artist": "CIAT",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:NP_Kenya_211011_33_(6269482237).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/NP_Kenya_211011_33_%286269482237%29.jpg/960px-NP_Kenya_211011_33_%286269482237%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 16,
+   "visual": {
+    "kind": "art",
+    "request": "fog",
+    "should_show": "fog",
+    "detail": "the silence",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "fog_valley_1.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "caption_line": "Morning mist in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Morning_in_the_valley.jpg/960px-Morning_in_the_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 17,
+   "visual": {
+    "kind": "art",
+    "request": "chart_toll",
+    "should_show": "chart_toll",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_toll.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The toll",
+    "artist_and_date": "Diagram: simplified",
+    "meta": {
+     "title": "The toll",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 18,
+   "visual": {
+    "kind": "art",
+    "request": "fog2",
+    "should_show": "fog2",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 1
+   },
+   "chosen": {
+    "file": "fog_valley_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Mist lying low in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the Izborsko-Malskaya valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_Izborsko-Malskaya_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Morning_in_the_Izborsko-Malskaya_valley.jpg/960px-Morning_in_the_Izborsko-Malskaya_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 19,
+   "visual": {
+    "kind": "art",
+    "request": "valley paint",
+    "should_show": "valley paint",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "cameroon_village_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Valleys of the Cameroon interior (old painting)",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "A village in the interior",
+     "artist": "Hans Busse (1867–1914)",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:A_village_in_the_interior.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/A_village_in_the_interior.jpg/960px-A_village_in_the_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 20,
+   "visual": {
+    "kind": "art",
+    "request": "oku2",
+    "should_show": "oku2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "oku_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Lake Oku from the air",
+    "artist_and_date": "Photo: Ericjoelmanej, CC BY-SA 4.0",
+    "meta": {
+     "title": "Lake Oku entire aerial view",
+     "artist": "Ericjoelmanej",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Oku_entire_aerial_view.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Lake_Oku_entire_aerial_view.jpg/960px-Lake_Oku_entire_aerial_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 22,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 22,
+      "lon": 11,
+      "lat": 6.0,
+      "width_deg": 10
+     }
+    ],
+    "empire": [
+     {
+      "at": 22,
+      "year": 1986,
+      "names": [
+       "Cameroon"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Lake Nyos",
+      "lon": 10.3,
+      "lat": 6.44,
+      "from": 22,
+      "until": 23
+     },
+     {
+      "name": "Lake Monoun",
+      "lon": 10.59,
+      "lat": 5.58,
+      "from": 22,
+      "until": 23
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 22,
+      "points": [
+       [
+        10.3,
+        6.44
+       ],
+       [
+        10.59,
+        5.58
+       ]
+      ],
+      "seconds": 2.0
+     }
+    ]
+   }
+  },
+  {
+   "start": 23,
+   "visual": {
+    "kind": "art",
+    "request": "monoun",
+    "should_show": "monoun",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "monoun_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Lake Monoun",
+    "artist_and_date": "Photo: Prosper Mekem, CC BY-SA 4.0",
+    "meta": {
+     "title": "Monoun",
+     "artist": "Prosper Mekem",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Monoun.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Monoun.jpg/960px-Monoun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 24,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 25,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 25,
+      "lon": 15,
+      "lat": 5,
+      "width_deg": 40
+     },
+     {
+      "at": 26,
+      "lon": 11,
+      "lat": 6.2,
+      "width_deg": 14
+     }
+    ],
+    "empire": [
+     {
+      "at": 25,
+      "year": 1986,
+      "names": [
+       "Cameroon"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 25,
+      "year": 1986,
+      "names": [
+       "Nigeria"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Lake Nyos",
+      "lon": 10.3,
+      "lat": 6.44,
+      "from": 26,
+      "until": 26
+     },
+     {
+      "name": "Bamenda",
+      "lon": 10.15,
+      "lat": 5.96,
+      "from": 26,
+      "until": 26
+     },
+     {
+      "name": "Yaoundé",
+      "lon": 11.52,
+      "lat": 3.87,
+      "from": 25,
+      "until": 25
+     },
+     {
+      "name": "Douala",
+      "lon": 9.7,
+      "lat": 4.05,
+      "from": 25,
+      "until": 25
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 26,
+   "visual": {
+    "kind": "art",
+    "request": "kuk",
+    "should_show": "kuk",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nyos_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Lake Kuk, a crater lake in the same region",
+    "artist_and_date": "Photo: Ericjoelmanej, CC BY-SA 4.0",
+    "meta": {
+     "title": "Lake Kuk in the Northwest Region of Cameroon",
+     "artist": "Ericjoelmanej",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Kuk_in_the_Northwest_Region_of_Cameroon.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lake_Kuk_in_the_Northwest_Region_of_Cameroon.jpg/960px-Lake_Kuk_in_the_Northwest_Region_of_Cameroon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 27,
+   "visual": {
+    "kind": "art",
+    "request": "valley paint",
+    "should_show": "valley paint",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 15
+   },
+   "chosen": {
+    "file": "cameroon_village_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Valleys of the Cameroon interior (old painting)",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "A village in the interior",
+     "artist": "Hans Busse (1867–1914)",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:A_village_in_the_interior.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/A_village_in_the_interior.jpg/960px-A_village_in_the_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 28,
+   "visual": {
+    "kind": "art",
+    "request": "oku3",
+    "should_show": "oku3",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 2
+   },
+   "chosen": {
+    "file": "oku_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Crater lake country, northwestern Cameroon",
+    "artist_and_date": "Photo: Ericjoelmanej, CC BY-SA 4.0",
+    "meta": {
+     "title": "Lake Oku aerial view of Northern part",
+     "artist": "Ericjoelmanej",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Oku_aerial_view_of_Northern_part.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Lake_Oku_aerial_view_of_Northern_part.jpg/960px-Lake_Oku_aerial_view_of_Northern_part.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 29,
+   "visual": {
+    "kind": "art",
+    "request": "herdsman",
+    "should_show": "herdsman",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "cattle_cameroon_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A herdsman with his cattle, Cameroon",
+    "artist_and_date": "Photo: Minette Lontsie, CC BY-SA 4.0",
+    "meta": {
+     "title": "Herdsman watching over his cattle",
+     "artist": "Minette Lontsie",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Herdsman_watching_over_his_cattle.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Herdsman_watching_over_his_cattle.jpg/960px-Herdsman_watching_over_his_cattle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 30,
+   "visual": {
+    "kind": "art",
+    "request": "market2",
+    "should_show": "market2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "market_cameroon_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Market day in a Cameroon village",
+    "artist_and_date": "Photo: Sid Mbog, CC BY-SA 4.0",
+    "meta": {
+     "title": "Commerce d'ail au marché du village Bangang",
+     "artist": "Sid Mbog",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Commerce_d%27ail_au_march%C3%A9_du_village_Bangang.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Commerce_d%27ail_au_march%C3%A9_du_village_Bangang.jpg/960px-Commerce_d%27ail_au_march%C3%A9_du_village_Bangang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 31,
+   "visual": {
+    "kind": "art",
+    "request": "market",
+    "should_show": "market",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "market_cameroon_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A village market, Cameroon",
+    "artist_and_date": "Photo: Koliou Noundou, CC BY-SA 4.0",
+    "meta": {
+     "title": "Village woman at the market",
+     "artist": "Koliou Noundou",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Village_woman_at_the_market.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Village_woman_at_the_market.jpg/960px-Village_woman_at_the_market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 32,
+   "visual": {
+    "kind": "art",
+    "request": "hut",
+    "should_show": "hut",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 3
+   },
+   "chosen": {
+    "file": "cameroon_village_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A traditional house, western Cameroon",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Case à la chefferie de Bana",
+     "artist": "Uploaded by Tatoute",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Case_%C3%A0_la_chefferie_de_Bana.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Case_%C3%A0_la_chefferie_de_Bana.jpg/960px-Case_%C3%A0_la_chefferie_de_Bana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 33,
+   "visual": {
+    "kind": "art",
+    "request": "mt night",
+    "should_show": "mt night",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "volcano_cameroon_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Mount Cameroon at night",
+    "artist_and_date": "Photo: Adesolive, CC BY-SA 4.0",
+    "meta": {
+     "title": "Mount Cameroon at night",
+     "artist": "Adesolive",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mount_Cameroon_at_night.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Mount_Cameroon_at_night.jpg/960px-Mount_Cameroon_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 35,
+   "visual": {
+    "kind": "art",
+    "request": "valley paint",
+    "should_show": "valley paint",
+    "detail": "the hills",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 15
+   },
+   "chosen": {
+    "file": "cameroon_village_3.jpg",
+    "focus": [
+     0.6,
+     0.45
+    ],
+    "caption_line": "Valleys of the Cameroon interior (old painting)",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "A village in the interior",
+     "artist": "Hans Busse (1867–1914)",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:A_village_in_the_interior.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/A_village_in_the_interior.jpg/960px-A_village_in_the_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 36,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "the lake",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.4,
+     0.7
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 37,
+   "visual": {
+    "kind": "art",
+    "request": "hut",
+    "should_show": "hut",
+    "detail": "the house",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 3
+   },
+   "chosen": {
+    "file": "cameroon_village_1.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "caption_line": "A traditional house, western Cameroon",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Case à la chefferie de Bana",
+     "artist": "Uploaded by Tatoute",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Case_%C3%A0_la_chefferie_de_Bana.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Case_%C3%A0_la_chefferie_de_Bana.jpg/960px-Case_%C3%A0_la_chefferie_de_Bana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 38,
+   "visual": {
+    "kind": "art",
+    "request": "mt night",
+    "should_show": "mt night",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 28
+   },
+   "chosen": {
+    "file": "volcano_cameroon_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Mount Cameroon at night",
+    "artist_and_date": "Photo: Adesolive, CC BY-SA 4.0",
+    "meta": {
+     "title": "Mount Cameroon at night",
+     "artist": "Adesolive",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mount_Cameroon_at_night.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Mount_Cameroon_at_night.jpg/960px-Mount_Cameroon_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 39,
+   "visual": {
+    "kind": "art",
+    "request": "fog2",
+    "should_show": "fog2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 1
+   },
+   "chosen": {
+    "file": "fog_valley_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Mist lying low in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the Izborsko-Malskaya valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_Izborsko-Malskaya_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Morning_in_the_Izborsko-Malskaya_valley.jpg/960px-Morning_in_the_Izborsko-Malskaya_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 41,
+   "visual": {
+    "kind": "art",
+    "request": "mt night",
+    "should_show": "mt night",
+    "detail": "the night",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 28
+   },
+   "chosen": {
+    "file": "volcano_cameroon_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Mount Cameroon at night",
+    "artist_and_date": "Photo: Adesolive, CC BY-SA 4.0",
+    "meta": {
+     "title": "Mount Cameroon at night",
+     "artist": "Adesolive",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mount_Cameroon_at_night.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Mount_Cameroon_at_night.jpg/960px-Mount_Cameroon_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 43,
+   "visual": {
+    "kind": "art",
+    "request": "fog",
+    "should_show": "fog",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "fog_valley_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Morning mist in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Morning_in_the_valley.jpg/960px-Morning_in_the_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 45,
+   "visual": {
+    "kind": "art",
+    "request": "hut",
+    "should_show": "hut",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 3
+   },
+   "chosen": {
+    "file": "cameroon_village_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A traditional house, western Cameroon",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Case à la chefferie de Bana",
+     "artist": "Uploaded by Tatoute",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Case_%C3%A0_la_chefferie_de_Bana.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Case_%C3%A0_la_chefferie_de_Bana.jpg/960px-Case_%C3%A0_la_chefferie_de_Bana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 47,
+   "visual": {
+    "kind": "art",
+    "request": "fog2",
+    "should_show": "fog2",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 1
+   },
+   "chosen": {
+    "file": "fog_valley_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Mist lying low in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the Izborsko-Malskaya valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_Izborsko-Malskaya_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Morning_in_the_Izborsko-Malskaya_valley.jpg/960px-Morning_in_the_Izborsko-Malskaya_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 48,
+   "visual": {
+    "kind": "art",
+    "request": "oku2",
+    "should_show": "oku2",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 16
+   },
+   "chosen": {
+    "file": "oku_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Lake Oku from the air",
+    "artist_and_date": "Photo: Ericjoelmanej, CC BY-SA 4.0",
+    "meta": {
+     "title": "Lake Oku entire aerial view",
+     "artist": "Ericjoelmanej",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Oku_entire_aerial_view.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Lake_Oku_entire_aerial_view.jpg/960px-Lake_Oku_entire_aerial_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 49,
+   "visual": {
+    "kind": "art",
+    "request": "hospital",
+    "should_show": "hospital",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "hospital_africa_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A hospital ward door, Cameroon",
+    "artist_and_date": "Photo: Max MBAKOP, CC BY-SA 4.0",
+    "meta": {
+     "title": "Hopital Laquintini-5102",
+     "artist": "Max MBAKOP",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hopital_Laquintini-5102.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Hopital_Laquintini-5102.jpg/960px-Hopital_Laquintini-5102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 50,
+   "visual": {
+    "kind": "art",
+    "request": "valley paint",
+    "should_show": "valley paint",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 15
+   },
+   "chosen": {
+    "file": "cameroon_village_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Valleys of the Cameroon interior (old painting)",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "A village in the interior",
+     "artist": "Hans Busse (1867–1914)",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:A_village_in_the_interior.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/A_village_in_the_interior.jpg/960px-A_village_in_the_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 51,
+   "visual": {
+    "kind": "art",
+    "request": "diagram_valley",
+    "should_show": "diagram_valley",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "diagram_valley.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A river of gas",
+    "artist_and_date": "Diagram: simplified",
+    "meta": {
+     "title": "A river of gas",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 53,
+   "visual": {
+    "kind": "art",
+    "request": "fog",
+    "should_show": "fog",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "fog_valley_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Morning mist in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Morning_in_the_valley.jpg/960px-Morning_in_the_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 54,
+   "visual": {
+    "kind": "art",
+    "request": "diagram_valley",
+    "should_show": "diagram_valley",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "diagram_valley_2.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A river of gas",
+    "artist_and_date": "Diagram: simplified",
+    "meta": {
+     "title": "A river of gas",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 55,
+   "visual": {
+    "kind": "art",
+    "request": "fog",
+    "should_show": "fog",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "fog_valley_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Morning mist in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Morning_in_the_valley.jpg/960px-Morning_in_the_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 56,
+   "visual": {
+    "kind": "art",
+    "request": "diagram_valley",
+    "should_show": "diagram_valley",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "diagram_valley_3.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A river of gas",
+    "artist_and_date": "Diagram: simplified",
+    "meta": {
+     "title": "A river of gas",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 58,
+   "visual": {
+    "kind": "art",
+    "request": "dead cattle",
+    "should_show": "dead cattle",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 8
+   },
+   "chosen": {
+    "file": "dead_cattle_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Dead cattle",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "20111110-OC-AMW-0037 - Flickr - USDAgov",
+     "artist": "U.S. Department of Agriculture",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:20111110-OC-AMW-0037_-_Flickr_-_USDAgov.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/20111110-OC-AMW-0037_-_Flickr_-_USDAgov.jpg/960px-20111110-OC-AMW-0037_-_Flickr_-_USDAgov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 59,
+   "visual": {
+    "kind": "art",
+    "request": "fog2",
+    "should_show": "fog2",
+    "detail": "the footpaths",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 1
+   },
+   "chosen": {
+    "file": "fog_valley_3.jpg",
+    "focus": [
+     0.3,
+     0.7
+    ],
+    "caption_line": "Mist lying low in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the Izborsko-Malskaya valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_Izborsko-Malskaya_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Morning_in_the_Izborsko-Malskaya_valley.jpg/960px-Morning_in_the_Izborsko-Malskaya_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 60,
+   "visual": {
+    "kind": "art",
+    "request": "hut",
+    "should_show": "hut",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 3
+   },
+   "chosen": {
+    "file": "cameroon_village_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A traditional house, western Cameroon",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Case à la chefferie de Bana",
+     "artist": "Uploaded by Tatoute",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Case_%C3%A0_la_chefferie_de_Bana.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Case_%C3%A0_la_chefferie_de_Bana.jpg/960px-Case_%C3%A0_la_chefferie_de_Bana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 61,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 61,
+      "lon": 12,
+      "lat": 6,
+      "width_deg": 15
+     }
+    ],
+    "empire": [
+     {
+      "at": 61,
+      "year": 1986,
+      "names": [
+       "Cameroon"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Yaoundé",
+      "lon": 11.52,
+      "lat": 3.87,
+      "from": 61,
+      "until": 63
+     },
+     {
+      "name": "Douala",
+      "lon": 9.7,
+      "lat": 4.05,
+      "from": 61,
+      "until": 63
+     },
+     {
+      "name": "Lake Nyos",
+      "lon": 10.3,
+      "lat": 6.44,
+      "from": 61,
+      "until": 63
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 64,
+   "visual": {
+    "kind": "art",
+    "request": "oku2",
+    "should_show": "oku2",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 16
+   },
+   "chosen": {
+    "file": "oku_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Lake Oku from the air",
+    "artist_and_date": "Photo: Ericjoelmanej, CC BY-SA 4.0",
+    "meta": {
+     "title": "Lake Oku entire aerial view",
+     "artist": "Ericjoelmanej",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Oku_entire_aerial_view.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Lake_Oku_entire_aerial_view.jpg/960px-Lake_Oku_entire_aerial_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 65,
+   "visual": {
+    "kind": "art",
+    "request": "kuk",
+    "should_show": "kuk",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 21
+   },
+   "chosen": {
+    "file": "nyos_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Lake Kuk, a crater lake in the same region",
+    "artist_and_date": "Photo: Ericjoelmanej, CC BY-SA 4.0",
+    "meta": {
+     "title": "Lake Kuk in the Northwest Region of Cameroon",
+     "artist": "Ericjoelmanej",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Kuk_in_the_Northwest_Region_of_Cameroon.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lake_Kuk_in_the_Northwest_Region_of_Cameroon.jpg/960px-Lake_Kuk_in_the_Northwest_Region_of_Cameroon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 66,
+   "visual": {
+    "kind": "art",
+    "request": "hut",
+    "should_show": "hut",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 3
+   },
+   "chosen": {
+    "file": "cameroon_village_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A traditional house, western Cameroon",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Case à la chefferie de Bana",
+     "artist": "Uploaded by Tatoute",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Case_%C3%A0_la_chefferie_de_Bana.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Case_%C3%A0_la_chefferie_de_Bana.jpg/960px-Case_%C3%A0_la_chefferie_de_Bana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 67,
+   "visual": {
+    "kind": "art",
+    "request": "cattle",
+    "should_show": "cattle",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 7
+   },
+   "chosen": {
+    "file": "cattle_cameroon_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Cattle near Misaje, northwestern Cameroon",
+    "artist_and_date": "Photo: Jeff the quiet, CC0",
+    "meta": {
+     "title": "Cattle near Misaje Cameroon",
+     "artist": "Jeff the quiet",
+     "license": "CC0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Cattle_near_Misaje_Cameroon.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cattle_near_Misaje_Cameroon.jpg/960px-Cattle_near_Misaje_Cameroon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 68,
+   "visual": {
+    "kind": "art",
+    "request": "market",
+    "should_show": "market",
+    "detail": "the pots",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 26
+   },
+   "chosen": {
+    "file": "market_cameroon_1.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "caption_line": "A village market, Cameroon",
+    "artist_and_date": "Photo: Koliou Noundou, CC BY-SA 4.0",
+    "meta": {
+     "title": "Village woman at the market",
+     "artist": "Koliou Noundou",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Village_woman_at_the_market.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Village_woman_at_the_market.jpg/960px-Village_woman_at_the_market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 69,
+   "visual": {
+    "kind": "art",
+    "request": "dead cattle",
+    "should_show": "dead cattle",
+    "detail": "the herds",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 8
+   },
+   "chosen": {
+    "file": "dead_cattle_0.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "caption_line": "Dead cattle",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "20111110-OC-AMW-0037 - Flickr - USDAgov",
+     "artist": "U.S. Department of Agriculture",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:20111110-OC-AMW-0037_-_Flickr_-_USDAgov.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/20111110-OC-AMW-0037_-_Flickr_-_USDAgov.jpg/960px-20111110-OC-AMW-0037_-_Flickr_-_USDAgov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 70,
+   "visual": {
+    "kind": "art",
+    "request": "chart_toll",
+    "should_show": "chart_toll",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_toll_2.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The toll",
+    "artist_and_date": "Diagram: simplified",
+    "meta": {
+     "title": "The toll",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 72,
+   "visual": {
+    "kind": "art",
+    "request": "hospital",
+    "should_show": "hospital",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 39
+   },
+   "chosen": {
+    "file": "hospital_africa_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A hospital ward door, Cameroon",
+    "artist_and_date": "Photo: Max MBAKOP, CC BY-SA 4.0",
+    "meta": {
+     "title": "Hopital Laquintini-5102",
+     "artist": "Max MBAKOP",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hopital_Laquintini-5102.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Hopital_Laquintini-5102.jpg/960px-Hopital_Laquintini-5102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 73,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 74,
+   "visual": {
+    "kind": "art",
+    "request": "people",
+    "should_show": "people",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "bamenda_2.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "People of the Grassfields, Bamenda",
+    "artist_and_date": "Photo: Dohsen Margaret, CC0",
+    "meta": {
+     "title": "People in Bamenda Traditional regalia",
+     "artist": "Dohsen Margaret",
+     "license": "CC0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:People_in_Bamenda_Traditional_regalia.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/People_in_Bamenda_Traditional_regalia.jpg/960px-People_in_Bamenda_Traditional_regalia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 75,
+   "visual": {
+    "kind": "art",
+    "request": "mt night",
+    "should_show": "mt night",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 28
+   },
+   "chosen": {
+    "file": "volcano_cameroon_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Mount Cameroon at night",
+    "artist_and_date": "Photo: Adesolive, CC BY-SA 4.0",
+    "meta": {
+     "title": "Mount Cameroon at night",
+     "artist": "Adesolive",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mount_Cameroon_at_night.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Mount_Cameroon_at_night.jpg/960px-Mount_Cameroon_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 77,
+   "visual": {
+    "kind": "art",
+    "request": "dead cattle2",
+    "should_show": "dead cattle2",
+    "detail": "the clues",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 11
+   },
+   "chosen": {
+    "file": "dead_cattle_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A dead cow",
+    "artist_and_date": "Photo: CIAT, CC BY-SA 2.0",
+    "meta": {
+     "title": "NP Kenya 211011 33 (6269482237)",
+     "artist": "CIAT",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:NP_Kenya_211011_33_(6269482237).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/NP_Kenya_211011_33_%286269482237%29.jpg/960px-NP_Kenya_211011_33_%286269482237%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 79,
+   "visual": {
+    "kind": "art",
+    "request": "fog",
+    "should_show": "fog",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "fog_valley_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Morning mist in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Morning_in_the_valley.jpg/960px-Morning_in_the_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 80,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "the water",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.5,
+     0.75
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 82,
+   "visual": {
+    "kind": "art",
+    "request": "bubbles",
+    "should_show": "bubbles",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "co2_bubbles_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Carbon dioxide bubbles in water",
+    "artist_and_date": "Photo: Wyatt Tyrone Smith, CC BY-SA 4.0",
+    "meta": {
+     "title": "Surface Tension bubble",
+     "artist": "Wyatt Tyrone Smith",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Surface_Tension_bubble.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Surface_Tension_bubble.jpg/960px-Surface_Tension_bubble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 84,
+   "visual": {
+    "kind": "art",
+    "request": "fizzy",
+    "should_show": "fizzy",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "co2_bubbles_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Fizzy drinks",
+    "artist_and_date": "Photo: Cheikh cherif, CC BY-SA 4.0",
+    "meta": {
+     "title": "Boissons gazeuses-2025 01",
+     "artist": "Cheikh cherif",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Boissons_gazeuses-2025_01.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Boissons_gazeuses-2025_01.jpg/960px-Boissons_gazeuses-2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 85,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 86,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 86,
+      "lon": 11,
+      "lat": 6.0,
+      "width_deg": 10
+     }
+    ],
+    "empire": [
+     {
+      "at": 86,
+      "year": 1986,
+      "names": [
+       "Cameroon"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Lake Nyos",
+      "lon": 10.3,
+      "lat": 6.44,
+      "from": 86,
+      "until": 86
+     },
+     {
+      "name": "Lake Monoun",
+      "lon": 10.59,
+      "lat": 5.58,
+      "from": 86,
+      "until": 86
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 86,
+      "points": [
+       [
+        10.3,
+        6.44
+       ],
+       [
+        10.59,
+        5.58
+       ]
+      ],
+      "seconds": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "start": 87,
+   "visual": {
+    "kind": "art",
+    "request": "monoun",
+    "should_show": "monoun",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 18
+   },
+   "chosen": {
+    "file": "monoun_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Lake Monoun",
+    "artist_and_date": "Photo: Prosper Mekem, CC BY-SA 4.0",
+    "meta": {
+     "title": "Monoun",
+     "artist": "Prosper Mekem",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Monoun.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Monoun.jpg/960px-Monoun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 89,
+   "visual": {
+    "kind": "art",
+    "request": "dead cattle2",
+    "should_show": "dead cattle2",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 11
+   },
+   "chosen": {
+    "file": "dead_cattle_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A dead cow",
+    "artist_and_date": "Photo: CIAT, CC BY-SA 2.0",
+    "meta": {
+     "title": "NP Kenya 211011 33 (6269482237)",
+     "artist": "CIAT",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:NP_Kenya_211011_33_(6269482237).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/NP_Kenya_211011_33_%286269482237%29.jpg/960px-NP_Kenya_211011_33_%286269482237%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 91,
+   "visual": {
+    "kind": "art",
+    "request": "fog2",
+    "should_show": "fog2",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 1
+   },
+   "chosen": {
+    "file": "fog_valley_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Mist lying low in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the Izborsko-Malskaya valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_Izborsko-Malskaya_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Morning_in_the_Izborsko-Malskaya_valley.jpg/960px-Morning_in_the_Izborsko-Malskaya_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 93,
+   "visual": {
+    "kind": "art",
+    "request": "monoun",
+    "should_show": "monoun",
+    "detail": "the lake",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 18
+   },
+   "chosen": {
+    "file": "monoun_0.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "caption_line": "Lake Monoun",
+    "artist_and_date": "Photo: Prosper Mekem, CC BY-SA 4.0",
+    "meta": {
+     "title": "Monoun",
+     "artist": "Prosper Mekem",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Monoun.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Monoun.jpg/960px-Monoun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 94,
+   "visual": {
+    "kind": "art",
+    "request": "chart_two_lakes",
+    "should_show": "chart_two_lakes",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_two_lakes.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Two exploding lakes",
+    "artist_and_date": "Diagram: simplified",
+    "meta": {
+     "title": "Two exploding lakes",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 97,
+   "visual": {
+    "kind": "art",
+    "request": "oku",
+    "should_show": "oku",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 10
+   },
+   "chosen": {
+    "file": "oku_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Lake Oku, a crater lake in the same highlands",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake Oku Cameroon",
+     "artist": "No machine-readable author provided. Nickaj assumed (based on copyright claims).",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Oku_Cameroon.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Lake_Oku_Cameroon.jpg/960px-Lake_Oku_Cameroon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 98,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "Lake Nyos",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 99,
+   "visual": {
+    "kind": "art",
+    "request": "mt cameroon",
+    "should_show": "mt cameroon",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "volcano_cameroon_1.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Mount Cameroon, an active volcano",
+    "artist_and_date": "Photo: JayManSnaps, CC BY-SA 4.0",
+    "meta": {
+     "title": "Mount Cameroon, Buea in the wee hours of a clear morning",
+     "artist": "JayManSnaps",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mount_Cameroon,_Buea_in_the_wee_hours_of_a_clear_morning.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mount_Cameroon%2C_Buea_in_the_wee_hours_of_a_clear_morning.jpg/960px-Mount_Cameroon%2C_Buea_in_the_wee_hours_of_a_clear_morning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 100,
+   "visual": {
+    "kind": "art",
+    "request": "kuk",
+    "should_show": "kuk",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 21
+   },
+   "chosen": {
+    "file": "nyos_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Lake Kuk, a crater lake in the same region",
+    "artist_and_date": "Photo: Ericjoelmanej, CC BY-SA 4.0",
+    "meta": {
+     "title": "Lake Kuk in the Northwest Region of Cameroon",
+     "artist": "Ericjoelmanej",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Kuk_in_the_Northwest_Region_of_Cameroon.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lake_Kuk_in_the_Northwest_Region_of_Cameroon.jpg/960px-Lake_Kuk_in_the_Northwest_Region_of_Cameroon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 101,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 102,
+   "visual": {
+    "kind": "art",
+    "request": "strat",
+    "should_show": "strat",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nyos_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "How gas builds up in a layered lake",
+    "artist_and_date": "Photo: Holly Hudson and Bob Kirschner, CC BY 4.0",
+    "meta": {
+     "title": "Meromictic stratified Lakes",
+     "artist": "Holly Hudson and Bob Kirschner",
+     "license": "CC BY 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Meromictic_stratified_Lakes.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Meromictic_stratified_Lakes.jpg/960px-Meromictic_stratified_Lakes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 104,
+   "visual": {
+    "kind": "art",
+    "request": "oku",
+    "should_show": "oku",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 10
+   },
+   "chosen": {
+    "file": "oku_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Lake Oku, a crater lake in the same highlands",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake Oku Cameroon",
+     "artist": "No machine-readable author provided. Nickaj assumed (based on copyright claims).",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Oku_Cameroon.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Lake_Oku_Cameroon.jpg/960px-Lake_Oku_Cameroon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 106,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "Lake Nyos",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.6,
+     0.6
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 107,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 107,
+      "lon": 12,
+      "lat": 3,
+      "width_deg": 30
+     }
+    ],
+    "empire": [
+     {
+      "at": 107,
+      "year": 1986,
+      "names": [
+       "Cameroon"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Lake Nyos",
+      "lon": 10.3,
+      "lat": 6.44,
+      "from": 107,
+      "until": 107
+     }
+    ],
+    "labels": [
+     {
+      "name": "The Equator",
+      "lon": 12,
+      "lat": 0.4,
+      "from": 107,
+      "until": 107
+     }
+    ],
+    "routes": []
+   }
+  },
+  {
+   "start": 108,
+   "visual": {
+    "kind": "art",
+    "request": "diagram_layers",
+    "should_show": "diagram_layers",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "diagram_layers.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Inside Lake Nyos",
+    "artist_and_date": "Diagram: simplified",
+    "meta": {
+     "title": "Inside Lake Nyos",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 110,
+   "visual": {
+    "kind": "art",
+    "request": "diagram_layers",
+    "should_show": "diagram_layers",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "diagram_layers_2.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Inside Lake Nyos",
+    "artist_and_date": "Diagram: simplified",
+    "meta": {
+     "title": "Inside Lake Nyos",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 111,
+   "visual": {
+    "kind": "art",
+    "request": "fizzy",
+    "should_show": "fizzy",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 65
+   },
+   "chosen": {
+    "file": "co2_bubbles_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Fizzy drinks",
+    "artist_and_date": "Photo: Cheikh cherif, CC BY-SA 4.0",
+    "meta": {
+     "title": "Boissons gazeuses-2025 01",
+     "artist": "Cheikh cherif",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Boissons_gazeuses-2025_01.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Boissons_gazeuses-2025_01.jpg/960px-Boissons_gazeuses-2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 112,
+   "visual": {
+    "kind": "art",
+    "request": "bubbles",
+    "should_show": "bubbles",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 64
+   },
+   "chosen": {
+    "file": "co2_bubbles_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Carbon dioxide bubbles in water",
+    "artist_and_date": "Photo: Wyatt Tyrone Smith, CC BY-SA 4.0",
+    "meta": {
+     "title": "Surface Tension bubble",
+     "artist": "Wyatt Tyrone Smith",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Surface_Tension_bubble.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Surface_Tension_bubble.jpg/960px-Surface_Tension_bubble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 114,
+   "visual": {
+    "kind": "art",
+    "request": "mt night",
+    "should_show": "mt night",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 28
+   },
+   "chosen": {
+    "file": "volcano_cameroon_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Mount Cameroon at night",
+    "artist_and_date": "Photo: Adesolive, CC BY-SA 4.0",
+    "meta": {
+     "title": "Mount Cameroon at night",
+     "artist": "Adesolive",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mount_Cameroon_at_night.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Mount_Cameroon_at_night.jpg/960px-Mount_Cameroon_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 116,
+   "visual": {
+    "kind": "art",
+    "request": "oku3",
+    "should_show": "oku3",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 2
+   },
+   "chosen": {
+    "file": "oku_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Crater lake country, northwestern Cameroon",
+    "artist_and_date": "Photo: Ericjoelmanej, CC BY-SA 4.0",
+    "meta": {
+     "title": "Lake Oku aerial view of Northern part",
+     "artist": "Ericjoelmanej",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Oku_aerial_view_of_Northern_part.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Lake_Oku_aerial_view_of_Northern_part.jpg/960px-Lake_Oku_aerial_view_of_Northern_part.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 117,
+   "visual": {
+    "kind": "art",
+    "request": "fog",
+    "should_show": "fog",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "fog_valley_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Morning mist in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Morning_in_the_valley.jpg/960px-Morning_in_the_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 118,
+   "visual": {
+    "kind": "art",
+    "request": "mt cameroon",
+    "should_show": "mt cameroon",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 75
+   },
+   "chosen": {
+    "file": "volcano_cameroon_1.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Mount Cameroon, an active volcano",
+    "artist_and_date": "Photo: JayManSnaps, CC BY-SA 4.0",
+    "meta": {
+     "title": "Mount Cameroon, Buea in the wee hours of a clear morning",
+     "artist": "JayManSnaps",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mount_Cameroon,_Buea_in_the_wee_hours_of_a_clear_morning.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mount_Cameroon%2C_Buea_in_the_wee_hours_of_a_clear_morning.jpg/960px-Mount_Cameroon%2C_Buea_in_the_wee_hours_of_a_clear_morning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 119,
+   "visual": {
+    "kind": "art",
+    "request": "diagram_runaway",
+    "should_show": "diagram_runaway",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "diagram_runaway.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The chain reaction",
+    "artist_and_date": "Diagram: simplified",
+    "meta": {
+     "title": "The chain reaction",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 122,
+   "visual": {
+    "kind": "art",
+    "request": "bubbles",
+    "should_show": "bubbles",
+    "detail": "the bubbles",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 64
+   },
+   "chosen": {
+    "file": "co2_bubbles_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Carbon dioxide bubbles in water",
+    "artist_and_date": "Photo: Wyatt Tyrone Smith, CC BY-SA 4.0",
+    "meta": {
+     "title": "Surface Tension bubble",
+     "artist": "Wyatt Tyrone Smith",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Surface_Tension_bubble.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Surface_Tension_bubble.jpg/960px-Surface_Tension_bubble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 125,
+   "visual": {
+    "kind": "art",
+    "request": "diagram_runaway",
+    "should_show": "diagram_runaway",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "diagram_runaway_2.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The chain reaction",
+    "artist_and_date": "Diagram: simplified",
+    "meta": {
+     "title": "The chain reaction",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 126,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 127,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "the fountain",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.38,
+     0.35
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 128,
+   "visual": {
+    "kind": "art",
+    "request": "fog2",
+    "should_show": "fog2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 1
+   },
+   "chosen": {
+    "file": "fog_valley_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Mist lying low in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the Izborsko-Malskaya valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_Izborsko-Malskaya_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Morning_in_the_Izborsko-Malskaya_valley.jpg/960px-Morning_in_the_Izborsko-Malskaya_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 130,
+   "visual": {
+    "kind": "art",
+    "request": "chart_density",
+    "should_show": "chart_density",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_density.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Carbon dioxide vs air",
+    "artist_and_date": "Diagram: simplified",
+    "meta": {
+     "title": "Carbon dioxide vs air",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 132,
+   "visual": {
+    "kind": "art",
+    "request": "diagram_valley",
+    "should_show": "diagram_valley",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "diagram_valley_4.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A river of gas",
+    "artist_and_date": "Diagram: simplified",
+    "meta": {
+     "title": "A river of gas",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 134,
+   "visual": {
+    "kind": "art",
+    "request": "fog",
+    "should_show": "fog",
+    "detail": "the air",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "fog_valley_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Morning mist in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Morning_in_the_valley.jpg/960px-Morning_in_the_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 136,
+   "visual": {
+    "kind": "art",
+    "request": "hospital",
+    "should_show": "hospital",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 39
+   },
+   "chosen": {
+    "file": "hospital_africa_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A hospital ward door, Cameroon",
+    "artist_and_date": "Photo: Max MBAKOP, CC BY-SA 4.0",
+    "meta": {
+     "title": "Hopital Laquintini-5102",
+     "artist": "Max MBAKOP",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hopital_Laquintini-5102.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Hopital_Laquintini-5102.jpg/960px-Hopital_Laquintini-5102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 137,
+   "visual": {
+    "kind": "art",
+    "request": "hut",
+    "should_show": "hut",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 3
+   },
+   "chosen": {
+    "file": "cameroon_village_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A traditional house, western Cameroon",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Case à la chefferie de Bana",
+     "artist": "Uploaded by Tatoute",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Case_%C3%A0_la_chefferie_de_Bana.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Case_%C3%A0_la_chefferie_de_Bana.jpg/960px-Case_%C3%A0_la_chefferie_de_Bana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 139,
+   "visual": {
+    "kind": "art",
+    "request": "fog2",
+    "should_show": "fog2",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 1
+   },
+   "chosen": {
+    "file": "fog_valley_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Mist lying low in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the Izborsko-Malskaya valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_Izborsko-Malskaya_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Morning_in_the_Izborsko-Malskaya_valley.jpg/960px-Morning_in_the_Izborsko-Malskaya_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 140,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 141,
+   "visual": {
+    "kind": "art",
+    "request": "strat",
+    "should_show": "strat",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 78
+   },
+   "chosen": {
+    "file": "nyos_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "How gas builds up in a layered lake",
+    "artist_and_date": "Photo: Holly Hudson and Bob Kirschner, CC BY 4.0",
+    "meta": {
+     "title": "Meromictic stratified Lakes",
+     "artist": "Holly Hudson and Bob Kirschner",
+     "license": "CC BY 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Meromictic_stratified_Lakes.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Meromictic_stratified_Lakes.jpg/960px-Meromictic_stratified_Lakes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 143,
+   "visual": {
+    "kind": "art",
+    "request": "people",
+    "should_show": "people",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 59
+   },
+   "chosen": {
+    "file": "bamenda_2.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "People of the Grassfields, Bamenda",
+    "artist_and_date": "Photo: Dohsen Margaret, CC0",
+    "meta": {
+     "title": "People in Bamenda Traditional regalia",
+     "artist": "Dohsen Margaret",
+     "license": "CC0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:People_in_Bamenda_Traditional_regalia.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/People_in_Bamenda_Traditional_regalia.jpg/960px-People_in_Bamenda_Traditional_regalia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 144,
+   "visual": {
+    "kind": "art",
+    "request": "oku2",
+    "should_show": "oku2",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 16
+   },
+   "chosen": {
+    "file": "oku_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Lake Oku from the air",
+    "artist_and_date": "Photo: Ericjoelmanej, CC BY-SA 4.0",
+    "meta": {
+     "title": "Lake Oku entire aerial view",
+     "artist": "Ericjoelmanej",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Oku_entire_aerial_view.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Lake_Oku_entire_aerial_view.jpg/960px-Lake_Oku_entire_aerial_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 145,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 147,
+   "visual": {
+    "kind": "art",
+    "request": "diagram_pipe",
+    "should_show": "diagram_pipe",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "diagram_pipe.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The degassing pipe",
+    "artist_and_date": "Diagram: simplified",
+    "meta": {
+     "title": "The degassing pipe",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 150,
+   "visual": {
+    "kind": "art",
+    "request": "diagram_pipe",
+    "should_show": "diagram_pipe",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "diagram_pipe_2.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The degassing pipe",
+    "artist_and_date": "Diagram: simplified",
+    "meta": {
+     "title": "The degassing pipe",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 151,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "the fountain",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.38,
+     0.4
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 153,
+   "visual": {
+    "kind": "art",
+    "request": "chart_timeline",
+    "should_show": "chart_timeline",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_timeline.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Defusing the lake",
+    "artist_and_date": "Diagram: simplified",
+    "meta": {
+     "title": "Defusing the lake",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 155,
+   "visual": {
+    "kind": "art",
+    "request": "kuk",
+    "should_show": "kuk",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 21
+   },
+   "chosen": {
+    "file": "nyos_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Lake Kuk, a crater lake in the same region",
+    "artist_and_date": "Photo: Ericjoelmanej, CC BY-SA 4.0",
+    "meta": {
+     "title": "Lake Kuk in the Northwest Region of Cameroon",
+     "artist": "Ericjoelmanej",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Kuk_in_the_Northwest_Region_of_Cameroon.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lake_Kuk_in_the_Northwest_Region_of_Cameroon.jpg/960px-Lake_Kuk_in_the_Northwest_Region_of_Cameroon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 156,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 157,
+   "visual": {
+    "kind": "art",
+    "request": "oku",
+    "should_show": "oku",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 10
+   },
+   "chosen": {
+    "file": "oku_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Lake Oku, a crater lake in the same highlands",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake Oku Cameroon",
+     "artist": "No machine-readable author provided. Nickaj assumed (based on copyright claims).",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Oku_Cameroon.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Lake_Oku_Cameroon.jpg/960px-Lake_Oku_Cameroon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 158,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "the shore",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.15,
+     0.5
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 160,
+   "visual": {
+    "kind": "art",
+    "request": "oku3",
+    "should_show": "oku3",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 2
+   },
+   "chosen": {
+    "file": "oku_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Crater lake country, northwestern Cameroon",
+    "artist_and_date": "Photo: Ericjoelmanej, CC BY-SA 4.0",
+    "meta": {
+     "title": "Lake Oku aerial view of Northern part",
+     "artist": "Ericjoelmanej",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Oku_aerial_view_of_Northern_part.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Lake_Oku_aerial_view_of_Northern_part.jpg/960px-Lake_Oku_aerial_view_of_Northern_part.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 161,
+   "visual": {
+    "kind": "art",
+    "request": "kuk",
+    "should_show": "kuk",
+    "detail": "the crater wall",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 21
+   },
+   "chosen": {
+    "file": "nyos_2.jpg",
+    "focus": [
+     0.3,
+     0.4
+    ],
+    "caption_line": "Lake Kuk, a crater lake in the same region",
+    "artist_and_date": "Photo: Ericjoelmanej, CC BY-SA 4.0",
+    "meta": {
+     "title": "Lake Kuk in the Northwest Region of Cameroon",
+     "artist": "Ericjoelmanej",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Kuk_in_the_Northwest_Region_of_Cameroon.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lake_Kuk_in_the_Northwest_Region_of_Cameroon.jpg/960px-Lake_Kuk_in_the_Northwest_Region_of_Cameroon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 162,
+   "visual": {
+    "kind": "art",
+    "request": "oku3",
+    "should_show": "oku3",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 2
+   },
+   "chosen": {
+    "file": "oku_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Crater lake country, northwestern Cameroon",
+    "artist_and_date": "Photo: Ericjoelmanej, CC BY-SA 4.0",
+    "meta": {
+     "title": "Lake Oku aerial view of Northern part",
+     "artist": "Ericjoelmanej",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Oku_aerial_view_of_Northern_part.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Lake_Oku_aerial_view_of_Northern_part.jpg/960px-Lake_Oku_aerial_view_of_Northern_part.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 163,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 163,
+      "lon": 10.5,
+      "lat": 7.5,
+      "width_deg": 13
+     }
+    ],
+    "empire": [
+     {
+      "at": 163,
+      "year": 1986,
+      "names": [
+       "Cameroon"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 163,
+      "year": 1986,
+      "names": [
+       "Nigeria"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Lake Nyos",
+      "lon": 10.3,
+      "lat": 6.44,
+      "from": 163,
+      "until": 163
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 163,
+      "points": [
+       [
+        10.3,
+        6.44
+       ],
+       [
+        10.1,
+        6.75
+       ],
+       [
+        9.8,
+        7.1
+       ],
+       [
+        9.4,
+        7.3
+       ]
+      ],
+      "seconds": 3.0
+     }
+    ]
+   }
+  },
+  {
+   "start": 164,
+   "visual": {
+    "kind": "art",
+    "request": "donga",
+    "should_show": "donga",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nigeria_border_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Donga River, flowing from Cameroon into Nigeria",
+    "artist_and_date": "Photo: Jeff the quiet, CC0",
+    "meta": {
+     "title": "Donga River at Abong Nigeria",
+     "artist": "Jeff the quiet",
+     "license": "CC0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Donga_River_at_Abong_Nigeria.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Donga_River_at_Abong_Nigeria.jpg/960px-Donga_River_at_Abong_Nigeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 165,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 166,
+   "visual": {
+    "kind": "art",
+    "request": "nyos",
+    "should_show": "nyos",
+    "detail": "the plume",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "nyos_0.jpg",
+    "focus": [
+     0.38,
+     0.35
+    ],
+    "caption_line": "Lake Nyos and its degassing fountain",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake nyos co2 vent",
+     "artist": "Photographer: Bill Evans, USGS",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_nyos_co2_vent.jpg/960px-Lake_nyos_co2_vent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 167,
+   "visual": {
+    "kind": "art",
+    "request": "mt night",
+    "should_show": "mt night",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 28
+   },
+   "chosen": {
+    "file": "volcano_cameroon_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Mount Cameroon at night",
+    "artist_and_date": "Photo: Adesolive, CC BY-SA 4.0",
+    "meta": {
+     "title": "Mount Cameroon at night",
+     "artist": "Adesolive",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mount_Cameroon_at_night.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Mount_Cameroon_at_night.jpg/960px-Mount_Cameroon_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 168,
+   "visual": {
+    "kind": "art",
+    "request": "fog",
+    "should_show": "fog",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "fog_valley_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Morning mist in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Morning_in_the_valley.jpg/960px-Morning_in_the_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 169,
+   "visual": {
+    "kind": "art",
+    "request": "oku",
+    "should_show": "oku",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 10
+   },
+   "chosen": {
+    "file": "oku_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Lake Oku, a crater lake in the same highlands",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Lake Oku Cameroon",
+     "artist": "No machine-readable author provided. Nickaj assumed (based on copyright claims).",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Oku_Cameroon.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Lake_Oku_Cameroon.jpg/960px-Lake_Oku_Cameroon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 170,
+   "visual": {
+    "kind": "art",
+    "request": "fog2",
+    "should_show": "fog2",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 1
+   },
+   "chosen": {
+    "file": "fog_valley_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Mist lying low in a valley",
+    "artist_and_date": "Photo: Александр Байдуков, CC BY-SA 4.0",
+    "meta": {
+     "title": "Morning in the Izborsko-Malskaya valley",
+     "artist": "Александр Байдуков",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Morning_in_the_Izborsko-Malskaya_valley.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Morning_in_the_Izborsko-Malskaya_valley.jpg/960px-Morning_in_the_Izborsko-Malskaya_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  }
+ ],
+ "overlays": [
+  {
+   "type": "year_title",
+   "start": 0,
+   "end": 0,
+   "text1": "August 22nd · Northwestern Cameroon",
+   "text2": "",
+   "text3": "",
+   "year": 1986,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 1,
+   "end": 1,
+   "text1": "Ephraim",
+   "text2": "Che",
+   "text3": "A farmer in Upper Nyos",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 2,
+   "end": 2,
+   "text1": "Silence",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 10,
+   "end": 11,
+   "text1": "Halima",
+   "text2": "Suley",
+   "text3": "A herder in the valley",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 13,
+   "end": 15,
+   "text1": "No fire · no flood · no blood",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 22,
+   "end": 22,
+   "text1": "A warning · two years earlier",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "title_card",
+   "start": 24,
+   "end": 24,
+   "text1": "The lake that silently killed",
+   "text2": "Lake Nyos",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 25,
+   "end": 25,
+   "text1": "Thursday, August 21st",
+   "text2": "",
+   "text3": "",
+   "year": 1986,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 28,
+   "end": 28,
+   "text1": "Lower Nyos · Subum · Cha · Fang",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 30,
+   "end": 30,
+   "text1": "Market day",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 33,
+   "end": 34,
+   "text1": "About 9:30 pm · a boom",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 37,
+   "end": 38,
+   "text1": "Joseph",
+   "text2": "Nkwain",
+   "text3": "Survivor, Subum",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 41,
+   "end": 42,
+   "text1": "\"I could not speak. I became unconscious.\"",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 43,
+   "end": 44,
+   "text1": "\"I heard my daughter snoring in a terrible way\"",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 47,
+   "end": 47,
+   "text1": "\"My daughter was already dead.\"",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 53,
+   "end": 53,
+   "text1": "It moved like a river",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 55,
+   "end": 55,
+   "text1": "Up to 25 km down the valleys",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 66,
+   "end": 68,
+   "text1": "Roofs intact · crops green · pots on the fire",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 75,
+   "end": 76,
+   "text1": "A weapon? A curse?",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 79,
+   "end": 79,
+   "text1": "Rotten eggs · gunpowder",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 82,
+   "end": 82,
+   "text1": "Carbon dioxide",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 87,
+   "end": 87,
+   "text1": "Lake Monoun · 37 dead",
+   "text2": "",
+   "text3": "",
+   "year": 1984,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 95,
+   "end": 96,
+   "text1": "A limnic eruption · an exploding lake",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 100,
+   "end": 101,
+   "text1": "George",
+   "text2": "Kling",
+   "text3": "American geochemist",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 106,
+   "end": 106,
+   "text1": "Not at Lake Nyos",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 111,
+   "end": 111,
+   "text1": "A giant bottle of soda",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 115,
+   "end": 118,
+   "text1": "Landslide? · Cold rain? · The volcano?",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 126,
+   "end": 126,
+   "text1": "Within seconds",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 129,
+   "end": 129,
+   "text1": "~100,000 to 1,000,000+ tonnes of gas",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 137,
+   "end": 138,
+   "text1": "Not burned · not poisoned",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 139,
+   "end": 139,
+   "text1": "Suffocated",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 145,
+   "end": 146,
+   "text1": "Michel",
+   "text2": "Halbwachs",
+   "text3": "French scientist",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 151,
+   "end": 151,
+   "text1": "A fountain that powers itself",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 157,
+   "end": 157,
+   "text1": "Defused",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 162,
+   "end": 162,
+   "text1": "A UN warning",
+   "text2": "",
+   "text3": "",
+   "year": 2005,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 163,
+   "end": 163,
+   "text1": "Cameroon · Nigeria",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 169,
+   "end": 170,
+   "text1": "Silently · out of still water",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  }
+ ],
+ "music": {
+  "calm": [
+   [
+    0,
+    9
+   ],
+   [
+    25,
+    32
+   ],
+   [
+    99,
+    106
+   ],
+   [
+    140,
+    146
+   ],
+   [
+    165,
+    170
+   ]
+  ],
+  "pulse": [
+   [
+    10,
+    24
+   ],
+   [
+    33,
+    36
+   ],
+   [
+    51,
+    60
+   ],
+   [
+    74,
+    98
+   ],
+   [
+    114,
+    139
+   ],
+   [
+    158,
+    164
+   ]
+  ],
+  "hits": [
+   2,
+   9,
+   17,
+   24,
+   36,
+   47,
+   82,
+   96,
+   98,
+   125,
+   139,
+   157,
+   163
+  ],
+  "drops": [
+   [
+    1,
+    2
+   ],
+   [
+    46,
+    47
+   ],
+   [
+    97,
+    98
+   ],
+   [
+    157,
+    158
+   ]
+  ]
+ }
+}
