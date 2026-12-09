@@ -10,9 +10,9 @@
 
 ## Every Short MUST ask viewers to follow
 - Every new Short mentions following @RPMPixels in three places:
-  1. End card: one extra line after the number reveal, e.g. `NEW MACHINE EVERY WEEK. *FOLLOW*` (about 1 s, before the loop returns).
-  2. Description / Instagram caption: first line or last line says "New machine every week: follow @RPMPixels".
-  3. UPLOAD.md: include a suggested pinned comment ("Next week: <topic>. Follow so you don't miss it.").
+  1. End card: one extra line after the number reveal, e.g. `NEW MACHINE EVERY DAY. *FOLLOW*` (about 1 s, before the loop returns).
+  2. Description / Instagram caption: first line or last line says "New machine every day: follow @RPMPixels".
+  3. UPLOAD.md: include a suggested pinned comment ("Tomorrow: <topic>. Follow so you don't miss it.").
 - Do not add follow text on top of the top-right watermark area.
 
 ## Brand assets (`branding/`)
