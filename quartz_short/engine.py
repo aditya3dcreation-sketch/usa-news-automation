@@ -33,6 +33,8 @@ RAMPS = {
     'gum':    ['#5a1a2a', '#a03050', '#d86080', '#f4a0b0'],
     'hose':   ['#14161e', '#22252f', '#343846', '#4c5164'],
     'air':    ['#3a6ae0', '#5a8af0', '#8ab0ff', '#d0e0ff'],
+    'cash':   ['#2e6a3a', '#4f9a56', '#8fd08a', '#d4f5c4'],
+    'cashlt': ['#4a8a52', '#7cc07a', '#b8e8a8', '#f0ffe0'],
 }
 MAT_NAMES = list(RAMPS.keys())
 MAT = {n: i for i, n in enumerate(MAT_NAMES)}
