@@ -8,6 +8,13 @@
   `branding/add_watermark.sh in.mp4 out.mp4` (uses `branding/watermark_1080x1920.png`).
 - Before delivering a Short, check one frame and confirm "@RPMPIXELS" is visible top-right.
 
+## Every Short MUST ask viewers to follow
+- Every new Short mentions following @RPMPixels in three places:
+  1. End card: one extra line after the number reveal, e.g. `NEW MACHINE EVERY WEEK. *FOLLOW*` (about 1 s, before the loop returns).
+  2. Description / Instagram caption: first line or last line says "New machine every week: follow @RPMPixels".
+  3. UPLOAD.md: include a suggested pinned comment ("Next week: <topic>. Follow so you don't miss it.").
+- Do not add follow text on top of the top-right watermark area.
+
 ## Brand assets (`branding/`)
 - Avatar `rpm_pixels_avatar_800.png`, banner `rpm_pixels_banner_2560x1440.png`, wide logo `rpm_pixels_logo_wide_1600.png`.
 - Regenerate with `python3 branding/make_logo.py` (run from `branding/`).
