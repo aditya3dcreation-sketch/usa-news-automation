@@ -1,0 +1,68 @@
+:root {
+  --bg1: #0f1b2d;
+  --bg2: #1b2d4a;
+  --ink: #ffffff;
+  --muted: #9fb3cf;
+  --yellow: #ffd23f;
+  --red: #ff4d4d;
+  --green: #2ee59d;
+  --blue: #4da3ff;
+  --orange: #ff9f1c;
+  --card: #ffffff;
+  --cardInk: #10203a;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1280px; height: 720px; overflow: hidden; background: #000; }
+body { font-family: 'Poppins', sans-serif; font-weight: 700; color: var(--ink); }
+#stage { position: relative; width: 1280px; height: 720px; overflow: hidden; }
+#bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, var(--bg2), var(--bg1) 75%); }
+#bg .grid { position: absolute; inset: -80px; background-image:
+  linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px);
+  background-size: 64px 64px; }
+#bg .dot { position: absolute; border-radius: 50%; background: rgba(255,210,63,.18); }
+#scene { position: absolute; inset: 0; }
+#brand { position: absolute; left: 28px; top: 22px; font-size: 15px; letter-spacing: 2px; color: var(--ink);
+  background: var(--red); padding: 5px 12px; border-radius: 4px; font-weight: 800; }
+#caption { position: absolute; left: 0; right: 0; bottom: 34px; text-align: center; pointer-events: none; }
+#caption span { display: inline-block; max-width: 1040px; font-size: 28px; line-height: 1.45; padding: 6px 18px;
+  background: rgba(0,0,0,.72); border-radius: 8px; color: #fff; font-weight: 700; }
+#caption span:empty { display: none; }
+
+.abs { position: absolute; }
+.center { position: absolute; left: 0; right: 0; text-align: center; }
+.kicker { color: var(--yellow); letter-spacing: 0; font-size: 28px; font-weight: 800; }
+.big { font-size: 150px; font-weight: 900; line-height: 1; color: var(--yellow); text-shadow: 0 8px 0 rgba(0,0,0,.35); }
+.h1 { font-size: 58px; font-weight: 900; line-height: 1.2; }
+.h2 { font-size: 40px; font-weight: 800; line-height: 1.25; }
+.muted { color: var(--muted); }
+.hl { color: var(--yellow); }
+.red { color: var(--red); }
+.green { color: var(--green); }
+
+.card { background: var(--card); color: var(--cardInk); border-radius: 18px; box-shadow: 0 14px 0 rgba(0,0,0,.25); }
+.bubble { position: absolute; background: #fff; color: var(--cardInk); border-radius: 22px; padding: 22px 28px;
+  font-size: 30px; line-height: 1.35; box-shadow: 0 10px 0 rgba(0,0,0,.25); }
+.bubble:after { content: ''; position: absolute; left: -22px; bottom: 34px; border: 14px solid transparent; border-right: 22px solid #fff; border-left: 0; }
+
+.bar-row { position: absolute; left: 140px; right: 140px; height: 66px; }
+.bar-label { position: absolute; left: 0; top: 0; width: 300px; font-size: 28px; line-height: 66px; }
+.bar-track { position: absolute; left: 310px; right: 190px; top: 10px; height: 46px; border-radius: 10px; background: rgba(255,255,255,.08); overflow: hidden; }
+.bar-fill { height: 100%; width: 0; border-radius: 10px; }
+.bar-val { position: absolute; right: 0; top: 0; width: 180px; text-align: right; font-size: 30px; line-height: 66px; font-weight: 900; }
+
+.mline { position: absolute; left: 0; right: 0; text-align: center; font-size: 62px; font-weight: 900; }
+.mline .tok { display: inline-block; margin: 0 14px; }
+.mline .op { color: var(--muted); }
+.mline .res { color: var(--green); }
+
+.li { position: absolute; left: 170px; right: 120px; height: 82px; display: flex; align-items: center; gap: 22px;
+  font-size: 34px; background: rgba(255,255,255,.07); border-left: 8px solid var(--yellow); border-radius: 10px; padding: 0 26px; }
+.li .ic { font-size: 38px; width: 48px; text-align: center; }
+
+.vs-col { position: absolute; top: 140px; width: 480px; padding: 26px 30px; border-radius: 20px; }
+.vs-col h3 { font-size: 40px; font-weight: 900; margin-bottom: 14px; }
+.vs-col .it { font-size: 28px; line-height: 1.5; margin: 6px 0; }
+.vs-badge { position: absolute; left: 590px; top: 300px; width: 100px; height: 100px; border-radius: 50%;
+  background: var(--yellow); color: var(--cardInk); font-size: 42px; font-weight: 900; text-align: center; line-height: 100px; }
+.bubble.tail-right:after { left: auto; right: -22px; border-right: 0; border-left: 22px solid #fff; }

@@ -1,0 +1,4 @@
+episodes/*/out/
+assets/voices/*.onnx
+assets/voices/*.onnx.json
+node_modules/

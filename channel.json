@@ -1,0 +1,8 @@
+{
+  "channel": "Dhandha Decoded",
+  "tagline": "बिज़नेस का असली हिसाब, आसान 2D एनिमेशन में",
+  "voice": "assets/voices/hi_IN-pratham-medium.onnx",
+  "voiceSpeed": 0.92,
+  "fps": 25,
+  "music": true
+}
