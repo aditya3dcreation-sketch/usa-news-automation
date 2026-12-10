@@ -13,8 +13,8 @@ status: DRAFT
 | 1 | Discover topics | topic-researcher | SKIPPED | — | Topic pre-selected by owner | 2026-12-10 |
 | 2 | Score & rank | topic-strategist | SKIPPED | — | Topic pre-selected by owner | 2026-12-10 |
 | G1 | Topic choice | owner / manager | DONE | — | Owner pre-selected: 1963 Great Salad Oil Swindle; runtime 14–16 min | 2026-12-10 |
-| 3 | Research dossier | topic-researcher | IN PROGRESS | output/topic-research/great-salad-oil-swindle/research-dossier.md | | 2026-12-10 |
-| 4 | Verify claims | fact-checker | TODO | | | |
+| 3 | Research dossier | topic-researcher | DONE-WITH-WARNINGS | output/topic-research/great-salad-oil-swindle/research-dossier.md | All sections present; WebFetch blocked by proxy → every source snippet-only, no quote cleared, grades provisional | 2026-12-10 |
+| 4 | Verify claims | fact-checker | IN PROGRESS | output/fact-checks/great-salad-oil-swindle/fact-check-report.md | | 2026-12-10 |
 | 5 | Narrative angle | documentary-writer | TODO | | | |
 | 6 | Audience psychology | audience-analyst | TODO | | | |
 | 7 | Hooks | hook-specialist | TODO | | | |
@@ -34,3 +34,5 @@ Statuses: `TODO`, `IN PROGRESS`, `DONE`, `DONE-WITH-WARNINGS`, `REWORK`, `BLOCKE
 ## Log
 - 2026-12-10 — Pipeline Test B started. Topic pre-selected by owner (G1 satisfied). Steps 1–2 SKIPPED. Target runtime 14–16 min (≈2,100–2,400 words).
 - 2026-12-10 — Step 3 delegated to topic-researcher (Mode B).
+- 2026-12-10 — Step 3 returned. Manager verified file: all 11 template sections present. Researcher reports the proxy refused WebFetch on every host; all 30+ sources marked NOT OPENED. Not re-delegated (a network block is not a researcher defect). Accepted as DONE-WITH-WARNINGS; risk carried to Step 4 / G2.
+- 2026-12-10 — Step 4 delegated to fact-checker (Mode A), told to attempt primary sources and grade strictly if fetch is still blocked.
