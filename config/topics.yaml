@@ -7,6 +7,40 @@
 # format: money | number | percent | years
 # order:  "desc" means the highest value is #1, "asc" means the lowest value is #1.
 
+# Metro areas for the monthly "Is <city> crashing?" deep-dive videos (python main.py --city ...).
+# Names must match Zillow's RegionName, e.g. "Austin, TX".
+housing_cities:
+  - Austin, TX
+  - Phoenix, AZ
+  - Tampa, FL
+  - Dallas, TX
+  - Denver, CO
+  - Atlanta, GA
+  - Las Vegas, NV
+  - San Antonio, TX
+  - Houston, TX
+  - Miami, FL
+  - Orlando, FL
+  - Jacksonville, FL
+  - Nashville, TN
+  - Charlotte, NC
+  - Raleigh, NC
+  - Seattle, WA
+  - San Francisco, CA
+  - San Jose, CA
+  - Los Angeles, CA
+  - San Diego, CA
+  - Sacramento, CA
+  - Portland, OR
+  - Boise City, ID
+  - Salt Lake City, UT
+  - Chicago, IL
+  - New York, NY
+  - Boston, MA
+  - Washington, DC
+  - Minneapolis, MN
+  - Detroit, MI
+
 topics:
   - id: highest_income_states
     geo: state
@@ -117,4 +151,61 @@ topics:
     numerator: B17001_002E
     denominator: B17001_001E
     format: percent
+    order: desc
+
+  # ---------- Housing (Zillow Research, monthly) ----------
+  # geo: metro uses the 100 largest metro areas.
+  - id: home_prices_falling_fastest
+    source: zillow
+    monthly: true            # new data every month -> new video every month
+    geo: metro
+    title: "Housing Markets Where Prices Are Falling Fastest"
+    metric: "one-year change in home values"
+    metric_file: home_value
+    kind: yoy
+    format: change
+    order: asc
+
+  - id: home_prices_rising_fastest
+    source: zillow
+    monthly: true
+    geo: metro
+    title: "Housing Markets Where Prices Are Still Rising Fastest"
+    metric: "one-year change in home values"
+    metric_file: home_value
+    kind: yoy
+    format: change
+    order: desc
+
+  - id: furthest_below_peak
+    source: zillow
+    monthly: true
+    geo: metro
+    title: "Housing Markets Furthest Below Their Peak"
+    metric: "home value change since the peak"
+    metric_file: home_value
+    kind: from_peak
+    format: change
+    order: asc
+
+  - id: most_price_cuts
+    source: zillow
+    monthly: true
+    geo: metro
+    title: "Housing Markets Where Sellers Are Cutting Prices the Most"
+    metric: "share of listings with a price cut"
+    metric_file: price_cuts
+    kind: latest
+    format: percent
+    order: desc
+
+  - id: rents_rising_fastest
+    source: zillow
+    monthly: true
+    geo: metro
+    title: "Cities Where Rent Is Rising the Fastest"
+    metric: "one-year change in rent"
+    metric_file: rent
+    kind: yoy
+    format: change
     order: desc

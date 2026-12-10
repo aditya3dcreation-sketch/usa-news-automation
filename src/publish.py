@@ -48,13 +48,13 @@ def thumbnail(topic: dict, ranked, out: Path) -> Path:
 # ---------------- metadata ----------------
 def metadata(topic: dict, ranked, ds, short: bool) -> dict:
     n = len(ranked)
-    title = f"Top {n} {topic['title']} ({ds.year} Data)"
+    title = f"Top {n} {topic['title']} ({ds.asof_text or ds.year} Data)"
     if short:
         title = f"{topic['title']} #shorts"
     title = title[:100]
     lines = [
-        f"The {n} {'states' if topic['geo'] == 'state' else 'big U.S. cities'} ranked by "
-        f"{topic['metric']}, using official U.S. Census Bureau data.",
+        f"The {n} {dict(state='states', city='big U.S. cities', metro='major U.S. metro areas')[topic['geo']]} "
+        f"ranked by {topic['metric']}, using {ds.source_name} data.",
         "",
     ]
     if ds.national:

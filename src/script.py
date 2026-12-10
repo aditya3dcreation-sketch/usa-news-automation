@@ -24,6 +24,10 @@ def fmt(value: float, kind: str, spoken: bool = False) -> str:
         return f"{round(value):,} dollars" if spoken else f"${round(value):,}"
     if kind == "percent":
         return f"{value:.1f} percent" if spoken else f"{value:.1f}%"
+    if kind == "change":
+        if spoken:
+            return f"{'down' if value < 0 else 'up'} {abs(value):.1f} percent"
+        return f"{value:+.1f}%"
     if kind == "years":
         return f"{value:.1f} years" if spoken else f"{value:.1f} yrs"
     return f"{round(value):,}"
@@ -32,10 +36,11 @@ def fmt(value: float, kind: str, spoken: bool = False) -> str:
 def _compare(value: float, national: float | None, fmt_kind: str) -> str:
     if not national:
         return ""
-    if fmt_kind == "percent":
+    if fmt_kind in ("percent", "change"):
         diff = value - national
         word = "above" if diff > 0 else "below"
-        return f"That's {abs(diff):.1f} points {word} the national rate."
+        noun = "rate" if fmt_kind == "percent" else "figure"
+        return f"That's {abs(diff):.1f} points {word} the national {noun}."
     ratio = value / national
     if ratio >= 1.05:
         return f"That's {(ratio - 1) * 100:.0f} percent higher than the national figure."
@@ -47,14 +52,14 @@ def _compare(value: float, national: float | None, fmt_kind: str) -> str:
 def build(topic: dict, ranked: list[Row], ds: Dataset) -> list[Segment]:
     rnd = random.Random(topic["id"])  # varied wording, but reproducible per topic
     f = topic["format"]
-    place = "states" if topic["geo"] == "state" else "big cities"
+    place = {"state": "states", "city": "big cities", "metro": "major metro areas"}[topic["geo"]]
     n = len(ranked)
     extreme = "highest" if topic["order"] == "desc" else "lowest"
 
     nat = f" Across the whole country, the {topic['metric']} is {fmt(ds.national, f, True)}." if ds.national else ""
     intro = (
         f"These are the {n} {place} in America with the {extreme} {topic['metric']}, "
-        f"according to the latest Census Bureau data from {ds.year}.{nat} "
+        f"according to the latest {ds.source_name} data from {ds.asof_text or ds.year}.{nat} "
         f"Let's count down, starting at number {n}."
     )
     segs = [Segment("intro", intro)]

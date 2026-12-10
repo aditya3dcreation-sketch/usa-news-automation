@@ -31,6 +31,9 @@ class Dataset:
     national: float | None
     year: int
     source_url: str
+    source_name: str = "Census Bureau"
+    source_line: str = ""      # footer text on frames; default = Census ACS
+    asof_text: str = ""        # e.g. "November 2026"; default = year
 
 
 STATE_ABBR = {

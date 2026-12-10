@@ -26,6 +26,8 @@ MUTED = (150, 160, 185)
 ACCENT = (255, 196, 61)
 BAR = (77, 132, 255)
 BAR_NEW = (255, 196, 61)
+NEG = (230, 92, 92)
+POS = (64, 190, 125)
 
 _FONT_CANDIDATES = {
     "bold": [
@@ -85,7 +87,7 @@ class Renderer:
     def __init__(self, topic: dict, ranked, ds, fmt_kind: str, short: bool):
         self.topic, self.ranked, self.ds, self.f = topic, ranked, ds, fmt_kind
         self.L = Layout(1080, 1920, True) if short else Layout(1920, 1080, False)
-        self.vmax = max(r.value for r in ranked) or 1
+        self.vmax = max(abs(r.value) for r in ranked) or 1
 
     # ---------- shared pieces ----------
     def _base(self) -> tuple[Image.Image, ImageDraw.ImageDraw]:
@@ -102,7 +104,7 @@ class Renderer:
                 y += 62
         else:
             d.text((50, 30), title, font=fit_font(d, title, self.L.w - 100, 50), fill=TEXT)
-        src = f"Source: U.S. Census Bureau, ACS {self.ds.year} 1-Year Estimates"
+        src = self.ds.source_line or f"Source: U.S. Census Bureau, ACS {self.ds.year} 1-Year Estimates"
         if self.ds.source_url.startswith("DEMO"):
             src = "DEMO DATA - NOT REAL - DO NOT PUBLISH"
         d.text((40, self.L.h - 50), src, font=font(26, "regular"), fill=MUTED)
@@ -126,12 +128,17 @@ class Renderer:
             y = y0 + (i - 1) * slot
             is_new = upto_rank is not None and i == upto_rank
             frac = (ease(grow) if is_new else 1.0)
-            w = max(4, bar_max * (r.value / self.vmax) * frac)
+            w = max(4, bar_max * (abs(r.value) / self.vmax) * frac)
             name = f"{i}. {r.name}"
             d.text((x0, y + bh / 2), name, font=fit_font(d, name, label_w - 16, fs, "regular"),
                    fill=TEXT if is_new else MUTED, anchor="lm")
-            d.rounded_rectangle([bar_x0, y, bar_x0 + w, y + bh], radius=int(bh / 4),
-                                fill=BAR_NEW if is_new else BAR)
+            if self.f == "change":  # signed values: colour by direction, outline the new one
+                d.rounded_rectangle([bar_x0, y, bar_x0 + w, y + bh], radius=int(bh / 4),
+                                    fill=NEG if r.value < 0 else POS,
+                                    outline=BAR_NEW if is_new else None, width=5)
+            else:
+                d.rounded_rectangle([bar_x0, y, bar_x0 + w, y + bh], radius=int(bh / 4),
+                                    fill=BAR_NEW if is_new else BAR)
             if frac > 0.6:
                 d.text((bar_x0 + w + 14, y + bh / 2), fmt(r.value, self.f), font=font(fs),
                        fill=TEXT, anchor="lm")
@@ -141,7 +148,7 @@ class Renderer:
         img, d = self._base()
         W, H = self.L.w, self.L.h
         n = len(self.ranked)
-        place = "STATES" if self.topic["geo"] == "state" else "CITIES"
+        place = {"state": "STATES", "city": "CITIES", "metro": "METROS"}[self.topic["geo"]]
         big = f"TOP {n} {place}"
         d.text((W / 2, H * 0.36), big, font=fit_font(d, big, W - 120, 150), fill=ACCENT, anchor="mm")
         lines = wrap(d, self.topic["metric"].upper(), font(60), W - 160)

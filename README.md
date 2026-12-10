@@ -26,6 +26,39 @@ Output `output/` folder mein aata hai: `.mp4`, `_thumb.jpg`, `_meta.json` (title
 
 Bina internet ke design test karna ho to `--demo --silent-ok` lagao. Isme numbers nakli hote hain aur video par "DEMO DATA" likha aata hai, isliye ye upload nahi hoga.
 
+## Housing Market videos ("Is Austin crashing?")
+
+Data har mahine Zillow Research ki free CSVs se aata hai, aur mortgage rate FRED (Freddie Mac) se.
+
+```bash
+python main.py --city "Austin, TX"          # ~2 min deep-dive, 16:9
+python main.py --city austin --short        # Short: hook + 1-year change + verdict
+python main.py --next-city                  # list ka agla city jo is mahine nahi bana
+python main.py --topic home_prices_falling_fastest   # Top 10 metros jahan daam sabse tez gir rahe hain
+```
+
+Har city video mein ye hissa hote hain:
+1. **Hook:** 10 saal ka price chart, peak aur aaj ki value ke saath ("11.8% below the May 2023 peak").
+2. **1 saal ka change:** city vs poora US.
+3. **Supply:** bikne ke liye kitne ghar hain, pichle saal se tulna.
+4. **Price cuts:** kitni listings ne daam ghataye.
+5. **Days to pending:** ghar kitne din mein bik raha hai.
+6. **Affordability:** aaj ke mortgage rate par monthly EMI vs 3 saal pehle (20% down, 30-yr fixed).
+7. **Rent trend.**
+8. **Verdict:** ye seedhe niyamon se nikalta hai, koi andaaza nahi:
+
+| Verdict | Shart |
+|---|---|
+| SHARP DECLINE | peak se 15%+ neeche |
+| CORRECTING | peak se 5%+ neeche aur abhi bhi gir raha hai |
+| COOLING | 1 saal mein gira, ya 2+ cooling signals (listings +15%, price cuts +2 pts, 5+ din slow) |
+| HOT | 1 saal mein 5%+ upar |
+| STABLE | baaki sab |
+
+Cities ki list `config/topics.yaml` mein `housing_cities` ke neeche hai. Har city har mahine naye data ke saath dobara ban sakti hai, isliye content kabhi khatam nahi hota.
+
+**Attribution zaroori hai.** Description mein "Data provided by Zillow Research" apne aap likha jaata hai. Ise hatana mat. Zillow ke data use karne ke terms ek baar khud padh lo: https://www.zillow.com/research/data/
+
 ## Naye topics add karna
 
 `config/topics.yaml` mein ek block jodo. Census variable codes yahan milenge:
@@ -45,7 +78,11 @@ https://api.census.gov/data/2024/acs/acs1/variables.html
 
 ## Roz automatic upload (GitHub Actions)
 
-`.github/workflows/daily-video.yml` roz 14:17 UTC par chalta hai. Har run agla unpublished topic uthata hai, video banata hai, use **private** upload karta hai aur `state/published.json` update karta hai.
+`.github/workflows/daily-video.yml` roz do baar chalta hai:
+- **14:17 UTC:** agla unpublished ranking topic (housing rankings har mahine dobara aate hain).
+- **16:47 UTC:** agle city ka housing deep-dive.
+
+Har video **private** upload hota hai aur `state/published.json` update ho jaata hai.
 
 Repo → Settings → Secrets and variables → Actions mein ye secrets daalo:
 

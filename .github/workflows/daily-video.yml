@@ -2,11 +2,17 @@ name: Daily ranking video
 
 on:
   schedule:
-    - cron: "17 14 * * *"   # every day 14:17 UTC (morning in the US)
+    - cron: "17 14 * * *"   # ranking video, 14:17 UTC (morning in the US)
+    - cron: "47 16 * * *"   # housing city deep-dive, 16:47 UTC
   workflow_dispatch:
     inputs:
+      mode:
+        description: "ranking or city"
+        type: choice
+        options: [ranking, city]
+        default: ranking
       topic:
-        description: "Topic id (blank = next unpublished topic)"
+        description: "Ranking topic id, or city name in city mode (blank = next one)"
         required: false
       short:
         description: "Make a YouTube Short instead"
@@ -42,11 +48,16 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           TOPIC: ${{ inputs.topic }}
+          MODE: ${{ github.event.schedule == '47 16 * * *' && 'city' || inputs.mode || 'ranking' }}
           SHORT: ${{ inputs.short }}
           UPLOAD: ${{ github.event_name == 'schedule' || inputs.upload }}
         run: |
           args=()
-          if [ -n "$TOPIC" ]; then args+=(--topic "$TOPIC"); else args+=(--next); fi
+          if [ "$MODE" = "city" ]; then
+            if [ -n "$TOPIC" ]; then args+=(--city "$TOPIC"); else args+=(--next-city); fi
+          else
+            if [ -n "$TOPIC" ]; then args+=(--topic "$TOPIC"); else args+=(--next); fi
+          fi
           [ "$SHORT" = "true" ] && args+=(--short)
           if [ "$UPLOAD" = "true" ] && [ -n "$YT_REFRESH_TOKEN" ]; then args+=(--upload); fi
           python main.py "${args[@]}"
