@@ -1,69 +1,75 @@
 ---
 name: visual-standards
-description: Untold Ledger visual identity for history documentaries - simple hand-drawn flat-color 2D illustrations, animated historical maps, captioned historical paintings, timelines and educational compositions; one consistent style per documentary; originality rules; image licensing; prompt structure and prohibitions; thumbnail rules. Use when storyboarding, writing illustration or map prompts, or designing thumbnails.
+description: Untold Ledger visual identity for history documentaries - the complete-history-studio documentary look (captioned public-domain paintings full screen, a parchment atlas with real moving borders, ink-and-wash drawings of places and objects, documentary type, chapter cards); originality rules; image licensing; sourcing and caption rules; thumbnail rules. Use when storyboarding, sourcing art, planning maps, editing or designing thumbnails.
 ---
 
-# Visual Standards: the illustrated history look
+# Visual Standards: the documentary look
+
+Every episode looks like one premium history film, rendered by the studio in
+`.claude/skills/complete-history-studio/` (see its `references/doc.md`). The engine fixes the
+fonts, palette, map style and motion, so every episode matches automatically.
 
 ## Channel look
-- **Illustration style:** simple hand-drawn 2D, clean outlines of consistent weight, **flat
-  colors** with minimal shading (at most one flat shadow tone), simplified faces and figures,
-  clear silhouettes, uncluttered backgrounds. Not photorealistic, not 3D, not anime, not comic-book.
-- **Channel palette:** ink `#1F1B16`, parchment `#EFE6D2`, aged paper `#D9C9A3`, terracotta
-  `#B5563A`, deep blue `#2F4A6B`, olive `#6B7A3A`, muted gold `#C49A3A`. Each documentary adds
-  2–4 period accent colors in its style bible.
-- **Texture:** subtle paper grain over everything, for one cohesive hand-made feel.
-- **Typography:** one serif for titles, chapter cards and quotes; one clean sans for map labels,
-  dates and captions. Never more than two typefaces.
-- **Motion:** slow pushes, gentle pans across illustrations, parallax layers, maps that draw
-  borders and routes progressively. No flashy transitions.
-- **Consistency:** the same character designs, palette, line weight and map style from the first
-  minute to the last. Recurring figures follow the documentary's character sheet.
+- **Real art full screen:** public-domain paintings, statues, busts, manuscripts, coins and photos
+  of real places and ruins, each with a slow push. Paintings with clear figures may get the
+  layered depth effect. Tall pictures (portraits, busts) are shown complete over a blurred copy
+  with a name card beside them.
+- **Big moments as film shots:** the wide painting, then two or three details of the same
+  painting (a face, a weapon, the crowd), then the aftermath.
+- **Parchment atlas:** Natural Earth coastlines and rivers, old-atlas mountain symbols, period
+  place names, borders from historical-basemaps spreading and shrinking with the years, cities,
+  campaign arrows and army blocks.
+- **Ink-and-wash drawings** (`doc.scene`) for places and objects with no surviving art: a fort,
+  a ship, a printing press, a treaty table. **Never draw people.**
+- **Type:** Cinzel and Cormorant Garamond. Italic captions lower left (gold small capitals for
+  the date or kind, italic line, source line), name cards, big year titles, an engraved timeline
+  at era changes, centred statements for key ideas, light paper chapter cards over a faint map.
+- **Palette:** parchment, ink, aged paper, muted red borders, sea blue, gold accents, as
+  defined in `engine/doc.py`. Do not restyle per episode.
+- **Motion and pace:** a new picture with almost every sentence; key images hold 3–5 seconds
+  while the push continues; soft 0.8 s crossfades; the cold open moves faster; map moves land on
+  paragraph breaks or chapter pauses. No flashy transitions.
 
 ## Originality
-- Inspired by the quality of premium illustrated history documentaries, but **original**:
-  do not copy any channel's art style, character designs, map design, title cards, intros,
-  layouts or sound branding.
-- Never name another channel, studio or living artist as a style reference in prompts or briefs.
+- Original presentation: do not copy any channel's intros, title cards, map design, layouts or
+  sound branding. Never name another channel, studio or living artist as a style reference.
 
-## Visual types (storyboard labels)
+## Shot types (storyboard labels)
 | Label | Meaning | Requirement |
 |---|---|---|
-| `ILLUSTRATION` | Original 2D flat-color scene | Follows style bible; depicts the narration's framing (legend shown as legend) |
-| `MAP` | Animated historical map | Region, year, borders, labels and movements from a named scholarly atlas; uncertain borders shown as approximate |
-| `PAINTING` | Historical painting (public domain or licensed) | Captioned with artist and year; later works flagged as later interpretations |
-| `ARTIFACT` | Photo of a real object, coin, inscription or manuscript | Licence status (e.g. museum open access, CC, PD-Art); captioned |
-| `TIMELINE` | Timeline / "you are here" graphic | Dates from the claims ledger |
-| `DIAGRAM` | Family trees, power structures, battle formations, trade flows | Data from the claims ledger |
-| `TITLE CARD` | Chapter cards | Chapter title + years |
+| `PAINTING` | Public-domain painting, full screen with push | Caption: title, artist, year; later works marked ("painted in 1851") |
+| `ARTIFACT` | Photo of a real object, document, coin, building or place | Licence (PD, CC BY, CC BY-SA, CC0) and credit recorded |
+| `MAP` | Parchment atlas shot | Box, year keys, state names, cities, arrows from a named atlas; uncertain borders labeled approximate |
+| `DRAWING` | Ink-and-wash drawing of a place or object | Places and objects only; never presented as evidence |
+| `TIMELINE` | Engraved timeline / year title | Dates from the claims ledger |
+| `STATEMENT` | Centred key idea or quote card | Quotes verbatim with the source named |
+| `TITLE CARD` | Title card after the cold open, chapter cards | Chapter title + years |
 
-## Historical figures
-- Deceased historical figures may be illustrated. Base their look on contemporary depictions
-  (coins, statues, portraits) where they exist; otherwise use period-appropriate generic design.
-  The likeness is always an artistic interpretation.
-- Never illustrate living people.
+## People and portraits
+- Historical people appear **only through real art**: contemporary portraits, engravings,
+  statues, photographs, or later paintings labeled as later. If no image exists, use the map,
+  a place or an object instead.
+- No living people. No AI faces. Never draw people in code.
 
 ## Accuracy in pictures
-- Clothing, armor, weapons, architecture, ships and objects match the period and region in the dossier.
-- Illustrations never add events, objects or people the narration doesn't support.
-- No fake artifacts, manuscripts, inscriptions or "photographs" that could pass as genuine evidence.
-- Violence: shown with restraint (silhouettes, aftermath, symbolic imagery); no gore.
+- A painting shown for an event must actually depict that event (or be clearly framed as a
+  general period image in the caption).
+- Do not present a later painting as a record; say who imagined it and when.
+- No fake artifacts, manuscripts, inscriptions or photographs.
+- Violence: restraint. Prefer the map, the aftermath or a detail; no gore. Images of atrocities
+  and enslaved people are used with dignity and context, never as spectacle.
 
-## Licensing
-- Paintings: public domain only if the artist died long enough ago **and** the reproduction
-  source permits use (e.g. museum open-access programs, Wikimedia Commons PD-Art); record it.
-- Map bases, fonts and music: licence recorded. Nothing is assumed cleared.
-
-## Prompt structure (illustrations)
-`[Subject + action], [setting with period details], [composition/shot], simple hand-drawn 2D
-illustration, flat colors, clean consistent outlines, minimal shading, subtle paper texture,
-[palette from style bible], [mood], 16:9`
-+ Negative: photorealistic, 3D render, CGI, anime, comic style, gradients, lens flare,
-anachronisms, modern objects, text artifacts, watermarks, logos, gore.
+## Licensing and credits
+- Source through `scripts/photos.py` (Wikimedia Commons, free licences only; it records the
+  credit). PD-Art reproductions of public-domain works are fine; CC BY / BY-SA need the credit
+  in the description.
+- Borders: "Borders: historical-basemaps by A. Ourednik (GPL-3.0)". Base map: Natural Earth (PD).
+  Fonts: OFL (see `assets/fonts/FONTS-LICENSES.txt`). Score: generated by the engine.
+- Every item goes into `sources.md` and the description's credits. Nothing is assumed cleared.
 
 ## Thumbnail rules
-- Illustrated in the documentary's style: one focal subject (a ruler, a map at its peak, a
-  decisive moment), readable at 168×94 px, high contrast, one accent color.
-- Text overlay ≤ 4 words, never identical to the title.
-- No photorealism, living people, logos, gore, or imagery the documentary doesn't show.
+- One striking painting (or a detail of it) or the atlas map at a key year; 2–4 words of text and,
+  often, a year. Readable at 168×94 px, high contrast.
+- Text never identical to the title. No AI images, living people, logos, gore, or imagery the
+  documentary doesn't show.
 - Three variants testing different hypotheses; judge by CTR with average view duration as a guardrail.

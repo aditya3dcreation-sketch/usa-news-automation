@@ -25,9 +25,9 @@ off-identity, say so and suggest a history topic instead.
   `topic-strategist`. Present the ranked top 3 and **stop for the owner's choice** (Gate G1).
 - **`produce <topic>`** → Create a slug, create `output/final-packages/<slug>/PIPELINE-STATUS.md`
   from the template (mark Steps 1–2 `SKIPPED — topic pre-selected` if no discovery ran) and
-  run Steps 3–15. Stop at Step 16.
+  run Steps 3–15C (stopping at Gate GP for the preview). Stop at Step 16.
 - **`series <title>`** → Steps S1–S2 (series plan + scope review), stop at Gate GS for the
-  owner. **`episode <series-slug> <NN>`** → run Steps 3–15 for that episode of an approved plan.
+  owner. **`episode <series-slug> <NN>`** → run Steps 3–15C for that episode of an approved plan.
 - **`resume <slug>`** → Read the status file and continue from the first stage not `DONE`.
 
 ## 3. Delegation order
@@ -47,6 +47,8 @@ input and output paths and the stage's acceptance criteria copied from `WORKFLOW
 | i | retention-editor · **G4** (MUST-FIX → writer → fact-checker; ≤ 2 loops) | sequential |
 | j | quality-controller · **G5** | sequential |
 | k | assemble `production-package.md` + `APPROVAL.md` (PENDING) | you |
+| l | video-editor: build + 60–90 s preview → `output/renders/<slug>/` · **GP** stop for the owner | sequential |
+| m | video-editor: full render (after the owner approves the preview); add the MP4 path to the package | sequential |
 
 ## 4. After every delegation
 1. Glob + Read the output file. Verify header, sections and acceptance criteria.

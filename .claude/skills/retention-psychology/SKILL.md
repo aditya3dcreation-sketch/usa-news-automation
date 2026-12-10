@@ -11,7 +11,7 @@ description: Untold Ledger audience-retention principles for 40-50 minute chrono
 3. **Causality**: each chapter's consequences become the next chapter's causes. The story pulls itself forward.
 4. **Human anchors**: documented people whose choices matter.
 5. **Escalation and turning points**: rising stakes, reversals, a clear climax.
-6. **Visual momentum**: maps moving, borders shifting, new illustrations every few seconds.
+6. **Visual momentum**: maps moving, borders shifting, a new painting or shot with almost every sentence.
 7. **Trust**: no padding, no hype, no myths passed off as history.
 
 ## Why viewers leave

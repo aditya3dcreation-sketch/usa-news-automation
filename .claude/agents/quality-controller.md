@@ -31,7 +31,8 @@ Run every section of the QC checklist and record PASS / ISSUE per item with evid
    distinctive phrases.
 6. **Copyright & licensing:** every painting, artifact image, map base, font and music track has
    a status; paintings captioned with artist and date.
-7. **Visual identity:** consistent 2D flat-color style bible, character sheets, map style; no
+7. **Visual identity:** the house documentary look throughout (captioned real art, parchment atlas, drawings of places and
+   objects only, no AI images); every painting's caption honest about its date; no
    prompt names another channel or living artist; no fake artifacts.
 8. **Sensitivity & ad suitability:** atrocities and violence handled educationally, without
    gratuitous detail; cultures treated with respect.

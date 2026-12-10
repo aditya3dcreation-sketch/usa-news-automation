@@ -10,7 +10,7 @@ status: <DRAFT | FINAL | REWORK>
 
 ## Cold open A — <framework>
 **Narration (120–160 words):** 
-**Visual note (2D illustration / map):** 
+**Visual note (painting / portrait / atlas map):** 
 **Central question:** 
 **Scores:** Curiosity _/5 · Clarity _/5 · Accuracy _/5 · Originality _/5 = _/20
 

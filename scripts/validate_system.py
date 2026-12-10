@@ -23,7 +23,7 @@ SPECIALISTS = [
     "topic-researcher", "fact-checker", "topic-strategist", "audience-analyst",
     "hook-specialist", "documentary-writer", "storyboard-director",
     "visual-prompt-engineer", "thumbnail-director", "youtube-seo-specialist",
-    "retention-editor", "quality-controller",
+    "retention-editor", "quality-controller", "video-editor",
 ]
 # Frontmatter fields supported by Claude Code subagent definitions.
 SUPPORTED_AGENT_FIELDS = {
@@ -35,13 +35,15 @@ KNOWN_TOOLS = {
     "Read", "Write", "Edit", "Glob", "Grep", "Bash", "WebSearch", "WebFetch",
     "Skill", "NotebookEdit", "TodoWrite", "Agent", "Task",
 }
-# Tools that let an agent run arbitrary commands or publish; no agent gets them.
+# Tools that let an agent run arbitrary commands or publish; no agent gets them, except that
+# the video-editor needs Bash to run the rendering studio (ffmpeg, python, the voice).
 FORBIDDEN_TOOLS = {"Bash", "NotebookEdit"}
+BASH_ALLOWED = {"video-editor"}
 MODELS = {"sonnet", "opus", "haiku", "inherit", "fable"}
 COLORS = {"red", "blue", "green", "yellow", "purple", "orange", "pink", "cyan"}
 OUTPUT_DIRS = [
     "topic-research", "fact-checks", "scripts", "storyboards", "visual-prompts",
-    "thumbnails", "seo", "final-packages", "quality-reports",
+    "thumbnails", "seo", "final-packages", "quality-reports", "renders",
 ]
 TEMPLATE_HEADER_KEYS = ["slug", "stage", "agent", "date", "inputs", "status"]
 # Untold Ledger is exclusively a history documentary channel: the configuration must not
@@ -121,7 +123,7 @@ def validate_agents() -> None:
     names_on_disk = {os.path.basename(f)[:-3] for f in files}
     expected = {MANAGER, *SPECIALISTS}
     check(names_on_disk == expected,
-          f"agents on disk {sorted(names_on_disk)} != expected 13 {sorted(expected)}")
+          f"agents on disk {sorted(names_on_disk)} != expected {len(expected)} {sorted(expected)}")
 
     for path in files:
         fname = os.path.basename(path)[:-3]
@@ -144,14 +146,15 @@ def validate_agents() -> None:
         for t in tools:
             base = t.split("(")[0]
             check(base in KNOWN_TOOLS, f"{fname}: unknown tool '{t}'")
-            check(base not in FORBIDDEN_TOOLS, f"{fname}: forbidden tool '{base}' granted")
+            forbidden = FORBIDDEN_TOOLS - ({"Bash"} if fname in BASH_ALLOWED else set())
+            check(base not in forbidden, f"{fname}: forbidden tool '{base}' granted")
         delegators = [t for t in tools if t.split("(")[0] in ("Agent", "Task")]
         if fname == MANAGER:
             if check(len(delegators) == 1, f"{fname}: needs exactly one Agent(...) tool entry"):
                 inner = re.search(r"\((.*)\)", delegators[0])
                 allowed = {s.strip() for s in inner.group(1).split(",")} if inner else set()
                 check(allowed == set(SPECIALISTS),
-                      f"{fname}: delegation list {sorted(allowed)} != 12 specialists")
+                      f"{fname}: delegation list {sorted(allowed)} != {len(SPECIALISTS)} specialists")
         else:
             check(not delegators, f"{fname}: specialists must not delegate (has {delegators})")
             check("Write" in tools, f"{fname}: needs Write to save its deliverable")
@@ -198,7 +201,7 @@ def validate_identity() -> None:
             hits = [h for h in hits if h not in ("mixed-topic", "true crime")]
         check(not hits, f"identity: {rel} contains off-identity wording {hits}")
     claude = read(os.path.join(ROOT, "CLAUDE.md")).lower()
-    for must in ["history documentary", "40–50 minutes", "chronological", "flat-color", "animated historical maps"]:
+    for must in ["history documentary", "40–50 minutes", "chronological", "public-domain paintings", "parchment atlas", "next episode"]:
         check(must in claude, f"identity: CLAUDE.md must state '{must}'")
     agent_dir = os.path.join(ROOT, ".claude", "agents")
     for path in glob.glob(os.path.join(agent_dir, "*.md")):

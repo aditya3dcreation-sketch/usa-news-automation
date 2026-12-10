@@ -1,32 +1,38 @@
 ---
 slug: <slug>
-stage: 10 — Visual Prompts
+stage: 10 — Visual Sourcing
 agent: visual-prompt-engineer
 date: <YYYY-MM-DD>
 inputs: [<paths of every file read>]
 status: <DRAFT | FINAL | REWORK>
 ---
-# Visual Prompts — <Working title>
+# Visual Sourcing Plan — <Working title>
 
-## Visual style bible
-- Illustration style: simple hand-drawn 2D, flat colors, clean consistent outlines, minimal shading, paper texture
-- Palette (hex): channel palette + period accents
-- Line weight & texture:
-- Map style (base colors, borders, labels, army/route symbols, legend):
-- Timeline / diagram style:
-- Title-card layout & typography:
-- Aspect ratio & resolution: 16:9, 3840×2160
+## Look summary
+- House look: complete-history-studio documentary look (fixed by the engine; no AI images)
+- Atlas boxes (name: lon0, lat0, lon1, lat1):
+- Timeline eras (name, start, end):
+- Chapter card subtitles (chapter title → dates):
 
-## Character sheet
-| Figure | Based on (coin / statue / portrait / generic) | Clothing & colors | Distinguishing features | Age changes |
+## Art sourcing list
+| Scene ID(s) | Must show | Commons search / file | Artist, date | Crops (focus x, y, zoom) | Caption (kind / line / source) | Depth | Licence | Status (OK / FIND / UNVERIFIED) |
+|---|---|---|---|---|---|---|---|---|
+
+## Map plan
+### <Scene ID(s)> — <short name>
+- **Box & camera keys (lon, lat, zoom):**
+- **Border snapshots (year → state names):**
+- **Cities / labels / arrows / armies:**
+- **Approximate areas and how they are labeled:**
+- **Atlas source:**
+
+## Ink-and-wash drawings (places and objects only)
+| Scene ID(s) | Place or object | Period details (claim IDs) | Composition | Drawn in (sketch / wash / hatch) |
 |---|---|---|---|---|
 
-## Prompts
-### <Scene ID(s)> — <short name> · <duration> · <ILLUSTRATION | MAP | TIMELINE | DIAGRAM | TITLE CARD>
-- **Image prompt:** 
-- **Negative prompt:** 
-- **Animation note:** 
-- **Atlas source (maps):** 
+## On-screen text
+| Time / scene | Type (name card / year title / statement / quote / note) | Text | Claim ID |
+|---|---|---|---|
 
 ## Period-accuracy flags
-## Compliance check (no living people, no fake artifacts, no named channel/artist styles): <PASS/notes>
+## Compliance check (no AI images, no people drawn, no living people, no named channel/artist styles, every item licensed): <PASS/notes>

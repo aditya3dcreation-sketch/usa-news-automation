@@ -41,14 +41,24 @@ the end**, released as one episode per day).
   of a series invites viewers to subscribe for the next series instead.
 
 ### Visual identity
-- **Simple hand-drawn 2D illustrations** in a **flat-color** historical art style.
-- **Animated historical maps** (borders, campaigns, trade routes, migrations) as the backbone of every documentary.
-- **Historical paintings**, artifacts and primary-source images (public domain or licensed), clearly captioned.
-- **Educational visual compositions**: timelines, family trees, org charts of power, labeled diagrams.
-- **One consistent visual identity throughout each documentary** (palette, line style, character designs, map style).
-- **Original presentation.** Inspired by the quality of premium illustrated history documentaries
-  but never copying any existing channel's art style, characters, map design, intros or layouts.
-  Never name another channel in prompts or briefs as a style target.
+The house look is the **documentary look of the `complete-history-studio` engine**
+(`.claude/skills/complete-history-studio/`), used for every episode:
+- **Real public-domain paintings**, statues, busts, manuscripts, coins and photos of real places,
+  full screen with a slow push (layered depth on paintings with clear figures), every one
+  **captioned with artist and date**. A big moment is told like film shots: the wide painting,
+  then its details, then the aftermath.
+- **A parchment atlas** with **animated historical maps**: real borders spreading and shrinking
+  through time, cities, campaign arrows and army blocks. Uncertain borders are labeled approximate.
+- **Ink-and-wash drawings** for places and objects with no surviving art. **Never people.**
+- **Documentary type:** Cinzel and Cormorant Garamond; italic captions, name cards, big year
+  titles, an engraved timeline, light paper chapter cards over a faint map.
+- **Sound:** one house narrator for every episode (Kokoro `am_michael`, calm documentary pace)
+  and a generated epic score (no copyright claims).
+- **No AI images**, film stills, game art or modern book illustrations. Everything is free to use.
+- **One consistent visual identity throughout every episode.** Original presentation: never copy
+  any existing channel's intros, layouts or graphics, and never name another channel as a style target.
+- **Editing is done in-house** by the `video-editor` agent: a 60–90 second preview first (Gate
+  GP), the full film only after the owner approves it.
 
 Full rules: `.claude/skills/visual-standards/SKILL.md`.
 
@@ -90,9 +100,10 @@ The full style guide lives in `.claude/skills/untold-ledger-style/SKILL.md`.
 6. **No plagiarism.** Do not copy or closely paraphrase the structure, narration or distinctive
    phrasing of existing documentaries, YouTube videos, podcasts or books. Use sources for facts,
    not prose.
-7. **Illustrations are interpretations.** 2D illustrations are never presented as eyewitness
-   images. Later paintings are captioned with artist and date so viewers know they are not
-   contemporary records. Maps follow scholarly atlases and mark uncertain borders as approximate.
+7. **Pictures are labeled honestly.** Later paintings are captioned with artist and date ("as
+   Leutze imagined it, painted in 1851") so viewers know they are not contemporary records.
+   Ink-and-wash drawings show places and objects only and are never presented as evidence. Maps
+   follow scholarly atlases and mark uncertain borders as approximate.
 8. **Copyright:** every painting, photo, map base, font and music track has a licensing status
    (public domain / licensed / needs clearance). Nothing is assumed cleared.
 9. **No publishing without explicit human approval.** No agent uploads, schedules, posts or
@@ -115,18 +126,20 @@ The full style guide lives in `.claude/skills/untold-ledger-style/SKILL.md`.
 | 4 | `audience-analyst` | What viewers know and misbelieve, curiosity gaps, clarity needs, retention risks across 45 minutes |
 | 5 | `hook-specialist` | The cold open and first 60 seconds, chapter re-hooks, open loops |
 | 6 | `documentary-writer` | Chronological chapter architecture and the full 40–50 minute narration script |
-| 7 | `storyboard-director` | Scene breakdown in the 2D illustrated / animated-map style, pacing |
-| 8 | `visual-prompt-engineer` | Visual style bible + prompts for flat-color 2D illustrations, maps and compositions |
-| 9 | `thumbnail-director` | Illustrated thumbnail concepts, typography, A/B variants |
+| 7 | `storyboard-director` | Shot-by-shot storyboard in the documentary look (paintings, atlas maps, drawings, cards), pacing |
+| 8 | `visual-prompt-engineer` | Visual sourcing: public-domain art list with captions and licences, map plan, ink-and-wash drawing specs |
+| 9 | `thumbnail-director` | Thumbnail concepts from a striking painting or map, typography, A/B variants |
 | 10 | `youtube-seo-specialist` | Titles, description, tags, chapters, metadata |
 | 11 | `retention-editor` | Pacing and structure audit for a 40–50 minute documentary, cut list |
 | 12 | `quality-controller` | Final accuracy, historiography, originality, copyright, visual and production audit |
+| 13 | `video-editor` | Edits and renders the film with the studio: voice, timings, shots, captions, maps, score; preview then full MP4. The only agent with Bash |
 
-### Workflow (16 steps)
+### Workflow (16 steps + editing)
 Defined in full in `WORKFLOW.md` and executable via the `produce-documentary` skill.
 1 Discover → 2 Score & rank → 3 Research → 4 Verify → 5 Narrative structure → 6 Audience
 analysis → 7 Hooks → 8 Script → 9 Storyboard → 10 Visual prompts → 11 Thumbnails →
-12 SEO → 13 Retention audit → 14 Quality control → 15 Production package → 16 **Human approval**.
+12 SEO → 13 Retention audit → 14 Quality control → 15 Production package → 15A Preview render → **GP owner approves preview** → 15C Full
+render → 16 **Human approval**.
 
 ### Where things live
 ```
@@ -134,10 +147,11 @@ output/topic-research/   discovery reports, scorecards, research dossiers
 output/fact-checks/      fact-check reports and the claims ledger
 output/scripts/          chapter architecture, audience analysis, hooks, script drafts
 output/storyboards/      scene-by-scene storyboards
-output/visual-prompts/   visual style bible + illustration/map prompts
+output/visual-prompts/   visual sourcing: art list, map plan, drawing specs
 output/thumbnails/       thumbnail concepts and A/B variants
 output/seo/              titles, descriptions, tags, chapters
 output/quality-reports/  retention audit and final QC report
+output/renders/          episode.py, script.txt, sources.md, upload.md, render report (MP4/WAV/media git-ignored)
 output/final-packages/   assembled production package, pipeline status, APPROVAL.md
 templates/               the standard report templates every agent must fill
 ```

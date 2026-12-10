@@ -21,8 +21,8 @@ Output: `output/scripts/<slug>/hooks.md`.
 
 1. Write **4 distinct cold-open options**, each using a different framework from the skill
    (e.g. The Turning Point, The Map, The Paradox of Scale, The Ending First, The Witness).
-   Each is 120–160 words of narration (≈ 50–60 seconds) plus a visual note in the channel's 2D
-   illustrated / animated-map style.
+   Each is 120–160 words of narration (≈ 50–60 seconds) plus a visual note in the channel's
+   documentary look (painting, portrait, atlas map).
 2. Each must contain a concrete historical image in the first sentence, the stakes, the central
    question of the whole documentary, and the promise of the complete story ("…and to understand
    how, we have to go back to the beginning"). Tag every fact `[C-###]`. Only A/B claims may be

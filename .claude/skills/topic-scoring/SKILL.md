@@ -1,6 +1,6 @@
 ---
 name: topic-scoring
-description: Untold Ledger history topic-scoring rubric - eight weighted criteria (search demand, competition gap, evergreen value, angle originality, scope fit for a 40-50 minute chronological documentary, source depth, visual feasibility in the 2D illustrated / animated-map style, advertiser suitability) with anchors, kill criteria and the weighted-total formula. Use when evaluating, ranking or choosing history documentary topics.
+description: Untold Ledger history topic-scoring rubric - eight weighted criteria (search demand, competition gap, evergreen value, angle originality, scope fit for a 40-50 minute chronological documentary, source depth, visual feasibility in the painting-and-atlas documentary look, advertiser suitability) with anchors, kill criteria and the weighted-total formula. Use when evaluating, ranking or choosing history documentary topics.
 ---
 
 # History Topic Scoring Rubric
@@ -16,7 +16,7 @@ Score each criterion 1–10 using the anchors, multiply by weight, sum to a tota
 | 4 | Angle originality | 10 | Same telling as everyone | Fresh emphasis | New synthesis, recent scholarship, or the parts usually skipped |
 | 5 | Scope fit (40–50 min) | 15 | Too thin (padding) or too vast (rushed) | Fits with tight scoping | A complete chronological arc that fills 40–50 min naturally (or splits cleanly into parts) |
 | 6 | Source depth | 10 | Thin or unreliable sources | Adequate scholarship | Rich primary sources and strong modern scholarship |
-| 7 | Visual feasibility | 10 | Hard to map or illustrate | Adequate | Strong maps, public-domain paintings, artifacts, illustratable scenes |
+| 7 | Visual feasibility | 10 | Little surviving art, hard to map | Adequate | Strong maps, public-domain paintings, artifacts, photos of real places |
 | 8 | Ad suitability | 10 | Graphic atrocity central and hard to frame | Violence present, manageable educationally | Advertiser-friendly educational framing |
 
 ### Interpretation

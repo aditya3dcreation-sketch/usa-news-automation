@@ -22,3 +22,9 @@ output/**/*.mp3
 Thumbs.db
 *.swp
 __pycache__/
+
+# Rendered episode media (paintings are downloaded per episode; renders stay out of git)
+output/renders/**/media/
+output/renders/**/frames/
+output/renders/**/*.png
+output/renders/**/*.jpg

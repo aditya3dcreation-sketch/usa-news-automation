@@ -29,7 +29,7 @@ Output: `output/seo/<slug>/seo-metadata.md`.
 3. **Description:** first 2 lines (≈ 150 chars) carry the hook and main keyword; a 150–250-word
    summary of the period covered; the full chapter list; a **Sources & further reading** section
    (key scholarly books and primary sources from the script's sources list); an **image credits**
-   line for paintings and maps; a note that illustrations are artistic interpretations; and
+   line for paintings and maps; the borders credit ("Borders: historical-basemaps by A. Ourednik (GPL-3.0)"); a note that later paintings are artists' interpretations; and
    channel link placeholders.
 4. **Chapters:** one per script chapter, starting at 0:00, each ≥ 10 s, titled with names and years.
 5. **Tags:** 15–25, most specific first, total under 500 characters. 3 hashtags.

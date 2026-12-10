@@ -40,7 +40,7 @@ Output: `output/scripts/<slug>/script-v1.md` (revisions: `script-v2.md`, `script
    with Edit) so nothing is rushed or summarized. State the final word count and runtime.
 2. Format: `## CHAPTER N — Title (years)` headings with approximate timestamps; narration in
    plain paragraphs; production notes in `[brackets]` on their own lines (`[MAP: …]`,
-   `[ILLUSTRATION: …]`, `[PAINTING: …]`, `[TIMELINE: …]`, `[ON-SCREEN TEXT: …]`, `[MUSIC: …]`, `[PAUSE]`).
+   `[DRAWING: …]`, `[PAINTING: …]`, `[TIMELINE: …]`, `[ON-SCREEN TEXT: …]`, `[MUSIC: …]`, `[PAUSE]`).
 3. **Chronological clarity:** open every chapter by anchoring the year and place. Re-introduce
    recurring people briefly ("Hamilcar, Hannibal's father"). Never jump in time without signposting.
 4. **Causes → events → consequences → significance** in every chapter. Explain *why*, not just *what*.

@@ -1,8 +1,8 @@
 # Untold Ledger — Production Workflow Contract
 
 This is the stage-by-stage contract the `untold-manager` enforces for Untold Ledger's
-**long-form history documentaries** (complete, chronological, 40–50 minutes, 2D illustrated
-and animated-map visual identity). Each stage lists its
+**long-form history documentaries** (complete, chronological, 40–50 minutes, told with captioned
+public-domain paintings, a parchment atlas with moving borders and ink-and-wash drawings). Each stage lists its
 owner, inputs, output, template and **acceptance criteria**. A stage is `DONE` only when the
 output file exists on disk and meets every criterion.
 
@@ -20,7 +20,10 @@ output file exists on disk and meets every criterion.
                                    └── 12 SEO metadata ────┘        │  (≤ 2 revision loops:
                                                                     │   writer → claim audit)
                                                                     ▼
-                                   14 Final QC [G5] ──► 15 Package ──► 16 HUMAN APPROVAL [G6]
+                                   14 Final QC [G5] ──► 15 Package ──► 15A Preview render ──► [GP] ──► 15C Full render
+                                                                                   │
+                                                                                   ▼
+                                                                      16 HUMAN APPROVAL [G6]
 ```
 
 Slug rule: lowercase, hyphenated, ≤ 6 words (e.g. `rise-and-fall-of-carthage`). Per-topic files:
@@ -117,21 +120,23 @@ Used when the owner commissions a multi-episode history (e.g. the History of the
 - **Owner:** storyboard-director · **Template:** `templates/storyboard.md`
 - **Input:** latest cleared script, dossier · **Output:** `output/storyboards/<slug>/storyboard.md`
 - **Accept when:** every narration segment covered by a numbered scene (`C03-S014`); visual
-  type on every scene (ILLUSTRATION / MAP / PAINTING / ARTIFACT / TIMELINE / DIAGRAM / TITLE CARD);
-  maps with region, year and atlas source; paintings captioned with artist and year; recurring
-  character list; asset list with licence status; pacing per chapter.
+  type on every scene (PAINTING / ARTIFACT / MAP / DRAWING / TIMELINE / STATEMENT / TITLE CARD);
+  maps with region, year, borders and atlas source; paintings captioned with artist and year;
+  name cards for people; asset list with licence status; pacing per chapter.
 
 ### Steps 10, 11, 12 — run in parallel
 - **10 Visual prompts** — visual-prompt-engineer · `templates/visual-prompts.md` →
-  `output/visual-prompts/<slug>/visual-prompts.md`. Accept: 2D flat-color style bible; character
-  sheet; map style; image + negative prompt + animation note for every ILLUSTRATION, MAP,
-  TIMELINE, DIAGRAM and TITLE CARD scene; period-accuracy flags; compliance check.
+  `output/visual-prompts/<slug>/visual-prompts.md`. Accept: documentary look summary; an art sourcing
+  list (Wikimedia Commons search terms or file names, crops, caption with artist and date, licence)
+  for every PAINTING / ARTIFACT scene; a map plan (box, year keys, state names, cities, arrows)
+  for every MAP scene; a spec for every ink-and-wash DRAWING (places and objects only);
+  period-accuracy flags; compliance check (no AI images, no people drawn).
 - **11 Thumbnails** — thumbnail-director · `templates/thumbnail-concepts.md` →
-  `output/thumbnails/<slug>/thumbnail-concepts.md`. Accept: 3 illustrated concepts in the
-  documentary's style, hex colors, ≤ 4-word text, prompts, mobile legibility, A/B plan, compliance check.
+  `output/thumbnails/<slug>/thumbnail-concepts.md`. Accept: 3 concepts built from a striking
+  public-domain painting or the atlas map, hex colors, ≤ 4-word text, prompts, mobile legibility, A/B plan, compliance check.
 - **12 SEO** — youtube-seo-specialist · `templates/seo-metadata.md` →
   `output/seo/<slug>/seo-metadata.md`. Accept: 8 titles (top 3); description with sources &
-  further reading, image credits and illustration note; one chapter per script chapter from 0:00;
+  further reading, image credits and the borders credit; one chapter per script chapter from 0:00;
   tags < 500 chars; upload checklist.
 - After all three, the manager checks the title ↔ thumbnail ↔ hook alignment.
 
@@ -153,6 +158,24 @@ Used when the owner commissions a multi-episode history (e.g. the History of the
 ### Step 15 — Prepare production package
 - **Owner:** untold-manager · **Templates:** `templates/production-package.md`, `templates/approval.md`
 - **Outputs:** `output/final-packages/<slug>/production-package.md`, `APPROVAL.md` (Status: PENDING)
+
+### Step 15A — Edit and render the preview
+- **Owner:** video-editor (runs `.claude/skills/complete-history-studio/`)
+- **Inputs:** latest cleared script, storyboard, visual sourcing list, fact-check report, SEO
+- **Output:** `output/renders/<slug>/` (`episode.py`, `script.txt`, `words.json`, `sources.md`,
+  `render-report.md`, preview MP4)
+- **Accept when:** narration identical to the approved script (claim IDs and headings removed
+  only); house narrator voice; runtime estimate 40–50 min; 60–90 s preview showing the atlas with
+  moving borders, captioned art, an ink-and-wash drawing and a chapter card; every art item has
+  a free licence and credit; stills checked.
+- **Gate GP:** the owner watches the preview. Notes go back to the video-editor (or the writer
+  if words must change). Nothing more is rendered until the owner approves.
+
+### Step 15C — Full render
+- **Owner:** video-editor · **Output:** final MP4 (git-ignored), completed `upload.md` and
+  `render-report.md`, MP4 path added to the production package.
+- **Accept when:** runtime 40–50 min; -14 LUFS, voice leads; frames checked at every chapter card
+  and map change; the episode ends with the next-episode teaser and subscribe line.
 
 ### Step 16 — Human approval  *(Gate G6)*
 - **Owner:** the channel owner. The system stops here. No agent publishes, uploads or schedules.

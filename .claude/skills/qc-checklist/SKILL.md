@@ -40,7 +40,7 @@ Mark each item `PASS`, `ISSUE (severity: BLOCKER / MAJOR / MINOR)` or `NOT CHECK
 - [ ] 5.2 Paintings captioned with artist and year; nothing assumed cleared.
 
 ## 6. Visual identity
-- [ ] 6.1 One consistent 2D flat-color style bible, character sheet and map style across the documentary.
+- [ ] 6.1 The house documentary look throughout (captioned real art, parchment atlas, ink-and-wash drawings of places and objects only); no AI images; no people drawn.
 - [ ] 6.2 No prompt names another channel, studio or living artist; no imitation of a channel's look.
 - [ ] 6.3 Maps cite atlas sources; uncertain borders marked approximate.
 - [ ] 6.4 No fake artifacts or documents; no living people; violence shown with restraint.

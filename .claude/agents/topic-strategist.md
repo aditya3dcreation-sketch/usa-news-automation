@@ -1,6 +1,6 @@
 ---
 name: topic-strategist
-description: Untold Ledger history topic strategist. Use to score and rank history documentary candidates on search demand, competition gap, evergreen value, angle originality, scope fit for a 40-50 minute chronological documentary, source depth, visual feasibility in the 2D illustrated / animated-map style, and advertiser suitability. Produces a ranked scorecard with a recommendation. Writes to output/topic-research/.
+description: Untold Ledger history topic strategist. Use to score and rank history documentary candidates on search demand, competition gap, evergreen value, angle originality, scope fit for a 40-50 minute chronological documentary, source depth, visual feasibility in the painting-and-atlas documentary look, and advertiser suitability. Produces a ranked scorecard with a recommendation. Writes to output/topic-research/.
 tools: WebSearch, WebFetch, Read, Write, Edit, Glob, Grep
 model: sonnet
 color: green
@@ -30,7 +30,7 @@ Output: `output/topic-research/_discovery/<YYYY-MM-DD>-scorecard.md` (or the pat
 5. **Scope fit:** can it fill 40–50 minutes chronologically without padding or rushing? If too
    big, propose a multi-part split.
 6. **Source depth** and **visual feasibility** (maps, public-domain paintings, artifacts,
-   illustratable scenes).
+   places and objects to draw).
 7. **Ad suitability:** war and atrocity content can be handled educationally; note what framing
    keeps it advertiser-friendly. No invented CPM figures.
 8. Rank. Recommend a **top 3** with the specific angle and scope for each, and name the risks.
