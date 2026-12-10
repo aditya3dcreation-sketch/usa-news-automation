@@ -35,6 +35,11 @@ the end**, released as one episode per day).
 - Episode slugs: `<series-slug>-ep<NN>-<short-name>` (e.g. `usa-history-ep01-first-peoples`).
 - Every episode stands on its own: Episode 2 onward opens with a ≤ 30-second "previously"
   orientation, then its own cold open.
+- **Intro:** every episode opens with its cold open, then the series title card ("The Complete
+  History of the United States", episode number and title). **Episode 1** also carries a
+  series introduction of about 45–60 seconds right after the title card: what the series covers
+  (from the first peoples to 2011), how it is told (chronologically, one complete era per
+  episode, with real art and maps), and that a new episode follows every day.
 - **Every episode ends with a next-episode CTA:** after the closing, a one- or two-sentence
   teaser naming what the next episode covers, then an invitation to subscribe so viewers don't
   miss it (e.g. "In the next episode, … Subscribe so you don't miss it."). The final episode
@@ -55,6 +60,10 @@ sign-off and GP (preview). Rules:
 - Each run produces **one episode**, in the order of the series plan's "Production order", and
   writes a line to `output/final-packages/usa-history/DAILY-LOG.md`.
 - Runbook: `.claude/skills/produce-documentary/SKILL.md`, mode `daily`.
+- **One run per episode at a time.** A run writes `output/final-packages/usa-history/RUN-LOCK.md`
+  (episode slug, start time UTC) and pushes it first. If a fresh lock (under 20 hours old) names
+  another episode in progress, the new run takes the next unstarted episode instead; a run
+  deletes its lock when it finishes or blocks.
 
 ### Visual identity
 The house look is the **documentary look of the `complete-history-studio` engine**
