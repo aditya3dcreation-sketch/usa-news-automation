@@ -1,0 +1,65 @@
+name: Daily ranking video
+
+on:
+  schedule:
+    - cron: "17 14 * * *"   # every day 14:17 UTC (morning in the US)
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Topic id (blank = next unpublished topic)"
+        required: false
+      short:
+        description: "Make a YouTube Short instead"
+        type: boolean
+        default: false
+      upload:
+        description: "Upload to YouTube (as private)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write   # to commit state/published.json
+
+concurrency: daily-video
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-inter
+      - run: pip install -r requirements.txt
+
+      - name: Render (and upload)
+        env:
+          CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          TOPIC: ${{ inputs.topic }}
+          SHORT: ${{ inputs.short }}
+          UPLOAD: ${{ github.event_name == 'schedule' || inputs.upload }}
+        run: |
+          args=()
+          if [ -n "$TOPIC" ]; then args+=(--topic "$TOPIC"); else args+=(--next); fi
+          [ "$SHORT" = "true" ] && args+=(--short)
+          if [ "$UPLOAD" = "true" ] && [ -n "$YT_REFRESH_TOKEN" ]; then args+=(--upload); fi
+          python main.py "${args[@]}"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: output/
+          retention-days: 7
+
+      - name: Save published list
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/published.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Published $(date -u +%F)" && git push)

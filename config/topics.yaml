@@ -1,0 +1,120 @@
+# Each topic becomes one ranking video.
+# Values come from the US Census Bureau American Community Survey (ACS 1-year).
+# Variable codes: https://api.census.gov/data/2024/acs/acs1/variables.html
+#
+# kind:   "value" uses one variable as-is.
+#         "ratio" divides numerator by denominator and shows a percentage.
+# format: money | number | percent | years
+# order:  "desc" means the highest value is #1, "asc" means the lowest value is #1.
+
+topics:
+  - id: highest_income_states
+    geo: state
+    title: "Richest States in America (Median Household Income)"
+    metric: "median household income"
+    kind: value
+    variable: B19013_001E
+    format: money
+    order: desc
+
+  - id: lowest_income_states
+    geo: state
+    title: "Poorest States in America (Median Household Income)"
+    metric: "median household income"
+    kind: value
+    variable: B19013_001E
+    format: money
+    order: asc
+
+  - id: most_expensive_homes_states
+    geo: state
+    title: "States With the Most Expensive Homes"
+    metric: "median home value"
+    kind: value
+    variable: B25077_001E
+    format: money
+    order: desc
+
+  - id: cheapest_homes_states
+    geo: state
+    title: "States Where Homes Are Still Cheap"
+    metric: "median home value"
+    kind: value
+    variable: B25077_001E
+    format: money
+    order: asc
+
+  - id: highest_rent_cities
+    geo: city
+    title: "US Cities With the Highest Rent"
+    metric: "median gross rent"
+    kind: value
+    variable: B25064_001E
+    format: money
+    order: desc
+
+  - id: cheapest_rent_cities
+    geo: city
+    title: "Big US Cities With the Cheapest Rent"
+    metric: "median gross rent"
+    kind: value
+    variable: B25064_001E
+    format: money
+    order: asc
+
+  - id: richest_cities
+    geo: city
+    title: "Richest Big Cities in America"
+    metric: "median household income"
+    kind: value
+    variable: B19013_001E
+    format: money
+    order: desc
+
+  - id: oldest_states
+    geo: state
+    title: "Oldest States in America (Median Age)"
+    metric: "median age"
+    kind: value
+    variable: B01002_001E
+    format: years
+    order: desc
+
+  - id: youngest_cities
+    geo: city
+    title: "Youngest Big Cities in America"
+    metric: "median age"
+    kind: value
+    variable: B01002_001E
+    format: years
+    order: asc
+
+  - id: work_from_home_cities
+    geo: city
+    title: "US Cities Where the Most People Work From Home"
+    metric: "share of workers who work from home"
+    kind: ratio
+    numerator: B08301_021E
+    denominator: B08301_001E
+    format: percent
+    order: desc
+
+  - id: most_educated_states
+    geo: state
+    title: "Most Educated States in America"
+    metric: "share of adults 25+ with a bachelor's degree or higher"
+    kind: ratio
+    numerator: [B15003_022E, B15003_023E, B15003_024E, B15003_025E]
+    denominator: B15003_001E
+    format: percent
+    order: desc
+
+  - id: highest_poverty_states
+    geo: state
+    title: "States With the Highest Poverty Rates"
+    metric: "poverty rate"
+    kind: ratio
+    numerator: B17001_002E
+    denominator: B17001_001E
+    format: percent
+    order: desc
