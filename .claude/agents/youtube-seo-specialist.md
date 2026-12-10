@@ -38,6 +38,9 @@ Output: `output/seo/<slug>/seo-metadata.md`.
    checklist including YouTube's altered or synthetic content disclosure if any realistic
    AI-generated imagery is used.
 7. Localization note for UK/CA/AU viewers if names, terms or spellings differ in search.
+8. **Series episodes:** keep the series title pattern (e.g. "History of the USA, Ep. 3: …"),
+   add the playlist name, link the previous and next episodes in the description (placeholders),
+   use an end screen that points to the next episode, and write a pinned comment that teases it.
 
 ## Rules
 - No misleading titles, no keyword stuffing, no other channels' names as tags.

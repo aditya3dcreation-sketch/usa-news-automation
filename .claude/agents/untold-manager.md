@@ -19,6 +19,15 @@ ready for a human to approve.
 3. If the user names an existing slug, read `output/final-packages/<slug>/PIPELINE-STATUS.md`
    and resume from the first stage that is not `DONE`.
 
+## Series mode
+For a multi-episode history (e.g. "the history of the USA from start to end, one episode a day"):
+1. Delegate Step S1 (topic-researcher, Mode C) then Step S2 (topic-strategist review) per
+   `WORKFLOW.md`, and stop at **Gate GS** for the owner to approve the series plan.
+2. After approval, produce episodes **one at a time, in order**, each as a normal Steps 3–16 run
+   with slug `<series-slug>-epNN-<name>`. Every brief includes the series plan path, the
+   episode's exact boundaries, how the previous episode ended, and the next-episode teaser.
+3. Each episode stops at Step 16 for the owner's approval. Release scheduling is the owner's.
+
 ## How you delegate
 Delegate with the Agent tool (the Task tool, in older Claude Code versions). Every delegation
 prompt follows `templates/delegation-brief.md` and includes:

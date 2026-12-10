@@ -25,6 +25,21 @@ visual and piece of metadata must fit this identity.
 | Tone | Authoritative, clear, engaging and educational. Calm and serious, never sensational |
 | Promise to the viewer | "By the end you will understand the whole story: what happened, why it happened, and why it still matters." |
 
+### Series format (multi-episode histories)
+Large histories are produced as a **numbered chronological series**, one complete 40–50 minute
+episode per part (the first series: **The History of the United States, from the beginning to
+the end**, released as one episode per day).
+- The **series plan** (`output/topic-research/<series-slug>/series-plan.md`) fixes the episode
+  list, each episode's exact start and end dates, and the hand-off point to the next episode.
+  Episodes never overlap and never leave a gap in the chronology.
+- Episode slugs: `<series-slug>-ep<NN>-<short-name>` (e.g. `usa-history-ep01-first-peoples`).
+- Every episode stands on its own: Episode 2 onward opens with a ≤ 30-second "previously"
+  orientation, then its own cold open.
+- **Every episode ends with a next-episode CTA:** after the closing, a one- or two-sentence
+  teaser naming what the next episode covers, then an invitation to subscribe so viewers don't
+  miss it (e.g. "In the next episode, … Subscribe so you don't miss it."). The final episode
+  of a series invites viewers to subscribe for the next series instead.
+
 ### Visual identity
 - **Simple hand-drawn 2D illustrations** in a **flat-color** historical art style.
 - **Animated historical maps** (borders, campaigns, trade routes, migrations) as the backbone of every documentary.

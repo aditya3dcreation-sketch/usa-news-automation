@@ -67,11 +67,20 @@ Never use: "In a world where", "Little did they know", "But here's the thing", "
 Avoid: stacked rhetorical questions (max two in a row), triple-adjective lists, ending every
 chapter with a question, moralizing summaries, lists of battles without stakes.
 
-## Call to action (end of documentary)
-One or two sentences, in voice, after the legacy section. Example pattern:
-"If you want the complete story of the empires that came after, that's where we're going next.
-Subscribe, and we'll see you there."
+## Call to action (end of every episode)
+After the closing, **always** end with a next-episode CTA: one sentence that teases what the
+next episode covers (specific: years, people, the coming turning point; never a fact the next
+episode hasn't verified), then a plain invitation to subscribe. Pattern:
+"In the next episode: <what happens next, years>. Subscribe so you don't miss it."
+Example: "Next time, the colonies that thought they were loyal subjects discover they are
+something else entirely: 1763 to 1776. Subscribe so you don't miss the next episode."
+The last episode of a series points to the next series instead.
 No begging, no "smash", no mid-roll CTA in the first 5 minutes.
+
+## Series episodes
+- Episode 2 onward opens with a "previously" orientation of ≤ 30 seconds (≤ 75 words): where
+  and when we are, and the one or two facts this episode depends on. No longer recaps.
+- Start and end exactly at the boundaries in the series plan; do not tell the next episode's story.
 
 ## Self-check before handing off narration
 - [ ] First sentence contains a concrete historical image.

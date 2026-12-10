@@ -31,6 +31,18 @@ kingdoms, rulers, wars, revolutions or historical events. Off-identity topics ar
 
 ---
 
+### Series mode (Steps S1–S2, before Step 3 of each episode)
+Used when the owner commissions a multi-episode history (e.g. the History of the United States).
+- **S1 Series plan** — topic-researcher (Mode C) · `templates/series-plan.md` →
+  `output/topic-research/<series-slug>/series-plan.md`. Accept: scope with cited periodization;
+  consecutive episodes with exact start/end dates, no overlaps or gaps; per-episode arc,
+  debates and next-episode teaser.
+- **S2 Scope review** — topic-strategist reviews every episode (OK / SPLIT / MERGE).
+- **Gate GS:** the owner approves the series plan. Then each episode runs Steps 3–16 with its
+  own slug (`<series-slug>-epNN-<name>`), in order. Every episode's brief includes the series
+  plan path, its boundaries, the previous episode's ending, and the next-episode teaser.
+- Steps 1–2 are `SKIPPED — series episode` for each episode.
+
 ### Step 1 — Discover topics
 - **Owner:** topic-researcher (Mode A) · **Template:** `templates/topic-discovery.md`
 - **Output:** `output/topic-research/_discovery/<date>-discovery.md`
@@ -92,7 +104,8 @@ kingdoms, rulers, wars, revolutions or historical events. Off-identity topics ar
   (40–50 min) with no padding; `CHAPTER N — Title (years)` headings with timestamps; every
   chapter anchors year/place and covers causes, events, consequences and significance; claim
   IDs on every factual sentence; debates and legends framed correctly; no invented dialogue;
-  production notes in brackets; sources list.
+  production notes in brackets; sources list; ends with a `## NEXT EPISODE & CALL TO ACTION`
+  section (next-episode teaser + subscribe). Series episodes 2+ open with a ≤ 75-word "previously".
 
 ### Step 8b — Script claim audit  *(Gate G3)*
 - **Owner:** fact-checker (Mode B) · **Template:** `templates/script-claim-audit.md`

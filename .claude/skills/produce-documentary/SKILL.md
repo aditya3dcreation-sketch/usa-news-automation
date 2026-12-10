@@ -1,7 +1,7 @@
 ---
 name: produce-documentary
 description: Run the Untold Ledger 16-step production pipeline for a 40-50 minute chronological history documentary by delegating to the specialist subagents. Use to discover history topics, produce a documentary for a chosen topic, or resume an in-progress slug.
-argument-hint: "discover [era/region focus] | produce <history topic> [scope] | resume <slug>"
+argument-hint: "discover [focus] | produce <history topic> | series <title> | episode <series-slug> <NN> | resume <slug>"
 disable-model-invocation: true
 ---
 
@@ -26,6 +26,8 @@ off-identity, say so and suggest a history topic instead.
 - **`produce <topic>`** → Create a slug, create `output/final-packages/<slug>/PIPELINE-STATUS.md`
   from the template (mark Steps 1–2 `SKIPPED — topic pre-selected` if no discovery ran) and
   run Steps 3–15. Stop at Step 16.
+- **`series <title>`** → Steps S1–S2 (series plan + scope review), stop at Gate GS for the
+  owner. **`episode <series-slug> <NN>`** → run Steps 3–15 for that episode of an approved plan.
 - **`resume <slug>`** → Read the status file and continue from the first stage not `DONE`.
 
 ## 3. Delegation order

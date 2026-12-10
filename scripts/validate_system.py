@@ -303,6 +303,9 @@ def validate_package(slug: str) -> None:
         check(SCRIPT_WORDS_MIN <= words <= SCRIPT_WORDS_MAX,
               f"package: narration is {words} words; a 40-50 min documentary needs "
               f"{SCRIPT_WORDS_MIN}-{SCRIPT_WORDS_MAX}")
+        closing = text.split("## NEXT EPISODE", 1)[1].split("## Sources", 1)[0] if "## NEXT EPISODE" in text else ""
+        check("subscribe" in closing.lower(),
+              "package: script must end with a '## NEXT EPISODE & CALL TO ACTION' section asking viewers to subscribe")
         check(len(re.findall(r"^## CHAPTER \d+", text, re.M)) >= 8,
               "package: script needs >= 8 '## CHAPTER N' headings")
     for rel in ["hooks.md", "story-architecture.md"]:

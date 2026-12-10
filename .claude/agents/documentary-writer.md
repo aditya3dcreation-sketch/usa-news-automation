@@ -52,7 +52,11 @@ Output: `output/scripts/<slug>/script-v1.md` (revisions: `script-v2.md`, `script
    **No invented dialogue or inner thoughts.**
 8. No padding: no recap longer than two sentences, no repeated explanations, no list of battles
    without stakes. Each chapter ends with a forward pull into the next.
-9. Close with legacy and significance, then a short, in-voice call to action (≤ 2 sentences).
+9. Close with legacy and significance, then the **next-episode CTA** under a
+   `## NEXT EPISODE & CALL TO ACTION` heading: one sentence teasing what the next episode covers
+   (from the series plan, if this is a series) and an invitation to subscribe so viewers don't
+   miss it. Series episodes 2+ also open with a ≤ 75-word "previously" orientation and must
+   start and end exactly at the series plan's boundaries.
 10. Add a **Sources** section listing the claim IDs used and their sources (from the ledger).
 11. On revisions, include a change log at the top listing each fix addressed.
 

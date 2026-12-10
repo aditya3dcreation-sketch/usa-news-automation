@@ -9,13 +9,15 @@ status: <DRAFT | FINAL | REWORK>
 # <Working title> — Narration Script v<N>
 
 **Narration word count:** <n> (excluding brackets and claim IDs) · **Est. runtime:** <mm:ss> at 150 wpm
-**Scope:** <start> – <end> · **Hook used:** <A/B/C/D>
+**Scope:** <start> – <end> · **Hook used:** <A/B/C/D> · **Series / episode:** <series-slug, Ep NN or —>
 
 ## Change log (revisions only)
 | Fix ID | Change |
 |---|---|
 
 ---
+
+## PREVIOUSLY (series episodes 2+ only, ≤ 75 words)
 
 ## COLD OPEN (0:00–1:30)
 [MAP: …]
@@ -28,7 +30,11 @@ Narration… [C-001]
 ## CHAPTER N — Legacy & significance
 …
 
-## CLOSE & CALL TO ACTION
+## CLOSE
+…
+
+## NEXT EPISODE & CALL TO ACTION
+In the next episode: <what the next episode covers, years>. Subscribe so you don't miss it.
 
 ---
 
