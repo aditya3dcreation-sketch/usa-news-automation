@@ -8,21 +8,25 @@ status: <DRAFT | FINAL | REWORK>
 ---
 # Visual Prompts — <Working title>
 
-## Visual bible
-- Era & place:
-- Palette (hex):
-- Lighting:
-- Lens / film look / grain:
+## Visual style bible
+- Illustration style: simple hand-drawn 2D, flat colors, clean consistent outlines, minimal shading, paper texture
+- Palette (hex): channel palette + period accents
+- Line weight & texture:
+- Map style (base colors, borders, labels, army/route symbols, legend):
+- Timeline / diagram style:
+- Title-card layout & typography:
 - Aspect ratio & resolution: 16:9, 3840×2160
-- Recurring motifs:
-- Generic character continuity sheet:
+
+## Character sheet
+| Figure | Based on (coin / statue / portrait / generic) | Clothing & colors | Distinguishing features | Age changes |
+|---|---|---|---|---|
 
 ## Prompts
-### <Scene ID> — <short name> · <duration> · RECONSTRUCTION – ILLUSTRATIVE
+### <Scene ID(s)> — <short name> · <duration> · <ILLUSTRATION | MAP | TIMELINE | DIAGRAM | TITLE CARD>
 - **Image prompt:** 
 - **Negative prompt:** 
-- **Video / motion prompt:** 
-- **Tool notes:** 
+- **Animation note:** 
+- **Atlas source (maps):** 
 
 ## Period-accuracy flags
-## Prohibited-content check (no real likeness, logos, fake documents): <PASS/notes>
+## Compliance check (no living people, no fake artifacts, no named channel/artist styles): <PASS/notes>

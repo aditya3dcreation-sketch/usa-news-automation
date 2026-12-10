@@ -15,8 +15,8 @@ status: <DRAFT | FINAL | REWORK>
 | G1 | Topic choice | owner / manager | | | | |
 | 3 | Research dossier | topic-researcher | | | | |
 | 4 | Verify claims | fact-checker | | | | |
-| 5 | Narrative angle | documentary-writer | | | | |
-| 6 | Audience psychology | audience-analyst | | | | |
+| 5 | Chapter architecture | documentary-writer | | | | |
+| 6 | Audience analysis | audience-analyst | | | | |
 | 7 | Hooks | hook-specialist | | | | |
 | 8 | Script | documentary-writer | | | | |
 | 8b | Script claim audit | fact-checker | | | | |

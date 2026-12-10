@@ -1,11 +1,16 @@
 # usa-news-automation
 
-## Untold Ledger: Multi-Agent Documentary Production System
+## Untold Ledger: Multi-Agent History Documentary Production System
 
-This repository holds the Claude Code production system for **Untold Ledger**, a premium,
-faceless YouTube documentary channel about untold stories, hidden history, financial mysteries,
-corporate scandals, disasters and human psychology. Its audience is in the US, UK, Canada,
-Australia and the wider English-speaking world.
+This repository holds the Claude Code production system for **Untold Ledger**, a long-form
+**history documentary** YouTube channel. Each documentary is a complete, chronological,
+**40–50 minute** narrated history of a civilization, empire, kingdom, ruler, war, revolution or
+historical event. It is made for viewers in the US, UK, Canada, Australia and the wider
+English-speaking world.
+
+**Visual identity:** simple hand-drawn 2D illustrations in flat colors, animated historical maps,
+captioned historical paintings, timelines and educational compositions. It keeps one consistent
+look per documentary and is original rather than a copy of any existing channel.
 
 One orchestrator agent and 12 specialist agents take a documentary from *"what should we make?"*
 to a **verified, storyboarded, SEO-ready production package**. Then the system stops and waits
@@ -20,17 +25,17 @@ for your approval. Nothing is ever published or uploaded by the system.
 claude --agent untold-manager
 
 # 2. Ask it what you want, for example:
-#   "Discover 12 topic ideas about forgotten corporate scandals."
-#   "Produce a documentary on the 1963 Great Salad Oil Swindle. Auto-select is fine; 15 minutes."
-#   "Resume great-salad-oil-swindle."
+#   "Discover 12 history documentary topics on ancient Mediterranean empires."
+#   "Produce a documentary on the rise and fall of Carthage, 814-146 BC."
+#   "Resume rise-and-fall-of-carthage."
 ```
 
 You can also stay in a normal Claude Code session and use the skill:
 
 ```
-/produce-documentary discover forgotten financial frauds
-/produce-documentary produce "The 1963 Great Salad Oil Swindle" 15 min
-/produce-documentary resume great-salad-oil-swindle
+/produce-documentary discover medieval kingdoms of Europe
+/produce-documentary produce "The Mongol Empire, 1206-1368"
+/produce-documentary resume mongol-empire
 ```
 
 Headless / scripted runs:
@@ -38,19 +43,23 @@ Headless / scripted runs:
 ```bash
 claude -p --agent untold-manager --permission-mode acceptEdits \
   --allowedTools "WebSearch,WebFetch,Read,Write,Edit,Glob,Grep,Skill,Agent" \
-  "Produce a documentary on <topic>. Topic pre-selected; run steps 3-15 and stop at approval."
+  "Produce a documentary on <history topic>. Topic pre-selected; run steps 3-15 and stop at approval."
 ```
 
 Check the system at any time:
 
 ```bash
-python3 scripts/validate_system.py                       # configuration
+python3 scripts/validate_system.py                       # configuration + channel identity
 python3 scripts/validate_system.py --package <slug>      # a finished production run
 ```
 
 > **Why `--agent untold-manager`?** In Claude Code, subagents cannot spawn other subagents.
 > The orchestrator therefore runs as the *main* agent, and its delegation tool is restricted to
 > exactly the 12 specialists: `Agent(...)`, which older versions called `Task`.
+
+> **Web access:** research quality depends on the agents being able to open sources (WebFetch).
+> If you run in a sandbox whose network policy blocks page fetches, the fact-checker will
+> (correctly) refuse to verify from search snippets and the pipeline stops at Gate G2.
 
 ---
 
@@ -59,28 +68,30 @@ python3 scripts/validate_system.py --package <slug>      # a finished production
 | Agent | What it does | Tools | Model |
 |---|---|---|---|
 | `untold-manager` | Orchestrates the pipeline, enforces gates, tracks status, assembles the package | Agent(12 specialists), Read, Write, Edit, Glob, Grep, Skill | opus |
-| `topic-researcher` | Discovers candidates; builds the sourced research dossier | WebSearch, WebFetch, Read, Write, Glob, Grep | opus |
-| `fact-checker` | Claims ledger with A–X grades; audits every script line | WebSearch, WebFetch, Read, Write, Glob, Grep | opus |
-| `topic-strategist` | Scores topics on 8 weighted criteria | WebSearch, WebFetch, Read, Write, Glob, Grep | sonnet |
-| `audience-analyst` | Viewer psychology, curiosity gaps, emotional arc | Read, Write, Glob, Grep, WebSearch | sonnet |
-| `hook-specialist` | 4 cold-open options, open-loop plan | Read, Write, Glob, Grep | opus |
-| `documentary-writer` | Story architecture, narration script, revisions | Read, Write, Edit, Glob, Grep | opus |
-| `storyboard-director` | Scene breakdown, shots, source-type labels, pacing | Read, Write, Glob, Grep | sonnet |
-| `visual-prompt-engineer` | Visual bible + AI image/video/B-roll prompts | Read, Write, Glob, Grep | sonnet |
-| `thumbnail-director` | 3 thumbnail concepts + A/B plan | Read, Write, Glob, Grep | sonnet |
-| `youtube-seo-specialist` | Titles, description, tags, chapters, upload checklist | Read, Write, Glob, Grep, WebSearch | sonnet |
-| `retention-editor` | Retention-curve forecast, MUST-FIX edit list | Read, Write, Glob, Grep | opus |
+| `topic-researcher` | Finds history topics; builds the complete-timeline research dossier | WebSearch, WebFetch, Read, Write, Edit, Glob, Grep | opus |
+| `fact-checker` | Claims ledger with A–X grades, debates map, legends register; audits every script line | WebSearch, WebFetch, Read, Write, Edit, Glob, Grep | opus |
+| `topic-strategist` | Scores topics on 8 weighted criteria, incl. scope fit for 40–50 min | WebSearch, WebFetch, Read, Write, Glob, Grep | sonnet |
+| `audience-analyst` | Popular beliefs vs. scholarship, curiosity gaps, clarity needs, chapter-level retention risk | Read, Write, Glob, Grep, WebSearch | sonnet |
+| `hook-specialist` | 4 cold opens, open-loop plan, a re-hook per chapter | Read, Write, Glob, Grep | opus |
+| `documentary-writer` | Chronological chapter architecture; 6,000–7,500-word script; revisions | Read, Write, Edit, Glob, Grep | opus |
+| `storyboard-director` | Scenes as illustrations, maps, paintings, timelines; pacing | Read, Write, Edit, Glob, Grep | sonnet |
+| `visual-prompt-engineer` | 2D flat-color style bible, character sheets, illustration and map prompts | Read, Write, Edit, Glob, Grep | sonnet |
+| `thumbnail-director` | 3 illustrated thumbnail concepts + A/B plan | Read, Write, Glob, Grep | sonnet |
+| `youtube-seo-specialist` | Titles, description, sources & image credits, chapters, tags | Read, Write, Glob, Grep, WebSearch | sonnet |
+| `retention-editor` | 45-minute retention forecast, chronology clarity, filler, MUST-FIX list | Read, Write, Glob, Grep | opus |
 | `quality-controller` | Independent final audit, PASS / FAIL | Read, Write, Glob, Grep, WebSearch, WebFetch | opus |
 
 No agent has `Bash`, and no agent has any upload or publishing capability. Only the agents that
-must research have web access.
+must research have web access. `Edit` is given only to agents whose long deliverables are
+written in several passes.
 
 ## The workflow
 
 ```
-1 Discover → 2 Score → [G1 you pick] → 3 Research → 4 Verify [G2]
-  → {5 Narrative angle ∥ 6 Audience} → 7 Hooks → 8 Script → 8b Claim audit [G3]
-  → 9 Storyboard → {10 Visual prompts ∥ 11 Thumbnails ∥ 12 SEO}
+[G0 channel fit: history only]
+1 Discover → 2 Score → [G1 you pick] → 3 Research the complete timeline → 4 Verify [G2]
+  → {5 Chapter architecture ∥ 6 Audience analysis} → 7 Hooks → 8 Script (6,000–7,500 words)
+  → 8b Claim audit [G3] → 9 Storyboard → {10 Visual prompts ∥ 11 Thumbnails ∥ 12 SEO}
   → 13 Retention audit [G4, ≤2 revision loops] → 14 Final QC [G5]
   → 15 Production package → 16 YOUR APPROVAL [G6]
 ```
@@ -91,12 +102,23 @@ reads the previous stage's file. The full contract, with every stage's acceptanc
 
 | Gate | Rule |
 |---|---|
+| G0 | Only history documentaries (civilizations, empires, kingdoms, rulers, wars, revolutions, events). |
 | G1 | You choose the topic (unless you pre-select or say "auto-select"). |
-| G2 | A `NOT VIABLE` fact-check stops the run. |
-| G3 | Every factual line in the script carries a claim ID from the ledger; the audit must be `CLEARED`. |
+| G2 | A `NOT VIABLE` fact-check stops the run; a weak core premise needs your sign-off. |
+| G3 | Every factual line carries a ledger claim ID; debates and legends framed correctly; 6,000–7,500 words, chronological; audit `CLEARED`. |
 | G4 | Retention MUST-FIX items go back to the writer, then to a fresh claim audit. |
 | G5 | QC must be `PASS` or `PASS WITH NOTES`. |
 | G6 | You approve. The system never publishes. |
+
+## What a documentary looks like
+- **Structure:** cold open (1–2 min) → introduction and context (3–5 min) → 8–12 chronological
+  chapters (3–6 min each, every one covering causes → events → consequences → significance) →
+  legacy and significance (3–5 min) → short call to action.
+- **Facts vs. debates:** every factual sentence carries a claim ID graded **A** (established),
+  **B** (supported), **C** (debated: interpretations named), **D** (legend: labeled as such) or
+  **X** (myth: only when corrected).
+- **Sources:** primary sources read critically plus academic scholarship. Ancient numbers are
+  given alongside modern estimates. Quotes name the author and translation. No invented dialogue.
 
 ## How handoffs work
 - Agents hand off **through files on disk**, not chat memory. Each delegation brief names the
@@ -114,20 +136,27 @@ WORKFLOW.md               the 16-step stage contract and acceptance criteria
 .claude/agents/           13 agent definitions
 .claude/skills/           reusable skills:
   produce-documentary/      /produce-documentary pipeline runbook (user-invoked)
-  untold-ledger-style/      voice, American English, banned AI-cliché list
-  source-verification/      source hierarchy, A–X evidence grades, claim IDs
+  untold-ledger-style/      voice, chronology, BC/AD and naming conventions, banned AI-cliché list
+  source-verification/      historical source hierarchy, A–X grades, dates, numbers, translations
   topic-scoring/            8-criterion weighted rubric + kill criteria
-  hook-frameworks/          8 opening frameworks, open loops, title/thumbnail alignment
-  retention-psychology/     drop-off patterns, pacing targets, audit method
-  visual-standards/         channel look, reconstruction rules, prompt + thumbnail rules
+  hook-frameworks/          8 cold-open frameworks, open loops, chapter re-hooks
+  retention-psychology/     45-minute pacing targets, drop-off patterns, audit method
+  visual-standards/         2D flat-color look, maps, paintings, licensing, prompt + thumbnail rules
   qc-checklist/             final QC checklist and verdict rules
 .claude/settings.json     denies agent access to .env / secrets / credential files
 templates/                19 standardized report templates
-scripts/validate_system.py  configuration + package validator
+scripts/validate_system.py  configuration, channel-identity and package validator
 output/
   topic-research/  fact-checks/  scripts/  storyboards/  visual-prompts/
   thumbnails/  seo/  quality-reports/  final-packages/
 ```
+
+### Pre-pivot test artifacts
+The system's first live tests ran before the channel was defined as history-only. Their outputs
+are kept for reference but are **not** Untold Ledger productions and should not be resumed:
+`output/topic-research/_discovery/2026-12-10-discovery.md`, `…/2026-12-10-scorecard.md`
+(financial-fraud topics), and the `great-salad-oil-swindle` folders. See
+[`output/PRE-PIVOT-TEST-RUNS.md`](output/PRE-PIVOT-TEST-RUNS.md).
 
 ## Approving a documentary
 1. Open `output/final-packages/<slug>/production-package.md` and the QC report it links to.
@@ -138,15 +167,17 @@ output/
 4. Produce and upload the video yourself, following the build checklist in the package.
 
 ## Integrity rules (summary)
-No invented sources, quotes, facts or statistics · verified vs. disputed always distinguished ·
-no plagiarism of existing documentaries · AI reconstructions labeled and never passed off as
-archival footage · no real-person likenesses or fake documents in prompts · every asset has a
+History only · complete and chronological · no invented dialogue, dates, quotes or events ·
+established facts vs. debates vs. legends always distinguished · scholarship and primary sources
+first · no plagiarism of existing documentaries · original visual style, never copying another
+channel · illustrations presented as interpretations, paintings captioned · every asset has a
 licence status · nothing published without your explicit approval · secrets stay in `.env`,
 which is git-ignored and denied to agents. See [`CLAUDE.md`](CLAUDE.md).
 
 ## Customizing
-- **Channel voice:** edit `.claude/skills/untold-ledger-style/SKILL.md`.
-- **Runtime default:** `CLAUDE.md` → Channel identity table.
+- **Channel voice & date conventions (BC/AD):** `.claude/skills/untold-ledger-style/SKILL.md`.
+- **Runtime:** `CLAUDE.md` (Channel identity) and the word limits in `scripts/validate_system.py`.
+- **Visual look & palette:** `.claude/skills/visual-standards/SKILL.md`.
 - **Scoring weights:** `.claude/skills/topic-scoring/SKILL.md`.
 - **Models / tools per agent:** the agent's frontmatter in `.claude/agents/`. Run the validator after editing.
 - **Make the manager the default agent for this repo:** add `"agent": "untold-manager"` to

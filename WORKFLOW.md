@@ -1,6 +1,8 @@
 # Untold Ledger — Production Workflow Contract
 
-This is the stage-by-stage contract the `untold-manager` enforces. Each stage lists its
+This is the stage-by-stage contract the `untold-manager` enforces for Untold Ledger's
+**long-form history documentaries** (complete, chronological, 40–50 minutes, 2D illustrated
+and animated-map visual identity). Each stage lists its
 owner, inputs, output, template and **acceptance criteria**. A stage is `DONE` only when the
 output file exists on disk and meets every criterion.
 
@@ -9,9 +11,9 @@ output file exists on disk and meets every criterion.
                                                                     │
                          ┌──────────────────────────────────────────┘
                          ▼
-          ┌── 5 Narrative angle (writer) ──┐
+          ┌── 5 Chapter architecture ──────┐
           │            ∥ parallel           ├──► 7 Hooks ──► 8 Script ──► 8b Claim audit [G3]
-          └── 6 Audience psychology ───────┘                                   │
+          └── 6 Audience analysis ─────────┘                                   │
                                                                                ▼
                                    ┌── 10 Visual prompts ──┐
                9 Storyboard ──────►├── 11 Thumbnails  ∥    ├──► 13 Retention audit [G4]
@@ -21,60 +23,76 @@ output file exists on disk and meets every criterion.
                                    14 Final QC [G5] ──► 15 Package ──► 16 HUMAN APPROVAL [G6]
 ```
 
-Slug rule: lowercase, hyphenated, ≤ 6 words. Per-topic files: `output/<stage-dir>/<slug>/…`.
+Slug rule: lowercase, hyphenated, ≤ 6 words (e.g. `rise-and-fall-of-carthage`). Per-topic files:
+`output/<stage-dir>/<slug>/…`. Multi-part series add the part: `byzantium-part-1`.
+
+**Gate G0 (every step 1–3): channel fit.** Only history documentaries on civilizations, empires,
+kingdoms, rulers, wars, revolutions or historical events. Off-identity topics are refused.
 
 ---
 
 ### Step 1 — Discover topics
 - **Owner:** topic-researcher (Mode A) · **Template:** `templates/topic-discovery.md`
 - **Output:** `output/topic-research/_discovery/<date>-discovery.md`
-- **Accept when:** ≥ 12 candidates considered; every kept candidate has ≥ 2 independent
-  reputable sources with URLs; saturation noted; dropped candidates listed with reasons.
+- **Accept when:** ≥ 12 history candidates considered (civilizations, empires, kingdoms, rulers,
+  wars, revolutions, historical events); each kept candidate has a period, a 5–8 beat chronological
+  arc that fits 40–50 min (or a multi-part split), ≥ 2 scholarly sources with URLs, visual
+  availability and saturation noted; dropped candidates listed with reasons.
 
 ### Step 2 — Score and rank
 - **Owner:** topic-strategist · **Template:** `templates/topic-scorecard.md`
 - **Input:** Step 1 report · **Output:** `output/topic-research/_discovery/<date>-scorecard.md`
-- **Accept when:** every candidate scored on all 8 criteria with arithmetic shown; no invented
-  volumes/CPMs; top 3 with angles; kill list.
+- **Accept when:** channel fit confirmed; every candidate scored on all 8 criteria with arithmetic
+  shown; no invented volumes/CPMs; top 3 with scope and angle; kill list.
 - **Gate G1:** owner picks the topic (or pre-selected / "auto-select" → manager takes rank 1).
   Manager creates `output/final-packages/<slug>/PIPELINE-STATUS.md`.
 
-### Step 3 — Research the selected topic
+### Step 3 — Research the complete timeline
 - **Owner:** topic-researcher (Mode B) · **Template:** `templates/research-dossier.md`
 - **Output:** `output/topic-research/<slug>/research-dossier.md`
-- **Accept when:** chronology, cast, numbers, quotations (with URLs), disputed points,
-  visual leads with licence status, open questions, and full source list are all present.
+- **Accept when:** scope; complete chronology grouped by period; context; cast with dates;
+  causes → events → consequences for each turning point; numbers with ancient claims vs. modern
+  estimates; primary-source quotations with translation and passage; historiography and
+  debates; legends vs. history; maps needed with atlas sources; visual leads with licence
+  status; legacy; open questions; full source list dominated by scholarship and primary sources.
 
 ### Step 4 — Verify claims and sources
 - **Owner:** fact-checker (Mode A) · **Template:** `templates/fact-check-report.md`
 - **Input:** dossier · **Output:** `output/fact-checks/<slug>/fact-check-report.md`
-- **Accept when:** claims ledger with IDs and A–X grades; sources the checker opened; quote
-  verification; may-say / must-not-say lists; verdict.
+- **Accept when:** claims ledger with IDs and A–X grades covering the whole timeline; sources
+  the checker opened; chronology check; debates map; legends register; quote verification
+  against named translations; numbers (claims vs. estimates); may-say / must-not-say; verdict.
 - **Gate G2:** `NOT VIABLE` → stop. Core premise below grade B → owner sign-off needed.
 
-### Step 5 — Develop the narrative angle  *(parallel with 6)*
+### Step 5 — Chapter architecture  *(parallel with 6)*
 - **Owner:** documentary-writer (Mode A) · **Template:** `templates/story-architecture.md`
 - **Inputs:** dossier, fact-check · **Output:** `output/scripts/<slug>/story-architecture.md`
-- **Accept when:** one-sentence angle, controlling question and answer, act structure with
-  claim IDs per beat, reveal sequence, disputed-point handling, originality statement.
+- **Accept when:** scope; one-sentence angle; central question and answer; strictly
+  chronological plan of cold open + introduction + 8–12 chapters + legacy chapter totaling
+  40–50 min / 6,000–7,500 words; causes, events, consequences and significance plus claim IDs
+  per chapter; map/timeline anchors; debate placement; originality statement.
 
-### Step 6 — Analyze audience psychology  *(parallel with 5)*
+### Step 6 — Audience analysis  *(parallel with 5)*
 - **Owner:** audience-analyst · **Template:** `templates/audience-analysis.md`
 - **Inputs:** dossier, fact-check · **Output:** `output/scripts/<slug>/audience-analysis.md`
-- **Accept when:** personas, misconceptions vs. record (with claim IDs), ranked curiosity gaps,
-  emotional arc, international clarity notes, retention-risk forecast, do-not list.
+- **Accept when:** personas; popular beliefs vs. scholarship (with claim IDs); 8–12 ranked
+  curiosity gaps mapped to chapters; clarity needs (names, places, dates, terms); emotional arc
+  by chapter; human anchors; retention-risk forecast; sensitivity / do-not list.
 
 ### Step 7 — Design opening hooks
 - **Owner:** hook-specialist · **Template:** `templates/hooks.md`
 - **Inputs:** story architecture, audience analysis, fact-check · **Output:** `output/scripts/<slug>/hooks.md`
-- **Accept when:** 4 hooks using different frameworks, 60–80 words, claim IDs on facts, scored;
-  recommendation; open-loop plan; alignment note.
+- **Accept when:** 4 cold opens using different frameworks, 120–160 words, claim IDs on facts,
+  scored; recommendation; open-loop plan across 40–50 min; a re-hook line per chapter; alignment note.
 
 ### Step 8 — Write the documentary script
 - **Owner:** documentary-writer (Mode B) · **Template:** `templates/script.md`
 - **Inputs:** steps 4–7 · **Output:** `output/scripts/<slug>/script-v1.md`
-- **Accept when:** runtime within brief (default 2,100–2,700 words); act headings with
-  timestamps; claim IDs on every factual sentence; production notes in brackets; sources list.
+- **Accept when:** a complete chronological narrative of **6,000–7,500 narration words**
+  (40–50 min) with no padding; `CHAPTER N — Title (years)` headings with timestamps; every
+  chapter anchors year/place and covers causes, events, consequences and significance; claim
+  IDs on every factual sentence; debates and legends framed correctly; no invented dialogue;
+  production notes in brackets; sources list.
 
 ### Step 8b — Script claim audit  *(Gate G3)*
 - **Owner:** fact-checker (Mode B) · **Template:** `templates/script-claim-audit.md`
@@ -85,22 +103,27 @@ Slug rule: lowercase, hyphenated, ≤ 6 words. Per-topic files: `output/<stage-d
 ### Step 9 — Storyboard and scene breakdown
 - **Owner:** storyboard-director · **Template:** `templates/storyboard.md`
 - **Input:** latest cleared script, dossier · **Output:** `output/storyboards/<slug>/storyboard.md`
-- **Accept when:** every narration segment covered by a numbered scene; source type on every
-  scene; reconstruction labeling method; asset needs list with licence status.
+- **Accept when:** every narration segment covered by a numbered scene (`C03-S014`); visual
+  type on every scene (ILLUSTRATION / MAP / PAINTING / ARTIFACT / TIMELINE / DIAGRAM / TITLE CARD);
+  maps with region, year and atlas source; paintings captioned with artist and year; recurring
+  character list; asset list with licence status; pacing per chapter.
 
 ### Steps 10, 11, 12 — run in parallel
 - **10 Visual prompts** — visual-prompt-engineer · `templates/visual-prompts.md` →
-  `output/visual-prompts/<slug>/visual-prompts.md`. Accept: visual bible; image + negative +
-  motion prompt for every RECONSTRUCTION/STOCK scene; prohibited-content check.
+  `output/visual-prompts/<slug>/visual-prompts.md`. Accept: 2D flat-color style bible; character
+  sheet; map style; image + negative prompt + animation note for every ILLUSTRATION, MAP,
+  TIMELINE, DIAGRAM and TITLE CARD scene; period-accuracy flags; compliance check.
 - **11 Thumbnails** — thumbnail-director · `templates/thumbnail-concepts.md` →
-  `output/thumbnails/<slug>/thumbnail-concepts.md`. Accept: 3 concepts with hex colors, ≤ 4-word
-  text, prompts, mobile legibility, A/B plan, compliance check.
+  `output/thumbnails/<slug>/thumbnail-concepts.md`. Accept: 3 illustrated concepts in the
+  documentary's style, hex colors, ≤ 4-word text, prompts, mobile legibility, A/B plan, compliance check.
 - **12 SEO** — youtube-seo-specialist · `templates/seo-metadata.md` →
-  `output/seo/<slug>/seo-metadata.md`. Accept: 8 titles (top 3), description with sources and
-  reconstruction disclosure, chapters from 0:00, tags < 500 chars, upload checklist.
+  `output/seo/<slug>/seo-metadata.md`. Accept: 8 titles (top 3); description with sources &
+  further reading, image credits and illustration note; one chapter per script chapter from 0:00;
+  tags < 500 chars; upload checklist.
 - After all three, the manager checks the title ↔ thumbnail ↔ hook alignment.
 
 ### Step 13 — Retention and storytelling audit  *(Gate G4)*
+- Also checks the narration genuinely supports 40–50 minutes without padding.
 - **Owner:** retention-editor · **Template:** `templates/retention-audit.md`
 - **Inputs:** latest script, hooks, audience analysis, storyboard ·
   **Output:** `output/quality-reports/<slug>/retention-audit.md`
@@ -111,7 +134,7 @@ Slug rule: lowercase, hyphenated, ≤ 6 words. Per-topic files: `output/<stage-d
 ### Step 14 — Final quality control  *(Gate G5)*
 - **Owner:** quality-controller · **Template:** `templates/qc-report.md`
 - **Output:** `output/quality-reports/<slug>/qc-report.md`
-- **Accept when:** every checklist item marked; ≥ 5 independent spot-checks; verdict.
+- **Accept when:** every checklist item marked; ≥ 8 independent spot-checks; verdict.
 - **Gate G5:** `FAIL` → return to the named stages.
 
 ### Step 15 — Prepare production package

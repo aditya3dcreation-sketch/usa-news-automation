@@ -1,25 +1,29 @@
 ---
 slug: <slug>
-stage: 5 — Narrative Angle
+stage: 5 — Chapter Architecture
 agent: documentary-writer
 date: <YYYY-MM-DD>
 inputs: [<paths of every file read>]
 status: <DRAFT | FINAL | REWORK>
 ---
-# Story Architecture — <Working title>
+# Chapter Architecture — <Working title>
 
+**Scope:** <start> – <end> (why)
 **Angle (one sentence):** 
-**Controlling question:** 
-**Answer the video earns:** 
-**Target runtime / words:** 
+**Central question:** 
+**Answer the documentary earns:** 
+**Target runtime / words:** 40–50 min / 6,000–7,500 words
 
-## Structure
-| Section | Time | Beats | Key claims | Turning point / re-hook |
-|---|---|---|---|---|
-| Cold open | 0:00–0:45 | | | |
-| Act 1 — | | | | |
+## Chapter plan (chronological)
+| # | Chapter title | Years | Time | Words | Causes | Events | Consequences | Significance | Claim IDs | Map / timeline |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 0 | Cold open | — | 0:00–1:30 | | | | | | | |
+| 1 | Introduction & context | | | | | | | | | |
+| 2 | | | | | | | | | | |
+| … | | | | | | | | | | |
+| N | Legacy & significance | | | | | | | | | |
 
-## Reveal sequence (what the viewer learns when, and why)
-## Disputed points & how we present them
+## Turning points & climax
+## Debates and where they appear
+## Recurring people (introduce / re-introduce)
 ## Originality vs. existing coverage
-## Ending: consequence, lesson, unresolved question

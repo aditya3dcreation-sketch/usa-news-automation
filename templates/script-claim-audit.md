@@ -12,10 +12,11 @@ status: <DRAFT | FINAL | REWORK>
 
 ## Summary
 - Factual sentences checked: <n> · Tagged: <n> · Untagged: <n>
-- Overstated claims: <n> · New claims verified: <n> · Quote drift: <n>
+- Overstated claims: <n> · Legends stated as fact: <n> · Chronology errors: <n>
+- New claims verified: <n> · Quote drift: <n>
 
 ## Required fixes
-| # | Location (act / first words) | Problem | Required fix |
+| # | Location (chapter / first words) | Problem | Required fix |
 |---|---|---|---|
 
 ## New claims added to ledger

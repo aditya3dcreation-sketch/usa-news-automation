@@ -6,26 +6,29 @@ date: <YYYY-MM-DD>
 inputs: [<paths of every file read>]
 status: <DRAFT | FINAL | REWORK>
 ---
-# Topic Discovery Report — <date>
+# History Topic Discovery Report — <date>
 
 **Brief / focus area:** <from manager>
-**Candidates found:** <n> | **Dropped (failed verification):** <n>
+**Candidates found:** <n> | **Dropped:** <n>
 
 ## Candidate summary
-| # | Working title | Category | One-line premise | Sources confirming (n) | Saturation |
-|---|---|---|---|---|---|
+| # | Working title | Type (civilization / empire / kingdom / ruler / war / revolution / event) | Period | Region | Fits 40–50 min? | Saturation |
+|---|---|---|---|---|---|---|
 
 ## Candidate details
 ### <#>. <Working title>
+- **Period covered:** <start – end>
 - **Premise:** 
-- **The untold angle:** what most people don't know
-- **Core sources:** (publisher — title — date — URL)
-- **Story elements:** protagonist / stakes / twist / consequence
-- **Visual availability:** archival leads, licence notes
-- **Existing coverage & angle taken:** 
-- **Sensitivities:** living people, litigation, graphic content
-- **Researcher note:** 
+- **Chronological arc (5–8 beats):** origins → rise → turning points → crisis → fall/transformation → legacy
+- **Angle:** what popular retellings skip or get wrong
+- **Key scholarly sources:** (author — title — publisher — year — URL)
+- **Key primary sources:** 
+- **Visual availability:** maps, public-domain paintings, artifacts, coins, manuscripts
+- **Major historical debates:** 
+- **Existing documentaries & their angle/depth:** 
+- **Sensitive content:** 
+- **Multi-part split (if too large):** 
 
 ## Dropped candidates
-| Title | Reason (e.g. single-source, rumor) |
+| Title | Reason (too narrow, too vast, thin scholarship, off-identity) |
 |---|---|

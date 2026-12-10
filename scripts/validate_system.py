@@ -44,6 +44,19 @@ OUTPUT_DIRS = [
     "thumbnails", "seo", "final-packages", "quality-reports",
 ]
 TEMPLATE_HEADER_KEYS = ["slug", "stage", "agent", "date", "inputs", "status"]
+# Untold Ledger is exclusively a history documentary channel: the configuration must not
+# position it as a mystery / finance / business / mixed-niche channel.
+OFF_IDENTITY_TERMS = [
+    "financial myster", "corporate scandal", "business failure", "true crime",
+    "mixed-topic", "faceless", "photoreal reconstruction", "14–18 minutes", "2,100–2,700",
+]
+# Narration length for a genuine 40-50 minute documentary at ~150 wpm.
+SCRIPT_WORDS_MIN, SCRIPT_WORDS_MAX = 6000, 7500
+BANNED_PHRASES = [
+    "little did they know", "in a world where", "buckle up", "let's dive in", "delve",
+    "tapestry", "a testament to", "shrouded in mystery", "the rest is history",
+    "the sands of time", "echoes through history",
+]
 
 failures: list[str] = []
 passes = 0
@@ -164,6 +177,37 @@ def validate_skills() -> None:
             check(os.path.exists(os.path.join(ROOT, ref)), f"skill {name}: references missing file {ref}")
 
 
+def config_files() -> list[str]:
+    paths = ["CLAUDE.md", "WORKFLOW.md", "README.md"]
+    paths += glob.glob(os.path.join(ROOT, ".claude", "agents", "*.md"), recursive=False)
+    paths += glob.glob(os.path.join(ROOT, ".claude", "skills", "*", "SKILL.md"))
+    paths += glob.glob(os.path.join(ROOT, "templates", "*.md"))
+    return [p if os.path.isabs(p) else os.path.join(ROOT, p) for p in paths]
+
+
+def validate_identity() -> None:
+    """Every config file must fit the history-documentary identity."""
+    for path in config_files():
+        if not os.path.exists(path):
+            continue
+        text = read(path).lower()
+        rel = os.path.relpath(path, ROOT)
+        hits = [t for t in OFF_IDENTITY_TERMS if t in text]
+        # The validator's own term list is quoted in CLAUDE.md's "not a ... channel" line.
+        if rel == "CLAUDE.md":
+            hits = [h for h in hits if h not in ("mixed-topic", "true crime")]
+        check(not hits, f"identity: {rel} contains off-identity wording {hits}")
+    claude = read(os.path.join(ROOT, "CLAUDE.md")).lower()
+    for must in ["history documentary", "40–50 minutes", "chronological", "flat-color", "animated historical maps"]:
+        check(must in claude, f"identity: CLAUDE.md must state '{must}'")
+    agent_dir = os.path.join(ROOT, ".claude", "agents")
+    for path in glob.glob(os.path.join(agent_dir, "*.md")):
+        parsed = parse_frontmatter(read(path))
+        if parsed:
+            desc = parsed[0].get("description", "").lower()
+            check("history" in desc, f"identity: {os.path.basename(path)} description must mention history")
+
+
 def validate_structure() -> None:
     for f in ["CLAUDE.md", "WORKFLOW.md", "README.md", ".gitignore", ".claude/settings.json"]:
         check(os.path.exists(os.path.join(ROOT, f)), f"missing {f}")
@@ -216,6 +260,17 @@ def latest_script(slug: str) -> str | None:
     return max(paths, key=ver) if paths else None
 
 
+def narration_text(script: str) -> str:
+    """Spoken narration only: drop frontmatter, headings, bracketed notes, tables and Sources."""
+    parsed = parse_frontmatter(script)
+    body = parsed[1] if parsed else script
+    body = re.split(r"^## Sources\b", body, flags=re.M)[0]
+    body = re.split(r"^---\s*$", body, maxsplit=1, flags=re.M)[-1] if "## Change log" in body else body
+    lines = [l for l in body.splitlines()
+             if l.strip() and not l.lstrip().startswith(("#", "|", "**", "[")) and l.strip() != "---"]
+    return re.sub(r"\[[^\]]*\]", "", "\n".join(lines))
+
+
 def validate_package(slug: str) -> None:
     out = os.path.join(ROOT, "output")
     for rel in PACKAGE_FILES:
@@ -231,20 +286,25 @@ def validate_package(slug: str) -> None:
     # Handoff check: every claim ID used in the final script exists in the ledger.
     ledger_text = "".join(read(p) for p in glob.glob(os.path.join(out, "fact-checks", slug, "*.md")))
     ledger_ids = set(CLAIM_RE.findall(ledger_text))
-    check(len(ledger_ids) >= 10, f"package: claims ledger has only {len(ledger_ids)} IDs")
+    check(len(ledger_ids) >= 60, f"package: claims ledger has only {len(ledger_ids)} IDs")
     script = latest_script(slug)
     if script:
         text = read(script)
         used = set(CLAIM_RE.findall(text))
-        check(len(used) >= 10, f"package: final script uses only {len(used)} claim IDs")
+        check(len(used) >= 60, f"package: final script uses only {len(used)} claim IDs")
         missing = sorted(used - ledger_ids)
         check(not missing, f"package: script claim IDs not in ledger: {missing}")
         check("[C-???]" not in text and "C-XXX" not in text, "package: placeholder claim IDs left in script")
-        narration = re.sub(r"\[[^\]]*\]", "", text).lower()
-        banned = ["little did they know", "in a world where", "buckle up", "let's dive in",
-                  "delve", "tapestry", "a testament to", "shrouded in mystery", "the rest is history"]
-        hits = [b for b in banned if b in narration]
+        narration = narration_text(text)
+        hits = [b for b in BANNED_PHRASES if b in narration.lower()]
         check(not hits, f"package: banned phrases in script: {hits}")
+        words = len(narration.split())
+        print(f"  Script narration: {words} words (~{words / 150:.0f} min at 150 wpm)")
+        check(SCRIPT_WORDS_MIN <= words <= SCRIPT_WORDS_MAX,
+              f"package: narration is {words} words; a 40-50 min documentary needs "
+              f"{SCRIPT_WORDS_MIN}-{SCRIPT_WORDS_MAX}")
+        check(len(re.findall(r"^## CHAPTER \d+", text, re.M)) >= 8,
+              "package: script needs >= 8 '## CHAPTER N' headings")
     for rel in ["hooks.md", "story-architecture.md"]:
         p = os.path.join(out, "scripts", slug, rel)
         if os.path.exists(p):
@@ -270,6 +330,7 @@ def main() -> int:
     validate_structure()
     validate_agents()
     validate_skills()
+    validate_identity()
     if args.package:
         validate_package(args.package)
     print(f"Checks passed: {passes}")

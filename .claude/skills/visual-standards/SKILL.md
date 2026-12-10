@@ -1,50 +1,69 @@
 ---
 name: visual-standards
-description: Untold Ledger visual standards - the channel's cinematic look, source-type labels (archival, document, map, motion graphic, reconstruction), reconstruction disclosure rules, AI prompt structure and prohibitions, and thumbnail design rules. Use when storyboarding, writing AI image/video prompts or designing thumbnails.
+description: Untold Ledger visual identity for history documentaries - simple hand-drawn flat-color 2D illustrations, animated historical maps, captioned historical paintings, timelines and educational compositions; one consistent style per documentary; originality rules; image licensing; prompt structure and prohibitions; thumbnail rules. Use when storyboarding, writing illustration or map prompts, or designing thumbnails.
 ---
 
-# Visual Standards
+# Visual Standards: the illustrated history look
 
 ## Channel look
-- **Palette:** ink black `#0E0E10`, ledger paper `#EDE6D6`, archival sepia `#A8875A`,
-  signal red `#B3261E` (accent, sparingly), cold steel blue `#3E5C76`.
-- **Feel:** restrained, cinematic, documentary realism. Shallow depth of field, motivated
-  practical lighting, subtle film grain, slow deliberate camera moves.
-- **Typography (on-screen):** a serif for titles/quotes (e.g. a Garamond- or Caslon-style face),
-  a clean grotesk for data and labels. Never more than two typefaces.
-- **Signature motif:** ledger lines, typewritten document reveals, redaction bars, stamped dates.
+- **Illustration style:** simple hand-drawn 2D, clean outlines of consistent weight, **flat
+  colors** with minimal shading (at most one flat shadow tone), simplified faces and figures,
+  clear silhouettes, uncluttered backgrounds. Not photorealistic, not 3D, not anime, not comic-book.
+- **Channel palette:** ink `#1F1B16`, parchment `#EFE6D2`, aged paper `#D9C9A3`, terracotta
+  `#B5563A`, deep blue `#2F4A6B`, olive `#6B7A3A`, muted gold `#C49A3A`. Each documentary adds
+  2–4 period accent colors in its style bible.
+- **Texture:** subtle paper grain over everything, for one cohesive hand-made feel.
+- **Typography:** one serif for titles, chapter cards and quotes; one clean sans for map labels,
+  dates and captions. Never more than two typefaces.
+- **Motion:** slow pushes, gentle pans across illustrations, parallax layers, maps that draw
+  borders and routes progressively. No flashy transitions.
+- **Consistency:** the same character designs, palette, line weight and map style from the first
+  minute to the last. Recurring figures follow the documentary's character sheet.
 
-## Source-type labels (storyboard)
-| Label | Meaning | Disclosure |
+## Originality
+- Inspired by the quality of premium illustrated history documentaries, but **original**:
+  do not copy any channel's art style, character designs, map design, title cards, intros,
+  layouts or sound branding.
+- Never name another channel, studio or living artist as a style reference in prompts or briefs.
+
+## Visual types (storyboard labels)
+| Label | Meaning | Requirement |
 |---|---|---|
-| `ARCHIVAL` | Real historical photo/footage/audio; licence status recorded | Credit in description |
-| `DOCUMENT` | Real document scan (court filing, report, letter) | Credit; cite claim ID |
-| `MAP` | Map or location graphic | Credit base map |
-| `MOTION GRAPHIC` / `DATA VIZ` | Built graphics from verified data | Claim ID on the data |
-| `STOCK` | Licensed generic stock footage | Licence record |
-| `RECONSTRUCTION` | AI-generated or dramatized imagery | Must be visually distinct; disclosed |
+| `ILLUSTRATION` | Original 2D flat-color scene | Follows style bible; depicts the narration's framing (legend shown as legend) |
+| `MAP` | Animated historical map | Region, year, borders, labels and movements from a named scholarly atlas; uncertain borders shown as approximate |
+| `PAINTING` | Historical painting (public domain or licensed) | Captioned with artist and year; later works flagged as later interpretations |
+| `ARTIFACT` | Photo of a real object, coin, inscription or manuscript | Licence status (e.g. museum open access, CC, PD-Art); captioned |
+| `TIMELINE` | Timeline / "you are here" graphic | Dates from the claims ledger |
+| `DIAGRAM` | Family trees, power structures, battle formations, trade flows | Data from the claims ledger |
+| `TITLE CARD` | Chapter cards | Chapter title + years |
 
-## Reconstruction rules
-1. Reconstruction illustrates **verified** facts only; it never invents events.
-2. Make it visibly distinct: consistent stylized grade (e.g. desaturated, heavier grain,
-   soft vignette) and/or a small on-screen tag "Reconstruction" on first use per sequence.
-3. Never pair reconstruction with narration that implies it is real footage
-   ("this is the moment…"), unless it is archival.
-4. Never generate: identifiable real people, real logos/trademarks, realistic fake documents,
-   fake newspaper pages, fake signatures, or fake photos styled as evidence.
-5. The YouTube description includes a reconstruction disclosure; YouTube Studio's
-   altered/synthetic content setting is enabled where realistic AI visuals are used.
+## Historical figures
+- Deceased historical figures may be illustrated. Base their look on contemporary depictions
+  (coins, statues, portraits) where they exist; otherwise use period-appropriate generic design.
+  The likeness is always an artistic interpretation.
+- Never illustrate living people.
 
-## AI prompt structure
-`[Subject], [action], [setting with period details], [composition/shot type], [lens & camera],
-[lighting], [mood], [palette], [style tokens], [aspect ratio]`
-+ Negative prompt: anachronisms (modern cars, phones, LED lights, modern signage), text artifacts,
-watermarks, logos, distorted hands/faces, celebrity likeness.
-Prompts are tool-agnostic; add tool-specific parameters in a separate line.
+## Accuracy in pictures
+- Clothing, armor, weapons, architecture, ships and objects match the period and region in the dossier.
+- Illustrations never add events, objects or people the narration doesn't support.
+- No fake artifacts, manuscripts, inscriptions or "photographs" that could pass as genuine evidence.
+- Violence: shown with restraint (silhouettes, aftermath, symbolic imagery); no gore.
+
+## Licensing
+- Paintings: public domain only if the artist died long enough ago **and** the reproduction
+  source permits use (e.g. museum open-access programs, Wikimedia Commons PD-Art); record it.
+- Map bases, fonts and music: licence recorded. Nothing is assumed cleared.
+
+## Prompt structure (illustrations)
+`[Subject + action], [setting with period details], [composition/shot], simple hand-drawn 2D
+illustration, flat colors, clean consistent outlines, minimal shading, subtle paper texture,
+[palette from style bible], [mood], 16:9`
++ Negative: photorealistic, 3D render, CGI, anime, comic style, gradients, lens flare,
+anachronisms, modern objects, text artifacts, watermarks, logos, gore.
 
 ## Thumbnail rules
-- One focal subject, readable at 168×94 px. High contrast; a single accent color.
+- Illustrated in the documentary's style: one focal subject (a ruler, a map at its peak, a
+  decisive moment), readable at 168×94 px, high contrast, one accent color.
 - Text overlay ≤ 4 words, never identical to the title.
-- No real faces/likenesses, logos, gore, fake evidence, or imagery the video doesn't show.
-- Three variants testing different hypotheses; start with the strongest; judge by CTR with
-  average view duration as a guardrail.
+- No photorealism, living people, logos, gore, or imagery the documentary doesn't show.
+- Three variants testing different hypotheses; judge by CTR with average view duration as a guardrail.

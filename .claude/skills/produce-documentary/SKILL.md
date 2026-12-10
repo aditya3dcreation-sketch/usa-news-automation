@@ -1,7 +1,7 @@
 ---
 name: produce-documentary
-description: Run the Untold Ledger 16-step documentary production pipeline by delegating to the specialist subagents. Use to discover topics, produce a documentary for a chosen topic, or resume an in-progress slug.
-argument-hint: "discover [focus] | produce <topic or slug> [runtime] | resume <slug>"
+description: Run the Untold Ledger 16-step production pipeline for a 40-50 minute chronological history documentary by delegating to the specialist subagents. Use to discover history topics, produce a documentary for a chosen topic, or resume an in-progress slug.
+argument-hint: "discover [era/region focus] | produce <history topic> [scope] | resume <slug>"
 disable-model-invocation: true
 ---
 
@@ -15,7 +15,12 @@ Arguments: `$ARGUMENTS`
 ## 0. Load the contract
 Read `CLAUDE.md`, `WORKFLOW.md`, `templates/delegation-brief.md` and `templates/pipeline-status.md`.
 
-## 1. Decide the mode
+## 1. Check channel fit (Gate G0)
+Untold Ledger makes only long-form history documentaries (civilizations, empires, kingdoms,
+rulers, wars, revolutions, historical events), 40–50 minutes, chronological. If the request is
+off-identity, say so and suggest a history topic instead.
+
+## 2. Decide the mode
 - **`discover [focus]`** → Steps 1–2 only. Delegate `topic-researcher` (Mode A), then
   `topic-strategist`. Present the ranked top 3 and **stop for the owner's choice** (Gate G1).
 - **`produce <topic>`** → Create a slug, create `output/final-packages/<slug>/PIPELINE-STATUS.md`
@@ -23,7 +28,7 @@ Read `CLAUDE.md`, `WORKFLOW.md`, `templates/delegation-brief.md` and `templates/
   run Steps 3–15. Stop at Step 16.
 - **`resume <slug>`** → Read the status file and continue from the first stage not `DONE`.
 
-## 2. Delegation order
+## 3. Delegation order
 Use the Agent (Task) tool. Every prompt follows `templates/delegation-brief.md`, with exact
 input and output paths and the stage's acceptance criteria copied from `WORKFLOW.md`.
 
@@ -31,9 +36,9 @@ input and output paths and the stage's acceptance criteria copied from `WORKFLOW
 |---|---|---|
 | a | topic-researcher → `research-dossier.md` | sequential |
 | b | fact-checker → `fact-check-report.md` · **G2** | sequential |
-| c | documentary-writer (architecture) **and** audience-analyst | **parallel**: two Agent calls in one message |
+| c | documentary-writer (chapter architecture) **and** audience-analyst | **parallel**: two Agent calls in one message |
 | d | hook-specialist → `hooks.md` | sequential |
-| e | documentary-writer (script) → `script-v1.md` | sequential |
+| e | documentary-writer (script, 6,000–7,500 words) → `script-v1.md` | sequential |
 | f | fact-checker (script claim audit) · **G3** loop until `CLEARED` | sequential |
 | g | storyboard-director → `storyboard.md` | sequential |
 | h | visual-prompt-engineer **and** thumbnail-director **and** youtube-seo-specialist | **parallel**: three Agent calls in one message |
@@ -41,12 +46,12 @@ input and output paths and the stage's acceptance criteria copied from `WORKFLOW
 | j | quality-controller · **G5** | sequential |
 | k | assemble `production-package.md` + `APPROVAL.md` (PENDING) | you |
 
-## 3. After every delegation
+## 4. After every delegation
 1. Glob + Read the output file. Verify header, sections and acceptance criteria.
 2. Update `PIPELINE-STATUS.md` (status, file, note, date) and append to its Log.
 3. On failure, re-delegate once with a precise defect list; on a second failure mark `BLOCKED`
    and report to the owner.
 
-## 4. Finish (Gate G6)
+## 5. Finish (Gate G6)
 Report the stage table, QC verdict, open risks, the package path and the decisions waiting on
 the owner. **Never** upload, publish, schedule or change `APPROVAL.md` to APPROVED on your own.

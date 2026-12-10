@@ -8,7 +8,8 @@ status: <DRAFT | FINAL | REWORK>
 ---
 # <Working title> — Narration Script v<N>
 
-**Word count:** <n> · **Est. runtime:** <mm:ss> at 150 wpm · **Hook used:** <A/B/C/D>
+**Narration word count:** <n> (excluding brackets and claim IDs) · **Est. runtime:** <mm:ss> at 150 wpm
+**Scope:** <start> – <end> · **Hook used:** <A/B/C/D>
 
 ## Change log (revisions only)
 | Fix ID | Change |
@@ -16,12 +17,15 @@ status: <DRAFT | FINAL | REWORK>
 
 ---
 
-## COLD OPEN (0:00–0:45)
-[VISUAL: …]
+## COLD OPEN (0:00–1:30)
+[MAP: …]
 Narration… [C-001]
 
-## ACT 1 — <Title> (0:45–…)
+## CHAPTER 1 — <Title> (<years>) (1:30–…)
+[TITLE CARD: …]
+…
 
+## CHAPTER N — Legacy & significance
 …
 
 ## CLOSE & CALL TO ACTION

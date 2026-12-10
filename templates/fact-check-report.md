@@ -13,17 +13,23 @@ status: <DRAFT | FINAL | REWORK>
 
 ## What the script MAY say
 ## What the script MUST NOT say
-## Must-frame-as-disputed
+## Must be presented as debated
 
 ## Claims ledger
-| ID | Claim (exact wording) | Grade | Sources checked (publisher, date, URL) | Notes / correct wording |
+| ID | Claim (exact wording) | Grade | Sources checked (author, work/passage or publisher, date, URL) | Notes / correct wording / debate |
 |---|---|---|---|---|
 | C-001 | | | | |
 
-## Quotation verification
-| Claim ID | Verified wording | Source | Issue |
+## Chronology check
+## Debates map
+| Claim ID | Question | Interpretations & proponents | How to present |
 |---|---|---|---|
-
-## Numbers & inflation notes
-## Legal / ethical flags
+## Legends & myths register
+| Claim ID | Story | Grade (D/X) | How the script may mention it |
+|---|---|---|---|
+## Quotation verification
+| Claim ID | Verified wording | Author, work, passage | Translation | Issue |
+|---|---|---|---|---|
+## Numbers (ancient claims vs. modern estimates)
+## Sensitive content & framing
 ## Sources that could not be opened

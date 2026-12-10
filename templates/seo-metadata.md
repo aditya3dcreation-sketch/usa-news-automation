@@ -21,20 +21,23 @@ status: <DRAFT | FINAL | REWORK>
 ```
 <first two lines: hook + primary keyword>
 
-<150–250 word summary>
+<150–250 word summary of the period covered>
 
 CHAPTERS
 0:00 …
 
-SOURCES
+SOURCES & FURTHER READING
 …
 
-Some scenes are AI-generated or dramatized reconstructions for illustration.
+IMAGE CREDITS
+…
+
+Illustrations are artistic interpretations based on historical sources.
 ```
 
 ## Tags (≤ 500 chars total)
 ## Hashtags (3)
 ## Pinned comment
 ## Cards & end screen
-## Upload settings checklist (incl. altered/synthetic content disclosure)
+## Upload settings checklist (category: Education; synthetic content disclosure if applicable)
 ## Localization notes (UK/CA/AU)

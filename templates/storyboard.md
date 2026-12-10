@@ -8,14 +8,16 @@ status: <DRAFT | FINAL | REWORK>
 ---
 # Storyboard — <Working title> (script v<N>)
 
-## Scenes
-| Scene | Time | Narration (first…last words) | Visual description | Source type | Shot / camera | On-screen text | Music / SFX | Transition | Pacing |
+## Chapter <N> — <title> (<years>)
+| Scene | Time | Narration (first…last words) | Visual description | Visual type | Camera move | On-screen text | Music / SFX | Transition | Pacing |
 |---|---|---|---|---|---|---|---|---|---|
-| S01 | | | | | | | | | |
+| C01-S001 | | | | | | | | | |
 
-## Act breaks & re-hook visuals
-## Reconstruction labeling method
-## Asset needs
+## Recurring characters (link to character sheet)
+## Map list
+| Map ID | Scenes | Region & year | Shows | Atlas source |
+|---|---|---|---|---|
+## Asset list
 | Asset | Scenes | Type | Source / lead | Licence status |
 |---|---|---|---|---|
-## Pacing summary per act
+## Pacing summary per chapter

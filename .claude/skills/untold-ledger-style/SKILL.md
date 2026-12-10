@@ -1,67 +1,82 @@
 ---
 name: untold-ledger-style
-description: The Untold Ledger narration voice and style guide - tone, sentence rhythm, American English conventions, banned AI-cliche phrases, how to frame facts vs. disputes vs. interpretation, reconstruction language and calls to action. Use when writing, revising or reviewing any Untold Ledger narration, hook, title or description.
+description: The Untold Ledger narration voice and style guide for long-form history documentaries - chronological clarity, causes/events/consequences/significance, American English and date conventions, banned AI-cliche phrases, how to frame established facts vs. historical debates vs. legends, quoting ancient and medieval sources, and calls to action. Use when writing, revising or reviewing any Untold Ledger narration, hook, title or description.
 ---
 
-# Untold Ledger: Voice & Style Guide
+# Untold Ledger: Voice & Style Guide (history documentaries)
 
 ## The voice in one line
-A calm, sharp, well-read narrator telling a true story to one intelligent friend, and
-respecting both the friend and the people in the story.
+A knowledgeable historian-storyteller walking one curious listener through the whole story,
+clearly, in order, and without wasting a minute of their time.
 
 ## Principles
-1. **Concrete first.** Open scenes with a person, a place, an object, a document or a number.
-   "On November 19, 1963, a tank in Bayonne, New Jersey, was supposed to hold salad oil."
-   not "Fraud has always fascinated us."
-2. **Earned suspense.** Withhold information; never withhold honesty. Tell the viewer when
-   something is unknown or disputed. That uncertainty is suspense too.
-3. **Rhythm.** Mix sentence lengths. Use short sentences for impact, longer ones for context.
-   No more than three sentences in a row with the same structure or opening word.
-4. **Explain once, clearly.** Define jargon in one plain line the first time (international
-   audience). Don't re-explain later.
-5. **Specific verbs, few adjectives.** "He forged the receipts", not "He engaged in deceptive practices".
-6. **Human anchor.** Every abstract section (law, finance, engineering) is told through
-   someone's documented experience.
-7. **Respect.** Victims are people, not plot devices. No jokes about deaths or suffering.
+1. **Chronology is the spine.** Tell the story in order. Every chapter opens by anchoring the
+   year and place: "By 264 BC, Carthage had ruled the western Mediterranean for three centuries."
+   Flash-forwards are allowed only in the cold open and must be signposted.
+2. **Explain, don't just narrate.** Every chapter answers: what caused this, what happened,
+   what followed, and why it mattered.
+3. **Concrete first.** Open scenes with a person, a place, a date, an army, a law, a letter or an object.
+4. **Keep the viewer oriented.** Re-introduce recurring people ("Hamilcar, Hannibal's father").
+   No more than three new names in a paragraph. Use titles consistently. Introduce dynasties
+   with a family tree cue.
+5. **Rhythm.** Mix sentence lengths. Short sentences for turning points, longer for context.
+   No more than three sentences in a row with the same opening.
+6. **Explain once, clearly.** Define terms (consul, caliph, shogun, satrap) in one plain line
+   the first time, for an international audience. Don't re-explain later.
+7. **People, not caricatures.** Historical figures had reasons. Explain motives from the
+   sources; avoid presentist moralizing, and never glorify atrocity.
+8. **No filler.** No recaps longer than two sentences, no repeated points, no "as we mentioned".
 
 ## Framing language (accuracy)
 | Evidence | How narration says it |
 |---|---|
-| A/B verified | State plainly, with the claim ID tag in the script. |
-| C disputed | "Accounts differ.", "According to X…, but Y later testified…", "The record doesn't settle it." |
-| Interpretation | "What seems likely is…", "Historians have argued…", "One reading of this is…" |
-| D unverifiable | Do not state. If essential, "A story later circulated that…, but there is no record to confirm it." |
-| X false | Only as a debunked myth: "You may have heard that… It isn't true." |
-| Reconstruction | "Picture…", "It would have looked something like this." Only over verified facts. |
+| A established | State plainly, with the claim ID tag in the script. |
+| B supported | State plainly; attribute when notable ("according to Polybius…", "excavations at … show"). |
+| C debated | "Historians disagree.", "One view holds…; others argue…", "The sources don't settle it." |
+| D legend / unattested | "According to a story recorded centuries later…", "Tradition holds…, but no contemporary source mentions it." |
+| X myth | Only as a corrected myth: "You may have heard that… It isn't true." |
+| Ancient numbers | "Ancient writers claimed 300,000 men; modern historians think the real figure was a fraction of that." |
+| Speeches in ancient histories | "As Livy tells it, he said…": never as a verbatim recording. |
+| Interpretation | "What seems most likely is…", "Most historians now see this as…" |
 
-## American English conventions
-- US spelling (color, center, organize, defense, traveled). Dates: "November 19, 1963".
-- Money: "$175 million (about $1.7 billion today)". State the inflation-adjustment basis in the
-  dossier, not the narration.
-- Units: imperial first for US stories, metric in brackets where it helps global viewers.
-- Numbers: spell out one through nine; numerals from 10; avoid more than two numbers per sentence.
+## Quoting sources
+- Name the author ("the Greek historian Polybius, who knew the men who fought there").
+- Use the wording of the translation recorded in the ledger; never improve it.
+- **Never invent dialogue, thoughts or speeches.**
+
+## American English & date conventions
+- US spelling (color, center, defense, honor). Dates: "August 2, 216 BC".
+- **Era notation: BC/AD** (the channel default), used consistently within a documentary.
+- "c." in the script becomes "around" in narration. Centuries spelled out: "the third century BC".
+- Regnal dates: "Augustus, who ruled from 27 BC to AD 14".
+- Money and units: give the historical unit with a cautious modern comparison only if the
+  source supports it.
+- Spell out one through nine; numerals from 10; at most two numbers per sentence.
+- Use the common English form of names (Hannibal, Charlemagne, Suleiman), with the original
+  form once if useful.
 
 ## Banned phrases and patterns (AI-voice red flags)
 Never use: "In a world where", "Little did they know", "But here's the thing", "Buckle up",
 "Let's dive in", "dive deep", "delve", "tapestry", "a testament to", "shrouded in mystery",
 "the rest is history", "game-changer", "unravel", "nestled", "it's important to note",
-"in today's fast-paced world", "journey" (for non-journeys), "you won't believe",
-"what happened next will shock you", "stay tuned", "smash that like button",
-"a chilling reminder", "sent shockwaves", "plot twist" (as narration),
-"one thing is clear", "only time will tell".
+"journey" (for non-journeys), "you won't believe", "stay tuned", "smash that like button",
+"sent shockwaves", "plot twist", "one thing is clear", "only time will tell",
+"the sands of time", "echoes through history", "forever changed the course of history"
+(show the change instead).
 
 Avoid: stacked rhetorical questions (max two in a row), triple-adjective lists, ending every
-section with a cliffhanger question, "fun fact", moralizing summaries after every act.
+chapter with a question, moralizing summaries, lists of battles without stakes.
 
-## Call to action (end of video)
-One or two sentences, in voice, tied to the story. Example pattern:
-"If stories like this one, the ones that slipped through the ledger, are what you're here for,
-subscribe. There are more where this came from."
-No begging, no "smash", no mid-roll CTA in the first 3 minutes.
+## Call to action (end of documentary)
+One or two sentences, in voice, after the legacy section. Example pattern:
+"If you want the complete story of the empires that came after, that's where we're going next.
+Subscribe, and we'll see you there."
+No begging, no "smash", no mid-roll CTA in the first 5 minutes.
 
 ## Self-check before handing off narration
-- [ ] First sentence contains a concrete image.
+- [ ] First sentence contains a concrete historical image.
+- [ ] Every chapter anchors year and place in its first lines.
+- [ ] Every chapter covers causes, events, consequences and significance.
 - [ ] Zero banned phrases (search the text).
-- [ ] Every factual sentence has a claim ID.
-- [ ] Disputed points sound disputed.
-- [ ] Read aloud: no tongue-twisters, no sentence over ~35 words.
+- [ ] Every factual sentence has a claim ID; debates sound debated; legends are labeled.
+- [ ] 6,000–7,500 words of narration, with no padding.
