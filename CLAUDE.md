@@ -40,6 +40,22 @@ the end**, released as one episode per day).
   miss it (e.g. "In the next episode, … Subscribe so you don't miss it."). The final episode
   of a series invites viewers to subscribe for the next series instead.
 
+### Autopilot: daily automatic production (owner-authorized 2026-12-10)
+For the USA series the owner said (2026-12-10): *"Daily ek episode ready rakho, without meri
+permission ke sab kaam apne aap ho … morning me 9 baje sab agent apna apna kaam start kar denge"*
+and approved the series plan decisions (end in 2011, all splits, title chosen by the system).
+So, for series `usa-history` only, a scheduled run starts every morning (Asia/Kolkata) and the
+manager decides the **owner gates on the owner's behalf**: GS (already approved), the G2
+sign-off and GP (preview). Rules:
+- **Integrity gates are never waived.** G2 `NOT VIABLE`, G3, G4 and G5 still stop an episode;
+  unverifiable claims are cut or marked UNVERIFIED, never guessed. A failing episode is recorded
+  as `BLOCKED` and the next run resumes it; nothing is shipped with a FAIL.
+- **Publishing stays human.** `APPROVAL.md` stays `PENDING`; no agent uploads, schedules or
+  posts anything. The owner uploads each finished video.
+- Each run produces **one episode**, in the order of the series plan's "Production order", and
+  writes a line to `output/final-packages/usa-history/DAILY-LOG.md`.
+- Runbook: `.claude/skills/produce-documentary/SKILL.md`, mode `daily`.
+
 ### Visual identity
 The house look is the **documentary look of the `complete-history-studio` engine**
 (`.claude/skills/complete-history-studio/`), used for every episode:

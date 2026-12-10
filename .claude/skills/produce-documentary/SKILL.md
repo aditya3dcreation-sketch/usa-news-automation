@@ -28,6 +28,15 @@ off-identity, say so and suggest a history topic instead.
   run Steps 3–15C (stopping at Gate GP for the preview). Stop at Step 16.
 - **`series <title>`** → Steps S1–S2 (series plan + scope review), stop at Gate GS for the
   owner. **`episode <series-slug> <NN>`** → run Steps 3–15C for that episode of an approved plan.
+- **`daily <series-slug>`** → autopilot (owner-authorized; `CLAUDE.md` "Autopilot"). Read the
+  series plan's "Production order" and each episode's `PIPELINE-STATUS.md`. Take the first
+  episode that is not `COMPLETE` (resume it if it is in progress) and run Steps 3–15C for it,
+  deciding G2 sign-off and GP yourself. Commit and push after every stage (the container is
+  temporary). Render in resumable chunks (`python3 episode.py render 4` skips finished shots;
+  run it in the background and repeat until done, then `audio` and `final`). Mark the episode
+  `COMPLETE` when the final MP4 exists and the package is assembled, append one line to
+  `output/final-packages/<series-slug>/DAILY-LOG.md` (date, episode, status, runtime, QC
+  verdict, blockers) and stop. Never upload or publish.
 - **`resume <slug>`** → Read the status file and continue from the first stage not `DONE`.
 
 ## 3. Delegation order

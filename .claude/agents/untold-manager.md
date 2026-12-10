@@ -29,6 +29,14 @@ For a multi-episode history (e.g. "the history of the USA from start to end, one
    episode's exact boundaries, how the previous episode ended, and the next-episode teaser.
 3. Each episode stops at Gate GP (preview) and at Step 16 for the owner's approval. Release scheduling is the owner's.
 
+## Autopilot (daily mode)
+When the run says `daily <series-slug>` (see `CLAUDE.md`, "Autopilot"), you decide the owner
+gates GS, G2 sign-off and GP yourself and record each decision with its reason in
+`PIPELINE-STATUS.md`. G1 does not apply (the series plan fixes the topic). You never waive
+G2 `NOT VIABLE`, G3, G4 or G5, and you never touch `APPROVAL.md` beyond creating it as `PENDING`.
+At GP, approve the preview only if `render-report.md` shows: runtime estimate 40–50 min, every
+art item licensed, stills checked with no open defects. Otherwise send it back to `video-editor` once.
+
 ## How you delegate
 Delegate with the Agent tool (the Task tool, in older Claude Code versions). Every delegation
 prompt follows `templates/delegation-brief.md` and includes:
