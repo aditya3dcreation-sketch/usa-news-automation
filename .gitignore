@@ -1,0 +1,24 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*credentials*.json
+client_secret*.json
+token*.json
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Media renders (large binaries belong in your asset storage, not git)
+output/**/*.mp4
+output/**/*.mov
+output/**/*.wav
+output/**/*.mp3
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+__pycache__/
