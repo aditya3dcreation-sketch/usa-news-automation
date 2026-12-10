@@ -4,7 +4,7 @@ stage: 0 — Pipeline Status
 agent: untold-manager
 date: 2026-12-10
 inputs: [CLAUDE.md, WORKFLOW.md, templates/pipeline-status.md, templates/delegation-brief.md]
-status: DRAFT
+status: CANCELLED
 ---
 # Pipeline Status — The Rise and Fall of Carthage (814–146 BC)
 
@@ -39,3 +39,4 @@ No workarounds. This may affect Gate G2 (owner sign-off may be required).
 ## Log
 - 2026-12-10 — Production run started. Topic pre-selected by owner; Steps 1–2 SKIPPED, G1 satisfied.
 - 2026-12-10 — Step 3 delegated to topic-researcher (Mode B).
+- 2026-12-10 — Run CANCELLED by the owner before Step 3 completed: the topic already has many existing videos (low competition gap). No research files were produced.
