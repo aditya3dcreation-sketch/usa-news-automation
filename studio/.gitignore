@@ -1,0 +1,9 @@
+.toolchain/
+node_modules/
+episodes/*/real/
+episodes/*/media/
+episodes/*/stock/
+episodes/*/audio/
+episodes/*/vo/
+episodes/*/out/
+__pycache__/
