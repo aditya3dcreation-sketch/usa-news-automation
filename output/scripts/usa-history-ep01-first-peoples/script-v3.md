@@ -340,7 +340,7 @@ The Folsom story also holds the moment American science changed its mind. In Aug
 
 [MAP: Bering Strait flooding animation; caption "drowned between about 13,000 and 11,000 years ago (debated)".]
 
-Back in the Ice Age, rising seas drowned the land bridge, sometime between about 13,000 and 11,000 years ago; the exact date is disputed. [C-010] About 11,700 years ago the Younger Dryas ended, and the Holocene began: the warm epoch we still live in. [C-002]
+Back at the end of the Ice Age, rising seas drowned the land bridge, sometime between about 13,000 and 11,000 years ago; the exact date is disputed. [C-010] About 11,700 years ago the Younger Dryas ended, and the Holocene began: the warm epoch we still live in. [C-002]
 
 [PHOTO: the Tanana River valley in central Alaska (licence: needs clearance). No remains.]
 
@@ -370,7 +370,7 @@ The man by the Columbia is known by two names: Kennewick Man, and the Ancient On
 
 Archaeologists call the Ice Age era Paleoindian, a period that ends about 10,000 years ago. [C-096] The long age that followed, in the East, they call the Archaic. [C-097] Its hunters threw darts with an atlatl, or spear-thrower: a rod or board with a hook at the back that acts as a lever to hurl a dart much faster than by hand. [C-099][C-164]
 
-[ON-SCREEN TEXT: "An open question: did people here domesticate plants on their own?"]
+[ON-SCREEN TEXT: "The question: did people here domesticate plants on their own?"]
 
 From here the story moves region by region, and one question runs beneath it. People in only a few places on Earth ever domesticated plants on their own. [C-110] Was this land one of them, and if so, when and where did it begin?
 
@@ -732,3 +732,5 @@ Source: `output/quality-reports/usa-history-ep01-first-peoples/retention-audit.m
 | Brief item 4 | Ch 7 | Heading and chapter card both read "about 11,000 – 5,000 years ago" (heading was "c. 9000 – c. 3000 BC", which also broke the film's "years ago until Chapter 8" convention). |
 
 **Skipped:** no MUST-FIX or SHOULD-FIX item was skipped. CONSIDER items C-01 to C-11 and C-13 to C-15 were not applied (outside the brief; C-04 to C-07 and C-15 are held in reserve in case the rendered narration runs over 48:00). The protected cold open, title card, series introduction and CTA are unchanged.
+
+**G3 re-audit fixes (applied verbatim by untold-manager, 2026-12-11, per script-claim-audit.md "v3 re-audit"):** V3-1 L343 "Back in the Ice Age," → "Back at the end of the Ice Age,"; V3-2 L373 card "An open question:" → "The question:". No other changes.

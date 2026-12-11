@@ -4,7 +4,7 @@ stage: 8 — Script Claim Audit
 agent: fact-checker
 date: 2026-12-11
 inputs: [CLAUDE.md, WORKFLOW.md (Step 8b, Gate G3), templates/script-claim-audit.md, .claude/skills/source-verification/SKILL.md, output/scripts/usa-history-ep01-first-peoples/script-v1.md (incl. writer's notes for Step 8b), output/fact-checks/usa-history-ep01-first-peoples/fact-check-report.md (ledger C-001–C-188, P-01–P-04, Q-01–Q-07), untold-manager delegation brief 2026-12-11, 8 WebSearch queries run 2026-12-11 (Monte Verde ×4, Jackson 1830 ×2, effigy mound, Arlington Springs)]
-status: FINAL — v1 audit CHANGES REQUIRED; re-audit of script-v2 (2026-12-11) CLEARED (Gate G3 pass; see final section)
+status: FINAL — v1 audit CHANGES REQUIRED; re-audit of script-v2 (2026-12-11) CLEARED (Gate G3 pass); v3 diff re-audit (2026-12-11) CHANGES REQUIRED (V3-1, V3-2; see final section)
 ---
 # Script Claim Audit — output/scripts/usa-history-ep01-first-peoples/script-v1.md
 
@@ -190,3 +190,65 @@ Paisley's 14,300 is the youngest of the four, and "a little over 14,000" covers 
 - **N1–N4** from the v1 audit remain optional.
 
 **Ledger edits this re-audit:** none. Counts are unchanged: A 39 · B 103 · C 30 · D 2 · X 9 · UNVERIFIED 8 · total 191.
+
+---
+
+## v3 re-audit (2026-12-11, Gate G3, diff check v2 → v3)
+**Inputs:** CLAUDE.md; output/scripts/usa-history-ep01-first-peoples/script-v2.md (G3 CLEARED); output/scripts/usa-history-ep01-first-peoples/script-v3.md (735 lines, incl. change log); output/quality-reports/usa-history-ep01-first-peoples/retention-audit.md (FINAL, R-01–R-16, C-01–C-15); fact-check-report.md (ledger rows C-001, C-002, C-005, C-010, C-022, C-024, C-036, C-037, C-053, C-055, C-059–C-061, C-064, C-071, C-082, C-083, C-089, C-096, C-097, C-101, C-104, C-107, C-108, C-110, C-111, C-123, C-143, C-179; Chronology check §"Verified order of events"). Scope: a diff check only, per the brief. I compared every narration paragraph of v3 (L21–L605) with v2 (L21–L603). No web research was needed: v3 introduces no new claim IDs. Line numbers below refer to **script-v3.md**.
+
+### Verdict: CHANGES REQUIRED (two one-line fixes; no re-research)
+Every change matches the retention audit or its noted adaptation. All claim IDs survive the merges. No required qualifier was cut. Two small problems came in with v3: a chronology slip in the R-11 signpost, and an on-screen card that labels a B-grade finding as an "open question". Both are string-level fixes (V3-1, V3-2). When they are applied verbatim, G3 is cleared on v3 without another audit pass. Only a confirmation of the two strings is needed.
+
+### Required fixes
+| # | v3 line | Problem | Exact fix |
+|---|---|---|---|
+| V3-1 | L343 (Ch 6, R-11) | **Chronology.** "Back in the Ice Age, rising seas drowned the land bridge, sometime between about 13,000 and 11,000 years ago" puts the whole drowning range inside the Ice Age. The next sentence (L343, [C-002]) and C-001 end the Ice Age (Pleistocene) at about 11,700 years ago. C-010's leading estimate (Jakobsson et al. 2017, c. 11,000 cal BP) falls *after* that. The script therefore contradicts itself within two sentences. v2's "Meanwhile" did not make this claim. | **"Back at the end of the Ice Age, rising seas drowned the land bridge, sometime between about 13,000 and 11,000 years ago; the exact date is disputed. [C-010]"** This matches the script's own usage at L321 and L325 ("At the end of the Ice Age") and the L339 timeline note ("slides back … to the end of the Ice Age"). |
+| V3-2 | L373 (Ch 7 on-screen text, C-12 adaptation) | **Grade signalling.** The card reads "An open question: did people here domesticate plants on their own?" C-110 (eastern North America as an independent center of plant domestication) is **B, widely accepted**, and L385 answers it as settled ("have shown"). This film uses "open question" as a debate label for C claims (L223: Monte Verde [C-051]). On a card it reads as a scholarly verdict, not a narrative device. The narrated question at L375 is fine, because it asks and does not assert. | On-screen text: **"The question: did people here domesticate plants on their own?"** Narration is unchanged. (The part of the claim that *is* debated, local versus introduced squash [C-111], is already labeled at L385.) |
+
+### Brief checks
+| # | Check | Result |
+|---|---|---|
+| 1 | Changed/merged sentences say only what their IDs support | ✓ except V3-1 (above). Item by item below. |
+| 2a | [C-037] additions, Ch 3 L231 and L233 | ✓ Both tag strings now read exactly as N5/R-01/R-02 specify: [C-033][C-036][C-037][C-038][C-041] and [C-033][C-036][C-037][C-038][C-053]. The wording is unchanged from v2. The Texas date "as much as 15,500" (L209) now traces to C-037 (B) in both summary lines. The Ch 3 caption (L229) is unchanged and still supported (v2 re-audit). |
+| 2b | R-07 merge, Ch 2 L155 | ✓ "These are the prints from the opening. In 2021 a team that included the researcher Bennett reported them and dated them to between about 23,000 and 21,000 years ago. [C-024][C-022]" The text is the auditor's, verbatim. C-024 (B) supports the 2021 report, and Bennett is the lead author of S01. C-022 is C. The sentence reports the *team's* dating ("dated them to"), which follows the ledger's script wording ("dated by the team that found them"). It does not say the prints *are* that old. The C framing is carried in the same chapter by "if the dates are right" (L147), the "(debated)" chapter card (L143) and L177. The dropped "with an occasional adult" is not a needed qualifier, because the cold open (L27) keeps "most of them teenagers and children". Bustos's name carried no attribution. |
+| 2c | Ch 7 open question with [C-110], L375 | ✓ "People in only a few places on Earth ever domesticated plants on their own. [C-110]" is a restatement of the v2-cleared wrap clause ("one of the few places on Earth where people domesticated plants on their own. [C-110]", v2 L393). It claims nothing beyond it. It is consistent with S43 (Smith 2006 counts eastern North America among a small number of independent centers). The question that follows is untagged and asks without asserting. That is acceptable. L385 then answers it with the attributed C-110 sentence, and the debated squash origin [C-111] is kept. The on-screen card needs V3-2. The rewritten wrap (L397, "…in what had become a set of regional homelands. [C-101][C-110][C-108]") merges two v2-cleared sentences and keeps the tags. |
+| 3 | No cut removed a needed qualifier | ✓ Checked every cut: **R-05/R-06** (untagged meta lines); **R-08** (Jenkins, a name only); **R-09** keeps "favored" and "probably drowned", and "not proven" stays at L253 [C-055]; **R-10**: the Clovis-span hedge "according to one leading study" stays at L285 [C-059], and the cut lines were the hedged *restatements*. "Coincides" (L307) still matches C-061's "'coincides', not 'caused'", and "many Native nations" (L305) keeps C-064's "many". **R-12** keeps "leading scientists" (the C-083 note requires that phrase). **R-14** keeps "farming, at least" (L419, R26) and the Poverty Point debate label (L435 [C-118]). **R-15** keeps both C-143 sentences with "though the date is still debated", and the inset now says "date debated" (L425). **R-16** cut a tagged summary that the Close (L593) restates with the same IDs. "Approximately"-type hedges ("about", "some", "roughly") are intact in every surviving sentence. "One study" / "one leading study" hedges remain at L197 [C-040] and L285 [C-059]. |
+| 4 | Ch 7 range "about 11,000 – 5,000 years ago" (heading L357, card L359) | ✓ **Supported as an approximate chapter span.** Start: it follows directly on Ch 6's last events (Holocene onset c. 11,700 [C-002]; Upward Sun River c. 11,500 [C-015]; chronology rows 11–12), with no gap. The Paleoindian/Archaic boundary falls inside the span (c. 10,000 years ago, c. 8000 BC [C-096][C-097]). End: the chapter's youngest anchors are c. 5,000 years ago (Phillips Spring c. 5,025 [C-111]; Stallings from c. 5,000 [C-108]; Arctic Small Tool tradition "around 5,000" [C-123], scripted as "some 4,000 to 5,000"). This matches chronology row 13. The overlap with Ch 8's start (5,400, Watson Brake) is a regional thread, not a contradiction, and Ch 8 itself switches to BC at that point. The range equals v2's card (already cleared) and v2's heading "c. 9000 – c. 3000 BC" (≈ 10,950–4,950 years ago). The change also repairs the heading's breach of the "years ago until Chapter 8" convention (L17). Note: no Ch 7 event is dated between 11,000 and c. 10,000 years ago. That is acceptable for a framing span marked "about", and no change is needed. |
+
+### Item-by-item diff (v2 → v3)
+| Item | v3 line | Result |
+|---|---|---|
+| Cold open, title card, series intro, CTA | L21–L63, L605 | ✓ Identical to v2 (protected). |
+| R-03 | L151 | ✓ "…preserved the footprints. [C-024]" |
+| R-04 | L12, headings | Production note only. The ≈ 6,440 figure is the writer's arithmetic, not a validator count. The runtime math is internally consistent (6,440 / 150 ≈ 42:56; / 145 ≈ 44:25). The validator should re-count before render. Not an accuracy issue. |
+| R-05, R-06 | L85–L95 | ✓ Untagged meta lines only. The L87 card remains. "BC / AD from about 5,000 years ago" is a fair rounding of the 5,400 switch. |
+| R-08 | L227 | ✓ |
+| R-09 | L261 | ✓ Auditor's text verbatim. [C-005] supports "about 400 feet" (A). [C-053][C-179] are unchanged. |
+| R-10 | L305, L307 | ✓ Auditor's text verbatim. See check 3. |
+| R-11 | L343 | ✗ → **V3-1**. |
+| R-12 | L337 | ✓ [C-082] and [C-083] still cover the shortened sentences. |
+| R-13 | L365–L371 | ✓ Reorder only. The wording is identical to v2 L365, L371 and L367. The order (8,500 years ago → periodization → Windover) does not create a chronology claim. |
+| C-12 (adapted) | L373–L375, L385, L397 | ✓ for narration (check 2c). Card → **V3-2**. "The answer lies in plants." (L385) is transitional and untagged, which is acceptable. |
+| R-14 | L419, L443 | ✓ C-107 is still cited at L399 and L419. C-160 is still at L439. |
+| R-15 | L425–L427 | ✓ C-144 has correctly moved to "Newly not used in v3" (L704). The Intro's Puerto Rico reference (L73, [C-143]) is unaffected. |
+| R-16 | L531–L533 | ✓ The cut IDs C-164, C-166 and C-170 remain cited in Ch 11 and the Close. |
+| Brief item 4 | L357, L359 | ✓ (check 4). |
+| Sources table | L609–L704 | ✓ No orphaned or missing IDs. C-001, C-069, C-046 and C-047 are still narrated (CONSIDER cuts were not applied), so they correctly stay in the table. |
+
+### Spot-checks
+- **New claims:** none. Every ID in v3 exists in v2 and in the ledger. No UNVERIFIED or excluded ID appears. ✓
+- **New untagged lines:** L155 "These are the prints from the opening." (referential; the paragraph is tagged), L375 (question), L385 "The answer lies in plants." All are transitional. ✓
+- **Quotes:** Q-01, Q-03, Q-05, Q-06 and Q-07 are unchanged and verbatim. ✓
+- **X/D handling:** C-179, C-180, C-181 and C-186 still appear only as corrections. ✓
+- **Dating convention:** "years ago" through Ch 7 (now including the heading), one switch at L409–L413. ✓
+
+### Not blocking (optional)
+- O1 (L385): "The answer lies in plants" answers a question that is already about plants. Possible wording: "The evidence lies in plants." This is style only.
+- O2: C-11 (two "floors", L231 vs. L597) is still not applied. Both remain correct for their site sets.
+
+**Ledger edits this re-audit:** none. Counts are unchanged: A 39 · B 103 · C 30 · D 2 · X 9 · UNVERIFIED 8 · total 191.
+
+**G3 status on v3: CHANGES REQUIRED.** Apply V3-1 (L343 narration) and V3-2 (L373 on-screen text) verbatim. G3 then clears on v3 once the two strings are confirmed, with no further audit.
+
+### Manager confirmation (2026-12-11)
+V3-1 and V3-2 applied word for word in script-v3.md (L343, L373), confirmed by grep. Per the re-audit's own instruction (string confirmation only, no new pass): **G3 CLEARED on script-v3** (manager confirmation of auditor-specified strings).

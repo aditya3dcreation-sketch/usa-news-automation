@@ -24,7 +24,7 @@ status: IN PROGRESS (autopilot)
 | 10 | Visual sourcing | visual-prompt-engineer | DONE-WITH-WARNINGS | output/visual-prompts/usa-history-ep01-first-peoples/visual-prompts.md | 41 art codes (23 FIND, all Commons names UNVERIFIED until photos.py), 26 maps (no borders), 26 drawings; engine gaps listed; Jackson quote proofread + Jefferson card to QC | 2026-12-11 |
 | 11 | Thumbnails | thumbnail-director | DONE | output/thumbnails/usa-history-ep01-first-peoples/thumbnail-concepts.md | starter A: White Sands footprint '23,000 YEARS?'; series layout spec | 2026-12-11 |
 | 12 | SEO metadata | youtube-seo-specialist | DONE | output/seo/usa-history-ep01-first-peoples/seo-metadata.md | title 1 "…Ep. 1: The First Peoples" (68 ch) pairs with thumbnail A; timestamps provisional until render; Kokoro AI-voice disclosure for owner to confirm | 2026-12-11 |
-| 13 | Retention audit (+ revision loop) | retention-editor | IN PROGRESS (v3 written, 6,480 words, all 177 IDs in ledger; G3 re-audit next) | output/quality-reports/usa-history-ep01-first-peoples/retention-audit.md | READY AFTER MUST-FIX: 4 MUST-FIX (N5-N7), 12 SHOULD-FIX (~100 s cuts); est. 44-48 min | 2026-12-11 |
+| 13 | Retention audit (+ revision loop) | retention-editor | DONE (v3: 6,480 words, ~45-47 min; G3 re-audit: 2 string fixes applied, CLEARED) | output/quality-reports/usa-history-ep01-first-peoples/retention-audit.md | READY AFTER MUST-FIX: 4 MUST-FIX (N5-N7), 12 SHOULD-FIX (~100 s cuts); est. 44-48 min | 2026-12-11 |
 | 14 | Final QC | quality-controller | | | | |
 | 15 | Production package | untold-manager | | | | |
 | 15A | Preview render + GP (manager, autopilot) | video-editor | | | | |
