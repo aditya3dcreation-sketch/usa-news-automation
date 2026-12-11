@@ -18,8 +18,8 @@ status: IN PROGRESS (autopilot)
 | 5 | Chapter architecture | documentary-writer | DONE | output/scripts/usa-history-ep01-first-peoples/story-architecture.md | 11 chapters + legacy, planned 47:48 (agent hit usage limit after writing; file checked complete) | 2026-12-11 |
 | 6 | Audience analysis | audience-analyst | DONE | output/scripts/usa-history-ep01-first-peoples/audience-analysis.md | 12 curiosity gaps; risks Ch4 + Archaic slump | 2026-12-11 |
 | 7 | Hooks | hook-specialist | DONE | output/scripts/usa-history-ep01-first-peoples/hooks.md | Hook A (The Artifact) recommended; series intro draft 129 words | 2026-12-11 |
-| 8 | Script | documentary-writer | IN PROGRESS | | | |
-| 8b | Script claim audit | fact-checker | | | | |
+| 8 | Script | documentary-writer | DONE | output/scripts/usa-history-ep01-first-peoples/script-v1.md | 6,630 narration words (validator count), 11 chapters, 188 IDs all in ledger | 2026-12-11 |
+| 8b | Script claim audit | fact-checker | IN PROGRESS | | | |
 | 9 | Storyboard | storyboard-director | | | | |
 | 10 | Visual prompts | visual-prompt-engineer | | | | |
 | 11 | Thumbnails | thumbnail-director | | | | |
@@ -40,3 +40,4 @@ Statuses: `TODO`, `IN PROGRESS`, `DONE`, `DONE-WITH-WARNINGS`, `REWORK`, `BLOCKE
 - 2026-12-11 — Step 4 DONE. Gate G2: VIABLE WITH CONDITIONS; core premise A/B, White Sands opening framed as debate (C). Manager (autopilot) proceeds; no owner sign-off needed. Steps 5 ∥ 6 delegated.
 - 2026-12-11 — Steps 5 ∥ 6 DONE (usage limit paused the run 12:01–15:38 UTC). Step 7 delegated.
 - 2026-12-11 — Step 7 DONE: manager picks Hook A (The Artifact). Step 8 delegated.
+- 2026-12-11 — Step 8 DONE (script-v1, 6,630 words ≈ 46 min at 145 wpm). Step 8b delegated.
