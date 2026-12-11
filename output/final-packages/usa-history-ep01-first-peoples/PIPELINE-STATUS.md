@@ -20,10 +20,10 @@ status: IN PROGRESS (autopilot)
 | 7 | Hooks | hook-specialist | DONE | output/scripts/usa-history-ep01-first-peoples/hooks.md | Hook A (The Artifact) recommended; series intro draft 129 words | 2026-12-11 |
 | 8 | Script | documentary-writer | DONE | output/scripts/usa-history-ep01-first-peoples/script-v1.md | 6,630 narration words (validator count), 11 chapters, 188 IDs all in ledger | 2026-12-11 |
 | 8b | Script claim audit | fact-checker | DONE | output/fact-checks/usa-history-ep01-first-peoples/script-claim-audit.md | G3 CLEARED on script-v2 (loop 1: 36 fixes); optional N5–N7 deferred to the Step 13 revision | 2026-12-11 |
-| 9 | Storyboard | storyboard-director | IN PROGRESS | | | |
-| 10 | Visual prompts | visual-prompt-engineer | | | | |
-| 11 | Thumbnails | thumbnail-director | | | | |
-| 12 | SEO metadata | youtube-seo-specialist | | | | |
+| 9 | Storyboard | storyboard-director | DONE | output/storyboards/usa-history-ep01-first-peoples/storyboard.md | 360 scenes; ~50:20 est. (trim notes for retention); FIND gaps listed | 2026-12-11 |
+| 10 | Visual sourcing | visual-prompt-engineer | IN PROGRESS | | | |
+| 11 | Thumbnails | thumbnail-director | IN PROGRESS | | | |
+| 12 | SEO metadata | youtube-seo-specialist | IN PROGRESS | | | |
 | 13 | Retention audit (+ revision loop) | retention-editor | | | | |
 | 14 | Final QC | quality-controller | | | | |
 | 15 | Production package | untold-manager | | | | |
@@ -43,3 +43,4 @@ Statuses: `TODO`, `IN PROGRESS`, `DONE`, `DONE-WITH-WARNINGS`, `REWORK`, `BLOCKE
 - 2026-12-11 — Step 8 DONE (script-v1, 6,630 words ≈ 46 min at 145 wpm). Step 8b delegated.
 - 2026-12-11 — Step 8b: G3 CHANGES REQUIRED (36 line-level fixes). Writer revising to script-v2 (loop 1).
 - 2026-12-11 — Gate G3 CLEARED on script-v2 (6,666 words ≈ 44–46 min). Optional N5–N7 noted for the next revision. Step 9 delegated.
+- 2026-12-11 — Step 9 DONE (360 scenes). Steps 10 ∥ 11 ∥ 12 delegated.
