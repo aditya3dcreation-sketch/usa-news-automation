@@ -15,9 +15,9 @@ status: IN PROGRESS (autopilot)
 | G1 | Topic choice | owner / manager | N/A — fixed by series plan (Gate GS approved) | | | |
 | 3 | Research dossier | topic-researcher | DONE-WITH-WARNINGS | output/topic-research/usa-history-ep01-first-peoples/research-dossier.md | snippet-only sources; 22 open questions | 2026-12-11 |
 | 4 | Verify claims | fact-checker | DONE | output/fact-checks/usa-history-ep01-first-peoples/fact-check-report.md | G2 VIABLE WITH CONDITIONS; 188 claims (A39 B100 C30 D2 X9 U8) | 2026-12-11 |
-| 5 | Chapter architecture | documentary-writer | IN PROGRESS | | | |
+| 5 | Chapter architecture | documentary-writer | DONE | output/scripts/usa-history-ep01-first-peoples/story-architecture.md | 11 chapters + legacy, planned 47:48 (agent hit usage limit after writing; file checked complete) | 2026-12-11 |
 | 6 | Audience analysis | audience-analyst | DONE | output/scripts/usa-history-ep01-first-peoples/audience-analysis.md | 12 curiosity gaps; risks Ch4 + Archaic slump | 2026-12-11 |
-| 7 | Hooks | hook-specialist | | | | |
+| 7 | Hooks | hook-specialist | IN PROGRESS | | | |
 | 8 | Script | documentary-writer | | | | |
 | 8b | Script claim audit | fact-checker | | | | |
 | 9 | Storyboard | storyboard-director | | | | |
@@ -38,3 +38,4 @@ Statuses: `TODO`, `IN PROGRESS`, `DONE`, `DONE-WITH-WARNINGS`, `REWORK`, `BLOCKE
 - 2026-12-11 — Started in the main session (scheduled-run sessions could not push: 403). Step 3 delegated.
 - 2026-12-11 — Step 3 DONE-WITH-WARNINGS (all sources snippet-only; Monte Verde re-dated debate 2026; Cahokia 'larger than' comparison dropped). Step 4 delegated.
 - 2026-12-11 — Step 4 DONE. Gate G2: VIABLE WITH CONDITIONS; core premise A/B, White Sands opening framed as debate (C). Manager (autopilot) proceeds; no owner sign-off needed. Steps 5 ∥ 6 delegated.
+- 2026-12-11 — Steps 5 ∥ 6 DONE (usage limit paused the run 12:01–15:38 UTC). Step 7 delegated.
