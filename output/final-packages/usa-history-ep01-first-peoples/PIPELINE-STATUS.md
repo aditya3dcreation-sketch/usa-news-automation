@@ -1,0 +1,38 @@
+---
+slug: usa-history-ep01-first-peoples
+stage: 0 — Pipeline Status
+agent: untold-manager
+date: 2026-12-11
+inputs: [CLAUDE.md, WORKFLOW.md, output/topic-research/usa-history/series-plan.md]
+status: IN PROGRESS (autopilot)
+---
+# Pipeline Status — Ep. 1: The First Peoples
+
+| Step | Stage | Agent | Status | File | Note | Date |
+|---|---|---|---|---|---|---|
+| 1 | Discover topics | topic-researcher | SKIPPED — series plan | | | |
+| 2 | Score & rank | topic-strategist | SKIPPED — series plan | | | |
+| G1 | Topic choice | owner / manager | N/A — fixed by series plan (Gate GS approved) | | | |
+| 3 | Research dossier | topic-researcher | IN PROGRESS | | | |
+| 4 | Verify claims | fact-checker | | | | |
+| 5 | Chapter architecture | documentary-writer | | | | |
+| 6 | Audience analysis | audience-analyst | | | | |
+| 7 | Hooks | hook-specialist | | | | |
+| 8 | Script | documentary-writer | | | | |
+| 8b | Script claim audit | fact-checker | | | | |
+| 9 | Storyboard | storyboard-director | | | | |
+| 10 | Visual prompts | visual-prompt-engineer | | | | |
+| 11 | Thumbnails | thumbnail-director | | | | |
+| 12 | SEO metadata | youtube-seo-specialist | | | | |
+| 13 | Retention audit (+ revision loop) | retention-editor | | | | |
+| 14 | Final QC | quality-controller | | | | |
+| 15 | Production package | untold-manager | | | | |
+| 15A | Preview render + GP (manager, autopilot) | video-editor | | | | |
+| 15C | Full render | video-editor | | | | |
+| 16 | Human approval | OWNER | PENDING | | | |
+
+Statuses: `TODO`, `IN PROGRESS`, `DONE`, `DONE-WITH-WARNINGS`, `REWORK`, `BLOCKED`, `SKIPPED`.
+
+## Log
+- <date> — <event>
+- 2026-12-11 — Started in the main session (scheduled-run sessions could not push: 403). Step 3 delegated.
