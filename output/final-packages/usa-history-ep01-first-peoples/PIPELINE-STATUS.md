@@ -13,8 +13,8 @@ status: IN PROGRESS (autopilot)
 | 1 | Discover topics | topic-researcher | SKIPPED — series plan | | | |
 | 2 | Score & rank | topic-strategist | SKIPPED — series plan | | | |
 | G1 | Topic choice | owner / manager | N/A — fixed by series plan (Gate GS approved) | | | |
-| 3 | Research dossier | topic-researcher | IN PROGRESS | | | |
-| 4 | Verify claims | fact-checker | | | | |
+| 3 | Research dossier | topic-researcher | DONE-WITH-WARNINGS | output/topic-research/usa-history-ep01-first-peoples/research-dossier.md | snippet-only sources; 22 open questions | 2026-12-11 | | | |
+| 4 | Verify claims | fact-checker | IN PROGRESS | | | |
 | 5 | Chapter architecture | documentary-writer | | | | |
 | 6 | Audience analysis | audience-analyst | | | | |
 | 7 | Hooks | hook-specialist | | | | |
@@ -36,3 +36,4 @@ Statuses: `TODO`, `IN PROGRESS`, `DONE`, `DONE-WITH-WARNINGS`, `REWORK`, `BLOCKE
 ## Log
 - <date> — <event>
 - 2026-12-11 — Started in the main session (scheduled-run sessions could not push: 403). Step 3 delegated.
+- 2026-12-11 — Step 3 DONE-WITH-WARNINGS (all sources snippet-only; Monte Verde re-dated debate 2026; Cahokia 'larger than' comparison dropped). Step 4 delegated.
