@@ -23,7 +23,7 @@ status: IN PROGRESS (autopilot)
 | 9 | Storyboard | storyboard-director | DONE | output/storyboards/usa-history-ep01-first-peoples/storyboard.md | 360 scenes; ~50:20 est. (trim notes for retention); FIND gaps listed | 2026-12-11 |
 | 10 | Visual sourcing | visual-prompt-engineer | IN PROGRESS | | | |
 | 11 | Thumbnails | thumbnail-director | DONE | output/thumbnails/usa-history-ep01-first-peoples/thumbnail-concepts.md | starter A: White Sands footprint '23,000 YEARS?'; series layout spec | 2026-12-11 |
-| 12 | SEO metadata | youtube-seo-specialist | IN PROGRESS | | | |
+| 12 | SEO metadata | youtube-seo-specialist | DONE | output/seo/usa-history-ep01-first-peoples/seo-metadata.md | title 1 "…Ep. 1: The First Peoples" (68 ch) pairs with thumbnail A; timestamps provisional until render; Kokoro AI-voice disclosure for owner to confirm | 2026-12-11 |
 | 13 | Retention audit (+ revision loop) | retention-editor | | | | |
 | 14 | Final QC | quality-controller | | | | |
 | 15 | Production package | untold-manager | | | | |
