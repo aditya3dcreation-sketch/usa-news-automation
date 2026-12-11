@@ -4,7 +4,7 @@ stage: 8 — Script Claim Audit
 agent: fact-checker
 date: 2026-12-11
 inputs: [CLAUDE.md, WORKFLOW.md (Step 8b, Gate G3), templates/script-claim-audit.md, .claude/skills/source-verification/SKILL.md, output/scripts/usa-history-ep01-first-peoples/script-v1.md (incl. writer's notes for Step 8b), output/fact-checks/usa-history-ep01-first-peoples/fact-check-report.md (ledger C-001–C-188, P-01–P-04, Q-01–Q-07), untold-manager delegation brief 2026-12-11, 8 WebSearch queries run 2026-12-11 (Monte Verde ×4, Jackson 1830 ×2, effigy mound, Arlington Springs)]
-status: FINAL
+status: FINAL — v1 audit CHANGES REQUIRED; re-audit of script-v2 (2026-12-11) CLEARED (Gate G3 pass; see final section)
 ---
 # Script Claim Audit — output/scripts/usa-history-ep01-first-peoples/script-v1.md
 
@@ -117,3 +117,76 @@ White Sands framing (L31, L147, L155–L173, L181); land bridge width and floodi
 - [NPS Effigy Moundbuilders](https://nps.gov/efmo/learn/historyculture/effigy-moundbuilders.htm)
 - [SBMNH 2022](https://www.sbnature.org/publications/press-releases/92/sb-museum-of-natural-history-returns-chumash-remains-and-objects)
 - [*Archaeology* 2022](https://archaeology.org/news/2022/05/16/220516-california-chumash-repatriation/)
+
+---
+
+## Re-audit of script-v2 (2026-12-11)
+**Inputs:** output/scripts/usa-history-ep01-first-peoples/script-v2.md (754 lines, including the change log), this audit (R1–R36), and the ledger fact-check-report.md (C-001–C-191; corrected C-144). Line numbers below refer to script-v2.md. No new web research was needed because every fix uses ledger IDs that were already verified.
+
+### Verdict: CLEARED
+
+All 36 required fixes are applied as specified. Thirty-five use the replacement text verbatim. R18 keeps the unchanged middle sentence, as my ellipsis allowed. The single adapted item, the Ch 3 map caption, is supported by the ledger. I found no new untagged factual sentence, no overstatement, no chronology error and no quote drift. Three optional recommendations follow (N5–N7). None of them blocks clearance.
+
+### Fix-by-fix
+| # | v2 line | Applied? | Note |
+|---|---|---|---|
+| R1 | L41 | ✓ Verbatim | [C-029] |
+| R2 | L81 | ✓ Verbatim | [C-058] added |
+| R3 | L77 | ✓ Verbatim | |
+| R4 | L93 | ✓ Verbatim | [C-179] present; the X claim stays inside "In that account" |
+| R5 | L133 | ✓ Verbatim | |
+| R6 | L135 | ✓ Verbatim | [C-006] |
+| R7 | L153 | ✓ Verbatim | See N6 (antecedent of "them") |
+| R8 | L159 | ✓ | [C-023] |
+| R9 | L179 | ✓ Verbatim | "Many", not "most" |
+| R10 | L185 | ✓ | |
+| R11 | L195 | ✓ Verbatim | Consistent with L203 (16,560–15,280) |
+| R12 | L207 | ✓ Verbatim | Matches the debates map (Tankersley & Munson 1992) |
+| R13 | L217 | ✓ | |
+| R14 | L225 | ✓ Optional fix applied | |
+| R15 | L233 | ✓ Verbatim | See the caption check below and N5 |
+| R16 | L235 | ✓ | See N5 |
+| R17 | L259 | ✓ Verbatim | Number of individuals not stated, as C-190 requires |
+| R18 | L263 | ✓ | The middle sentence about a 400 ft sea-level rise [C-005][C-055] was kept. It was in v1 and is supported (C-005). |
+| R19 | L267 | ✓ Verbatim | |
+| R20 | L307, L309 | ✓ Verbatim | Both sentences are now attributed to "that leading estimate" |
+| R21 | L323 | ✓ Verbatim | |
+| R22 | L327 | ✓ Verbatim | No longer presented as evidence for overkill |
+| R23 | L385 | ✓ Verbatim | |
+| R24 | L395 | ✓ Verbatim | |
+| R25 | L413 | ✓ Verbatim | |
+| R26 | L415 | ✓ Verbatim | |
+| R27 | L423 (both sentences) | ✓ Verbatim | Matches the corrected C-144 script wording in the ledger |
+| R28 | L439 | ✓ Verbatim | 1100 BC to AD 1820 is c. 2,920 years, so "nearly three thousand" holds |
+| R29 | L453 | ✓ Verbatim | L457 repeats the C-127 wording. That is consistent, not a conflict. |
+| R30 | L461 | ✓ Verbatim | [C-189] |
+| R31 | L491, L563 | ✓ Verbatim | "Surveyors" no longer appears anywhere |
+| R32 | L555 | ✓ Verbatim | The quote is unchanged and matches Q-05. The on-screen card (L553) names the "Second Annual Message", which matches the source title. |
+| R33 | L573 | ✓ Verbatim | |
+| R34 | L531, L549 | ✓ | [C-156] and [C-158] |
+| R35 | L363 | ✓ | The on-screen text now reads "about 8,500 years ago" only. No BC dates appear before L407–L409. |
+| R36 | L595 | ✓ Verbatim | |
+
+### Adapted Ch 3 caption (L231): "People in Florida, Texas, Oregon and Idaho by a little over 14,000 years ago"
+**Supported.** Each state has a B-or-better site dated at or above 14,300:
+- Florida: Page-Ladson, c. 14,550 [C-038, A]
+- Texas: Friedkin, as much as 15,500 [C-036 A, C-037 B]
+- Oregon: Paisley Caves, c. 14,300 [C-041 B, with C-043 B for the 2020 confirmation]
+- Idaho: Cooper's Ferry, from 16,560–15,280 [C-033 B]
+
+Paisley's 14,300 is the youngest of the four, and "a little over 14,000" covers it. The caption repeats the tagged narration at L233 word for word, so it adds no new claim. It also correctly leaves out Gault and Meadowcroft, which are C claims. This replaces the v1 caption "across the continent by about 14,500", which would have been an overstatement. The change is approved.
+
+### Spot-check for new problems
+- **Untagged sentences:** the remaining untagged lines are orientation, transition and rhetorical lines: L47 ("Who were these people…"), L63 (promise lines), L89, L97, L99, L183 (second sentence, an inference framed by "would"), L203 ("That argument will matter…"), L465 (N3 transitional line, accepted as written), L497, L529 (second sentence), L577 ("That is how the method works…") and L579 ("in this film's reading"). None of them is a checkable new fact. ✓
+- **New claims:** none. Every ID cited in v2 exists in the ledger, and none of them is UNVERIFIED or on the excluded list. ✓
+- **Grades:** C claims stay framed as debates: White Sands, Gault, Meadowcroft, Monte Verde, the routes, overkill, Serpent Mound, Hopewell exchange, the Hopewell decline, maize spread, Puerto Rico and Poverty Point's social organization. The X claims C-179, C-180, C-181 and C-186 appear only as corrections. ✓
+- **Chronology:** the order within Ch 3 is now consistent with ledger §chronology rows 5–7. The dating convention holds, with the switch made only at L405–L409. ✓
+- **Quotes:** Q-01, Q-03, Q-05, Q-06 and Q-07 are unchanged from v1 and verbatim. ✓
+
+### Recommended, not blocking (may be applied without re-audit)
+- **N5 (L233, L235):** The Texas date comes from C-037, not C-036. Add the tag so it traces fully: **"…Florida, Texas, Oregon and Idaho. [C-033][C-036][C-037][C-038][C-041]"** and **"…which way did they come? [C-033][C-036][C-037][C-038][C-053]"**. This omission was in my own R15/R16 text. The facts are correct as written.
+- **N6 (L153):** "them" has no clear antecedent, because the previous sentence is about seeds, pollen and mud. Suggested: **"Here, layer upon layer of lakebed mud preserved the footprints. [C-024]"**
+- **N7 (script header, L12):** The word count says ≈ 7,070, but the validator count is **6,666**. At 150 wpm, 6,666 words is about 44:25 of narration. That is still inside the 40–50 minute band (CLAUDE.md §1), but the header figures and the v1 timestamps overstate the runtime. This is a production note, not an accuracy issue.
+- **N1–N4** from the v1 audit remain optional.
+
+**Ledger edits this re-audit:** none. Counts are unchanged: A 39 · B 103 · C 30 · D 2 · X 9 · UNVERIFIED 8 · total 191.
