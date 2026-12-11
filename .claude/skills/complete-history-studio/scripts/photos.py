@@ -24,7 +24,7 @@ def fetch(url, tries=8):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=40, context=_ctx()) as r: return r.read()
         except urllib.error.HTTPError as e:
-            if e.code in (429, 503) and k < tries - 1: print('  Commons is busy, waiting...', flush=True); time.sleep(15 + 15 * k); continue
+            if e.code in (429, 503) and k < tries - 1: print('  Commons is busy, waiting...', flush=True); time.sleep(30 + 30 * k); continue
             raise
 
 
@@ -38,7 +38,7 @@ def info(params):
     for p in (d.get('query', {}).get('pages', {}) or {}).values():
         ii = (p.get('imageinfo') or [{}])[0]; md = ii.get('extmetadata', {})
         lic = clean(md.get('LicenseShortName', {}).get('value')); art = clean(md.get('Artist', {}).get('value'))
-        out.append(dict(title=p['title'], url=ii.get('thumburl') or ii.get('url'), page=ii.get('descriptionurl'), licence=lic, author=art,
+        out.append(dict(title=p['title'], url=(ii.get('thumburl') or ii.get('url') or '').replace('//thumb.wikimedia.org/', '//upload.wikimedia.org/'), page=ii.get('descriptionurl'), licence=lic, author=art,
                         ok=bool(OK.search(lic)) and 'non-free' not in lic.lower() and 'fair use' not in lic.lower()))
     return out
 
