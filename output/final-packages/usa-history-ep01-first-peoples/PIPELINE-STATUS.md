@@ -16,7 +16,7 @@ status: IN PROGRESS (autopilot)
 | 3 | Research dossier | topic-researcher | DONE-WITH-WARNINGS | output/topic-research/usa-history-ep01-first-peoples/research-dossier.md | snippet-only sources; 22 open questions | 2026-12-11 |
 | 4 | Verify claims | fact-checker | DONE | output/fact-checks/usa-history-ep01-first-peoples/fact-check-report.md | G2 VIABLE WITH CONDITIONS; 188 claims (A39 B100 C30 D2 X9 U8) | 2026-12-11 |
 | 5 | Chapter architecture | documentary-writer | IN PROGRESS | | | |
-| 6 | Audience analysis | audience-analyst | IN PROGRESS | | | |
+| 6 | Audience analysis | audience-analyst | DONE | output/scripts/usa-history-ep01-first-peoples/audience-analysis.md | 12 curiosity gaps; risks Ch4 + Archaic slump | 2026-12-11 |
 | 7 | Hooks | hook-specialist | | | | |
 | 8 | Script | documentary-writer | | | | |
 | 8b | Script claim audit | fact-checker | | | | |
