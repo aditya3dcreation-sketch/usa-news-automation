@@ -17,8 +17,8 @@ status: IN PROGRESS (autopilot)
 | 4 | Verify claims | fact-checker | DONE | output/fact-checks/usa-history-ep01-first-peoples/fact-check-report.md | G2 VIABLE WITH CONDITIONS; 188 claims (A39 B100 C30 D2 X9 U8) | 2026-12-11 |
 | 5 | Chapter architecture | documentary-writer | DONE | output/scripts/usa-history-ep01-first-peoples/story-architecture.md | 11 chapters + legacy, planned 47:48 (agent hit usage limit after writing; file checked complete) | 2026-12-11 |
 | 6 | Audience analysis | audience-analyst | DONE | output/scripts/usa-history-ep01-first-peoples/audience-analysis.md | 12 curiosity gaps; risks Ch4 + Archaic slump | 2026-12-11 |
-| 7 | Hooks | hook-specialist | IN PROGRESS | | | |
-| 8 | Script | documentary-writer | | | | |
+| 7 | Hooks | hook-specialist | DONE | output/scripts/usa-history-ep01-first-peoples/hooks.md | Hook A (The Artifact) recommended; series intro draft 129 words | 2026-12-11 |
+| 8 | Script | documentary-writer | IN PROGRESS | | | |
 | 8b | Script claim audit | fact-checker | | | | |
 | 9 | Storyboard | storyboard-director | | | | |
 | 10 | Visual prompts | visual-prompt-engineer | | | | |
@@ -39,3 +39,4 @@ Statuses: `TODO`, `IN PROGRESS`, `DONE`, `DONE-WITH-WARNINGS`, `REWORK`, `BLOCKE
 - 2026-12-11 — Step 3 DONE-WITH-WARNINGS (all sources snippet-only; Monte Verde re-dated debate 2026; Cahokia 'larger than' comparison dropped). Step 4 delegated.
 - 2026-12-11 — Step 4 DONE. Gate G2: VIABLE WITH CONDITIONS; core premise A/B, White Sands opening framed as debate (C). Manager (autopilot) proceeds; no owner sign-off needed. Steps 5 ∥ 6 delegated.
 - 2026-12-11 — Steps 5 ∥ 6 DONE (usage limit paused the run 12:01–15:38 UTC). Step 7 delegated.
+- 2026-12-11 — Step 7 DONE: manager picks Hook A (The Artifact). Step 8 delegated.
