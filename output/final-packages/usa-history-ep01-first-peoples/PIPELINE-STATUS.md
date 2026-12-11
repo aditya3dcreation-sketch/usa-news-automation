@@ -22,7 +22,7 @@ status: IN PROGRESS (autopilot)
 | 8b | Script claim audit | fact-checker | DONE | output/fact-checks/usa-history-ep01-first-peoples/script-claim-audit.md | G3 CLEARED on script-v2 (loop 1: 36 fixes); optional N5–N7 deferred to the Step 13 revision | 2026-12-11 |
 | 9 | Storyboard | storyboard-director | DONE | output/storyboards/usa-history-ep01-first-peoples/storyboard.md | 360 scenes; ~50:20 est. (trim notes for retention); FIND gaps listed | 2026-12-11 |
 | 10 | Visual sourcing | visual-prompt-engineer | IN PROGRESS | | | |
-| 11 | Thumbnails | thumbnail-director | IN PROGRESS | | | |
+| 11 | Thumbnails | thumbnail-director | DONE | output/thumbnails/usa-history-ep01-first-peoples/thumbnail-concepts.md | starter A: White Sands footprint '23,000 YEARS?'; series layout spec | 2026-12-11 |
 | 12 | SEO metadata | youtube-seo-specialist | IN PROGRESS | | | |
 | 13 | Retention audit (+ revision loop) | retention-editor | | | | |
 | 14 | Final QC | quality-controller | | | | |
