@@ -13,7 +13,7 @@ status: IN PROGRESS (autopilot)
 | 1 | Discover topics | topic-researcher | SKIPPED — series plan | | | |
 | 2 | Score & rank | topic-strategist | SKIPPED — series plan | | | |
 | G1 | Topic choice | owner / manager | N/A — fixed by series plan (Gate GS approved) | | | |
-| 3 | Research dossier | topic-researcher | DONE-WITH-WARNINGS | output/topic-research/usa-history-ep01-first-peoples/research-dossier.md | snippet-only sources; 22 open questions | 2026-12-11 | | | |
+| 3 | Research dossier | topic-researcher | DONE-WITH-WARNINGS | output/topic-research/usa-history-ep01-first-peoples/research-dossier.md | snippet-only sources; 22 open questions | 2026-12-11 |
 | 4 | Verify claims | fact-checker | IN PROGRESS | | | |
 | 5 | Chapter architecture | documentary-writer | | | | |
 | 6 | Audience analysis | audience-analyst | | | | |
