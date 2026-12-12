@@ -15,6 +15,10 @@
   3. UPLOAD.md: include a suggested pinned comment ("Tomorrow: <topic>. Follow so you don't miss it.").
 - Do not add follow text on top of the top-right watermark area.
 
+## Upload text is always English
+- YouTube / Instagram title, description, tags, hashtags and pinned comment are ALWAYS written in English, and when delivering a Short
+  the full text is pasted in chat in English, ready to copy (never a Hinglish summary of it). Chat explanations may stay Hinglish.
+
 ## Brand assets (`branding/`)
 - Avatar `rpm_pixels_avatar_800.png`, banner `rpm_pixels_banner_2560x1440.png`, wide logo `rpm_pixels_logo_wide_1600.png`.
 - Regenerate with `python3 branding/make_logo.py` (run from `branding/`).
