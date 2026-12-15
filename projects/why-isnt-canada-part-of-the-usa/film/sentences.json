@@ -1,0 +1,776 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 10.091,
+  "text": "On the last night of 1775, in a blinding snowstorm, American soldiers climbed toward the walls of Quebec City."
+ },
+ {
+  "i": 1,
+  "start": 10.541,
+  "end": 14.871,
+  "text": "They had marched hundreds of miles, through forests and frozen rivers."
+ },
+ {
+  "i": 2,
+  "start": 15.111,
+  "end": 16.733,
+  "text": "Their plan was simple."
+ },
+ {
+  "i": 3,
+  "start": 16.973,
+  "end": 21.389,
+  "text": "Take Quebec, and Canada would become the fourteenth American colony."
+ },
+ {
+  "i": 4,
+  "start": 21.839,
+  "end": 24.121,
+  "text": "By morning, their general was dead."
+ },
+ {
+  "i": 5,
+  "start": 24.361,
+  "end": 26.452,
+  "text": "Hundreds of his men were prisoners."
+ },
+ {
+  "i": 6,
+  "start": 26.692,
+  "end": 30.98,
+  "text": "And the dream of an American Canada was bleeding into the snow."
+ },
+ {
+  "i": 7,
+  "start": 31.43,
+  "end": 34.203,
+  "text": "It would not be the last time America tried."
+ },
+ {
+  "i": 8,
+  "start": 34.443,
+  "end": 37.131,
+  "text": "And it would not be the last time it failed."
+ },
+ {
+  "i": 9,
+  "start": 37.581,
+  "end": 48.291,
+  "text": "So why is the biggest country next door, one that shares a language, a continent, and the longest land border on Earth, not part of the United States?"
+ },
+ {
+  "i": 10,
+  "start": 48.611,
+  "end": 56.269,
+  "text": "The answer is two invasions, one religious law, tens of thousands of refugees, and a secret war plan."
+ },
+ {
+  "i": 11,
+  "start": 58.709,
+  "end": 64.789,
+  "text": "In 1775, the thirteen colonies rebelled against Britain."
+ },
+ {
+  "i": 12,
+  "start": 65.209,
+  "end": 69.455,
+  "text": "But Britain had more colonies in North America than those thirteen."
+ },
+ {
+  "i": 13,
+  "start": 69.875,
+  "end": 75.635,
+  "text": "To the north lay the Province of Quebec, won from France only twelve years earlier."
+ },
+ {
+  "i": 14,
+  "start": 76.485,
+  "end": 79.066,
+  "text": "The rebels assumed Quebec would join them."
+ },
+ {
+  "i": 15,
+  "start": 79.486,
+  "end": 80.745,
+  "text": "Why wouldn't it?"
+ },
+ {
+  "i": 16,
+  "start": 81.245,
+  "end": 85.661,
+  "text": "It was ruled by the same king, and taxed by the same Parliament."
+ },
+ {
+  "i": 17,
+  "start": 86.511,
+  "end": 93.977,
+  "text": "Congress was so sure that, when it later wrote the Articles of Confederation, it put in a special clause."
+ },
+ {
+  "i": 18,
+  "start": 94.397,
+  "end": 95.955,
+  "text": "Article Eleven."
+ },
+ {
+  "i": 19,
+  "start": 96.375,
+  "end": 101.217,
+  "text": "Canada could join the United States any time it wanted, automatically."
+ },
+ {
+  "i": 20,
+  "start": 101.637,
+  "end": 105.477,
+  "text": "Any other colony would need the approval of nine states."
+ },
+ {
+  "i": 21,
+  "start": 106.327,
+  "end": 108.226,
+  "text": "There was just one problem."
+ },
+ {
+  "i": 22,
+  "start": 108.646,
+  "end": 110.779,
+  "text": "Nobody had asked the Canadians."
+ },
+ {
+  "i": 23,
+  "start": 113.399,
+  "end": 116.663,
+  "text": "Most people in Quebec were French-speaking Catholics."
+ },
+ {
+  "i": 24,
+  "start": 117.083,
+  "end": 122.651,
+  "text": "And in 1774, Britain had done something very clever."
+ },
+ {
+  "i": 25,
+  "start": 123.071,
+  "end": 124.991,
+  "text": "It passed the Quebec Act."
+ },
+ {
+  "i": 26,
+  "start": 125.841,
+  "end": 130.065,
+  "text": "It let them keep their Catholic faith, and their French civil law."
+ },
+ {
+  "i": 27,
+  "start": 130.485,
+  "end": 135.84,
+  "text": "In the British Empire of the seventeen hundreds, that was an extraordinary deal."
+ },
+ {
+  "i": 28,
+  "start": 136.69,
+  "end": 139.058,
+  "text": "And the American colonists hated it."
+ },
+ {
+  "i": 29,
+  "start": 139.478,
+  "end": 155.713,
+  "text": "The same Congress that now wanted Quebec to join it had, only months earlier, told the people of Britain that the Catholic religion had spread \"impiety, bigotry, persecution, murder and rebellion\" through every part of the world."
+ },
+ {
+  "i": 30,
+  "start": 156.563,
+  "end": 158.76,
+  "text": "The people of Quebec had read that."
+ },
+ {
+  "i": 31,
+  "start": 159.18,
+  "end": 171.447,
+  "text": "So when the Americans came knocking, asking them to trade a British deal that protected their faith for an American one written by people who attacked it, most of them simply stayed home."
+ },
+ {
+  "i": 32,
+  "start": 174.067,
+  "end": 177.203,
+  "text": "Congress decided to take Canada by force."
+ },
+ {
+  "i": 33,
+  "start": 178.053,
+  "end": 180.015,
+  "text": "Two armies marched north."
+ },
+ {
+  "i": 34,
+  "start": 180.435,
+  "end": 188.627,
+  "text": "Richard Montgomery came up Lake Champlain, and captured Montreal in November 1775."
+ },
+ {
+  "i": 35,
+  "start": 189.047,
+  "end": 196.258,
+  "text": "Benedict Arnold, yes, that Benedict Arnold, led about a thousand men through the wilderness of Maine."
+ },
+ {
+  "i": 36,
+  "start": 196.678,
+  "end": 200.689,
+  "text": "Many died, or turned back on the way, from hunger and cold."
+ },
+ {
+  "i": 37,
+  "start": 201.539,
+  "end": 204.589,
+  "text": "The two forces met outside Quebec City."
+ },
+ {
+  "i": 38,
+  "start": 205.009,
+  "end": 209.98,
+  "text": "They had to attack before the soldiers' enlistments ran out on New Year's Day."
+ },
+ {
+  "i": 39,
+  "start": 210.4,
+  "end": 214.837,
+  "text": "So on the night of December 31st, in a snowstorm, they went in."
+ },
+ {
+  "i": 40,
+  "start": 215.687,
+  "end": 218.589,
+  "text": "Montgomery was killed almost immediately."
+ },
+ {
+  "i": 41,
+  "start": 219.009,
+  "end": 221.057,
+  "text": "Arnold was shot in the leg."
+ },
+ {
+  "i": 42,
+  "start": 221.477,
+  "end": 226.383,
+  "text": "Daniel Morgan fought his way into the lower town, and then was surrounded."
+ },
+ {
+  "i": 43,
+  "start": 226.803,
+  "end": 229.662,
+  "text": "Around four hundred Americans were captured."
+ },
+ {
+  "i": 44,
+  "start": 230.512,
+  "end": 235.717,
+  "text": "The survivors kept up a siege through the winter, while smallpox swept their camp."
+ },
+ {
+  "i": 45,
+  "start": 236.137,
+  "end": 241.556,
+  "text": "Congress even sent Benjamin Franklin to Montreal to win over the locals."
+ },
+ {
+  "i": 46,
+  "start": 241.976,
+  "end": 243.299,
+  "text": "It didn't work."
+ },
+ {
+  "i": 47,
+  "start": 244.149,
+  "end": 253.621,
+  "text": "In May 1776, British ships sailed up the Saint Lawrence with reinforcements, and the Americans fled south."
+ },
+ {
+  "i": 48,
+  "start": 254.041,
+  "end": 255.939,
+  "text": "Canada would stay British."
+ },
+ {
+  "i": 49,
+  "start": 258.559,
+  "end": 260.202,
+  "text": "The Revolution was won."
+ },
+ {
+  "i": 50,
+  "start": 260.622,
+  "end": 267.47,
+  "text": "During the peace talks, Benjamin Franklin even suggested that Britain simply hand Canada over."
+ },
+ {
+  "i": 51,
+  "start": 267.89,
+  "end": 269.234,
+  "text": "Britain said no."
+ },
+ {
+  "i": 52,
+  "start": 270.084,
+  "end": 273.625,
+  "text": "But something else happened that would shape Canada forever."
+ },
+ {
+  "i": 53,
+  "start": 274.475,
+  "end": 277.633,
+  "text": "Not every American had wanted independence."
+ },
+ {
+  "i": 54,
+  "start": 278.053,
+  "end": 286.33,
+  "text": "Tens of thousands of Loyalists, people who had stayed loyal to the king, were now unwelcome in the new United States."
+ },
+ {
+  "i": 55,
+  "start": 286.75,
+  "end": 289.161,
+  "text": "Many had lost their homes and land."
+ },
+ {
+  "i": 56,
+  "start": 289.581,
+  "end": 290.903,
+  "text": "They went north."
+ },
+ {
+  "i": 57,
+  "start": 291.753,
+  "end": 300.799,
+  "text": "So many arrived in Nova Scotia that in 1784, Britain carved out a whole new colony for them."
+ },
+ {
+  "i": 58,
+  "start": 301.219,
+  "end": 302.499,
+  "text": "New Brunswick."
+ },
+ {
+  "i": 59,
+  "start": 302.919,
+  "end": 312.753,
+  "text": "Others settled along the Great Lakes, and in 1791 that region became Upper Canada, the future Ontario."
+ },
+ {
+  "i": 60,
+  "start": 313.603,
+  "end": 315.395,
+  "text": "Think about what that means."
+ },
+ {
+  "i": 61,
+  "start": 315.815,
+  "end": 323.943,
+  "text": "English-speaking Canada was founded, in large part, by people who had just lost a war against the United States."
+ },
+ {
+  "i": 62,
+  "start": 324.363,
+  "end": 327.883,
+  "text": "For them, staying out of America wasn't an accident."
+ },
+ {
+  "i": 63,
+  "start": 328.303,
+  "end": 330.01,
+  "text": "It was the whole point."
+ },
+ {
+  "i": 64,
+  "start": 332.63,
+  "end": 339.222,
+  "text": "In June 1812, the United States declared war on Britain again."
+ },
+ {
+  "i": 65,
+  "start": 339.642,
+  "end": 341.391,
+  "text": "The reasons were at sea."
+ },
+ {
+  "i": 66,
+  "start": 341.811,
+  "end": 346.739,
+  "text": "British ships were seizing American sailors, and blocking American trade."
+ },
+ {
+  "i": 67,
+  "start": 347.159,
+  "end": 349.933,
+  "text": "But Britain itself was across an ocean."
+ },
+ {
+  "i": 68,
+  "start": 350.353,
+  "end": 352.529,
+  "text": "Canada was right next door."
+ },
+ {
+  "i": 69,
+  "start": 353.379,
+  "end": 360.163,
+  "text": "Thomas Jefferson wrote that taking Canada, as far as Quebec, would be \"a mere matter of marching.\""
+ },
+ {
+  "i": 70,
+  "start": 361.013,
+  "end": 362.293,
+  "text": "It was not."
+ },
+ {
+  "i": 71,
+  "start": 363.143,
+  "end": 370.161,
+  "text": "In July 1812, General William Hull marched into Canada from Detroit."
+ },
+ {
+  "i": 72,
+  "start": 370.581,
+  "end": 382.891,
+  "text": "Then he lost his nerve, marched back, and in August surrendered Detroit and his whole army to the British general Isaac Brock and the Shawnee leader Tecumseh, almost without a fight."
+ },
+ {
+  "i": 73,
+  "start": 383.741,
+  "end": 387.175,
+  "text": "In October, at Queenston Heights, Brock was killed."
+ },
+ {
+  "i": 74,
+  "start": 387.595,
+  "end": 389.963,
+  "text": "But the American attack still failed."
+ },
+ {
+  "i": 75,
+  "start": 390.383,
+  "end": 395.482,
+  "text": "Many New York militiamen refused to cross the river into Canada at all."
+ },
+ {
+  "i": 76,
+  "start": 396.332,
+  "end": 398.444,
+  "text": "The Americans did win battles."
+ },
+ {
+  "i": 77,
+  "start": 398.864,
+  "end": 406.032,
+  "text": "In 1813, they burned the government buildings at York, today's Toronto."
+ },
+ {
+  "i": 78,
+  "start": 406.452,
+  "end": 410.143,
+  "text": "Oliver Hazard Perry won the Battle of Lake Erie."
+ },
+ {
+  "i": 79,
+  "start": 410.563,
+  "end": 413.955,
+  "text": "And at the Battle of the Thames, Tecumseh was killed."
+ },
+ {
+  "i": 80,
+  "start": 414.805,
+  "end": 418.453,
+  "text": "But every time they pushed into Canada, they were pushed back."
+ },
+ {
+  "i": 81,
+  "start": 418.873,
+  "end": 427.043,
+  "text": "And in 1814, British troops marched into Washington, and burned the Capitol and the White House."
+ },
+ {
+  "i": 82,
+  "start": 427.463,
+  "end": 429.767,
+  "text": "Many saw it as payback for York."
+ },
+ {
+  "i": 83,
+  "start": 432.387,
+  "end": 439.15,
+  "text": "On Christmas Eve, 1814, the two sides signed the Treaty of Ghent."
+ },
+ {
+  "i": 84,
+  "start": 439.57,
+  "end": 443.026,
+  "text": "And the remarkable thing about it is what it didn't do."
+ },
+ {
+  "i": 85,
+  "start": 443.446,
+  "end": 445.217,
+  "text": "Not one border changed."
+ },
+ {
+  "i": 86,
+  "start": 445.637,
+  "end": 449.455,
+  "text": "Everything went back to exactly where it was before the war."
+ },
+ {
+  "i": 87,
+  "start": 450.305,
+  "end": 451.543,
+  "text": "So who won?"
+ },
+ {
+  "i": 88,
+  "start": 452.043,
+  "end": 455.52,
+  "text": "In America, the war became a story of survival."
+ },
+ {
+  "i": 89,
+  "start": 455.94,
+  "end": 460.74,
+  "text": "The Star-Spangled Banner, and Andrew Jackson's victory at New Orleans."
+ },
+ {
+  "i": 90,
+  "start": 461.16,
+  "end": 464.083,
+  "text": "In Canada, it became a founding story."
+ },
+ {
+  "i": 91,
+  "start": 464.503,
+  "end": 474.359,
+  "text": "Brock, Tecumseh, and Laura Secord, a farmer's wife who walked some twenty miles to warn the British of an American attack, became heroes."
+ },
+ {
+  "i": 92,
+  "start": 475.209,
+  "end": 480.243,
+  "text": "The War of 1812 didn't make Canada American."
+ },
+ {
+  "i": 93,
+  "start": 480.663,
+  "end": 483.181,
+  "text": "It made Canadians feel Canadian."
+ },
+ {
+  "i": 94,
+  "start": 485.801,
+  "end": 488.851,
+  "text": "America never fully let the idea go."
+ },
+ {
+  "i": 95,
+  "start": 489.701,
+  "end": 500.133,
+  "text": "In the 1840s, Americans argued over the Oregon border with the slogan \"Fifty-four forty or fight!\" They didn't fight."
+ },
+ {
+  "i": 96,
+  "start": 500.553,
+  "end": 511.412,
+  "text": "The Oregon Treaty of 1846 split the land along the forty-ninth parallel, the border that still runs across the West today."
+ },
+ {
+  "i": 97,
+  "start": 512.262,
+  "end": 517.937,
+  "text": "After the Civil War, the United States had one of the largest armies in the world."
+ },
+ {
+  "i": 98,
+  "start": 518.357,
+  "end": 532.095,
+  "text": "Irish-American veterans, the Fenians, even raided Canada between 1866 and 1871, hoping to pressure Britain over Ireland."
+ },
+ {
+  "i": 99,
+  "start": 532.945,
+  "end": 542.609,
+  "text": "Partly out of that fear, in 1867, three colonies of British North America united into a new country."
+ },
+ {
+  "i": 100,
+  "start": 543.029,
+  "end": 544.885,
+  "text": "The Dominion of Canada."
+ },
+ {
+  "i": 101,
+  "start": 545.305,
+  "end": 548.868,
+  "text": "That same year, America bought Alaska from Russia."
+ },
+ {
+  "i": 102,
+  "start": 549.288,
+  "end": 552.744,
+  "text": "Now the United States lay on two sides of Canada."
+ },
+ {
+  "i": 103,
+  "start": 555.364,
+  "end": 558.18,
+  "text": "And then came the strangest chapter of all."
+ },
+ {
+  "i": 104,
+  "start": 559.03,
+  "end": 564.854,
+  "text": "In 1930, the US military approved a plan for a war with Britain."
+ },
+ {
+  "i": 105,
+  "start": 565.274,
+  "end": 567.557,
+  "text": "Its code name was War Plan Red."
+ },
+ {
+  "i": 106,
+  "start": 567.977,
+  "end": 570.302,
+  "text": "And step one was to invade Canada."
+ },
+ {
+  "i": 107,
+  "start": 570.722,
+  "end": 572.151,
+  "text": "Seize Halifax."
+ },
+ {
+  "i": 108,
+  "start": 572.571,
+  "end": 574.15,
+  "text": "Take the Great Lakes."
+ },
+ {
+  "i": 109,
+  "start": 574.57,
+  "end": 576.725,
+  "text": "Cut Canada off from the Empire."
+ },
+ {
+  "i": 110,
+  "start": 577.575,
+  "end": 579.772,
+  "text": "But Canada had got there first."
+ },
+ {
+  "i": 111,
+  "start": 580.192,
+  "end": 588.533,
+  "text": "In 1921, a Canadian officer named James \"Buster\" Brown had written Defence Scheme Number One."
+ },
+ {
+  "i": 112,
+  "start": 588.953,
+  "end": 602.287,
+  "text": "A plan for Canada to strike first, sending flying columns into the United States to take cities like Seattle, Spokane and Albany, then retreat, and blow up the bridges behind them."
+ },
+ {
+  "i": 113,
+  "start": 603.137,
+  "end": 605.249,
+  "text": "Neither plan was ever used."
+ },
+ {
+  "i": 114,
+  "start": 605.669,
+  "end": 610.575,
+  "text": "Within a decade, the two countries were allies in the Second World War."
+ },
+ {
+  "i": 115,
+  "start": 613.195,
+  "end": 616.054,
+  "text": "So why isn't Canada part of the USA?"
+ },
+ {
+  "i": 116,
+  "start": 616.904,
+  "end": 624.819,
+  "text": "Because in 1774, Britain gave French Canadians a better deal than America offered."
+ },
+ {
+  "i": 117,
+  "start": 625.669,
+  "end": 631.386,
+  "text": "Because the people who built English Canada were refugees from the American Revolution."
+ },
+ {
+  "i": 118,
+  "start": 632.236,
+  "end": 639.383,
+  "text": "Because two American invasions failed, and every failure gave Canadians another reason to be Canadian."
+ },
+ {
+  "i": 119,
+  "start": 640.233,
+  "end": 649.278,
+  "text": "And because, in 1867, Canada became a country of its own, with its own reasons to stay one."
+ },
+ {
+  "i": 120,
+  "start": 650.128,
+  "end": 652.795,
+  "text": "The idea has never quite gone away."
+ },
+ {
+  "i": 121,
+  "start": 653.215,
+  "end": 661.919,
+  "text": "As recently as 2025, the American president repeatedly said Canada should become the fifty-first state."
+ },
+ {
+  "i": 122,
+  "start": 662.339,
+  "end": 664.451,
+  "text": "Canada's leaders rejected it."
+ },
+ {
+  "i": 123,
+  "start": 665.301,
+  "end": 669.93,
+  "text": "Today the two countries share the longest international border on Earth."
+ },
+ {
+  "i": 124,
+  "start": 670.35,
+  "end": 673.401,
+  "text": "About five thousand, five hundred miles."
+ },
+ {
+  "i": 125,
+  "start": 673.821,
+  "end": 676.935,
+  "text": "It's the border America tried to erase, twice."
+ },
+ {
+  "i": 126,
+  "start": 677.355,
+  "end": 683.457,
+  "text": "And the reason it is still there is a story of how a nation can be born out of saying no."
+ },
+ {
+  "i": 127,
+  "start": 684.307,
+  "end": 688.829,
+  "text": "Should Canada have joined in 1775?"
+ },
+ {
+  "i": 128,
+  "start": 689.329,
+  "end": 690.908,
+  "text": "Tell me in the comments."
+ }
+]
