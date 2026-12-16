@@ -1,5 +1,35 @@
 # Long content audit — The Untold Ledger (16 Dec 2026)
 
+## UPDATE: YouTube Studio data (Gupta + Napoleon) changes the diagnosis
+
+| | Gupta (68:36) | Napoleon (~52 min) |
+|---|---|---|
+| Thumbnail impressions | **2.4K** | 415 |
+| Thumbnail CTR | **1.6%** | **1.2%** |
+| Views | 143 | 12 |
+| Average view duration | **19:28 (28.4%)** | **13:09** |
+| Watch time | 18.9 h | — |
+| Still watching at 0:30 | 61% ("typical", says YouTube) | not enough data |
+| Traffic | Browse 62.9%, Suggested 23.8%, Search 9.8% | Suggested 41.7%, Browse 33.3%, Search 25% |
+| Suggested next to | Indian spirituality, Nephilim, Appalachia… | Bananas, 49ers, Star Wars, sprinters… |
+
+**What this proves:**
+1. **YouTube *did* show the videos.** Gupta got 2,400 impressions, mostly on the home feed. So "nobody can find them" (Mistake 1 below) was only half right.
+2. **People saw the thumbnail and didn't click.** 1.6% and 1.2% are at the bottom of YouTube's "half of channels are 2–10%" range. After the first ~3 days impressions flattened, because YouTube tested the video, saw low CTR, and stopped pushing it. **Packaging (thumbnail + title) is problem #1.**
+3. **The content itself holds people.** Whoever stayed past the intro watched about 19 minutes of Gupta, and the retention line stays almost flat from ~2 min to the end (≈35% → ≈25%). The script and story are not the problem. **Mistake 3 (too long) is mostly wrong.** Long is fine once people click.
+4. **The first ~2 minutes lose about 60% of viewers** (100% → ~40%). The second fix is the opening.
+5. **YouTube doesn't know who the channel is for.** It suggested Napoleon next to bananas, NFL and Star Wars videos. That is the niche problem (Mistake 2) showing up in the data.
+6. Gupta's 50% likes = 1 like + 1 dislike. Too small to read anything into.
+
+**Revised priority:**
+1. Thumbnail + title (CTR). Use Studio's **Test & Compare** to A/B test up to 3 thumbnails on Gupta, Byzantine and Napoleon.
+2. First 2 minutes: show the promised payoff within 30 seconds, no slow logo or title cards, and cut whatever sits between 0:30 and 2:00.
+3. One niche, so YouTube learns who to show the videos to.
+4. Length: 25–40 min is fine. Don't cut it short at the cost of the story.
+
+---
+
+
 Data: Uplika (views, likes, comments) + video descriptions. Length is read from the last chapter timestamp, so it is approximate.
 Not available through Uplika: impressions, CTR, average view duration, traffic sources. Check those in YouTube Studio (section 4).
 
