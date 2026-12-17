@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -28,13 +29,23 @@ def build_kit(project: Path, kit: dict, plan: dict, duration: float) -> dict:
     art_line = "; ".join(f"{c['artist_and_date'] or c['artist']}, {c['line']} ({c['license']})" for c in art)
     desc = [kit["hook"], "", "Chapters"]
     desc += [f"{_timestamp_yt(t)} {label}" for t, label in _chapters(kit, chapters)]
-    desc += ["", f"Art (via Wikimedia Commons): {art_line}." if art else "", BORDERS_LINE, kit["sources_line"]]
+    desc += ["", kit["sources_line"], BORDERS_LINE, f"Art (via Wikimedia Commons): {art_line}." if art else ""]
+    tags_line = " ".join(kit.get("hashtags", [])[:3])
+    if tags_line:
+        desc += ["", tags_line]
     description = "\n".join(x for x in desc if x is not None).replace("<", "(").replace(">", ")")
-    pinned = ""
-    if len(description.encode()) > 5000:
-        pinned = "Art credits (Wikimedia Commons):\n" + "\n".join(
-            f"- {c['artist_and_date'] or c['artist']}, {c['line']} ({c['license']}) {c['page_url']}" for c in art)
-        description = description.replace(f"Art (via Wikimedia Commons): {art_line}.", "Art credits: see the pinned comment.")
+    if art:
+        # Channel rule: credits stay at the end of the description, in compact form.
+        def who(c):
+            a = re.sub(r"<[^>]+>", "", c["artist_and_date"] or c["artist"] or "").strip()
+            return "" if (" · " in c["line"] or not a or "ublic domain" in a or a.startswith("Photo:")) else f" ({a})"
+        free = sorted({c["line"] + who(c) for c in art if c["license"] in ("Public domain", "CC0")})
+        lic = [f"{c['line'].split(' · ')[0]} ({re.sub(r'<[^>]+>', '', c['artist']).strip()}, {c['license']})" for c in art
+               if c["license"] not in ("Public domain", "CC0", "own work")]
+        compact = "Art (Wikimedia Commons). Public domain: " + "; ".join(free) + ". Licensed: " + "; ".join(lic) + "."
+        description = description.replace(f"Art (via Wikimedia Commons): {art_line}.", compact)
+    # Channel rule: the pinned comment is a question to the viewer, not credits.
+    pinned = kit.get("pinned_question", "")
 
     md = [f"# Upload kit: {kit['titles'][0]}", "", "## Titles"]
     md += [f"{i}. {t}" for i, t in enumerate(kit["titles"][:3], 1)]

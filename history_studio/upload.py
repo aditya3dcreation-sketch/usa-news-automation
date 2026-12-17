@@ -92,6 +92,6 @@ def upload(cfg: Config, project: Path, publish_at: str | None = None, log=print)
         ).execute()
         log("Captions uploaded")
     if meta.get("pinned_comment"):
-        log("Note: post pinned_comment.txt as a comment and pin it (the description was too long for all credits).")
+        log("Note: post pinned_comment.txt (a question for viewers) as a comment and pin it.")
     (project / "upload.json").write_text(json.dumps({"video_id": video_id, "publish_at": publish_at}, indent=2))
     return video_id
