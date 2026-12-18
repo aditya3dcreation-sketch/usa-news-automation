@@ -11,3 +11,16 @@ Data: YouTube search via Uplika, US, long videos, last 6–12 months. Views/subs
 | 5 | Why America Gave Up the Philippines | Short 964K on 4.5K subs; long videos tiny (3.4K max) | Weak for long |
 
 Recommendation: #1 Mexico. Follows "Why Isn't Canada Part of the USA?" as a series (US vs its neighbours).
+
+## Round 2 (18 Dec 2026): Uplika YouTube search, US, last 12 months
+
+| Topic | Best long-form proof | Best Short proof | Verdict |
+|---|---|---|---|
+| Texas: own country, then USA | "What If Texas Were Still a COUNTRY?" 43 min, 53K on 5.9K subs (9x); "Texas Was Its Own Country. Why Did It Give That Up?" 135K on 7K subs (19x) | "Why Texas Chose America Over Mexico" 708K on 1.5K subs; "Why Texas Never Split Into 5 States" 149K on 901 subs | STRONG: long + Shorts |
+| Louisiana Purchase | "Why Napoleon Gave America Half a Continent Almost for Free" 25 min, 39K on 58K subs | 19.2M (GeoGlobeTales); "Jefferson asked for one city…" 33K on 197 subs | STRONG Shorts, medium long |
+| States that almost existed | Long (8–10 min) versions: under 300 views | GateNerd 790K on 88K subs; Matt Forrest 656K on 34K subs | Shorts only |
+| Hawaii overthrow | Best 12K | ~2K | Weak |
+| Britain and the Confederacy | Max 3K | 1.7K | Weak |
+| Washington almost king | 86K on 1.1M subs (0.1x) | ~2K | Weak |
+
+Combined ranking for long videos: 1 Texas, 2 Mexico, 3 Alaska. Shorts bank: Louisiana, lost states, Texas 5 states, Cuba, Greenland.
