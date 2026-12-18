@@ -21,7 +21,9 @@ Talk to the user in Hinglish.
 - Always give 3 thumbnail variants for YouTube Studio "Test & Compare".
 
 ## 3. Length and pace
-- Long video: 25–40 minutes, one per week, fixed slot (Saturday 00:00 UTC = Friday 7 PM US Eastern),
+- Long video length is NOT fixed (user's decision, 18 Dec 2026): let the story decide. A tight 10–20 min
+  video is fine; go longer only when the story needs it. Avoid padding, and avoid 60–90 min marathons.
+- One long video per week, fixed slot (Saturday 00:00 UTC = Friday 7 PM US Eastern),
   unless the user picks another time.
 - Never produce several long documentaries in a burst. Each one gets its own research, script,
   title, thumbnail and opening (YouTube "inauthentic / mass-produced content" policy risk).
@@ -53,7 +55,7 @@ Talk to the user in Hinglish.
 
 ## 8. Before calling a video done
 Checklist: niche ok · question title matching thumbnail · 3 thumbnail variants · hook in first 10 s ·
-25–40 min · maps checked · credits in description · question pinned comment · no keyword block ·
+length set by the story, no padding · maps checked · credits in description · question pinned comment · no keyword block ·
 teaser Shorts planned with Related video link · fixed upload slot.
 
 ## Tracking (remind the user after ~30 days)
