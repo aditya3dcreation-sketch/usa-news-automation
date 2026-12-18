@@ -408,7 +408,9 @@ def title_card(c, t, t0, t1, small, big):
     if a <= 0: return
     c.drawRect(skia.Rect(0, 300, W, 780), fp(PAPER, 150 * a, blur=80))
     text(c, small.upper(), W / 2, 440, 44, CINZEL, GOLD, 'center', 255 * a, 16)
-    text(c, big, W / 2, 660, 240, CINZEL, INK, 'center', 255 * a, 30)
+    size = 240
+    while tw(big, size, CINZEL, 30) > W - 160: size -= 8   # long titles shrink to fit
+    text(c, big, W / 2, 660, size, CINZEL, INK, 'center', 255 * a, 30)
     u = ease(K(t, t0 + .2, 1.0)); c.drawLine(W / 2 - 260 * u, 712, W / 2 + 260 * u, 712, ink(2.4, GOLD, 255 * a))
 
 

@@ -146,8 +146,14 @@ class Atlas:
         """Path of the states whose NAME matches any of `names` (substring, case-insensitive) in the snapshot for `year`."""
         key = (year, tuple(names))
         if key not in self._st:
-            ns = [n.lower() for n in names]
-            self._st[key] = self._paths(_geo(border_file(year)), pad=30, match=lambda n: any(k in n.lower() for k in ns))
+            # names starting with '@' are hand-made shapes from assets/geo/custom_borders.geojson (any year, exact name),
+            # for periods the snapshots skip (e.g. the US between 1815 and 1878)
+            own = {n for n in names if n.startswith('@')}
+            ns = [n.lower() for n in names if not n.startswith('@')]
+            p = self._paths(_geo(border_file(year)), pad=30, match=lambda n: any(k in n.lower() for k in ns)) if ns else skia.Path()
+            if own:
+                p.addPath(self._paths(_geo(_GEO + 'custom_borders.geojson'), pad=30, match=lambda n: n in own))
+            self._st[key] = p
         return self._st[key]
 
     def others(self, year):
