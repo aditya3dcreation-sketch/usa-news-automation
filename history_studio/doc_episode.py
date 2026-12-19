@@ -64,11 +64,14 @@ def build(episode_file: str) -> None:
     film = D.Film(episode_file, vo="vo.wav", words="words.json", mood="epic")
     last = len(sent) - 1
 
-    def S(i: int) -> float:
-        return sent[min(max(i, 0), last)]["start"]
+    def S(i: float) -> float:
+        """start of sentence i; a fraction (12.5) means that far through the sentence"""
+        n = min(max(int(i), 0), last)
+        f = i - int(i) if n == i // 1 else 0
+        return sent[n]["start"] + f * (sent[n]["end"] - sent[n]["start"])
 
-    def E(i: int) -> float | None:
-        return None if i is None or i < 0 else sent[min(i, last)]["end"] + .3
+    def E(i: float) -> float | None:
+        return None if i is None or i < 0 else sent[min(int(i), last)]["end"] + .3
 
     a = plan["atlas"]
     atlas = D.ParchmentMap(a["lon0"], a["lat0"], a["lon1"], a["lat1"])

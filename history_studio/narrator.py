@@ -90,9 +90,18 @@ def _resample(x: np.ndarray, sr: int) -> np.ndarray:
 
 
 def narrate(cfg: Config, script_text: str, out_dir: Path, provider: str | None = None,
-            speed: float = 0.95, doc_speed: float = 0.9, log=print) -> dict:
-    """Writes vo.wav, chapters.json, sentences.json and words.json into out_dir."""
+            speed: float = 0.95, doc_speed: float = 0.9, log=print, say_as: dict | None = None) -> dict:
+    """Writes vo.wav, chapters.json, sentences.json and words.json into out_dir.
+
+    say_as maps a written word or phrase to how the voice should say it (e.g. {"Kościuszko": "Koshchooshko"}).
+    Subtitles and timings keep the written text."""
+    import re
     import soundfile as sf
+
+    def spoken(text: str) -> str:
+        for k in sorted(say_as or {}, key=len, reverse=True):
+            text = re.sub(r"(?<!\w)" + re.escape(k) + r"(?!\w)", say_as[k], text)
+        return text
 
     provider = provider or cfg.extra.get("narrator", "kokoro")
     if provider == "kokoro":
@@ -123,7 +132,7 @@ def narrate(cfg: Config, script_text: str, out_dir: Path, provider: str | None =
             log(f"voice {s.index + 1}/{len(sentences)}")
         prev = sentences[s.index - 1].text if s.index else ""
         nxt = sentences[s.index + 1].text if s.index + 1 < len(sentences) else ""
-        audio = tts.say(s.text, doc_speed if s.documentary else speed, prev, nxt)
+        audio = tts.say(spoken(s.text), doc_speed if s.documentary else speed, spoken(prev), spoken(nxt))
         start = n / SR
         chunks.append(audio)
         n += len(audio)
