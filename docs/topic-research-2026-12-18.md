@@ -24,3 +24,24 @@ Recommendation: #1 Mexico. Follows "Why Isn't Canada Part of the USA?" as a seri
 | Washington almost king | 86K on 1.1M subs (0.1x) | ~2K | Weak |
 
 Combined ranking for long videos: 1 Texas, 2 Mexico, 3 Alaska. Shorts bank: Louisiana, lost states, Texas 5 states, Cuba, Greenland.
+
+## Round 3 (19 Dec 2026): topics like the Byzantine video (big empires, "the empire that wouldn't die")
+
+Why: the user reports the Byzantine Empire video performing well. Note: the 17 Dec audit says American history only;
+this round is off-niche on the user's request. Data: Uplika YouTube search, US, long-form, last 12 months.
+Views/subs > 1 = the topic pulled viewers, not channel size.
+
+| Rank | Topic | Best proof (long-form) | Competition | Verdict |
+|---|---|---|---|---|
+| 1 | Persia / Iran, Cyrus to today | "The Entire History of Iran in 20 Minutes" 3.33M on 27.5K subs (121x); "5000 Years History of Iran in 18 Minutes" 2.12M on 12.3K (172x); "Entire History of Iran in 11 Minutes" 1.12M on 53.7K (21x) | Many, but small channels win big | STRONGEST demand; short films (11–20 min) win |
+| 2 | Ottoman Empire (sequel to Byzantium: the empire that took Constantinople) | "Ottoman Empire: Rise, Glory & Fall, all 36 Sultans" 1.23M on 22.6K (54x); "Why the Ottoman Empire Stopped Being Powerful" 822K on 104K (7.9x) | Medium | STRONG + links straight from the Byzantine video (end screen, Shorts) |
+| 3 | Habsburgs: the family that married itself to extinction | "The Most Inbred Habsburg Royal" 2.41M on 96K (25x); "The Habsburg Girl in the Famous Painting…" 1.06M on 10.7K (99x); "Inbred Habsburg Princess…" 374K on 2.3K (162x); "How the Habsburgs Went Extinct" 1.33M on 218K (6x) | Crowded on the inbreeding angle | STRONG; needs a fresh angle (600 years, one jaw) |
+| 4 | Medieval Europe, 476–1453 (what happened in the West while Byzantium lived) | "The ENTIRE History of Medieval Europe" 3.36M on 88.9K (37.8x) | Low at this exact topic | STRONG, one big proof |
+| 5 | Mongol Empire | "The ENTIRE History of the Mongol Empire" 749K on 110K (6.8x); "Why the Mongols Never Conquered India?" 2.56M on 4.3K (Short-length) | Medium-high | GOOD |
+| 6 | Venice, the 1,000-year republic (sacked Constantinople in 1204) | "How Venice Ruled the Mediterranean for 1000 Years" 488K on 317K (1.5x); "Entire History of Venice in 25 Minutes" 9K on 515 (17x) | Low | MEDIUM, open gap |
+| 7 | Carthage | Best 666K on 1.67M (0.4x); "What Carthage Actually Looked Like…" 246K on 73.5K (3.3x) | Big channels only | WEAK for us |
+| 8 | Holy Roman Empire | Long: max 45K. Short "not Holy, nor Roman, nor an Empire" 274K on 21K (12.8x) | — | Shorts only |
+| 9 | Crusades | Big channels (Epic History 2.4M on 3.2M, 0.7x) | Very high | WEAK for us |
+
+Recommendation: 1 Ottoman Empire (direct sequel, end-screen from Byzantium), 2 Persia/Iran, 3 Habsburgs.
+Shorts bank: Holy Roman Empire name, Venice 1204, Mongols and India, Habsburg jaw.
