@@ -317,7 +317,7 @@ art(178, "lisowczycy", detail="the soldiers", focus=(.3, .5))
 art(180, "polonia", detail="Polonia", focus=(.5, .45))
 mp(181, [(181, V_CW[0], V_CW[1], V_CW[2])], empire=[(181, 1800, ["Poland"])], rivals=[(181, 1800, POWERS)])
 art(182, "polonia", "out")
-art(184, "chart_partitions", "out")
+mp(184, [(184, V_CW[0], V_CW[1], V_CW[2])], empire=[(184, 1800, ["Poland"])], rivals=[(184, 1800, POWERS)])
 art(185, "wilson", "in_center", portrait=True)
 art(187, "pilsudski", "in_center", portrait=True)
 mp(187.5, [(187.5, V_CW[0], V_CW[1], V_CW[2])], empire=[(187.5, 1920, ["Poland"])], rivals=[(188, 1920, ["Lithuania"])],

@@ -5240,31 +5240,38 @@
   {
    "start": 184,
    "visual": {
-    "kind": "art",
-    "request": "chart_partitions",
-    "should_show": "chart_partitions",
-    "detail": "",
-    "kind_label": "",
-    "push": "out",
-    "portrait": false,
-    "depth": false,
-    "reuse_of_shot": -1
-   },
-   "chosen": {
-    "file": "chart_partitions_2.png",
-    "focus": [
-     0.5,
-     0.5
+    "kind": "map",
+    "views": [
+     {
+      "at": 184,
+      "lon": 25.5,
+      "lat": 52.5,
+      "width_deg": 50
+     }
     ],
-    "caption_line": "What was left, 1772 to 1795",
-    "artist_and_date": "Chart: approximate figures",
-    "meta": {
-     "title": "What was left, 1772 to 1795",
-     "artist": "HistoryStudio",
-     "license": "own work",
-     "page_url": "",
-     "image_url": ""
-    }
+    "empire": [
+     {
+      "at": 184,
+      "year": 1800,
+      "names": [
+       "Poland"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 184,
+      "year": 1800,
+      "names": [
+       "Prussia",
+       "Russian Empire",
+       "Austrian Empire"
+      ]
+     }
+    ],
+    "places": [],
+    "labels": [],
+    "routes": []
    }
   },
   {
