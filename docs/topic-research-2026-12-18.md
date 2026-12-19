@@ -45,3 +45,17 @@ Views/subs > 1 = the topic pulled viewers, not channel size.
 
 Recommendation: 1 Ottoman Empire (direct sequel, end-screen from Byzantium), 2 Persia/Iran, 3 Habsburgs.
 Shorts bank: Holy Roman Empire name, Venice 1204, Mongols and India, Habsburg jaw.
+
+## Round 4 (19 Dec 2026): gaps — high demand, no big long video yet
+
+Method: long-form search with no date limit (who already owns the topic) + demand signals (Shorts, songs, small channels
+with high views/subs). Note: YouTube results show demand, not exact search volume.
+
+| Rank | Topic | Demand signal | Biggest existing long video | Verdict |
+|---|---|---|---|---|
+| 1 | Polish-Lithuanian Commonwealth (Europe's biggest state that vanished from the map) | Winged Hussars song 10.3M on 29.5K subs; Commonwealth song 3.7M; History Matters 4-min explainer 2.0M; Short "Why Lithuania's Capital Was Once in Poland" 427K on 6.3K (68x) | History Mapped Out 283K; Ollie Bye 370K (5 min, 2015); Kings and Generals 284K (18 min, an essay not the full story) | BEST GAP: huge demand, no full documentary |
+| 2 | Sasanian Persia (the empire that captured a Roman emperor, fought Rome 400 years) | Iran histories 3.3M on 27.5K (121x) and 2.1M on 12.3K (172x); Belisarius vs Persia 9.8M | Kings and Generals "Rome vs Persia" 259K; everything else under 55K | STRONG GAP, rides the Iran demand |
+| 3 | Empire of Trebizond (Rome outlived Constantinople by 8 years) | Turkish 198K, Turkish Short 92K on 1.25K (74x); EU5 game video 135K | Kings and Generals 378K (part of an Ottoman series); English docs under 6K | Direct Byzantine sequel, English demand only medium |
+| 4 | Khazars | 845K on 90K (9x); 514K on 13K (39x) | Kings and Generals 544K | Medium; sensitive (conspiracy theories), avoid |
+| — | Fourth Crusade, Varangian Guard, Aksum | — | Kings and Generals 3.7M / Invicta 3.3M / BBC 1.9M | Already owned by big channels |
+| US | Why isn't Cuba part of the USA? (on-niche) | Short 368K on 4.6K (80x) | Okeanos 283K on 10.7K (26x, Oct 2026); Knowledgia 553K | Gap closing but still open; fits the Canada series |
