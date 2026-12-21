@@ -129,6 +129,11 @@ Aaj se shuru karo</textarea>
           <select id="align"><option value="center">Beech mein</option><option value="left">Left</option></select></div>
       </div>
       <label class="check"><input type="checkbox" id="upper" checked> CAPITAL letters (English)</label>
+      <label for="bgfile">Background image ya video</label>
+      <div class="music"><input type="file" id="bgfile" accept="image/*,video/*"><button id="nobg" hidden>Hatao</button></div>
+      <label for="dim">Image/video ke upar rang ki parat: <span id="dimv"></span></label>
+      <input type="range" id="dim" min="0" max="0.9" step="0.05" value="0.45">
+      <p class="note">Image par dheere-dheere zoom hota hai. Video bina awaaz ke loop mein chalti hai. Parat theme ke background rang ki hoti hai, taaki text saaf dikhe.</p>
     </section>
 
     <section>
@@ -192,7 +197,7 @@ const hasFilter = 'filter' in ctx;
 
 let S = {}, scenes = [], total = 1;
 let T = 0, playing = false, t0 = 0, dirty = true;
-let rec = null, audioG = null, last = null;
+let rec = null, audioG = null, last = null, media = null;
 const music = new Audio(); music.loop = true;
 const dlP = window.claude && window.claude.use ? window.claude.use('downloads').catch(() => null) : Promise.resolve(null);
 
@@ -202,8 +207,9 @@ function read() {
     font: $('font').value, upper: $('upper').checked, align: $('align').value, bgMode: $('bgmode').value,
     bg: $('bg').value, bg2: $('bg2').value, ink: $('ink').value, acc: $('acc').value,
     spw: +$('spw').value, hold: +$('hold').value, aspect: $('aspect').value, fps: +$('fps').value,
-    handle: $('handle').value.trim(), bar: $('pbar').checked
+    handle: $('handle').value.trim(), bar: $('pbar').checked, dim: +$('dim').value
   };
+  $('dimv').textContent = Math.round(S.dim * 100) + '%';
   $('spwv').textContent = S.spw.toFixed(2) + 's';
   $('holdv').textContent = S.hold.toFixed(1) + 's';
 }
@@ -316,6 +322,20 @@ function fillBg(p, time) {
     g.addColorStop(0, p.bg); g.addColorStop(1, p.bg2); ctx.fillStyle = g;
   } else ctx.fillStyle = p.bg;
   ctx.fillRect(0, 0, w, h);
+  if (!media) return;
+  const el = media.el, iw = el.videoWidth || el.naturalWidth, ih = el.videoHeight || el.naturalHeight;
+  if (!iw || (media.type === 'video' && el.readyState < 2)) return;
+  const z = media.type === 'image' ? 1.04 + 0.1 * clamp(time / total, 0, 1) : 1;
+  const s = Math.max(w / iw, h / ih) * z;
+  ctx.drawImage(el, (w - iw*s) / 2, (h - ih*s) / 2, iw*s, ih*s);
+  if (S.dim) { ctx.save(); ctx.globalAlpha = S.dim; ctx.fillStyle = p.bg; ctx.fillRect(0, 0, w, h); ctx.restore(); }
+}
+
+function mediaAt(time) {
+  if (!media || media.type !== 'video') return;
+  const v = media.el, d = v.duration;
+  try { v.currentTime = d ? time % d : time; } catch {}
+  if (playing) v.play().catch(() => {}); else v.pause();
 }
 
 const start = i => 0.15 + i * S.spw;
@@ -428,6 +448,7 @@ function setPlaying(on) {
   $('play').setAttribute('aria-label', on ? 'Pause' : 'Play');
   if (on) { if (T >= total - 0.01) T = 0; t0 = performance.now() - T * 1000; ensureAudio(); musicAt(T); }
   else music.pause();
+  mediaAt(T);
 }
 
 function frame(now) {
@@ -435,7 +456,7 @@ function frame(now) {
     T = (now - t0) / 1000;
     if (T >= total) {
       if (rec) { T = total; stopRec(); }
-      else { T = 0; t0 = now; musicAt(0); }
+      else { T = 0; t0 = now; musicAt(0); mediaAt(0); }
     }
     if (audioG) audioG.g.gain.value = clamp(total - T, 0, 1);
     dirty = true;
@@ -524,8 +545,8 @@ async function loadFonts() {
 }
 
 document.addEventListener('input', e => {
-  if (e.target.id === 'scrub') { T = +e.target.value; if (playing) { t0 = performance.now() - T*1000; musicAt(T); } dirty = true; return; }
-  if (e.target.id === 'music') return;
+  if (e.target.id === 'scrub') { T = +e.target.value; if (playing) { t0 = performance.now() - T*1000; musicAt(T); } mediaAt(T); dirty = true; return; }
+  if (e.target.id === 'music' || e.target.id === 'bgfile') return;
   if (e.target.id === 'font' || e.target.id === 'txt') loadFonts(); else build();
 });
 document.addEventListener('change', e => { if (e.target.name === 'style' || e.target.type === 'checkbox' || e.target.tagName === 'SELECT') e.target.id === 'font' ? loadFonts() : build(); });
@@ -543,6 +564,29 @@ $('music').addEventListener('change', e => {
   music.src = URL.createObjectURL(f); $('nomusic').hidden = false;
   if (playing) { ensureAudio(); musicAt(T); }
 });
+function clearMedia() {
+  if (!media) return;
+  if (media.type === 'video') { media.el.pause(); media.el.removeAttribute('src'); media.el.load(); }
+  URL.revokeObjectURL(media.url); media = null;
+}
+$('bgfile').addEventListener('change', e => {
+  const f = e.target.files[0]; if (!f) return;
+  const isVid = f.type.startsWith('video/');
+  if (!isVid && !f.type.startsWith('image/')) { status('Sirf image ya video file chunein.'); return; }
+  clearMedia();
+  const url = URL.createObjectURL(f);
+  const el = isVid ? document.createElement('video') : new Image();
+  const m = {type: isVid ? 'video' : 'image', el, url};
+  if (isVid) {
+    Object.assign(el, {muted: true, loop: true, playsInline: true, preload: 'auto'});
+    el.addEventListener('loadeddata', () => { mediaAt(T); dirty = true; });
+    el.addEventListener('seeked', () => { dirty = true; });
+  } else el.onload = () => { dirty = true; };
+  el.onerror = () => { if (media === m) { clearMedia(); $('nobg').hidden = true; $('bgfile').value = ''; status('Yeh file browser mein nahi khul payi. Doosri file try karein (JPG, PNG, MP4).'); dirty = true; } };
+  el.src = url; media = m;
+  $('nobg').hidden = false; status('');
+});
+$('nobg').addEventListener('click', () => { clearMedia(); $('bgfile').value = ''; $('nobg').hidden = true; dirty = true; });
 $('nomusic').addEventListener('click', () => {
   music.pause(); URL.revokeObjectURL(music.src); music.removeAttribute('src'); music.load();
   $('music').value = ''; $('nomusic').hidden = true;
