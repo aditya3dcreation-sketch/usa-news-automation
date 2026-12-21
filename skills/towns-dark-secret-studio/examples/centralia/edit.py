@@ -1,5 +1,5 @@
 """DEMO: Your Town's Dark Secret, Ep 1 'Centralia' (cold-open hook, ~28 s).
-Case map -> smoking road -> 1962 -> photo slot -> 1980 sign -> 'Today' population drop -> Eli arrives -> the letter -> title.
+Case map -> smoking road -> 1962 -> real photos (auto) -> 1980 sign -> 'Today' population drop -> Eli arrives -> the letter -> title.
 Every beat is cued on the narrator's words with T('phrase')."""
 import sys, os
 ENG = os.environ.get('TDS_ENGINE', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'engine')); sys.path.insert(0, ENG)
@@ -48,15 +48,8 @@ def _(c, v, a, b):
     tag(c, 'MAY 1962', 960, 170, v, T('1962'), 80, -3, WARN, CREAM)
     end(c, v)
 
-# 4 ── it has never gone out: a real photo of the smoking ground (placeholder until downloaded), years counting
-t4 = T('it has never')
-@S(t4)
-def _(c, v, a, b):
-    night_wall(c, v)
-    photo(c, M + 'centralia_smoke.jpg', (260, 120, 1660, 860), v, t4, -1.2, 'Centralia today', None)
-    from satmap import year_tag
-    year_tag(c, 1962, 2026, t4 + .1, t4 + 1.7, v)
-    end(c, v)
+# 4 ── real photos: every shot in photos.json lands on its cue automatically (fetched by tools/autophotos.py)
+auto_photos('photos.json', M, after=end)
 
 # 5 ── 1980: a living town. the sign says over a thousand
 t5 = T('in 1980')

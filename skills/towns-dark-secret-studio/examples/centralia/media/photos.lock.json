@@ -1,0 +1,55 @@
+{
+ "coal_country.jpg": {
+  "i": 0,
+  "cands": [
+   {
+    "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a33000/8a33600/8a33636v.jpg",
+    "page": "https://www.loc.gov/item/2017747398/",
+    "title": "[Coal mine or bootleg mine, Mount Carmel, Pennsylvania]",
+    "licence": "No known restrictions (Library of Congress)",
+    "author": "Library of Congress",
+    "w": 1024,
+    "h": 712,
+    "source": "Library of Congress, Prints & Photographs Division",
+    "score": 4.1
+   },
+   {
+    "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b08000/8b08600/8b08652v.jpg",
+    "page": "https://www.loc.gov/item/2017698187/",
+    "title": "War production drive. Anthracite rallies. No jeep, this underground car in a Pennsylvania anthracite mine. Soldiers learned how hard coal is mined at the anthracite miners' rallies held in Eastern Pennsylvania, September 28th through October 1st",
+    "licence": "No known restrictions (Library of Congress)",
+    "author": "Perlitch, William, photographer",
+    "w": 1024,
+    "h": 809,
+    "source": "Library of Congress, Prints & Photographs Division",
+    "score": 3.6
+   },
+   {
+    "url": "https://tile.loc.gov/storage-services/service/pnp/stereo/1s10000/1s14000/1s14900/1s14917v.jpg",
+    "page": "https://www.loc.gov/item/2018652310/",
+    "title": "Gangway in anthracite coal mines, Lattimore, Pa., U.S.A.",
+    "licence": "No known restrictions (Library of Congress)",
+    "author": "Library of Congress",
+    "w": 1024,
+    "h": 540,
+    "source": "Library of Congress, Prints & Photographs Division",
+    "score": 3.1
+   },
+   {
+    "url": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:pennsylvaniacoll01gett:pennsylvaniacoll01gett_0009/full/pct:100.0/0/default.jpg",
+    "page": "https://www.loc.gov/item/07006575/",
+    "title": "The Pennsylvania College book, 1832-1882.",
+    "licence": "No known restrictions (Library of Congress)",
+    "author": "Gettysburg College. Alumni Association.",
+    "w": 2139,
+    "h": 3328,
+    "source": "Library of Congress, Prints & Photographs Division",
+    "score": 1.1
+   }
+  ]
+ },
+ "centralia_smoke.jpg": {
+  "i": 0,
+  "cands": []
+ }
+}

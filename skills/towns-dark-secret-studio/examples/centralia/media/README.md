@@ -1,10 +1,9 @@
 # Photos for the Centralia hook
 
-The edit shows a placeholder frame until this file exists:
+Photos are fetched automatically from the shot list `../photos.json`:
 
-| File | What to find | How |
-|---|---|---|
-| `centralia_smoke.jpg` | Smoke rising from the ground or the cracked Route 61 in Centralia | `python3 ../../../tools/photos.py search "Centralia Pennsylvania smoke"`, then `get "File:..." .` and rename |
+    python3 ../../tools/autophotos.py photos.json media/
 
-Only public-domain or CC BY / CC BY-SA images. Put the credit line from the `.credit.txt` file into the
-`photo(...)` call's `credit=` argument and into the video description.
+`coal_country.jpg` (Library of Congress, no known restrictions) is included. `centralia_smoke.jpg` comes from
+Wikimedia Commons or Openverse the first time you run the command on your own computer. Until then the edit shows a
+"PHOTO NEEDED" frame. Look at `_contact.jpg` after every fetch, and swap any wrong pick with `--next <file>`.

@@ -1,0 +1,33 @@
+[
+ {
+  "file": "coal_country.jpg",
+  "query": "coal mine Mount Carmel Pennsylvania",
+  "also": [
+   "anthracite coal mine Pennsylvania"
+  ],
+  "cue": "1962",
+  "shift": 0.9,
+  "caption": "Anthracite coal country, near Mount Carmel, PA",
+  "expr": "normal"
+ },
+ {
+  "file": "centralia_smoke.jpg",
+  "query": "Centralia Pennsylvania smoke",
+  "also": [
+   "Centralia mine fire",
+   "Centralia Pennsylvania"
+  ],
+  "cue": "it has never",
+  "caption": "Smoke from the ground, Centralia",
+  "circle": [
+   0.5,
+   0.55,
+   0.18,
+   0.16
+  ],
+  "year": [
+   1962,
+   2026
+  ]
+ }
+]

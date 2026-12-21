@@ -292,7 +292,10 @@ def photo(c, path, rect, t, t0, rot=-1.5, caption=None, credit=None, push=1.06, 
     import os
     if os.path.exists(path):
         from history import img
-        toon.photo_card(c, img(path), rect, t, t0, rot, caption, credit, push, dur, focus); return
+        if credit is None and os.path.exists(path + '.credit.txt'): credit = open(path + '.credit.txt').readline().strip()   # written by autophotos.py
+        toon.photo_card(c, img(path), rect, t, t0, rot, caption, None, push, dur, focus)
+        if credit: text(c, credit, 40, H - 22, 17, MED, '#C9C2B4', 235 * _clamp((t - t0) / .3), 'left')   # light (dark walls), bottom left (Eli stands bottom right)
+        return
     u = _clamp((t - t0) / .3)
     if u <= 0: return
     x0, y0, x1, y1 = rect
@@ -300,3 +303,41 @@ def photo(c, path, rect, t, t0, rot=-1.5, caption=None, credit=None, push=1.06, 
     f_ = font(LILITA, 44); s = 'PHOTO NEEDED: ' + os.path.basename(path)
     c.drawString(s, (x0 + x1) / 2 - f_.measureText(s) / 2, (y0 + y1) / 2, f_, flat(PAPER))
     if caption: tag(c, caption, (x0 + x1) / 2, y1 + 56, t, t0 + .2, 36, rot * -.5)
+
+
+def fit_rect(path, maxw=1480, maxh=740, cx=W / 2, cy=H * .44):
+    """a frame with the photo's own aspect, as big as fits (so nothing important is cropped and circles land right)"""
+    import os
+    a = 16 / 9
+    if os.path.exists(path):
+        from history import img
+        im = img(path); a = im.width() / im.height()
+    w, h = (maxw, maxw / a) if maxw / a <= maxh else (maxh * a, maxh)
+    return (cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2)
+
+def auto_photos(shotlist='photos.json', media='media/', after=None, eli_point=True):
+    """AUTO PHOTO SCENES: every shot in photos.json that has a "cue" becomes its own scene, starting when the narrator
+    says the cue and lasting until the next scene. Each one: dark wall, the photo in a frame with its own aspect,
+    a slow push, the caption tag, the credit line, an optional red circle ("circle": [x, y, rx, ry] as fractions of
+    the photo), an optional counting year card ("year": [1962, 2026]) and Eli pointing from the corner. after(c, v) runs last in every scene (pass the edit's end(), for wipes)."""
+    import json, os
+    from timeline import S
+    shots = json.load(open(shotlist)) if os.path.exists(shotlist) else []
+    for k, it in enumerate(shots):
+        if not it.get('cue'): continue
+        t0 = T(it['cue'], it.get('cue_after', 0.0)) + it.get('shift', 0.0); path = media + it['file']
+        def make(it=it, t0=t0, path=path, k=k):
+            @S(t0)
+            def _(c, v, a, b):
+                night_wall(c, v); r = fit_rect(path, 1400, 660, W / 2, H * .47) if it.get('year') else fit_rect(path); rot = (-1.4, 1.2, -.8)[k % 3]
+                photo(c, path, r, v, t0, rot, it.get('caption'), None, 1.07, max(2.5, b - a), tuple(it.get('focus', (.5, .5))))
+                if it.get('circle') and os.path.exists(path):
+                    fx, fy, frx, fry = it['circle']; w, h = r[2] - r[0], r[3] - r[1]
+                    toon.scribble_circle(c, r[0] + fx * w, r[1] + fy * h, frx * w, fry * h, v, t0 + .6)
+                if it.get('year'):
+                    from satmap import year_tag
+                    y0, y1 = it['year']; year_tag(c, y0, y1, t0 + .3, max(t0 + .8, b - .4), v)
+                if eli_point and it.get('eli', True): eli(c, 1770, 1080, .62, v, 'point', it.get('expr', 'deadpan'), face=-1)
+                if after: after(c, v)
+        make()
+    return shots

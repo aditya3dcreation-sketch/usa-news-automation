@@ -34,7 +34,7 @@ Three layers take turns, and a new picture lands every 3-4 seconds:
 | **Giant number** | `town.big_number()` | One shocking figure per episode: people left, years burning, tons dumped |
 | **Case map** | `usmap.case_map()` | **Every time a place is named.** An old paper map of the US: the state turns red, push pins with paper labels, and a red string from town to town in the order Eli visited them. It needs no download |
 | **Satellite map** (optional) | `satmap.SatMap().draw(...)` | Real NASA Earth for big geography (rivers, coal fields, a dam valley). It works only if `setup.sh` fetched the imagery |
-| **Real photos** | `town.photo()` (wraps `toon.photo_card`) | Real photos, newspaper pages and government documents in a thick wobbly frame with a caption tag, for every big moment, person and place. Until a file is downloaded it draws a labelled placeholder, which must never ship |
+| **Real photos** | `town.auto_photos()` from `photos.json` (automatic), `town.photo()` by hand | Real photos, newspaper pages and government documents in a thick wobbly frame with a caption tag, for every big moment, person and place. Until a file is downloaded it draws a labelled placeholder, which must never ship |
 | **Telestrator marks** | `toon.scribble_circle()`, `toon.scribble_arrow()` | Red loops and arrows on photos and documents: circle the crack, the signature, the date |
 | **Hard light** | `toon.light_cone()` | Grim moments (a mine shaft, an evacuation at night): one flat cone of light, and everything else sinks into shadow. No blood, ever |
 | **Title card** | `town.case_title()` | "YOUR TOWN'S DARK SECRET" + the town name slammed in, with a red underline and the episode number |
@@ -121,12 +121,36 @@ Mark anything unverified `[VERIFY]` and keep it out of the script until it is ch
 - **Timings:** `python3 tools/transcribe.py vo.wav words.json`. Cue every beat on the narrator's words with `T('phrase')`.
 - **Music:** `python3 tools/score.py vo.wav score.wav mood=noir hits=<big moments> drops=<a:b,...>`. This generates a noir score (sub drone, low strings, glassy notes) that is never copyright-claimed. Put hits on the title and the giant number, and drops (near silence) under the letter and under any death.
 
-## 5. Photos and documents
-Run `python3 tools/photos.py search "..."` and `get "File:..." media/`. If Wikimedia answers "busy" (429), wait and retry. If you're connected to the user's computer, download through it.
-- Good sources: Wikimedia Commons, Library of Congress (HABS/HAER and FSA photos), EPA and USGS images (US government works are public domain), state archives.
-- Aim for 15-25 real images per 80 seconds.
-- Show them with `photo(c, M + 'file.jpg', rect, v, t0, rot, 'caption', 'credit line')`.
-- Circle the detail that matters with `scribble_circle`.
+## 5. Photos and documents (automatic)
+Photos are found, downloaded, credited and placed without the user doing anything.
+
+1. **Write the shot list.** As soon as the script is approved, write `photos.json` in the project folder: one entry per real photo, 15-25 per 80 seconds. Each entry has:
+   - `file`: the name to save it under
+   - `query`: what to search for (town + subject + era works best)
+   - `also`: optional backup queries
+   - `cue`: the narrator's words where the photo appears
+   - `caption`: what the photo shows (true and specific)
+   - optional: `shift` (seconds after the cue), `circle` ([x, y, rx, ry] as fractions of the photo, for the red loop), `year` ([1962, 2026], a counting year card), `focus`, `expr` (Eli's face), `eli` (false hides Eli)
+2. **Fetch them:** `python3 tools/autophotos.py photos.json media/`. It searches three free sources in order:
+   - Wikimedia Commons
+   - Openverse (Flickr and other CC collections)
+   - the Library of Congress (only items whose own record says "No known restrictions")
+
+   It accepts only public domain, CC0, CC BY and CC BY-SA. It saves each photo at up to 1920 px with a `.credit.txt` and builds `media/_contact.jpg`.
+3. **Check them with your own eyes.** Open `media/_contact.jpg` and look at every photo against its caption. A search can return the wrong town, a modern photo for a historical caption, or a map instead of a photo. Swap a wrong pick with `python3 tools/autophotos.py photos.json media/ --next <file>`, or change the query and run it again. Never caption a photo with something it does not show.
+4. **They place themselves.** `auto_photos('photos.json', M, after=end)` in `edit.py` turns every shot with a `cue` into its own scene. Each scene starts on the narrator's words and runs until the next scene. It shows:
+   - the dark wall and the photo in a frame with the photo's own aspect, with a slow push
+   - the caption tag
+   - the credit line, read from `.credit.txt`
+   - the optional red circle and year card
+   - Eli pointing from the corner
+
+   To place a photo by hand inside a cartoon scene, use `photo(c, M + 'file.jpg', fit_rect(M + 'file.jpg'), v, t0, rot, 'caption')`. The credit is filled in automatically.
+5. **If a source answers "busy" (429),** the tool waits, then moves on to the next source. Any shot still missing is listed with a search link, and the film shows a "PHOTO NEEDED" frame there. Run the tool again later, or download through the user's computer if you're connected to it. **Never render the final film with a placeholder showing.**
+6. Good extra sources to name in queries:
+   - FSA/OWI photos of coal towns (Library of Congress)
+   - HABS/HAER building surveys
+   - EPA and USGS images (US government works are public domain)
 
 ## 6. The edit file
 Register scenes with `@S(t0)`. End every scene with `end(c, v)`, which runs `paper_wipe`.
@@ -144,9 +168,10 @@ Register scenes with `@S(t0)`. End every scene with `end(c, v)`, which runs `pap
    - overlapping labels
    - the wrong year
    - a placeholder photo
-2. Render: `python3 engine/render.py . out.mp4` (writes at -14 LUFS).
-3. Transcribe the final MP4. Run `python3 tools/sheet.py out.mp4 words.json 0 <end> 2.5 sheet.jpg` and read every frame against the words under it. Fix, re-render and check again. Only then send.
-4. Deliver the upload pack:
+2. Run `autophotos.py` once more and confirm no shot is missing.
+3. Render: `python3 engine/render.py . out.mp4` (writes at -14 LUFS).
+4. Transcribe the final MP4. Run `python3 tools/sheet.py out.mp4 words.json 0 <end> 2.5 sheet.jpg` and read every frame against the words under it. Fix, re-render and check again. Only then send.
+5. Deliver the upload pack:
    - 3 titles (under 60 characters, e.g. "The Town That Has Been Burning Since 1962")
    - a description with chapters, every source and every credit line, plus this disclaimer: *"The historical events are real and based on the sources above. Eli Graves, the letters and Harlow Creek are fictional, created to tell these true stories."*
    - tags (town, state, topic, "dark history", "small town america", "ghost towns usa")
@@ -156,7 +181,7 @@ Register scenes with `@S(t0)`. End every scene with `end(c, v)`, which runs `pap
      - the hook
      - the letter moment
      - then-vs-now with the population numbers
-5. If the visuals depict realistic real events, turn on YouTube's "altered or synthetic content" disclosure.
+6. If the visuals depict realistic real events, turn on YouTube's "altered or synthetic content" disclosure.
 
 ## Series bible
 
@@ -235,9 +260,9 @@ Season 2 pool (research first): Treece KS, Bodie CA, Cairo IL, Kennecott AK, Thu
 - `engine/history.py`, `engine/moves.py`, `engine/kit.py`: image loading, map camera, type and drawing helpers.
 - `engine/timeline.py` and `engine/render.py`: the scene registry, render and mix.
 - `engine/audio.py`: the generated score.
-- `tools/`: voice (`tts.py`), timings (`transcribe.py`), score (`score.py`), photos (`photos.py`), contact sheets (`sheet.py`).
+- `tools/`: voice (`tts.py`), timings (`transcribe.py`), score (`score.py`), automatic photos (`autophotos.py`), single-photo search (`photos.py`), contact sheets (`sheet.py`).
 - `assets/`: fonts (OFL), Natural Earth countries, US state outlines.
-- `examples/centralia/`: the reference cold open (`script.txt`, `words.json`, `edit.py`, `media/README.md`).
+- `examples/centralia/`: the reference cold open (`script.txt`, `words.json`, `photos.json`, `edit.py`, `media/`).
 
 ## Credits
 - The engine is adapted from the Entire History Studio skill.
