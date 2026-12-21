@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typography video maker</title>
+<meta name="claude:search" content="A browser tool that turns lines of text into animated kinetic typography videos. Type one line per scene, pick an animation style, font, colours and aspect ratio such as 9:16 reels or 16:9, preview it, then export an MP4 or WebM video with optional background music. Works with Hindi and English text, like a lyric video or text-reel maker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Hind:wght@700&family=Inter:wght@400;600;700&family=Permanent+Marker&family=Playfair+Display:wght@900&family=Poppins:wght@800&family=Teko:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111215);--ink:light-dark(#141414,#f1f1f1);--mut:light-dark(#5b5b5b,#a6a6ab);--line:light-dark(#e2e2e2,#2b2c31);--panel:light-dark(#f4f4f2,#1a1b1f);--acc:#ff3b1f;--blue:#1f4bff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--acc);color:#fff;padding:18px clamp(16px,4vw,40px)}
+header div{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px}
+h1{font:400 clamp(34px,6vw,52px)/1.05 Anton,Impact,sans-serif;margin:0}
+header p{margin:0;font-weight:600;opacity:.95}
+main{max-width:1240px;margin:auto;padding:20px clamp(16px,4vw,40px) 48px;display:grid;gap:24px}
+@media(min-width:900px){main{grid-template-columns:minmax(0,1.25fr) minmax(320px,1fr);align-items:start}.left{position:sticky;top:16px}}
+.stage{background:#0c0c0e;border-radius:14px;padding:16px;display:grid;place-items:center;min-height:300px}
+canvas{display:block;max-width:100%;max-height:64vh;width:auto;height:auto;border-radius:6px;background:#000}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.bar input[type=range]{flex:1 1 160px}
+#time{font-variant-numeric:tabular-nums;color:var(--mut);font-size:14px;min-width:92px}
+button,.btn{font:600 16px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.chip input:focus-visible+span{outline:3px solid var(--blue);outline-offset:2px}
+button:disabled{opacity:.45;cursor:not-allowed}
+.go{background:var(--acc);border-color:var(--acc);color:#fff}
+.note{color:var(--mut);font-size:14px;margin:8px 0 0}
+#status{font-weight:600;margin:10px 0 0;min-height:1.5em}
+.rec #status{color:var(--acc)}
+#result{margin-top:16px;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+#result video{width:100%;max-height:50vh;background:#000;border-radius:8px;display:block}
+#result .bar{margin-top:10px}
+section{border-top:1px solid var(--line);padding:16px 0}
+section:first-child{border-top:0;padding-top:0}
+h2{font-size:17px;margin:0 0 10px}
+label{display:block;font-size:14px;font-weight:600;margin:10px 0 4px}
+textarea,select,input[type=text]{width:100%;font:16px/1.4 Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+textarea{min-height:170px;resize:vertical}
+select,input[type=text]{min-height:44px}
+input[type=range]{width:100%;accent-color:var(--acc);min-height:32px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:0 12px}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:8px}
+.chip{margin:0}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:grid;place-items:center;min-height:52px;border:1px solid var(--line);border-radius:10px;background:var(--panel);cursor:pointer;font-size:15px;text-align:center;padding:4px}
+.chip input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip b{font:400 20px/1 Anton,sans-serif;display:block}
+.sw{display:flex;flex-wrap:wrap;gap:8px}
+.sw button{width:52px;height:44px;padding:0;border-radius:10px;border:2px solid var(--line)}
+.colors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.colors label{margin:8px 0 0;font-weight:400;font-size:13px;color:var(--mut)}
+input[type=color]{width:100%;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:3px;cursor:pointer}
+.check{display:flex;align-items:center;gap:10px;font-weight:400;font-size:15px;min-height:44px;margin:4px 0}
+.check input{width:22px;height:22px;accent-color:var(--acc)}
+input[type=file]{font-size:15px;max-width:100%}
+.music{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.rec .lock{pointer-events:none;opacity:.5}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div><h1>Typo Studio</h1><p>Text likho, style chuno, typography video banao.</p></div></header>
+<main>
+  <div class="left">
+    <div class="stage"><canvas id="cv" width="1080" height="1920" aria-label="Video preview"></canvas></div>
+    <div class="bar">
+      <button id="play" class="lock" aria-label="Play">▶ Play</button>
+      <input id="scrub" class="lock" type="range" min="0" max="10" step="0.01" value="0" aria-label="Timeline">
+      <span id="time">0.0 / 0.0s</span>
+      <button id="export" class="go">Video export karein</button>
+    </div>
+    <p id="status" role="status"></p>
+    <p class="note">Export real-time mein record hota hai (jitni lambi video, utna samay). Tab ko khula rakhein. Chrome ya Edge mein sabse accha chalta hai.</p>
+    <div id="result" hidden>
+      <video id="out" controls playsinline></video>
+      <div class="bar"><button id="save" class="go">Download</button><span id="meta" class="note"></span></div>
+      <p class="note">Phone par download na ho to video par long-press karke save karein.</p>
+    </div>
+  </div>
+
+  <div class="lock">
+    <section>
+      <h2>1. Text</h2>
+      <textarea id="txt" aria-label="Video text">Har din ek *naya* mauka hai
+Chhote kadam
+*Bade* sapne
+Mehnat kabhi *bekaar* nahi jaati
+Aaj se shuru karo</textarea>
+      <p class="note">Har line ek scene hai. Jis shabd ko highlight karna ho, use *star* ke beech likhein.</p>
+    </section>
+
+    <section>
+      <h2>2. Animation style</h2>
+      <div class="chips" id="styles"></div>
+    </section>
+
+    <section>
+      <h2>3. Look</h2>
+      <label>Ready themes</label>
+      <div class="sw" id="themes"></div>
+      <div class="colors">
+        <div><label for="bg">Background</label><input type="color" id="bg" value="#ff3b1f"></div>
+        <div><label for="bg2">Background 2</label><input type="color" id="bg2" value="#ff8a1f"></div>
+        <div><label for="ink">Text</label><input type="color" id="ink" value="#ffffff"></div>
+        <div><label for="acc">Highlight</label><input type="color" id="acc" value="#111111"></div>
+      </div>
+      <div class="row">
+        <div><label for="font">Font</label>
+          <select id="font">
+            <option value="anton">Anton (bold)</option>
+            <option value="bebas">Bebas Neue</option>
+            <option value="poppins">Poppins</option>
+            <option value="playfair">Playfair (serif)</option>
+            <option value="marker">Marker (haath se)</option>
+            <option value="teko">Teko (Hindi + English)</option>
+            <option value="hind">Hind (Hindi)</option>
+          </select></div>
+        <div><label for="bgmode">Background</label>
+          <select id="bgmode">
+            <option value="solid">Ek rang</option>
+            <option value="gradient">Chalta gradient</option>
+            <option value="cycle">Har scene naya rang</option>
+          </select></div>
+        <div><label for="align">Alignment</label>
+          <select id="align"><option value="center">Beech mein</option><option value="left">Left</option></select></div>
+      </div>
+      <label class="check"><input type="checkbox" id="upper" checked> CAPITAL letters (English)</label>
+    </section>
+
+    <section>
+      <h2>4. Timing aur format</h2>
+      <label for="spw">Speed: har shabd <span id="spwv"></span></label>
+      <input type="range" id="spw" min="0.15" max="0.9" step="0.05" value="0.35">
+      <label for="hold">Line ke baad rukna: <span id="holdv"></span></label>
+      <input type="range" id="hold" min="0.3" max="3" step="0.1" value="1.2">
+      <div class="row">
+        <div><label for="aspect">Size</label>
+          <select id="aspect">
+            <option value="9:16">9:16 Reels / Shorts</option>
+            <option value="4:5">4:5 Instagram post</option>
+            <option value="1:1">1:1 Square</option>
+            <option value="16:9">16:9 YouTube</option>
+          </select></div>
+        <div><label for="fps">Frame rate</label>
+          <select id="fps"><option value="30">30 fps</option><option value="60">60 fps</option></select></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Extra</h2>
+      <label for="handle">Neeche naam / handle</label>
+      <input type="text" id="handle" placeholder="@aapka_channel">
+      <label class="check"><input type="checkbox" id="pbar" checked> Neeche progress line</label>
+      <label for="music">Background music (MP3, WAV)</label>
+      <div class="music"><input type="file" id="music" accept="audio/*"><button id="nomusic" hidden>Hatao</button></div>
+      <p class="note">Music video ki lambai tak chalega aur aakhri second mein dheema hoga.</p>
+    </section>
+  </div>
+</main>
+
+<script>
+{
+const $ = i => document.getElementById(i);
+const cv = $('cv'), ctx = cv.getContext('2d');
+const SIZES = {'9:16':[1080,1920],'4:5':[1080,1350],'1:1':[1080,1080],'16:9':[1920,1080]};
+const FONTS = {anton:['Anton','400'],bebas:['Bebas Neue','400'],poppins:['Poppins','800'],playfair:['Playfair Display','900'],marker:['Permanent Marker','400'],teko:['Teko','600'],hind:['Hind','700']};
+const STYLES = [['pop','Pop','Uchhal kar'],['slide','Slide','Neeche se'],['type','Type','Typewriter'],['kinetic','Kinetic','Ek-ek shabd'],['stack','Stack','Poster'],['blur','Blur','Dhundh se']];
+const THEMES = [
+  ['#ff3b1f','#ff8a1f','#ffffff','#111111'],
+  ['#0e1120','#2a2f5a','#f4f4f4','#ff5ca8'],
+  ['#f4f1ea','#e2dacb','#161616','#e0301e'],
+  ['#1f4bff','#0a22b0','#ffffff','#ffe14d'],
+  ['#0f3d2e','#1d6a50','#eaf7ef','#b8ff3c'],
+  ['#000000','#2a2a2a','#ffffff','#ff2d55']
+];
+
+$('styles').innerHTML = STYLES.map(([v,n,d],i) =>
+  `<label class="chip"><input type="radio" name="style" id="st-${v}" value="${v}"${i?'':' checked'}><span><b>${n}</b>${d}</span></label>`).join('');
+$('themes').innerHTML = THEMES.map((c,i) =>
+  `<button type="button" data-t="${i}" aria-label="Theme ${i+1}" style="background:linear-gradient(135deg,${c[0]} 0 55%,${c[2]} 55% 75%,${c[3]} 75%)"></button>`).join('');
+
+const seg = window.Intl && Intl.Segmenter ? new Intl.Segmenter(undefined,{granularity:'grapheme'}) : null;
+const graphemes = s => seg ? Array.from(seg.segment(s), x => x.segment) : Array.from(s);
+const clamp = (v,a,b) => Math.max(a, Math.min(b, v));
+const easeOut = p => 1 - (1-p)**3;
+const easeBack = p => { const c = 1.70158; return 1 + (c+1)*(p-1)**3 + c*(p-1)**2; };
+const hasFilter = 'filter' in ctx;
+
+let S = {}, scenes = [], total = 1;
+let T = 0, playing = false, t0 = 0, dirty = true;
+let rec = null, audioG = null, last = null;
+const music = new Audio(); music.loop = true;
+const dlP = window.claude && window.claude.use ? window.claude.use('downloads').catch(() => null) : Promise.resolve(null);
+
+function read() {
+  S = {
+    text: $('txt').value, style: document.querySelector('input[name=style]:checked').value,
+    font: $('font').value, upper: $('upper').checked, align: $('align').value, bgMode: $('bgmode').value,
+    bg: $('bg').value, bg2: $('bg2').value, ink: $('ink').value, acc: $('acc').value,
+    spw: +$('spw').value, hold: +$('hold').value, aspect: $('aspect').value, fps: +$('fps').value,
+    handle: $('handle').value.trim(), bar: $('pbar').checked
+  };
+  $('spwv').textContent = S.spw.toFixed(2) + 's';
+  $('holdv').textContent = S.hold.toFixed(1) + 's';
+}
+
+const font = size => { const [f,w] = FONTS[S.font]; return `${w} ${size}px "${f}", "Hind", sans-serif`; };
+const measure = (t, size) => { ctx.font = font(size); return ctx.measureText(t).width; };
+
+function parse(line) {
+  let on = false; const out = [];
+  for (let w of line.trim().split(/\s+/)) {
+    if (!w) continue;
+    if (w.startsWith('*')) { on = true; w = w.slice(1); }
+    const end = w.endsWith('*'); if (end) w = w.slice(0,-1);
+    if (w) out.push({t: S.upper ? w.toUpperCase() : w, a: on});
+    if (end) on = false;
+  }
+  return out;
+}
+
+function box() {
+  const w = cv.width, h = cv.height, m = Math.min(w,h) * 0.09;
+  return {x: m, y: m, w: w - 2*m, h: h - 2*m - (S.handle ? m*0.7 : 0), m};
+}
+
+function wrapAt(words, size, maxW) {
+  ctx.font = font(size);
+  const sp = ctx.measureText(' ').width, lines = [];
+  let cur = [], cw = 0;
+  for (const w of words) {
+    const ww = ctx.measureText(w.t).width;
+    if (cur.length && cw + sp + ww > maxW) { lines.push({ws: cur, w: cw}); cur = []; cw = 0; }
+    cw += (cur.length ? sp : 0) + ww; cur.push({...w, w: ww});
+  }
+  if (cur.length) lines.push({ws: cur, w: cw});
+  return {lines, sp};
+}
+
+function layoutFlow(words, b) {
+  const lh = 1.15;
+  let size = Math.min(b.w * 0.26, b.h * 0.24), r;
+  for (let k = 0; k < 80; k++) {
+    r = wrapAt(words, size, b.w);
+    if (!r.lines.some(l => l.w > b.w) && r.lines.length * size * lh <= b.h) break;
+    size *= 0.94;
+  }
+  const out = []; let i = 0;
+  let y = b.y + (b.h - r.lines.length * size * lh) / 2 + size * lh / 2;
+  for (const l of r.lines) {
+    let x = S.align === 'left' ? b.x : b.x + (b.w - l.w) / 2;
+    for (const w of l.ws) { out.push({t: w.t, a: w.a, x: x + w.w/2, y, w: w.w, size, i: i++}); x += w.w + r.sp; }
+    y += size * lh;
+  }
+  return out;
+}
+
+function layoutStack(words, b) {
+  let items = words.map((w,i) => {
+    const m = measure(w.t, 100) || 1;
+    return {...w, i, size: Math.min(b.w / m * 100, b.h * 0.3), m};
+  });
+  const sum = items.reduce((s,it) => s + it.size, 0);
+  const f = sum > b.h ? b.h / sum : 1;
+  let y = b.y + (b.h - sum * f) / 2;
+  return items.map(it => {
+    const size = it.size * f, w = it.m * size / 100;
+    const o = {...it, size, w, y: y + size/2, x: S.align === 'left' ? b.x + w/2 : b.x + b.w/2};
+    y += size; return o;
+  });
+}
+
+function build() {
+  read();
+  const [w,h] = SIZES[S.aspect];
+  if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
+  const b = box(); let t = 0;
+  scenes = S.text.split('\n').map(parse).filter(x => x.length).map((words, k) => {
+    let items, dur;
+    if (S.style === 'kinetic') {
+      items = words.map((wd,i) => { const m = measure(wd.t, 100) || 1; const size = Math.min(b.h * 0.3, b.w * 0.92 / m * 100);
+        return {...wd, i, size, w: m*size/100, x: b.x + b.w/2, y: b.y + b.h/2}; });
+      dur = 0.1 + words.length * S.spw * 1.6 + S.hold * 0.6;
+    } else if (S.style === 'stack') {
+      items = layoutStack(words, b); dur = words.length * S.spw + S.hold;
+    } else {
+      items = layoutFlow(words, b);
+      if (S.style === 'type') {
+        let c = 0; for (const it of items) { it.g = graphemes(it.t); it.c0 = c; c += it.g.length + 1; }
+        dur = 0.15 + c * S.spw / 4 + S.hold;
+      } else dur = words.length * S.spw + S.hold;
+    }
+    dur = Math.max(dur, 1.2);
+    const sc = {items, dur, start: t, k}; t += dur; return sc;
+  });
+  total = Math.max(t, 0.5);
+  $('scrub').max = total.toFixed(2);
+  if (T > total) T = 0;
+  dirty = true;
+}
+
+function pal(k) {
+  if (S.bgMode === 'cycle' && k % 2) return {bg: S.acc, bg2: S.acc, ink: S.bg, acc: S.ink};
+  return {bg: S.bg, bg2: S.bg2, ink: S.ink, acc: S.acc};
+}
+
+function fillBg(p, time) {
+  const w = cv.width, h = cv.height;
+  if (S.bgMode === 'gradient') {
+    const a = time * 0.3, r = Math.hypot(w,h) / 2, cx = w/2, cy = h/2;
+    const g = ctx.createLinearGradient(cx - Math.cos(a)*r, cy - Math.sin(a)*r, cx + Math.cos(a)*r, cy + Math.sin(a)*r);
+    g.addColorStop(0, p.bg); g.addColorStop(1, p.bg2); ctx.fillStyle = g;
+  } else ctx.fillStyle = p.bg;
+  ctx.fillRect(0, 0, w, h);
+}
+
+const start = i => 0.15 + i * S.spw;
+
+function txt(it, col, x = it.x, y = it.y) { ctx.font = font(it.size); ctx.fillStyle = col; ctx.fillText(it.t, x, y); }
+
+function drawScene(sc, t, p) {
+  const its = sc.items;
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  if (S.style === 'pop') {
+    for (const it of its) {
+      const q = clamp((t - start(it.i)) / 0.35, 0, 1); if (!q) continue;
+      const s = easeBack(q);
+      ctx.save(); ctx.translate(it.x, it.y); ctx.scale(s, s); ctx.globalAlpha *= Math.min(1, q*3);
+      if (it.a) { const pd = it.size*0.08; ctx.fillStyle = p.acc; ctx.fillRect(-it.w/2 - pd, -it.size*0.58, it.w + pd*2, it.size*1.12); txt(it, p.bg, 0, 0); }
+      else txt(it, p.ink, 0, 0);
+      ctx.restore();
+    }
+  } else if (S.style === 'slide') {
+    for (const it of its) {
+      const q = clamp((t - start(it.i)) / 0.45, 0, 1); if (!q) continue;
+      ctx.save(); ctx.beginPath();
+      ctx.rect(it.x - it.w/2 - it.size*0.15, it.y - it.size*0.62, it.w + it.size*0.3, it.size*1.24); ctx.clip();
+      txt(it, it.a ? p.acc : p.ink, it.x, it.y + (1 - easeOut(q)) * it.size * 1.2);
+      ctx.restore();
+    }
+  } else if (S.style === 'blur') {
+    for (const it of its) {
+      const q = clamp((t - start(it.i)) / 0.6, 0, 1); if (!q) continue;
+      ctx.save(); ctx.globalAlpha *= easeOut(q);
+      if (hasFilter && q < 1) ctx.filter = `blur(${((1-q) * it.size * 0.2).toFixed(1)}px)`;
+      ctx.translate(it.x, it.y); const s = 1.25 - 0.25 * easeOut(q); ctx.scale(s, s);
+      txt(it, it.a ? p.acc : p.ink, 0, 0); ctx.restore();
+    }
+  } else if (S.style === 'type') {
+    const n = Math.floor((t - 0.15) / (S.spw / 4)) + 1;
+    let cur = null;
+    ctx.textAlign = 'left';
+    for (const it of its) {
+      const vis = clamp(n - it.c0, 0, it.g.length); if (!vis) continue;
+      const s = it.g.slice(0, vis).join(''), x = it.x - it.w/2;
+      ctx.font = font(it.size); ctx.fillStyle = it.a ? p.acc : p.ink; ctx.fillText(s, x, it.y);
+      cur = {x: x + ctx.measureText(s).width, y: it.y, size: it.size};
+    }
+    if (cur && Math.floor(t * 2.5) % 2 === 0) { ctx.fillStyle = p.acc; ctx.fillRect(cur.x + cur.size*0.06, cur.y - cur.size*0.45, cur.size*0.07, cur.size*0.9); }
+  } else if (S.style === 'kinetic') {
+    const step = S.spw * 1.6, idx = clamp(Math.floor((t - 0.1) / step), 0, its.length - 1);
+    if (t >= 0.1) {
+      const it = its[idx], q = clamp((t - 0.1 - idx*step) / 0.25, 0, 1);
+      if (idx > 0 && q < 1) {
+        const pv = its[idx-1];
+        ctx.save(); ctx.globalAlpha *= 1 - q; ctx.translate(pv.x, pv.y); ctx.scale(1 - 0.3*q, 1 - 0.3*q);
+        txt(pv, pv.a || (idx-1) % 2 ? p.acc : p.ink, 0, 0); ctx.restore();
+      }
+      ctx.save(); ctx.globalAlpha *= q; ctx.translate(it.x, it.y); const s = 1.7 - 0.7 * easeOut(q); ctx.scale(s, s);
+      txt(it, it.a || idx % 2 ? p.acc : p.ink, 0, 0); ctx.restore();
+    }
+  } else if (S.style === 'stack') {
+    for (const it of its) {
+      const q = clamp((t - start(it.i)) / 0.4, 0, 1); if (!q) continue;
+      ctx.save(); ctx.globalAlpha *= q;
+      txt(it, it.a ? p.acc : p.ink, it.x + (1 - easeOut(q)) * (it.i % 2 ? 1 : -1) * cv.width * 0.6, it.y);
+      ctx.restore();
+    }
+  }
+}
+
+function render(time) {
+  const w = cv.width, h = cv.height;
+  ctx.setTransform(1,0,0,1,0,0); ctx.globalAlpha = 1; if (hasFilter) ctx.filter = 'none';
+  if (!scenes.length) { fillBg(pal(0), time); return; }
+  let sc = scenes[scenes.length - 1];
+  for (const s of scenes) if (time < s.start + s.dur) { sc = s; break; }
+  const t = time - sc.start, p = pal(sc.k);
+  if (S.bgMode === 'cycle' && sc.k > 0 && t < 0.35) {
+    fillBg(pal(sc.k - 1), time);
+    ctx.save(); ctx.beginPath(); const hh = easeOut(t / 0.35) * h; ctx.rect(0, h - hh, w, hh); ctx.clip(); fillBg(p, time); ctx.restore();
+  } else fillBg(p, time);
+  ctx.save(); ctx.globalAlpha = clamp((sc.dur - t) / 0.3, 0, 1);
+  drawScene(sc, t, p);
+  ctx.restore();
+  const m = Math.min(w, h) * 0.09;
+  if (S.handle) {
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.font = `600 ${Math.round(Math.min(w,h) * 0.034)}px Inter, "Hind", sans-serif`;
+    ctx.globalAlpha = 0.85; ctx.fillStyle = p.ink; ctx.fillText(S.handle, w/2, h - m*0.85); ctx.globalAlpha = 1;
+  }
+  if (S.bar) { ctx.fillStyle = p.acc; ctx.fillRect(0, h - h*0.007, w * clamp(time / total, 0, 1), h*0.007); }
+}
+
+function ensureAudio() {
+  if (!music.src) return;
+  if (!audioG) {
+    const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+    const ac = new AC(), src = ac.createMediaElementSource(music), g = ac.createGain(), dest = ac.createMediaStreamDestination();
+    src.connect(g); g.connect(ac.destination); g.connect(dest);
+    audioG = {ac, g, dest};
+  }
+  audioG.ac.resume().catch(() => {});
+}
+function musicAt(time) {
+  if (!music.src || !playing) return;
+  try { music.currentTime = music.duration ? time % music.duration : time; } catch {}
+  music.play().catch(() => {});
+}
+
+function setPlaying(on) {
+  playing = on;
+  $('play').textContent = on ? '❚❚ Pause' : '▶ Play';
+  $('play').setAttribute('aria-label', on ? 'Pause' : 'Play');
+  if (on) { if (T >= total - 0.01) T = 0; t0 = performance.now() - T * 1000; ensureAudio(); musicAt(T); }
+  else music.pause();
+}
+
+function frame(now) {
+  if (playing) {
+    T = (now - t0) / 1000;
+    if (T >= total) {
+      if (rec) { T = total; stopRec(); }
+      else { T = 0; t0 = now; musicAt(0); }
+    }
+    if (audioG) audioG.g.gain.value = clamp(total - T, 0, 1);
+    dirty = true;
+  }
+  if (dirty) {
+    render(Math.min(T, total - 0.001));
+    $('scrub').value = T;
+    $('time').textContent = `${T.toFixed(1)} / ${total.toFixed(1)}s`;
+    dirty = false;
+  }
+  requestAnimationFrame(frame);
+}
+
+const status = s => { $('status').textContent = s; };
+
+function startRec() {
+  if (rec) return;
+  if (!cv.captureStream || !window.MediaRecorder) { status('Is browser mein video export nahi hota. Chrome ya Edge mein kholein.'); return; }
+  if (!scenes.length) { status('Pehle kuch text likhein.'); return; }
+  build(); setPlaying(false); ensureAudio();
+  const stream = cv.captureStream(S.fps);
+  if (audioG) audioG.dest.stream.getAudioTracks().forEach(t => stream.addTrack(t));
+  const types = ['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4;codecs=avc1','video/mp4','video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm'];
+  const mime = types.find(t => MediaRecorder.isTypeSupported(t));
+  let mr;
+  try { mr = new MediaRecorder(stream, {mimeType: mime, videoBitsPerSecond: S.fps > 30 ? 12e6 : 8e6}); }
+  catch { mr = new MediaRecorder(stream); }
+  const chunks = [];
+  mr.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data); };
+  mr.onstop = () => {
+    stream.getVideoTracks().forEach(t => t.stop());
+    const type = (mr.mimeType || mime || 'video/webm').split(';')[0];
+    done(new Blob(chunks, {type}), type);
+  };
+  rec = {mr};
+  document.body.classList.add('rec');
+  $('export').disabled = true;
+  $('result').hidden = true;
+  status('Recording ho rahi hai… tab khula rakhein.');
+  T = 0; render(0);
+  mr.start(250);
+  setPlaying(true);
+}
+
+function stopRec() {
+  const r = rec; rec = null;
+  setPlaying(false);
+  setTimeout(() => r.mr.state !== 'inactive' && r.mr.stop(), 200);
+}
+
+function done(blob, type) {
+  document.body.classList.remove('rec');
+  $('export').disabled = false;
+  if (!blob.size) { status('Video khaali bani. Dobara koshish karein.'); return; }
+  if (last) URL.revokeObjectURL(last.url);
+  const ext = type.includes('mp4') ? 'mp4' : 'webm';
+  last = {blob, ext, url: URL.createObjectURL(blob)};
+  $('out').src = last.url;
+  $('meta').textContent = `${ext.toUpperCase()} · ${(blob.size / 1048576).toFixed(1)} MB · ${S.aspect}`;
+  $('result').hidden = false;
+  status('Video taiyaar hai!');
+  T = 0; dirty = true;
+}
+
+async function save() {
+  if (!last) return;
+  const name = `typography-video-${Date.now()}.${last.ext}`;
+  const dl = await dlP;
+  if (dl) {
+    try { await dl.save({filename: name, data: last.blob}); status('Video save ho gayi.'); }
+    catch (e) {
+      const c = e && e.code;
+      status(c === 'declined' ? 'Download cancel hua.' : c === 'rate_limited' ? 'Thoda rukkar dobara dabayein.' :
+        c === 'host_unavailable' ? 'Yeh app file save nahi kar sakta. Browser ya computer par kholein.' : 'Download nahi ho paya. Video par right-click / long-press karke save karein.');
+    }
+    return;
+  }
+  const a = document.createElement('a'); a.href = last.url; a.download = name; document.body.append(a); a.click(); a.remove();
+}
+
+async function loadFonts() {
+  read();
+  const [f,w] = FONTS[S.font];
+  try { await Promise.all([document.fonts.load(`${w} 100px "${f}"`, S.text.slice(0,200) || 'A'), document.fonts.load('700 100px "Hind"', 'अआ')]); } catch {}
+  build();
+}
+
+document.addEventListener('input', e => {
+  if (e.target.id === 'scrub') { T = +e.target.value; if (playing) { t0 = performance.now() - T*1000; musicAt(T); } dirty = true; return; }
+  if (e.target.id === 'music') return;
+  if (e.target.id === 'font' || e.target.id === 'txt') loadFonts(); else build();
+});
+document.addEventListener('change', e => { if (e.target.name === 'style' || e.target.type === 'checkbox' || e.target.tagName === 'SELECT') e.target.id === 'font' ? loadFonts() : build(); });
+$('themes').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  THEMES[+b.dataset.t].forEach((c,i) => { $(['bg','bg2','ink','acc'][i]).value = c; });
+  build();
+});
+$('play').addEventListener('click', () => setPlaying(!playing));
+$('export').addEventListener('click', startRec);
+$('save').addEventListener('click', save);
+$('music').addEventListener('change', e => {
+  const f = e.target.files[0]; if (!f) return;
+  if (music.src) URL.revokeObjectURL(music.src);
+  music.src = URL.createObjectURL(f); $('nomusic').hidden = false;
+  if (playing) { ensureAudio(); musicAt(T); }
+});
+$('nomusic').addEventListener('click', () => {
+  music.pause(); URL.revokeObjectURL(music.src); music.removeAttribute('src'); music.load();
+  $('music').value = ''; $('nomusic').hidden = true;
+});
+document.addEventListener('keydown', e => {
+  if (e.code === 'Space' && !rec && !/INPUT|TEXTAREA|SELECT|BUTTON/.test(e.target.tagName)) { e.preventDefault(); setPlaying(!playing); }
+});
+document.fonts && document.fonts.ready.then(loadFonts);
+
+build();
+requestAnimationFrame(frame);
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
