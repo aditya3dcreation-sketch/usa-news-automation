@@ -7,7 +7,7 @@
 <meta name="claude:search" content="A dark video-editor style tool that turns lines of text into animated kinetic typography videos with automatic emoji. Pick a ready template or an animation style, font, colours, background image or video and music, scrub a scene timeline, then export an MP4 or WebM in 9:16, 4:5, 1:1 or 16:9. Works with Hindi and English text, like a lyric video, quote reel or text-reel maker.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Hind:wght@700&family=Inter:wght@400;600;700&family=Noto+Color+Emoji&family=Permanent+Marker&family=Playfair+Display:wght@900&family=Poppins:wght@800&family=Teko:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Baloo+2:wght@800&family=Bangers&family=Bebas+Neue&family=Hind:wght@700&family=Inter:wght@400;600;700&family=Kalam:wght@700&family=Montserrat:wght@900&family=Noto+Color+Emoji&family=Oswald:wght@700&family=Pacifico&family=Permanent+Marker&family=Playfair+Display:wght@900&family=Poppins:wght@800&family=Rozha+One&family=Teko:wght@600&family=Yatra+One&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#111215;--panel:#1a1b20;--card:#22242a;--line:#2e3038;--ink:#f2f2f4;--mut:#a3a6ae;--acc:#ff3b1f;--blue:#4d7cff}
 *{box-sizing:border-box;min-width:0}
@@ -73,7 +73,8 @@ input[type=color]{width:100%;height:44px;border:1px solid var(--line);border-rad
 .check input{width:22px;height:22px;accent-color:var(--acc);flex:none}
 input[type=file]{font-size:15px;max-width:100%;color:var(--mut)}
 .file{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.big{width:100%;min-height:52px;font-size:17px;margin-top:16px}
+.big{width:100%;min-height:52px;font-size:17px;margin-top:12px}
+.row .check{align-self:end;margin-bottom:0}
 .rec .lock{pointer-events:none;opacity:.5}
 </style>
 </head>
@@ -118,7 +119,7 @@ Chhote kadam
 *Bade* sapne
 Mehnat kabhi *bekaar* nahi jaati
 Aaj se shuru karo</textarea>
-      <p class="note">Har line ek scene hai. Highlight ke liye shabd ko *star* ke beech likhein. Emoji khud bhi type kar sakte hain.</p>
+      <p class="note">Har line ek scene hai. Highlight ke liye shabd ko *star* ke beech likhein. Kisi line ka samay khud tay karna ho to aakhir mein [3s] likhein. Emoji khud bhi type kar sakte hain.</p>
       <label for="emoji">Automatic emoji</label>
       <select id="emoji">
         <option value="top">Har scene mein bada emoji (text ke upar)</option>
@@ -126,6 +127,14 @@ Aaj se shuru karo</textarea>
         <option value="off">Band</option>
       </select>
       <p class="note">App har line ke shabd padh kar sahi emoji chunta hai, jaise sapne ✨, mehnat 💪, pyaar ❤️, paisa 💰. Hindi, Hinglish aur English teeno samajhta hai.</p>
+      <h2>Intro aur end card</h2>
+      <label for="intro">Shuru ka title (khaali chhodein to nahi aayega)</label>
+      <input type="text" id="intro" placeholder="Aaj ki baat">
+      <label for="outro">End card ka text</label>
+      <input type="text" id="outro" placeholder="Follow karein">
+      <label for="handle">Aapka naam / handle</label>
+      <input type="text" id="handle" placeholder="@aapka_channel">
+      <p class="note">Handle har scene mein neeche dikhta hai, aur end card par bada.</p>
     </div>
 
     <div class="pane" data-p="style" hidden>
@@ -133,6 +142,14 @@ Aaj se shuru karo</textarea>
       <div class="tpl" id="tpls"></div>
       <h2>Animation</h2>
       <div class="chips" id="styles"></div>
+      <label for="trans">Scene badalne ka tarika</label>
+      <select id="trans">
+        <option value="up">Upar sarak kar</option>
+        <option value="fade">Fade</option>
+        <option value="zoom">Zoom out</option>
+        <option value="slide">Left slide</option>
+        <option value="none">Seedha cut</option>
+      </select>
       <label for="spw">Speed: har shabd <span id="spwv"></span></label>
       <input type="range" id="spw" min="0.15" max="0.9" step="0.05" value="0.35">
       <label for="hold">Line ke baad rukna: <span id="holdv"></span></label>
@@ -151,13 +168,25 @@ Aaj se shuru karo</textarea>
       <div class="row">
         <div><label for="font">Font</label>
           <select id="font">
+            <optgroup label="English">
             <option value="anton">Anton (bold)</option>
             <option value="bebas">Bebas Neue</option>
+            <option value="oswald">Oswald</option>
+            <option value="montserrat">Montserrat (heavy)</option>
             <option value="poppins">Poppins</option>
             <option value="playfair">Playfair (serif)</option>
+            <option value="bangers">Bangers (comic)</option>
+            <option value="pacifico">Pacifico (script)</option>
             <option value="marker">Marker (haath se)</option>
-            <option value="teko">Teko (Hindi + English)</option>
-            <option value="hind">Hind (Hindi)</option>
+            </optgroup>
+            <optgroup label="Hindi + English">
+            <option value="teko">Teko</option>
+            <option value="hind">Hind</option>
+            <option value="baloo">Baloo 2 (gol, bold)</option>
+            <option value="rozha">Rozha One (serif)</option>
+            <option value="yatra">Yatra One (traditional)</option>
+            <option value="kalam">Kalam (haath se)</option>
+            </optgroup>
           </select></div>
         <div><label for="bgmode">Background</label>
           <select id="bgmode">
@@ -168,6 +197,30 @@ Aaj se shuru karo</textarea>
         <div><label for="align">Alignment</label>
           <select id="align"><option value="center">Beech mein</option><option value="left">Left</option></select></div>
       </div>
+      <h2>Text</h2>
+      <div class="row">
+        <div><label for="pos">Position</label>
+          <select id="pos"><option value="center">Beech</option><option value="top">Upar</option><option value="bottom">Neeche</option></select></div>
+        <div><label for="hl">Highlight ka tarika</label>
+          <select id="hl"><option value="auto">Auto</option><option value="color">Rang</option><option value="box">Box</option><option value="underline">Underline</option></select></div>
+      </div>
+      <label for="tsize">Text size: <span id="tsizev"></span></label>
+      <input type="range" id="tsize" min="0.6" max="1.4" step="0.05" value="1">
+      <label for="ls">Akshar ke beech jagah: <span id="lsv"></span></label>
+      <input type="range" id="ls" min="0" max="0.25" step="0.01" value="0">
+      <div class="row">
+        <label class="check"><input type="checkbox" id="stroke"> Outline</label>
+        <div><label for="strokec">Outline rang</label><input type="color" id="strokec" value="#000000"></div>
+      </div>
+      <h2>Decoration</h2>
+      <select id="deco" aria-label="Background decoration">
+        <option value="none">Kuch nahi</option>
+        <option value="dots">Udte bubbles</option>
+        <option value="confetti">Confetti</option>
+        <option value="stars">Chamakte taare</option>
+        <option value="rings">Gol rings</option>
+        <option value="lines">Chalti lines</option>
+      </select>
       <h2>Pro finish</h2>
       <div class="checks">
         <label class="check"><input type="checkbox" id="upper" checked> CAPITAL letters</label>
@@ -188,6 +241,15 @@ Aaj se shuru karo</textarea>
       <h2>Music</h2>
       <div class="file"><input type="file" id="music" accept="audio/*"><button id="nomusic" hidden>Hatao</button></div>
       <p class="note">MP3 ya WAV. Video ki lambai tak chalega aur aakhri second mein dheema hoga.</p>
+      <h2>Logo</h2>
+      <div class="file"><input type="file" id="logo" accept="image/*"><button id="nologo" hidden>Hatao</button></div>
+      <div class="row">
+        <div><label for="logopos">Kone mein</label>
+          <select id="logopos"><option value="tr">Upar right</option><option value="tl">Upar left</option><option value="br">Neeche right</option><option value="bl">Neeche left</option></select></div>
+        <div><label for="logosize">Size: <span id="logosizev"></span></label>
+          <input type="range" id="logosize" min="0.5" max="2" step="0.1" value="1"></div>
+      </div>
+      <p class="note">Transparent PNG logo sabse accha dikhta hai.</p>
     </div>
 
     <div class="pane" data-p="out" hidden>
@@ -205,9 +267,8 @@ Aaj se shuru karo</textarea>
         <div><label for="quality">Quality</label>
           <select id="quality"><option value="high">High</option><option value="std">Standard (chhoti file)</option></select></div>
       </div>
-      <label for="handle">Neeche naam / handle</label>
-      <input type="text" id="handle" placeholder="@aapka_channel">
       <button id="export2" class="go big">Export video</button>
+      <button id="thumb" class="big">Is frame ki photo (PNG thumbnail)</button>
       <p class="note">Export real-time mein hota hai: jitni lambi video, utna samay. Tab khula rakhein. Chrome ya Edge mein MP4 banti hai.</p>
     </div>
   </aside>
@@ -218,9 +279,9 @@ Aaj se shuru karo</textarea>
 const $ = i => document.getElementById(i);
 const cv = $('cv'), ctx = cv.getContext('2d');
 const SIZES = {'9:16':[1080,1920],'4:5':[1080,1350],'1:1':[1080,1080],'16:9':[1920,1080]};
-const FONTS = {anton:['Anton','400'],bebas:['Bebas Neue','400'],poppins:['Poppins','800'],playfair:['Playfair Display','900'],marker:['Permanent Marker','400'],teko:['Teko','600'],hind:['Hind','700']};
+const FONTS = {anton:['Anton','400'],bebas:['Bebas Neue','400'],poppins:['Poppins','800'],playfair:['Playfair Display','900'],marker:['Permanent Marker','400'],teko:['Teko','600'],hind:['Hind','700'],oswald:['Oswald','700'],montserrat:['Montserrat','900'],bangers:['Bangers','400'],pacifico:['Pacifico','400'],rozha:['Rozha One','400'],yatra:['Yatra One','400'],baloo:['Baloo 2','800'],kalam:['Kalam','700']};
 const EMOJI_FONT = '"Noto Color Emoji", "Apple Color Emoji", "Segoe UI Emoji", sans-serif';
-const STYLES = [['pop','Pop','Uchhal kar'],['slide','Slide','Neeche se'],['type','Type','Typewriter'],['kinetic','Kinetic','Ek-ek shabd'],['stack','Stack','Poster'],['blur','Blur','Dhundh se']];
+const STYLES = [['pop','Pop','Uchhal kar'],['slide','Slide','Neeche se'],['type','Type','Typewriter'],['kinetic','Kinetic','Ek-ek shabd'],['stack','Stack','Poster'],['blur','Blur','Dhundh se'],['wave','Wave','Akshar uchhlein'],['zoom','Zoom','Bade se chhota'],['glitch','Glitch','Digital'],['flip','Flip','Palat kar']];
 const THEMES = [
   ['#ff3b1f','#ff8a1f','#ffffff','#111111'],
   ['#0e1120','#2a2f5a','#f4f4f4','#ff5ca8'],
@@ -229,17 +290,22 @@ const THEMES = [
   ['#0f3d2e','#1d6a50','#eaf7ef','#b8ff3c'],
   ['#000000','#2a2a2a','#ffffff','#ff2d55']
 ];
-// name, sub, style, font, bgmode, colours, upper, emoji, shadow, motion, vignette, grain
+// one-click looks; fields left out keep the defaults below
+const TDEF = {up: 1, em: 'top', sh: 1, mo: 1, vg: 1, gr: 0, deco: 'none', trans: 'up', hl: 'auto', stroke: 0};
 const TEMPLATES = [
-  ['Motivation','Pop · bold','pop','anton','gradient',THEMES[0],1,'top',1,1,1,0],
-  ['News','Slide · clean','slide','poppins','gradient',['#0b1f3a','#16376b','#ffffff','#e10600'],1,'top',1,1,1,0],
-  ['Shayari','Blur · serif','blur','playfair','gradient',['#3a0d1f','#7a1838','#fff3f5','#ff8fab'],0,'inline',1,1,1,1],
-  ['Minimal','Type · light','type','poppins','solid',THEMES[2],0,'inline',0,0,0,0],
-  ['Reel','Kinetic · fast','kinetic','bebas','cycle',THEMES[3],1,'top',1,1,0,0],
-  ['Poster','Stack · strong','stack','anton','solid',THEMES[5],1,'top',0,1,1,1],
-  ['Hindi','Slide · Hind','slide','hind','gradient',THEMES[4],0,'top',1,1,1,0],
-  ['Night','Pop · neon','pop','teko','gradient',THEMES[1],1,'top',1,1,1,1]
-];
+  {n: 'Motivation', d: 'Pop · bold', st: 'pop', f: 'anton', bm: 'gradient', c: THEMES[0]},
+  {n: 'News', d: 'Slide · clean', st: 'slide', f: 'montserrat', bm: 'gradient', c: ['#0b1f3a','#16376b','#ffffff','#e10600'], deco: 'lines', hl: 'box'},
+  {n: 'Shayari', d: 'Blur · serif', st: 'blur', f: 'playfair', bm: 'gradient', c: ['#3a0d1f','#7a1838','#fff3f5','#ff8fab'], up: 0, em: 'inline', gr: 1, deco: 'dots', trans: 'fade'},
+  {n: 'Minimal', d: 'Type · light', st: 'type', f: 'poppins', bm: 'solid', c: THEMES[2], up: 0, em: 'inline', sh: 0, mo: 0, vg: 0, hl: 'underline'},
+  {n: 'Reel', d: 'Kinetic · fast', st: 'kinetic', f: 'bebas', bm: 'cycle', c: THEMES[3], vg: 0, trans: 'zoom'},
+  {n: 'Poster', d: 'Stack · strong', st: 'stack', f: 'anton', bm: 'solid', c: THEMES[5], sh: 0, gr: 1},
+  {n: 'Hindi', d: 'Slide · Baloo', st: 'slide', f: 'baloo', bm: 'gradient', c: THEMES[4], up: 0, deco: 'rings'},
+  {n: 'Night', d: 'Pop · stars', st: 'pop', f: 'teko', bm: 'gradient', c: THEMES[1], gr: 1, deco: 'stars'},
+  {n: 'Party', d: 'Wave · confetti', st: 'wave', f: 'bangers', bm: 'cycle', c: ['#ffd23f','#ffb703','#1b1b1b','#ff3e6c'], vg: 0, deco: 'confetti', stroke: 1, trans: 'zoom'},
+  {n: 'Tech', d: 'Glitch · dark', st: 'glitch', f: 'oswald', bm: 'gradient', c: ['#05070d','#112038','#e8f6ff','#00e5ff'], gr: 1, deco: 'lines', trans: 'slide'},
+  {n: 'Devotional', d: 'Flip · Rozha', st: 'flip', f: 'rozha', bm: 'gradient', c: ['#7a2e00','#d9730d','#fff6e0','#ffe08a'], up: 0, deco: 'stars', trans: 'fade'},
+  {n: 'Story', d: 'Zoom · hand', st: 'zoom', f: 'kalam', bm: 'solid', c: ['#fdf6e3','#efe3c2','#2b2118','#d1495b'], up: 0, em: 'inline', sh: 0, vg: 0, hl: 'underline', trans: 'slide'}
+].map(t => ({...TDEF, ...t}));
 // emoji, keywords (short words and "=word" match exactly, others match as word start)
 const EMO = [
   ['🚨','breaking alert'],['📰','news khabar samachar खबर समाचार'],
@@ -284,7 +350,7 @@ $('styles').innerHTML = STYLES.map(([v,n,d],i) =>
 $('themes').innerHTML = THEMES.map((c,i) =>
   `<button type="button" data-t="${i}" aria-label="Rang ${i+1}" style="background:linear-gradient(135deg,${c[0]} 0 55%,${c[2]} 55% 75%,${c[3]} 75%)"></button>`).join('');
 $('tpls').innerHTML = TEMPLATES.map((t,i) =>
-  `<button type="button" data-i="${i}" style="background:linear-gradient(135deg,${t[5][0]},${t[5][1]});color:${t[5][2]};font-family:'${FONTS[t[3]][0]}',sans-serif;font-weight:${FONTS[t[3]][1]}">${t[0]}<small style="color:${t[5][2]}">${t[1]}</small></button>`).join('');
+  `<button type="button" data-i="${i}" style="background:linear-gradient(135deg,${t.c[0]},${t.c[1]});color:${t.c[2]};font-family:'${FONTS[t.f][0]}',sans-serif;font-weight:${FONTS[t.f][1]}">${t.n}<small style="color:${t.c[2]}">${t.d}</small></button>`).join('');
 
 const seg = window.Intl && Intl.Segmenter ? new Intl.Segmenter(undefined,{granularity:'grapheme'}) : null;
 const graphemes = s => seg ? Array.from(seg.segment(s), x => x.segment) : Array.from(s);
@@ -295,7 +361,7 @@ const hasFilter = 'filter' in ctx;
 
 let S = {}, scenes = [], total = 1, cur = -1;
 let T = 0, playing = false, t0 = 0, dirty = true;
-let rec = null, audioG = null, last = null, media = null;
+let rec = null, audioG = null, last = null, media = null, logo = null;
 const music = new Audio(); music.loop = true;
 const dlP = window.claude && window.claude.use ? window.claude.use('downloads').catch(() => null) : Promise.resolve(null);
 
@@ -307,7 +373,7 @@ const noise = document.createElement('canvas'); noise.width = noise.height = 256
 const grainPat = ctx.createPattern(noise, 'repeat');
 
 // settings remembered in this browser
-const KEEP = ['txt','font','upper','align','bgmode','bg','bg2','ink','acc','spw','hold','aspect','fps','quality','handle','pbar','dim','emoji','shadow','motion','vignette','grain'];
+const KEEP = ['txt','font','upper','align','bgmode','bg','bg2','ink','acc','spw','hold','aspect','fps','quality','handle','pbar','dim','emoji','shadow','motion','vignette','grain','tsize','pos','ls','hl','stroke','strokec','trans','deco','intro','outro','logopos','logosize'];
 const STORE = 'typo-studio-v1';
 try {
   const d = JSON.parse(localStorage.getItem(STORE) || 'null');
@@ -334,15 +400,23 @@ function read() {
     bg: $('bg').value, bg2: $('bg2').value, ink: $('ink').value, acc: $('acc').value,
     spw: +$('spw').value, hold: +$('hold').value, aspect: $('aspect').value, fps: +$('fps').value,
     quality: $('quality').value, handle: $('handle').value.trim(), bar: c('pbar'), dim: +$('dim').value,
-    emoji: $('emoji').value, shadow: c('shadow'), motion: c('motion'), vignette: c('vignette'), grain: c('grain')
+    emoji: $('emoji').value, shadow: c('shadow'), motion: c('motion'), vignette: c('vignette'), grain: c('grain'),
+    tsize: +$('tsize').value, pos: $('pos').value, ls: +$('ls').value, hl: $('hl').value, stroke: c('stroke'), strokec: $('strokec').value,
+    trans: $('trans').value, deco: $('deco').value, intro: $('intro').value.trim(), outro: $('outro').value.trim(),
+    logopos: $('logopos').value, logosize: +$('logosize').value
   };
+  $('tsizev').textContent = Math.round(S.tsize * 100) + '%';
+  $('lsv').textContent = Math.round(S.ls * 100) + '%';
+  $('logosizev').textContent = Math.round(S.logosize * 100) + '%';
   $('spwv').textContent = S.spw.toFixed(2) + 's';
   $('holdv').textContent = S.hold.toFixed(1) + 's';
   $('dimv').textContent = Math.round(S.dim * 100) + '%';
 }
 
 const font = size => { const [f,w] = FONTS[S.font]; return `${w} ${size}px "${f}", "Hind", ${EMOJI_FONT}`; };
-const measure = (t, size) => { ctx.font = font(size); return ctx.measureText(t).width; };
+const hasLS = 'letterSpacing' in ctx;
+function setFont(size) { ctx.font = font(size); if (hasLS) ctx.letterSpacing = (S.ls * size).toFixed(1) + 'px'; }
+const measure = (t, size) => { setFont(size); return ctx.measureText(t).width; };
 
 function parse(line) {
   let on = false; const out = [];
@@ -360,9 +434,10 @@ function box() {
   const w = cv.width, h = cv.height, m = Math.min(w,h) * 0.09;
   return {x: m, y: m, w: w - 2*m, h: h - 2*m - (S.handle ? m*0.7 : 0)};
 }
+const vtop = (tot, b) => S.pos === 'top' ? b.y : S.pos === 'bottom' ? b.y + b.h - tot : b.y + (b.h - tot) / 2;
 
 function wrapAt(words, size, maxW) {
-  ctx.font = font(size);
+  setFont(size);
   const sp = ctx.measureText(' ').width, lines = [];
   let cur = [], cw = 0;
   for (const w of words) {
@@ -374,16 +449,16 @@ function wrapAt(words, size, maxW) {
   return {lines, sp};
 }
 
-function layoutFlow(words, b) {
+function layoutFlow(words, b, cap = 0.26) {
   const lh = 1.15;
-  let size = Math.min(b.w * 0.26, b.h * 0.24), r;
-  for (let k = 0; k < 80; k++) {
+  let size = Math.min(b.w * cap, b.h * 0.24) * S.tsize, r;
+  for (let k = 0; k < 90; k++) {
     r = wrapAt(words, size, b.w);
     if (!r.lines.some(l => l.w > b.w) && r.lines.length * size * lh <= b.h) break;
     size *= 0.94;
   }
   const out = []; let i = 0;
-  let y = b.y + (b.h - r.lines.length * size * lh) / 2 + size * lh / 2;
+  let y = vtop(r.lines.length * size * lh, b) + size * lh / 2;
   for (const l of r.lines) {
     let x = S.align === 'left' ? b.x : b.x + (b.w - l.w) / 2;
     for (const w of l.ws) { out.push({t: w.t, a: w.a, x: x + w.w/2, y, w: w.w, size, i: i++}); x += w.w + r.sp; }
@@ -393,9 +468,9 @@ function layoutFlow(words, b) {
 }
 
 function layoutStack(words, b) {
-  const items = words.map((w,i) => { const m = measure(w.t, 100) || 1; return {...w, i, size: Math.min(b.w / m * 100, b.h * 0.3), m}; });
+  const items = words.map((w,i) => { const m = measure(w.t, 100) || 1; return {...w, i, size: Math.min(b.w / m * 100 * Math.min(1, S.tsize), b.h * 0.3 * S.tsize), m}; });
   const sum = items.reduce((s,it) => s + it.size, 0), f = sum > b.h ? b.h / sum : 1;
-  let y = b.y + (b.h - sum * f) / 2;
+  let y = vtop(sum * f, b);
   return items.map(it => {
     const size = it.size * f, w = it.m * size / 100;
     const o = {...it, size, w, y: y + size/2, x: S.align === 'left' ? b.x + w/2 : b.x + b.w/2};
@@ -403,39 +478,65 @@ function layoutStack(words, b) {
   });
 }
 
+function emoAbove(items, e, b0, b) {
+  const E = Math.min(b0.w, b0.h) * 0.17;
+  const top = Math.min(...items.map(it => it.y - it.size * 0.55));
+  return {t: e, size: E, x: S.align === 'left' && S.style !== 'kinetic' ? b.x + E * 0.55 : b.x + b.w/2, y: Math.max(b0.y + E * 0.5, top - E * 0.7)};
+}
+
 function build() {
   read();
   const [w,h] = SIZES[S.aspect];
   if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
   const b0 = box(), E = Math.min(b0.w, b0.h) * 0.17;
-  let t = 0;
-  scenes = S.text.split('\n').map(parse).filter(x => x.length).map((words, k) => {
+  const lines = S.text.split('\n').map(l => {
+    const m = l.match(/\s*\[(\d+(?:\.\d+)?)\s*s?\]\s*$/i);
+    return {words: parse(m ? l.slice(0, m.index) : l), fix: m ? Math.max(0.8, +m[1]) : 0};
+  }).filter(x => x.words.length);
+  scenes = lines.map(({words, fix}) => {
     const em = S.emoji === 'off' ? null : pickEmoji(words);
     let b = b0, emo = null;
     if (em && S.emoji === 'inline') words.splice(em.i + 1, 0, {t: em.e, a: false});
     if (em && S.emoji === 'top') b = {...b0, y: b0.y + E * 1.2, h: b0.h - E * 1.2};
-    let items, dur;
+    let items, dur, units;
     if (S.style === 'kinetic') {
-      items = words.map((wd,i) => { const m = measure(wd.t, 100) || 1; const size = Math.min(b.h * 0.3, b.w * 0.92 / m * 100);
-        return {...wd, i, size, w: m*size/100, x: b.x + b.w/2, y: b.y + b.h/2}; });
-      dur = 0.1 + words.length * S.spw * 1.6 + S.hold * 0.6;
+      items = words.map((wd,i) => { const m = measure(wd.t, 100) || 1; const size = Math.min(b.h * 0.3 * S.tsize, b.w * 0.92 / m * 100);
+        return {...wd, i, size, w: m*size/100, x: b.x + b.w/2, y: vtop(size, b) + size/2}; });
+      units = words.length * 1.6; dur = 0.1 + units * S.spw + S.hold * 0.6;
     } else if (S.style === 'stack') {
-      items = layoutStack(words, b); dur = words.length * S.spw + S.hold;
+      items = layoutStack(words, b); units = words.length; dur = units * S.spw + S.hold;
     } else {
       items = layoutFlow(words, b);
+      for (const it of items) it.g = graphemes(it.t);
       if (S.style === 'type') {
-        let c = 0; for (const it of items) { it.g = graphemes(it.t); it.c0 = c; c += it.g.length + 1; }
-        dur = 0.15 + c * S.spw / 4 + S.hold;
-      } else dur = words.length * S.spw + S.hold;
+        let c = 0; for (const it of items) { it.c0 = c; c += it.g.length + 1; }
+        units = c / 4; dur = 0.15 + units * S.spw + S.hold;
+      } else { units = words.length; dur = units * S.spw + S.hold; }
     }
-    if (em && S.emoji === 'top') {
-      const top = Math.min(...items.map(it => it.y - it.size * 0.55));
-      emo = {t: em.e, size: E, x: S.align === 'left' && S.style !== 'kinetic' ? b.x + E * 0.55 : b.x + b.w/2, y: Math.max(b0.y + E * 0.5, top - E * 0.7)};
-    }
-    dur = Math.max(dur, 1.4);
-    const sc = {items, dur, start: t, k, emo, label: (em ? em.e + ' ' : '') + words.filter(x => x.t !== (em && em.e)).slice(0,4).map(x => x.t).join(' ')};
-    t += dur; return sc;
+    if (em && S.emoji === 'top') emo = emoAbove(items, em.e, b0, b);
+    let spw = S.spw;
+    if (fix) { spw = Math.min(S.spw, Math.max(0.03, (fix - 0.6) / Math.max(1, units))); dur = fix; }
+    else dur = Math.max(dur, 1.4);
+    return {items, dur, spw, emo, label: (em ? em.e + ' ' : '') + words.filter(x => x.t !== (em && em.e)).slice(0,4).map(x => x.t).join(' ')};
   });
+  if (S.intro) {
+    const words = parse(S.intro);
+    if (words.length) {
+      const items = layoutFlow(words, {...b0, y: b0.y + b0.h * 0.2, h: b0.h * 0.6}, 0.2);
+      scenes.unshift({kind: 'title', items, dur: 2.2, spw: S.spw, label: '🎬 ' + S.intro});
+    }
+  }
+  if (S.outro) {
+    const words = parse(S.outro).map(x => ({...x, a: false}));
+    if (words.length) {
+      const bb = {...b0, x: b0.x + b0.w * 0.08, w: b0.w * 0.84, y: b0.y + b0.h * 0.3, h: b0.h * 0.3};
+      const items = layoutFlow(words, bb, 0.14);
+      const emo = S.emoji === 'off' ? null : emoAbove(items, '🔔', b0, b0);
+      scenes.push({kind: 'end', items, dur: 2.8, spw: S.spw, emo, label: '🔔 ' + S.outro});
+    }
+  }
+  let t = 0;
+  scenes.forEach((sc, k) => { sc.k = k; sc.start = t; t += sc.dur; });
   total = Math.max(t, 0.5);
   $('scrub').max = total.toFixed(2);
   if (T > total) T = 0;
@@ -475,31 +576,132 @@ function mediaAt(time) {
   if (playing) v.play().catch(() => {}); else v.pause();
 }
 
-const start = i => 0.15 + i * S.spw;
+// background decoration particles (same every time)
+let seed = 11;
+const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const PARTS = Array.from({length: 48}, () => ({x: rnd(), y: rnd(), v: 0.4 + rnd(), s: rnd(), r: rnd(), c: Math.floor(rnd() * 3), ph: rnd() * 6.28}));
+function star(x, y, s) {
+  ctx.beginPath(); ctx.moveTo(x, y - s*2);
+  ctx.quadraticCurveTo(x, y, x + s*2, y); ctx.quadraticCurveTo(x, y, x, y + s*2);
+  ctx.quadraticCurveTo(x, y, x - s*2, y); ctx.quadraticCurveTo(x, y, x, y - s*2); ctx.fill();
+}
+function drawDeco(p, time) {
+  if (S.deco === 'none') return;
+  const w = cv.width, h = cv.height, u = Math.min(w, h), cols = [p.acc, p.ink, p.bg2];
+  ctx.save();
+  if (S.deco === 'lines') {
+    ctx.strokeStyle = p.ink; ctx.globalAlpha = 0.08; ctx.lineWidth = u * 0.012;
+    const gap = u * 0.12, off = (time * u * 0.05) % gap;
+    ctx.beginPath(); for (let x = -h; x < w + h; x += gap) { ctx.moveTo(x + off, 0); ctx.lineTo(x + off - h * 0.6, h); } ctx.stroke();
+  } else if (S.deco === 'rings') {
+    for (let i = 0; i < 5; i++) {
+      const q = PARTS[i]; ctx.globalAlpha = 0.25; ctx.strokeStyle = i % 2 ? p.ink : p.acc; ctx.lineWidth = u * 0.008;
+      ctx.beginPath(); ctx.arc((q.x + Math.sin(time*0.3 + q.ph) * 0.05) * w, (q.y + Math.cos(time*0.25 + q.ph) * 0.05) * h, u * (0.12 + q.s * 0.25), 0, 7); ctx.stroke();
+    }
+  } else for (const q of PARTS) {
+    if (S.deco === 'dots') {
+      const y = ((q.y - time * q.v * 0.05) % 1 + 1) % 1;
+      ctx.globalAlpha = 0.1 + 0.12 * q.r; ctx.fillStyle = p.ink;
+      ctx.beginPath(); ctx.arc(q.x * w, y * h, u * (0.006 + q.s * 0.02), 0, 7); ctx.fill();
+    } else if (S.deco === 'confetti') {
+      const y = ((q.y + time * q.v * 0.12) % 1 + 1) % 1;
+      ctx.save(); ctx.translate(q.x * w + Math.sin(time*2 + q.ph) * u * 0.02, y * h); ctx.rotate(time * (q.r*4 - 2) + q.ph);
+      ctx.globalAlpha = 0.85; ctx.fillStyle = cols[q.c]; ctx.fillRect(-u*0.008, -u*0.014, u*0.016, u*0.028); ctx.restore();
+    } else if (S.deco === 'stars') {
+      ctx.globalAlpha = 0.8 * (0.25 + 0.75 * Math.abs(Math.sin(time * (1 + q.r*2) + q.ph)));
+      ctx.fillStyle = q.c ? p.ink : p.acc; star(q.x * w, q.y * h, u * (0.005 + q.s * 0.014));
+    }
+  }
+  ctx.restore();
+}
+
+let SPW = 0.35;
+const start = i => 0.15 + i * SPW;
+const hash = (a, b) => { const s = Math.sin(a * 127.1 + b * 311.7) * 43758.5453; return s - Math.floor(s); };
 function shade(size) {
   if (!S.shadow) return;
   ctx.shadowColor = 'rgba(0,0,0,0.35)'; ctx.shadowBlur = size * 0.12; ctx.shadowOffsetY = size * 0.04;
 }
-function txt(it, col, x = it.x, y = it.y) { ctx.font = font(it.size); ctx.fillStyle = col; shade(it.size); ctx.fillText(it.t, x, y); }
+function paint(s, x, y, size, col) {
+  setFont(size); ctx.save();
+  if (S.stroke) { ctx.lineJoin = 'round'; ctx.lineWidth = size * 0.08; ctx.strokeStyle = S.strokec; shade(size); ctx.strokeText(s, x, y); ctx.shadowColor = 'transparent'; }
+  else shade(size);
+  ctx.fillStyle = col; ctx.fillText(s, x, y); ctx.restore();
+}
+const hlMode = () => S.hl === 'auto' ? (S.style === 'pop' ? 'box' : 'color') : S.hl;
+// draws the highlight box or underline under a word (centre cx, cy); returns the text colour it needs
+function decor(it, p, cx, cy, q = 1) {
+  const m = hlMode();
+  if (it.a && m === 'box') {
+    const pd = it.size * 0.08; ctx.save(); shade(it.size); ctx.fillStyle = p.acc;
+    ctx.fillRect(cx - it.w/2 - pd, cy - it.size*0.58, it.w + pd*2, it.size*1.12); ctx.restore(); return p.bg;
+  }
+  if (it.a && m === 'underline') { ctx.fillStyle = p.acc; ctx.fillRect(cx - it.w/2, cy + it.size*0.4, it.w * q, it.size*0.12); return p.ink; }
+  return null;
+}
+function word(it, p, x = it.x, y = it.y, alt = false) {
+  const c = decor(it, p, x, y);
+  paint(it.t, x, y, it.size, c || (it.a || alt ? p.acc : p.ink));
+}
+function letters(it, p, t, st, fn) {
+  const c = decor(it, p, it.x, it.y, clamp((t - st) / 0.4, 0, 1)) || (it.a ? p.acc : p.ink);
+  setFont(it.size); ctx.textAlign = 'left';
+  let x = it.x - it.w/2;
+  it.g.forEach((g, j) => { const gw = ctx.measureText(g).width; fn(g, j, x, c); setFont(it.size); x += gw; });
+  ctx.textAlign = 'center';
+}
+
+function drawCard(sc, t, p) {
+  const its = sc.items, w = cv.width, h = cv.height;
+  if (sc.kind === 'title') {
+    const q = easeOut(clamp(t / 0.7, 0, 1));
+    ctx.save(); ctx.globalAlpha *= q; const s = 0.9 + 0.1 * q;
+    ctx.translate(w/2, h/2); ctx.scale(s, s); ctx.translate(-w/2, -h/2);
+    for (const it of its) word(it, p);
+    ctx.restore();
+    const bottom = Math.max(...its.map(it => it.y + it.size * 0.6)), lw = w * 0.25 * easeOut(clamp((t - 0.3) / 0.6, 0, 1));
+    ctx.fillStyle = p.acc; ctx.fillRect(w/2 - lw/2, bottom + its[0].size * 0.15, lw, Math.min(w, h) * 0.012);
+    return;
+  }
+  const x0 = Math.min(...its.map(it => it.x - it.w/2)), x1 = Math.max(...its.map(it => it.x + it.w/2));
+  const y0 = Math.min(...its.map(it => it.y - it.size*0.6)), y1 = Math.max(...its.map(it => it.y + it.size*0.6));
+  const pd = its[0].size * 0.45, q = easeBack(clamp(t / 0.45, 0, 1));
+  ctx.save(); ctx.translate((x0 + x1) / 2, (y0 + y1) / 2); ctx.scale(q, q);
+  shade(its[0].size); ctx.fillStyle = p.acc; ctx.beginPath();
+  const rw = x1 - x0 + pd*2, rh = y1 - y0 + pd*1.4;
+  if (ctx.roundRect) ctx.roundRect(-rw/2, -rh/2, rw, rh, pd * 0.6); else ctx.rect(-rw/2, -rh/2, rw, rh);
+  ctx.fill(); ctx.restore();
+  for (const it of its) {
+    const r = clamp((t - 0.2 - it.i * 0.06) / 0.3, 0, 1); if (!r) continue;
+    ctx.save(); ctx.globalAlpha *= r; ctx.translate(it.x, it.y); const s = easeBack(r); ctx.scale(s, s);
+    paint(it.t, 0, 0, it.size, p.bg); ctx.restore();
+  }
+  if (S.handle) {
+    const r = easeOut(clamp((t - 0.6) / 0.5, 0, 1)), size = Math.min(w, h) * 0.06;
+    ctx.save(); ctx.globalAlpha *= r; ctx.letterSpacing = '0px';
+    ctx.font = `700 ${Math.round(size)}px Inter, "Hind", ${EMOJI_FONT}`; ctx.fillStyle = p.ink; shade(size);
+    ctx.fillText(S.handle, w/2, y1 + pd + size * (1.2 - 0.3 * r)); ctx.restore();
+  }
+}
 
 function drawScene(sc, t, p) {
   const its = sc.items;
+  SPW = sc.spw;
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  if (S.style === 'pop') {
+  if (sc.kind) drawCard(sc, t, p);
+  else if (S.style === 'pop') {
     for (const it of its) {
       const q = clamp((t - start(it.i)) / 0.35, 0, 1); if (!q) continue;
       const s = easeBack(q);
       ctx.save(); ctx.translate(it.x, it.y); ctx.scale(s, s); ctx.globalAlpha *= Math.min(1, q*3);
-      if (it.a) { const pd = it.size*0.08; shade(it.size); ctx.fillStyle = p.acc; ctx.fillRect(-it.w/2 - pd, -it.size*0.58, it.w + pd*2, it.size*1.12); ctx.shadowColor = 'transparent'; ctx.font = font(it.size); ctx.fillStyle = p.bg; ctx.fillText(it.t, 0, 0); }
-      else txt(it, p.ink, 0, 0);
-      ctx.restore();
+      word(it, p, 0, 0); ctx.restore();
     }
   } else if (S.style === 'slide') {
     for (const it of its) {
       const q = clamp((t - start(it.i)) / 0.45, 0, 1); if (!q) continue;
       ctx.save(); ctx.beginPath();
       ctx.rect(it.x - it.w/2 - it.size*0.3, it.y - it.size*0.62, it.w + it.size*0.6, it.size*1.3); ctx.clip();
-      txt(it, it.a ? p.acc : p.ink, it.x, it.y + (1 - easeOut(q)) * it.size * 1.2);
+      word(it, p, it.x, it.y + (1 - easeOut(q)) * it.size * 1.2);
       ctx.restore();
     }
   } else if (S.style === 'blur') {
@@ -508,37 +710,68 @@ function drawScene(sc, t, p) {
       ctx.save(); ctx.globalAlpha *= easeOut(q);
       if (hasFilter && q < 1) ctx.filter = `blur(${((1-q) * it.size * 0.2).toFixed(1)}px)`;
       ctx.translate(it.x, it.y); const s = 1.25 - 0.25 * easeOut(q); ctx.scale(s, s);
-      txt(it, it.a ? p.acc : p.ink, 0, 0); ctx.restore();
+      word(it, p, 0, 0); ctx.restore();
+    }
+  } else if (S.style === 'zoom') {
+    for (const it of its) {
+      const q = clamp((t - start(it.i)) / 0.5, 0, 1); if (!q) continue;
+      ctx.save(); ctx.globalAlpha *= easeOut(q); ctx.translate(it.x, it.y);
+      const s = 2.4 - 1.4 * easeOut(q); ctx.scale(s, s); word(it, p, 0, 0); ctx.restore();
+    }
+  } else if (S.style === 'flip') {
+    for (const it of its) {
+      const q = clamp((t - start(it.i)) / 0.45, 0, 1); if (!q) continue;
+      ctx.save(); ctx.globalAlpha *= Math.min(1, q * 2); ctx.translate(it.x, it.y);
+      ctx.scale(1, Math.max(0.02, easeBack(q))); word(it, p, 0, 0); ctx.restore();
+    }
+  } else if (S.style === 'glitch') {
+    for (const it of its) {
+      const q = clamp((t - start(it.i)) / 0.3, 0, 1); if (!q) continue;
+      const f = Math.floor(t * 24), on = q < 1 || (hash(it.i, Math.floor(t * 3)) > 0.8 && hash(it.i, f) > 0.3);
+      const d = on ? (hash(it.i, f) - 0.5) * it.size * 0.2 : 0;
+      ctx.save(); if (q < 1 && hash(f, it.i) < 0.3) ctx.globalAlpha *= 0.3;
+      if (d) { ctx.save(); ctx.globalAlpha *= 0.85; paint(it.t, it.x - d, it.y, it.size, '#00e5ff'); paint(it.t, it.x + d, it.y, it.size, '#ff2bd6'); ctx.restore(); }
+      word(it, p, it.x + d * 0.3, it.y); ctx.restore();
+    }
+  } else if (S.style === 'wave') {
+    for (const it of its) {
+      const st = start(it.i); if (t < st) continue;
+      letters(it, p, t, st, (g, j, x, c) => {
+        const q = clamp((t - st - j * 0.04) / 0.4, 0, 1); if (!q) return;
+        ctx.save(); ctx.globalAlpha *= Math.min(1, q * 2);
+        paint(g, x, it.y + (1 - easeBack(q)) * it.size * 0.7 + Math.sin(t * 4 - j * 0.5 - it.i) * it.size * 0.03, it.size, c);
+        ctx.restore();
+      });
     }
   } else if (S.style === 'type') {
-    const n = Math.floor((t - 0.15) / (S.spw / 4)) + 1;
+    const n = Math.floor((t - 0.15) / (SPW / 4)) + 1;
     let c = null;
-    ctx.textAlign = 'left';
     for (const it of its) {
       const vis = clamp(n - it.c0, 0, it.g.length); if (!vis) continue;
+      const col = decor(it, p, it.x, it.y, vis / it.g.length) || (it.a ? p.acc : p.ink);
       const s = it.g.slice(0, vis).join(''), x = it.x - it.w/2;
-      ctx.save(); ctx.font = font(it.size); ctx.fillStyle = it.a ? p.acc : p.ink; shade(it.size); ctx.fillText(s, x, it.y); ctx.restore();
-      ctx.font = font(it.size);
-      c = {x: x + ctx.measureText(s).width, y: it.y, size: it.size};
+      ctx.textAlign = 'left'; paint(s, x, it.y, it.size, col);
+      setFont(it.size); c = {x: x + ctx.measureText(s).width, y: it.y, size: it.size};
+      ctx.textAlign = 'center';
     }
     if (c && Math.floor(t * 2.5) % 2 === 0) { ctx.fillStyle = p.acc; ctx.fillRect(c.x + c.size*0.06, c.y - c.size*0.45, c.size*0.07, c.size*0.9); }
   } else if (S.style === 'kinetic') {
-    const step = S.spw * 1.6, idx = clamp(Math.floor((t - 0.1) / step), 0, its.length - 1);
+    const step = SPW * 1.6, idx = clamp(Math.floor((t - 0.1) / step), 0, its.length - 1);
     if (t >= 0.1) {
       const it = its[idx], q = clamp((t - 0.1 - idx*step) / 0.25, 0, 1);
       if (idx > 0 && q < 1) {
         const pv = its[idx-1];
         ctx.save(); ctx.globalAlpha *= 1 - q; ctx.translate(pv.x, pv.y); ctx.scale(1 - 0.3*q, 1 - 0.3*q);
-        txt(pv, pv.a || (idx-1) % 2 ? p.acc : p.ink, 0, 0); ctx.restore();
+        word(pv, p, 0, 0, (idx-1) % 2 === 1); ctx.restore();
       }
       ctx.save(); ctx.globalAlpha *= q; ctx.translate(it.x, it.y); const s = 1.7 - 0.7 * easeOut(q); ctx.scale(s, s);
-      txt(it, it.a || idx % 2 ? p.acc : p.ink, 0, 0); ctx.restore();
+      word(it, p, 0, 0, idx % 2 === 1); ctx.restore();
     }
   } else if (S.style === 'stack') {
     for (const it of its) {
       const q = clamp((t - start(it.i)) / 0.4, 0, 1); if (!q) continue;
       ctx.save(); ctx.globalAlpha *= q;
-      txt(it, it.a ? p.acc : p.ink, it.x + (1 - easeOut(q)) * (it.i % 2 ? 1 : -1) * cv.width * 0.6, it.y);
+      word(it, p, it.x + (1 - easeOut(q)) * (it.i % 2 ? 1 : -1) * cv.width * 0.6, it.y);
       ctx.restore();
     }
   }
@@ -549,7 +782,7 @@ function drawScene(sc, t, p) {
       ctx.translate(e.x, e.y + Math.sin(t * 3) * e.size * 0.04);
       ctx.rotate(Math.sin(t * 2) * 0.08 + (1 - q) * -0.5);
       const s = easeBack(q); ctx.scale(s, s); ctx.globalAlpha *= Math.min(1, q * 3);
-      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.letterSpacing = '0px';
       ctx.font = `${Math.round(e.size)}px ${EMOJI_FONT}`; shade(e.size);
       ctx.fillText(e.t, 0, 0);
       ctx.restore();
@@ -574,18 +807,30 @@ function render(time) {
     g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.5)');
     ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
   }
+  drawDeco(p, time);
   const out = clamp((sc.dur - t) / 0.35, 0, 1);
   ctx.save();
-  ctx.globalAlpha = out;
-  ctx.translate(0, -(1 - out) * h * 0.025);
+  if (out < 1) {
+    const zoomBy = z => { ctx.translate(w/2, h/2); ctx.scale(z, z); ctx.translate(-w/2, -h/2); };
+    if (S.trans === 'fade') ctx.globalAlpha = out;
+    else if (S.trans === 'zoom') { ctx.globalAlpha = out; zoomBy(1 + (1 - out) * 0.3); }
+    else if (S.trans === 'slide') { ctx.globalAlpha = Math.sqrt(out); ctx.translate(-((1 - out) ** 2) * w * 0.7, 0); }
+    else if (S.trans === 'none') { if (idx === scenes.length - 1) ctx.globalAlpha = out; }
+    else { ctx.globalAlpha = out; ctx.translate(0, -(1 - out) * h * 0.025); }
+  }
   if (S.motion) { const z = 1 + 0.035 * (t / sc.dur); ctx.translate(w/2, h/2); ctx.scale(z, z); ctx.translate(-w/2, -h/2); }
   drawScene(sc, t, p);
   ctx.restore();
   const m = Math.min(w, h) * 0.09;
-  if (S.handle) {
-    ctx.save(); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  if (S.handle && sc.kind !== 'end') {
+    ctx.save(); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.letterSpacing = '0px';
     ctx.font = `600 ${Math.round(Math.min(w,h) * 0.034)}px Inter, "Hind", ${EMOJI_FONT}`;
     ctx.globalAlpha = 0.85; ctx.fillStyle = p.ink; shade(Math.min(w,h) * 0.02); ctx.fillText(S.handle, w/2, h - m*0.85); ctx.restore();
+  }
+  if (logo && logo.naturalWidth) {
+    const lw = Math.min(w, h) * 0.15 * S.logosize, lh = lw * logo.naturalHeight / logo.naturalWidth, g = m * 0.45;
+    const x = S.logopos.includes('l') ? g : w - g - lw, y = S.logopos.includes('t') ? g : h - g - lh - h * 0.01;
+    ctx.save(); ctx.globalAlpha = 0.95; ctx.drawImage(logo, x, y, lw, lh); ctx.restore();
   }
   if (S.bar) { ctx.fillStyle = p.acc; ctx.fillRect(0, h - h*0.007, w * clamp(time / total, 0, 1), h*0.007); }
   if (S.grain) {
@@ -694,12 +939,12 @@ function done(blob, type) {
   $('result').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest'});
 }
 
-async function save() {
-  if (!last) return;
-  const name = `typo-studio-${Date.now()}.${last.ext}`;
+async function save() { if (last) saveBlob(last.blob, last.ext, last.url); }
+async function saveBlob(blob, ext, url) {
+  const name = `typo-studio-${Date.now()}.${ext}`;
   const dl = await dlP;
   if (dl) {
-    try { await dl.save({filename: name, data: last.blob}); status('Video save ho gayi.'); }
+    try { await dl.save({filename: name, data: blob}); status(ext === 'png' ? 'Photo save ho gayi.' : 'Video save ho gayi.'); }
     catch (e) {
       const c = e && e.code;
       status(c === 'declined' ? 'Download cancel hua.' : c === 'rate_limited' ? 'Thoda rukkar dobara dabayein.' :
@@ -707,14 +952,16 @@ async function save() {
     }
     return;
   }
-  const a = document.createElement('a'); a.href = last.url; a.download = name; document.body.append(a); a.click(); a.remove();
+  const u = url || URL.createObjectURL(blob);
+  const a = document.createElement('a'); a.href = u; a.download = name; document.body.append(a); a.click(); a.remove();
+  if (!url) setTimeout(() => URL.revokeObjectURL(u), 5000);
 }
 
 async function loadFonts() {
   read();
   const [f,w] = FONTS[S.font];
   try { await Promise.all([
-    document.fonts.load(`${w} 100px "${f}"`, S.text.slice(0,200) || 'A'),
+    document.fonts.load(`${w} 100px "${f}"`, (S.text + S.intro + S.outro).slice(0,300) || 'A'),
     document.fonts.load('700 100px "Hind"', 'अआ'),
     document.fonts.load('100px "Noto Color Emoji"', EMO.map(x => x[0]).join(''))
   ]); } catch {}
@@ -730,7 +977,7 @@ function clearMedia() {
 document.addEventListener('input', e => {
   const id = e.target.id;
   if (id === 'scrub') { seek(+e.target.value); return; }
-  if (id === 'music' || id === 'bgfile') return;
+  if (id === 'music' || id === 'bgfile' || id === 'logo') return;
   if (id === 'font' || id === 'txt') loadFonts(); else build();
 });
 document.addEventListener('change', e => {
@@ -749,13 +996,14 @@ $('themes').addEventListener('click', e => {
 });
 $('tpls').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
-  const [, , st, f, bm, c, up, em, sh, mo, vg, gr] = TEMPLATES[+b.dataset.i];
-  $('st-' + st).checked = true; $('font').value = f; $('bgmode').value = bm;
-  c.forEach((x,i) => { $(['bg','bg2','ink','acc'][i]).value = x; });
-  $('upper').checked = !!up; $('emoji').value = em; $('shadow').checked = !!sh;
-  $('motion').checked = !!mo; $('vignette').checked = !!vg; $('grain').checked = !!gr;
+  const t = TEMPLATES[+b.dataset.i];
+  $('st-' + t.st).checked = true; $('font').value = t.f; $('bgmode').value = t.bm;
+  t.c.forEach((x,i) => { $(['bg','bg2','ink','acc'][i]).value = x; });
+  $('upper').checked = !!t.up; $('emoji').value = t.em; $('shadow').checked = !!t.sh;
+  $('motion').checked = !!t.mo; $('vignette').checked = !!t.vg; $('grain').checked = !!t.gr;
+  $('deco').value = t.deco; $('trans').value = t.trans; $('hl').value = t.hl; $('stroke').checked = !!t.stroke;
   T = 0; loadFonts();
-  status(`"${TEMPLATES[+b.dataset.i][0]}" template laga diya.`);
+  status(`"${t.n}" template laga diya.`);
 });
 $('tl').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
@@ -765,6 +1013,18 @@ $('play').addEventListener('click', () => setPlaying(!playing));
 $('export').addEventListener('click', startRec);
 $('export2').addEventListener('click', startRec);
 $('save').addEventListener('click', save);
+$('thumb').addEventListener('click', () => {
+  render(Math.min(T, total - 0.001));
+  cv.toBlob(b => { if (b) saveBlob(b, 'png'); else status('Photo nahi ban payi.'); }, 'image/png');
+});
+$('logo').addEventListener('change', e => {
+  const f = e.target.files[0]; if (!f) return;
+  if (!f.type.startsWith('image/')) { status('Logo ke liye image file chunein (PNG, JPG).'); return; }
+  if (logo) URL.revokeObjectURL(logo.src);
+  logo = new Image(); logo.onload = () => { dirty = true; }; logo.src = URL.createObjectURL(f);
+  $('nologo').hidden = false;
+});
+$('nologo').addEventListener('click', () => { if (logo) URL.revokeObjectURL(logo.src); logo = null; $('logo').value = ''; $('nologo').hidden = true; dirty = true; });
 $('bgfile').addEventListener('change', e => {
   const f = e.target.files[0]; if (!f) return;
   const isVid = f.type.startsWith('video/');

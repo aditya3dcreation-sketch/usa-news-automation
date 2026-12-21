@@ -5,10 +5,15 @@ Browser mein chalne wala typography video maker ("Typo Studio"). `typography-vid
 
 - Har line = ek scene; `*shabd*` likhne se woh highlight hota hai
 - Automatic emoji: Hindi, Hinglish aur English shabd padh kar emoji (text ke upar bada, ya shabd ke saath)
-- 8 ready templates (Motivation, News, Shayari, Minimal, Reel, Poster, Hindi, Night)
-- 6 animation styles: Pop, Slide, Typewriter, Kinetic, Stack, Blur
+- 12 ready templates (Motivation, News, Shayari, Minimal, Reel, Poster, Hindi, Night, Party, Tech, Devotional, Story)
+- 10 animation styles: Pop, Slide, Typewriter, Kinetic, Stack, Blur, Wave, Zoom, Glitch, Flip
+- Scene transitions: upar sarak kar, fade, zoom, slide, seedha cut
+- Text: size, position (upar/beech/neeche), letter spacing, outline, highlight (rang/box/underline)
+- Decoration: bubbles, confetti, taare, rings, lines
+- Intro title, end card (CTA + handle), logo (kisi bhi kone mein), PNG thumbnail
+- Line ke aakhir mein `[3s]` likh kar us scene ka samay tay karein
 - Pro finish: text shadow, camera motion, vignette, film grain, progress line
-- Fonts (Hindi + English), rang, gradient/colour-cycle background
+- 15 fonts (9 English, 6 Hindi + English), rang, gradient/colour-cycle background
 - Background image (halka zoom) ya video (loop), upar rang ki parat ke saath
 - Background music, neeche handle text
 - Scene timeline (click karke kisi bhi scene par jaayein), Space = play/pause, ←/→ = 1 second
