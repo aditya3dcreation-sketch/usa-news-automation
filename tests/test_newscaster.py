@@ -150,7 +150,7 @@ def audio(text):
         ([START, audio("Error calling the chat endpoint: x"), END], "failed"),
         ([START, {"type": "error", "message": "bad key"}, END], "bad key"),
         ([START, END], "said nothing"),
-        ([START, audio("Hello.")], "avatar page open"),
+        ([START, audio("Hello.")], "avatar page is open"),
     ],
 )
 async def test_avatar_speak(serve, script, problem):
