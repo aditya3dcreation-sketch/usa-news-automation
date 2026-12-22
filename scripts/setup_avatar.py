@@ -15,6 +15,8 @@ REPO = "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber"
 # Pinned: this is the version the newscaster was tested against.
 COMMIT = "992309c0aa19845960228f880013d4685fde93b5"
 
+EDGE_TTS = "edge-tts==7.4.2"
+
 
 def git(*args: str) -> None:
     subprocess.run(["git", "-C", str(APP), *args], check=True)
@@ -78,6 +80,12 @@ def main() -> None:
         yaml.safe_dump(config, allow_unicode=True, sort_keys=False), encoding="utf-8"
     )
     subprocess.run(["uv", "sync"], cwd=APP, check=True)
+    # Microsoft rejects the older edge-tts that Open-LLM-VTuber locks (HTTP 403).
+    # If the voice stops working again, a newer release is the first thing to try.
+    # --python: otherwise uv may pick whichever environment launched this script.
+    subprocess.run(
+        ["uv", "pip", "install", "--python", ".venv", EDGE_TTS], cwd=APP, check=True
+    )
     print("\nAvatar ready. Start it with: scripts/run_avatar.sh")
 
 
