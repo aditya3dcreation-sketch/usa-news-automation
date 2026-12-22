@@ -1,0 +1,34 @@
+# The live news host. Restart `python -m newscaster` after editing.
+
+avatar:
+  proxy_url: ws://localhost:12393/proxy-ws
+  # Give up on a segment after this long (usually: no avatar page is open).
+  speak_timeout_seconds: 150
+  # Clear the avatar's memory every N segments. Without this, every request
+  # gets longer (and dearer) for as long as the stream runs.
+  reset_memory_every: 20
+
+news:
+  feeds:
+    - {name: NPR, url: "https://feeds.npr.org/1001/rss.xml"}
+    - {name: PBS NewsHour, url: "https://www.pbs.org/newshour/feeds/rss/headlines"}
+    - {name: CBS News, url: "https://www.cbsnews.com/latest/rss/us"}
+  refresh_seconds: 300
+  max_age_hours: 24
+  # Stories containing any of these words are never read out.
+  skip_keywords: []
+
+chat:
+  # Leave both empty to run without chat.
+  youtube_video_id: ""   # the ID in youtube.com/watch?v=<ID> of your live stream
+  twitch_channel: ""     # channel name, no login needed
+  # Polling YouTube faster uses up the daily API quota sooner.
+  youtube_poll_seconds: 15
+  user_cooldown_seconds: 60
+  max_message_age_seconds: 180
+  blocked_words: []
+
+show:
+  # Up to this many viewer questions are answered between two stories.
+  max_replies_between_stories: 2
+  pause_between_segments_seconds: 3
