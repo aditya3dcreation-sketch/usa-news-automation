@@ -26,7 +26,7 @@ Plain HTML, CSS and JavaScript with no build step and no downloads at run time (
 
 1. Choose a name. **"Circuit Snap" is already used by another game on the App Store.** Change `name` in `js/config.js`, and the title and description in `index.html`.
 2. CrazyGames: set `portal: 'crazygames'`.
-   Playgama: set `portal: 'playgama'` and put `playgama-bridge.js` (from the npm package `@playgama/bridge`) and your `playgama-bridge-config.json` next to `index.html`.
+   Playgama: unpack the npm package `@playgama/bridge` and run `./build-playgama.sh path/to/package out.zip`. The ZIP is ready to upload, so skip step 3's zipping.
 3. Zip the contents of this folder without `test/`, upload it, and try both ad types in the portal's preview tool.
 
 The portal code follows the published APIs but has not been run against a live portal yet.
