@@ -10,7 +10,7 @@
 </head>
 <body>
 
-<main id="home">
+<main id="home" hidden>
   <div id="poster" aria-hidden="true"></div>
   <div class="menu">
     <h1 id="title">Neon Gridlock</h1>
@@ -36,6 +36,7 @@
     <button class="icon" id="gear" aria-label="Settings"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg></button>
   </header>
   <p id="msg" role="status"></p>
+  <button id="skip">Skip tutorial</button>
   <canvas id="board" tabindex="0" aria-label="Game board. Press 1, 2 or 3 to pick a chip, 4 for the held chip, arrow keys to move, Enter to place, R to rotate, H to hold."></canvas>
   <footer class="power">
     <div class="meter"><span id="pips" aria-hidden="true"></span><span id="chargetext"></span></div>
@@ -50,7 +51,7 @@
   <p id="endtext"></p>
   <p class="final"><b id="endscore"></b><span id="endbest"></span></p>
   <p id="endmsg" role="status"></p>
-  <button id="revive" class="big charge">Watch ad to continue</button>
+  <button id="revive" class="big charge">Watch ad: clear 4 lines and play on</button>
   <button id="next" class="big"></button>
   <button id="endhome">Home</button>
 </dialog>
@@ -59,16 +60,18 @@
   <h2>How to play</h2>
   <ul>
     <li><b>Fill a line.</b> Drag chips onto the board. A full row or column short-circuits and disappears. There is no timer.</li>
-    <li><b>Keep the combo.</b> Every placement that clears adds to it. It breaks when a whole tray goes by without a clear. Two lines at once pay 50% extra, three pay double, four pay triple.</li>
+    <li><b>Keep the combo.</b> Every placement that clears adds to it. It breaks when a whole tray goes by without a clear. Several lines at once pay extra.</li>
     <li><b>Collect power nodes.</b> Clear a line through a yellow node for 1 charge. Spend 3 to rotate a chip a quarter turn, or to hold one for later.</li>
-    <li><b>No rigged hands.</b> When a tray is dealt, there is always an order in which all three chips fit. Pieces get bigger as your score grows, but beating your best never makes them harder, and ads never change them. After two weak endless runs in a row, they get a little easier.</li>
+    <li><b>No rigged hands.</b> When a tray is dealt, there is always an order in which all three chips fit. Ads never change your pieces.</li>
   </ul>
+  <button id="tutorial">Play the tutorial</button>
   <button class="big" data-close>Got it</button>
 </dialog>
 
 <dialog id="options">
   <h2>Settings</h2>
-  <label><span>Sound</span><input type="checkbox" id="optsound"></label>
+  <label><span>Music</span><input type="checkbox" id="optmusic"></label>
+  <label><span>Sound effects</span><input type="checkbox" id="optsound"></label>
   <label><span>Low effects<small>Fewer sparks and glows, for older phones</small></span><input type="checkbox" id="optlow"></label>
   <button id="restart">Restart this run</button>
   <button class="big" data-close>Done</button>
@@ -85,6 +88,7 @@
 <script src="js/engine.js"></script>
 <script src="js/sound.js"></script>
 <script src="js/portal.js"></script>
+<script src="js/perf.js"></script>
 <script src="js/art.js"></script>
 <script src="js/view.js"></script>
 <script src="js/game.js"></script>

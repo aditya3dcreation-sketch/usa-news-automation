@@ -6,7 +6,7 @@ const View = (() => {
   const cv = document.getElementById('board'), cx = cv.getContext('2d');
   const SRC = [0, 1, 2, 'hold'];
   let g = null, act = null, low = false, L = null, back = null, sprites = {}, dirty = true, running = false;
-  let drag = null, key = null, armed = null, fly = null;
+  let drag = null, key = null, armed = null, fly = null, guide = null;
   let ghosts = [], bolts = [], sparks = [], words = [], pops = new Map();
 
   // ---------- Layout ----------
@@ -118,7 +118,8 @@ const View = (() => {
     if (!running) return;
     requestAnimationFrame(frame);
     if (!L || !g) return;
-    const busy = ghosts.length || bolts.length || sparks.length || words.length || pops.size || fly || drag || armed;
+    Perf.tick(t);
+    const busy = ghosts.length || bolts.length || sparks.length || words.length || pops.size || fly || drag || armed || guide;
     if (!dirty && !busy && low) return;
     dirty = false;
     const { bx, by, cell, S } = L;
@@ -191,6 +192,7 @@ const View = (() => {
     });
 
     drawTray(t);
+    if (guide && !drag && !key && !armed && g.status === 'play') drawGuide(t);
     if (fly) {
       const k = Math.min(1, (t - fly.at) / 140), e = 1 - (1 - k) ** 2, p = Engine.pieceAt(g, fly.src);
       if (p) { const [x, y] = slotPos(SRC.indexOf(fly.src), SHAPES[p.s]); piece(p, fly.x + (x - fly.x) * e, fly.y + (y - fly.y) * e, L.cell + (mini(SHAPES[p.s]) - L.cell) * e); }
@@ -229,6 +231,24 @@ const View = (() => {
       piece(p, x + shake, y, mini(shape), usable || can ? 1 : 0.32);
       if (src === 'hold') bolt(s.x + s.w - 11, s.y + 13, 7);
     });
+  }
+
+  /** Tutorial: outlines the goal cells and keeps showing the drag with a pointer. */
+  function drawGuide(t) {
+    const p = Engine.pieceAt(g, guide.src);
+    if (!p) return;
+    const s = SHAPES[p.s], { bx, by, cell } = L;
+    cx.strokeStyle = VOLT; cx.lineWidth = 2.5; cx.globalAlpha = 0.6 + 0.4 * Math.sin(t / 250);
+    for (const [a, b] of s.cells) { rr(cx, bx + (guide.x + a) * cell + 3, by + (guide.y + b) * cell + 3, cell - 6, cell - 6, 5); cx.stroke(); }
+    cx.globalAlpha = 1;
+    const k = (t % 2000) / 2000, m = Math.max(0, Math.min(1, (k - 0.15) / 0.55)), e = m * m * (3 - 2 * m);
+    const [x0, y0] = slotPos(SRC.indexOf(guide.src), s), z0 = mini(s);
+    const size = z0 + (cell - z0) * e, x = x0 + (bx + guide.x * cell - x0) * e, y = y0 + (by + guide.y * cell - y0) * e;
+    piece(p, x, y, size, k > 0.85 ? (1 - k) * 4 : 0.65);
+    const hx = x + s.w * size / 2, hy = y + s.h * size / 2, r = cell * 0.45;
+    cx.fillStyle = '#fff'; cx.strokeStyle = '#070b1f'; cx.lineWidth = 2;
+    cx.beginPath(); [[0, 0], [0, 1.5], [0.36, 1.16], [0.62, 1.74], [0.86, 1.62], [0.6, 1.06], [1.06, 1.02]].forEach(([a, b], i) => cx[i ? 'lineTo' : 'moveTo'](hx + a * r, hy + b * r));
+    cx.closePath(); cx.fill(); cx.stroke();
   }
 
   // ---------- Effects ----------
@@ -321,12 +341,12 @@ const View = (() => {
     if (k.length === 1 && n >= 0) {
       const src = SRC[n];
       if (!Engine.pieceAt(g, src)) return;
+      if (key && key.src === src) { key = null; dirty = true; e.preventDefault(); return; } // same number again: put it back
       key = { src, x: key ? key.x : 3, y: key ? key.y : 3 }; clamp(); act.lift();
     } else if (k === 'r' || k === 'h') {
       const what = k === 'r' ? 'rotate' : 'hold';
       if (key) { const src = key.src; if (what === 'hold') key = null; act.power(what, src); if (key) clamp(); } else act.arm(what);
-    } else if (k === 'escape') { if (!key && !armed) return; key = null; act.arm(null); }
-    else if (key && k.startsWith('arrow')) { key.x += (k === 'arrowright') - (k === 'arrowleft'); key.y += (k === 'arrowdown') - (k === 'arrowup'); clamp(); }
+    } else if (key && k.startsWith('arrow')) { key.x += (k === 'arrowright') - (k === 'arrowleft'); key.y += (k === 'arrowdown') - (k === 'arrowup'); clamp(); }
     else if (key && (k === 'enter' || k === ' ')) { const a = target(); if (a.ok) { key = null; act.place(a.src, a.x, a.y); } else act.refused(); }
     else return;
     e.preventDefault(); dirty = true;
@@ -339,7 +359,7 @@ const View = (() => {
   return {
     bind(a) { act = a; },
     show(game) {
-      g = game; drag = key = armed = fly = null; ghosts = []; bolts = []; sparks = []; words = []; pops.clear();
+      g = game; drag = key = armed = fly = guide = null; ghosts = []; bolts = []; sparks = []; words = []; pops.clear();
       layout();
       if (!running) { running = true; requestAnimationFrame(frame); }
     },
@@ -347,6 +367,7 @@ const View = (() => {
     low(v) { low = v; sprites = {}; dirty = true; },
     arm(v) { armed = v; dirty = true; },
     touch() { dirty = true; },
+    guide(v) { guide = v; dirty = true; },
     placed, burst,
   };
 })();

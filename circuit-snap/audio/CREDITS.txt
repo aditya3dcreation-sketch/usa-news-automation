@@ -1,0 +1,8 @@
+All files here are CC0 1.0 (public domain dedication): https://creativecommons.org/publicdomain/zero/1.0/
+
+music.mp3   "Battle Theme A" by cynicmusic, https://opengameart.org/content/battle-theme-a
+            Changes: trimmed, blended into a loop, made quieter, re-encoded.
+all others  Sound effects by Kenney, https://kenney.nl
+            Changes: trimmed, levelled, mixed to mono, re-encoded.
+
+Both were taken from the npm package @netforge/asset-library-files, whose NOTICE lists the sources.

@@ -4,7 +4,7 @@
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.45 Chakra,"Trebuchet MS",system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.45 Chakra,"Trebuchet MS",system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overscroll-behavior:none}
 h1,h2,p,ul{margin:0}h2{font-size:22px;line-height:1.15}b,h1,h2{font-weight:700}
 button{font:inherit;color:inherit;min-height:46px;padding:8px 16px;border:1.5px solid var(--line);border-radius:10px;background:var(--panel);cursor:pointer;touch-action:manipulation}
 button:hover{border-color:var(--cyan)}button:active{transform:translateY(1px)}
@@ -35,9 +35,10 @@ main{height:100%}
 .street svg{width:100%;display:block}.street button:not(:disabled):hover svg{filter:brightness(1.3)}
 .nums{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:4px 6px;text-align:center;font-size:14px;color:var(--soft)}.nums .now{color:var(--volt);font-weight:700}
 
-#game{display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;gap:6px;padding:10px 12px 12px;max-width:620px;margin:auto}
+#game{display:grid;grid-template-rows:auto auto auto minmax(0,1fr) auto;gap:6px;padding:10px 12px 12px;max-width:620px;margin:auto}
 .score{text-align:center;line-height:1.1}.score b{display:block;font-size:34px;line-height:1}.score span{font-size:14px;color:var(--soft)}
 #msg{text-align:center;min-height:22px;font-size:15px;line-height:22px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#msg.hot{color:var(--volt)}
+#game>#board{grid-row:4}#game>.power{grid-row:5}
 #board{width:100%;height:100%;display:block;touch-action:none;cursor:grab;border-radius:12px}
 #board:focus-visible{outline-offset:-3px}
 .power{display:grid;grid-template-columns:minmax(0,1fr) repeat(2,minmax(0,1.1fr));gap:10px;align-items:center}
@@ -46,9 +47,9 @@ main{height:100%}
 .meter{font-size:14px;color:var(--soft);display:grid;gap:4px}
 #pips{display:flex;gap:3px}#pips i{flex:1;height:14px;border-radius:3px;background:#1b2450}#pips i:nth-child(3n){margin-right:4px}#pips i.on{background:var(--volt);box-shadow:0 0 8px #ffe45c88}
 @media(min-aspect-ratio:11/10){
-  #game{max-width:1100px;grid-template-columns:minmax(0,1fr) 230px;grid-template-rows:auto auto 1fr;column-gap:18px}
-  #board{grid-area:1/1/4/2}.bar,#msg,.power{grid-column:2}#msg{white-space:normal;line-height:1.35;min-height:66px}
-  .power{grid-template-columns:1fr;align-self:end}
+  #game{max-width:1100px;grid-template-columns:minmax(0,1fr) 230px;grid-template-rows:auto auto auto 1fr;column-gap:18px}
+  #game>#board{grid-area:1/1/5/2}.bar,#msg,#skip,.power{grid-column:2}#msg{white-space:normal;line-height:1.35;min-height:66px}
+  #game>.power{grid-row:4;grid-template-columns:1fr;align-self:end}
   #home{justify-items:start;align-items:center}.menu{margin:12px max(4vw,16px);background:#070b1fe8;border:1.5px solid var(--line);border-radius:18px}
 }
 
@@ -63,3 +64,7 @@ dialog[open]{display:grid;gap:12px}dialog::backdrop{background:#04061acc}
 #options input{appearance:none;flex:none;width:54px;height:30px;border-radius:15px;background:#1b2450;border:1.5px solid var(--line);margin:0;cursor:pointer;display:grid;align-items:center;padding:0 3px}
 #options input::before{content:"";width:21px;height:21px;border-radius:50%;background:var(--soft)}
 #options input:checked{background:#0c4a5c;border-color:var(--cyan)}#options input:checked::before{background:var(--cyan);transform:translateX(24px)}
+#skip{display:none}#game.lesson #skip{display:block;justify-self:center;min-height:40px;padding:4px 16px;color:var(--soft)}
+#game.lesson #msg{white-space:normal;font-size:17px;min-height:46px;line-height:23px;color:var(--ink)}#game.lesson #gear{visibility:hidden}
+.power button.pulse{animation:pulse 1s infinite alternate}@keyframes pulse{to{box-shadow:0 0 0 5px #ffe45c66}}
+@media(prefers-reduced-motion:reduce){.power button.pulse{animation:none;box-shadow:0 0 0 4px #ffe45c66}}
