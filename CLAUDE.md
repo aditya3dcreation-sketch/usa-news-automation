@@ -33,6 +33,15 @@ Talk to the user in Hinglish.
 - No logo, no slow title card, no long intro before the hook. The title card, if any, comes after the hook
   and stays short.
 - Ask the core question early and keep pulling it forward.
+- **Triple hook method, every long video and every Short (user's rule, 23 Dec 2026).** In the first
+  2–3 seconds, three hooks land together and tell the same promise as the title and thumbnail:
+  1. Visual hook: the strongest image first (the moment itself, a map changing, a striking painting),
+     with movement from frame one. No black frame, logo or slow fade.
+  2. Text hook: 3–7 big words on screen from frame one, readable on a phone, e.g. "THEY LOST HALF A CONTINENT".
+     Not a copy of the title, and not word for word what the voice says.
+  3. Verbal hook: the first spoken line is the surprising claim or question, under about 12 words,
+     with no "In this video" and no greeting.
+- Check all three in the contact sheet and the first 3 s of the final MP4 before calling a video done.
 
 ## 5. Shorts support every long video
 - After each long video goes live: 2–3 teaser Shorts, each with the long video set as "Related video",
@@ -54,7 +63,7 @@ Talk to the user in Hinglish.
 - Check every link in descriptions/comments points to a public video.
 
 ## 8. Before calling a video done
-Checklist: niche ok · question title matching thumbnail · 3 thumbnail variants · hook in first 10 s ·
+Checklist: niche ok · question title matching thumbnail · 3 thumbnail variants · triple hook (visual + text + verbal) in first 3 s ·
 length set by the story, no padding · maps checked · credits in description · question pinned comment · no keyword block ·
 teaser Shorts planned with Related video link · fixed upload slot.
 
