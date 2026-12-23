@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Circuit Snap</title>
+<meta name="claude:search" content="A neon circuit-board block puzzle game. Drag three chips at a time onto a 9x9 board and fill rows or columns to short-circuit them. Collect power nodes to rotate or hold a chip, relight a 40-block night city, or play the daily circuit. Every tray is solvable when dealt. Similar to block blast, 1010 and other grid-fitting puzzles.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b1f">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main id="home">
+  <div id="poster" aria-hidden="true"></div>
+  <div class="menu">
+    <h1 id="title">Circuit Snap</h1>
+    <p class="best">Best <b id="homebest">0</b></p>
+    <button id="play" class="big">Play endless</button>
+    <div class="two">
+      <button id="daily"><b>Daily circuit</b><span id="dailynote"></span></button>
+      <button id="tocity"><b>Light up the city</b><span id="citynote"></span></button>
+    </div>
+    <div class="links"><button id="how">How to play</button><button id="settings">Settings</button></div>
+  </div>
+</main>
+
+<main id="city" hidden>
+  <header class="bar"><button class="icon" data-home aria-label="Back to home">‹</button><h2>Light up the city</h2><b id="citycount"></b></header>
+  <div id="districts"></div>
+</main>
+
+<main id="game" hidden>
+  <header class="bar">
+    <button class="icon" data-home aria-label="Back to home">‹</button>
+    <div class="score"><b id="score">0</b><span id="sub"></span></div>
+    <button class="icon" id="gear" aria-label="Settings"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg></button>
+  </header>
+  <p id="msg" role="status"></p>
+  <canvas id="board" tabindex="0" aria-label="Game board. Press 1, 2 or 3 to pick a chip, 4 for the held chip, arrow keys to move, Enter to place, R to rotate, H to hold."></canvas>
+  <footer class="power">
+    <div class="meter"><span id="pips" aria-hidden="true"></span><span id="chargetext"></span></div>
+    <button id="rotate"><b>Rotate</b><span>3 charges</span></button>
+    <button id="hold"><b>Hold</b><span>3 charges</span></button>
+  </footer>
+</main>
+
+<dialog id="end">
+  <div id="endart"></div>
+  <h2 id="endtitle"></h2>
+  <p id="endtext"></p>
+  <p class="final"><b id="endscore"></b><span id="endbest"></span></p>
+  <p id="endmsg" role="status"></p>
+  <button id="revive" class="big charge">Watch ad to continue</button>
+  <button id="next" class="big"></button>
+  <button id="endhome">Home</button>
+</dialog>
+
+<dialog id="howto">
+  <h2>How to play</h2>
+  <ul>
+    <li><b>Fill a line.</b> Drag chips onto the board. A full row or column short-circuits and disappears. There is no timer.</li>
+    <li><b>Keep the combo.</b> Every placement that clears adds to it. It breaks when a whole tray goes by without a clear. Two lines at once pay 50% extra, three pay double, four pay triple.</li>
+    <li><b>Collect power nodes.</b> Clear a line through a yellow node for 1 charge. Spend 3 to rotate a chip a quarter turn, or to hold one for later.</li>
+    <li><b>No rigged hands.</b> When a tray is dealt, there is always an order in which all three chips fit. Pieces get bigger as your score grows, but beating your best never makes them harder, and ads never change them. After two weak endless runs in a row, they get a little easier.</li>
+  </ul>
+  <button class="big" data-close>Got it</button>
+</dialog>
+
+<dialog id="options">
+  <h2>Settings</h2>
+  <label><span>Sound</span><input type="checkbox" id="optsound"></label>
+  <label><span>Low effects<small>Fewer sparks and glows, for older phones</small></span><input type="checkbox" id="optlow"></label>
+  <button id="restart">Restart this run</button>
+  <button class="big" data-close>Done</button>
+</dialog>
+
+<dialog id="testad">
+  <p>Test ad</p>
+  <h2>A portal ad plays here</h2>
+  <p id="adleft" role="status"></p>
+  <button id="adclose" class="big">Close ad</button>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/portal.js"></script>
+<script src="js/art.js"></script>
+<script src="js/view.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
