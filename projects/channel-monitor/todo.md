@@ -14,3 +14,6 @@ Pending:
 - Canada (4sJZN2xayLQ) after 24 Dec: description credits fix (still "see the pinned comment").
 - Teaser Shorts for Poland-Lithuania and Part 2.
 - Max 2 Shorts per day.
+
+Done 23 Dec: 13 post-1861 Story Shorts got 3 hashtags each; new hook titles on Q7iY (Lincoln), iEf2 (railroad), Tt1_ (Pearl Harbor), JA7h (D-Day), igXo (Manhattan), 4Zgp (Moon), zOsi (Berlin Wall), aAd1 (2008 crash). Gettysburg got Part 2 link; iPhone got Nokia link. Titles kept on Gettysburg, Wild West, Wright, 9/11, iPhone (already performing or sensitive).
+Check ~26 Dec whether the new titles moved views.
