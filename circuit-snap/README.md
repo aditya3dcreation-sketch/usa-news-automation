@@ -1,4 +1,4 @@
-# Circuit Snap
+# Neon Gridlock
 
 A neon block puzzle for the web: 9x9 board, three chips per tray, row and column clears, combos, power nodes.
 Plain HTML, CSS and JavaScript with no build step and no downloads at run time (except a portal's own SDK).
@@ -24,7 +24,7 @@ Plain HTML, CSS and JavaScript with no build step and no downloads at run time (
 
 ## Publishing
 
-1. Choose a name. **"Circuit Snap" is already used by another game on the App Store.** Change `name` in `js/config.js`, and the title and description in `index.html`.
+1. The name is set in `js/config.js` and in the title of `index.html`. A few small browser games also use "Neon Gridlock"; no App Store, Google Play, Steam, CrazyGames or Playgama listing turned up in a web search (Dec 2026).
 2. CrazyGames: set `portal: 'crazygames'`.
    Playgama: unpack the npm package `@playgama/bridge` and run `./build-playgama.sh path/to/package out.zip`. The ZIP is ready to upload, so skip step 3's zipping.
 3. Zip the contents of this folder without `test/`, upload it, and try both ad types in the portal's preview tool.
