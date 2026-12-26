@@ -17,3 +17,5 @@ Pending:
 
 Done 23 Dec: 13 post-1861 Story Shorts got 3 hashtags each; new hook titles on Q7iY (Lincoln), iEf2 (railroad), Tt1_ (Pearl Harbor), JA7h (D-Day), igXo (Manhattan), 4Zgp (Moon), zOsi (Berlin Wall), aAd1 (2008 crash). Gettysburg got Part 2 link; iPhone got Nokia link. Titles kept on Gettysburg, Wild West, Wright, 9/11, iPhone (already performing or sensitive).
 Check ~26 Dec whether the new titles moved views.
+
+Done 26 Dec: Canada (live 24 Dec 15:00 UTC) description cleaned: credits at end, Part 2 link. Only 4 views in 37 h. No new Shorts since 24 Dec 01:30 UTC (Story of America queue ran out at Part 28).
