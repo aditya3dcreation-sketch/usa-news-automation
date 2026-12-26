@@ -154,6 +154,8 @@ def build(episode_file: str) -> None:
                              o["text1"] or None)
             elif typ == "statement":
                 D.statement(c, t, t0, t1, o["text1"].upper(), sub=o["text2"] or None)
+            elif typ == "hook":  # the text hook: fully on screen from frame one (no fade-in)
+                D.statement(c, t, -1.0, t1, o["text1"].upper(), sub=o["text2"].upper() or None, size=130)
             elif typ == "name_card":
                 D.name_card(c, t, t0, t1, o["text1"], o["text2"], o["text3"])
             elif typ == "title_card":
