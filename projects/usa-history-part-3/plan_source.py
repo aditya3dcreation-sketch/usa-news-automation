@@ -71,15 +71,15 @@ mp(0, [(0, -92, 37.5, 44), (1, -79, 38.2, 14)], empire=[(0, 1861, UNION)], rival
    labels=[("THE UNION", -92, 42.5, 0, 0), ("THE CONFEDERACY", -88, 32.0, 0, 0)],
    places=[("Manassas", MAN, 1, 3), ("Washington", WASH, 1, 3)])
 art(2, "bull_run", "in_center", alt=("mclean_manassas", "sumter_fire"))
-mp(3, [(3, -78.2, 38.1, 5)], empire=[(3, 1861, UNION)], rivals=[(3, 1861, CSA)],
-   places=[("Manassas", MAN, 3, 4), ("Appomattox Court House", APPO, 3, 4), ("Richmond", RICH, 3, 4)],
+mp(3, [(3, -77.9, 38.0, 8)], empire=[(3, 1861, UNION)], rivals=[(3, 1861, CSA)],
+   places=[("Manassas", MAN, 3, 4), ("Appomattox Court House", APPO, 3, 4), ("Richmond", RICH, 3, 4), ("Washington", WASH, 3, 4)],
    routes=[(3, [MAN, (-78.1, 38.1), APPO], 2.5)])
 art(5, "appomattox", "in_center", alt=("mclean_appomattox", "appomattox_lee"))
 art(6, "chart_deaths", "in_center")
 art(7, "gettysburg", "in_center", alt=("pickett", "antietam_painting"))
 art(8, "lincoln", "in_center", portrait=True)
 art(9, "antietam_dead", "in_center", alt=("gettysburg_dead",))
-ov("hook", 0, 1, "620,000 dead", "One country")
+ov("hook", 0, 0, "620,000 dead", "One country")
 ov("year_title", 1, 2, "Manassas, Virginia", year=1861)
 ov("year_title", 5, 5, "Appomattox Court House", year=1865)
 ov("title_card", 9, 9, "America against", "America")
@@ -89,16 +89,16 @@ art(10, "sumter", "in_center", alt=("sumter_fire",))
 art(11, "sumter_fire", detail="the fort", focus=(.5, .5), alt=("sumter",))
 art(12, "lincoln_1861", "in_center", portrait=True, alt=("lincoln",))
 art(13, "volunteers", "in_center", alt=("camp",))
-mp(14, [(14, -86, 35.5, 30)], empire=[(14, 1861, UNION)], rivals=[(14, 1861, ["@CSA1861"]), (14.5, 1861, CSA)],
-   labels=[("VIRGINIA", -78.6, 37.6, 14, 15), ("NORTH CAROLINA", -79.4, 35.6, 14, 15), ("TENNESSEE", -86.4, 35.8, 14, 15),
+mp(14, [(14, -85, 35.5, 38)], empire=[(14, 1861, UNION)], rivals=[(14, 1861, ["@CSA1861"]), (14.5, 1861, CSA)],
+   labels=[("VIRGINIA", -78.6, 37.6, 14, 15), ("NORTH CAROLINA", -78.2, 35.3, 14, 15), ("TENNESSEE", -88.3, 35.4, 14, 15),
            ("ARKANSAS", -92.4, 34.9, 14, 15)],
    places=[("Richmond", RICH, 15, 15), ("Washington", WASH, 15, 15)])
 art(16, "richmond_capitol", "in_center", alt=("davis",))
 mp(16.5, [(16.5, -83, 38.6, 22)], empire=[(16.5, 1861, UNION)], rivals=[(16.5, 1861, CSA)],
-   labels=[("DELAWARE", -75.45, 38.95, 17, 18), ("MARYLAND", -76.9, 39.35, 17, 18), ("KENTUCKY", -85.3, 37.5, 17, 18),
+   labels=[("DELAWARE", -74.6, 38.4, 17, 18), ("MARYLAND", -77.9, 39.75, 17, 18), ("KENTUCKY", -85.3, 37.5, 17, 18),
            ("MISSOURI", -92.5, 38.4, 17, 18)])
 art(18, "lincoln", detail="his face", focus=(.5, .3))
-mp(19, [(19, -77.3, 38.85, 2.6)], empire=[(19, 1861, UNION)], rivals=[(19, 1861, CSA)],
+mp(19, [(19, -77.3, 38.8, 5)], empire=[(19, 1861, UNION)], rivals=[(19, 1861, CSA)],
    places=[("Washington", WASH, 19, 23), ("Manassas", MAN, 19, 23)], routes=[(19, [WASH, (-77.25, 38.82), MAN], 3.0)])
 art(20, "bull_run", detail="the spectators", focus=(.3, .55), alt=("volunteers",))
 art(21, "bull_run", "out", alt=("volunteers",))
@@ -123,7 +123,7 @@ art(30.5, "shiloh", "in_center", alt=("antietam_painting",))
 art(31, "shiloh", detail="the fighting", focus=(.4, .5), alt=("camp",))
 art(32, "lee", "in_center", portrait=True, alt=("jackson",))
 art(33, "lee", detail="his face", focus=(.5, .3))
-mp(34, [(34, -77.6, 39.0, 4.5)], empire=[(34, 1862, UNION)], rivals=[(34, 1862, CSA)],
+mp(34, [(34, -77.5, 38.7, 7.5)], empire=[(34, 1862, UNION)], rivals=[(34, 1862, CSA)],
    places=[("Sharpsburg (Antietam)", ANT, 35, 37), ("Washington", WASH, 34, 37), ("Richmond", RICH, 34, 35)],
    routes=[(35, [(-77.5, 38.3), (-77.56, 39.12), (-77.41, 39.41), ANT], 2.5)])
 art(36, "antietam_painting", "in_center")
@@ -148,7 +148,7 @@ art(45, "emancipation_doc", "in_center", alt=("emancipation_reading",))
 art(46, "emancipation_reading", detail="Lincoln", focus=(.45, .5), alt=("lincoln",))
 art(47, "emancipation_doc", detail="the signature", focus=(.6, .8), alt=("lincoln",))
 mp(48, [(48, -86, 36.5, 30)], empire=[(48, 1863, UNION)], rivals=[(48, 1863, CSA)],
-   labels=[("BORDER STATES: NOT FREED", -86, 39.6, 48, 48), ("FREED ON PAPER", -86, 32.2, 49, 50)])
+   labels=[("BORDER STATES: NOT FREED", -86, 37.4, 48, 48), ("FREED ON PAPER", -86, 32.2, 49, 50)])
 art(51, "contrabands", "in_center", alt=("usct",))
 art(52, "usct", "in_center")
 art(53, "chart_usct", "in_center")
@@ -165,7 +165,7 @@ ov("statement", 57, 57, "\u201cThe old flag never touched the ground\u201d")
 ov("name_card", 58, 58, "Frederick", "Douglass", "Escaped slavery, 1838")
 
 # ------------------------------------------------------------------ part four: three days in July (60-76)
-mp(60, [(60, -77.8, 39.0, 6)], empire=[(60, 1863, UNION)], rivals=[(60, 1863, CSA)],
+mp(60, [(60, -77.6, 39.1, 9)], empire=[(60, 1863, UNION)], rivals=[(60, 1863, CSA)],
    places=[("Gettysburg", GETT, 61, 62), ("Washington", WASH, 60, 62), ("Fredericksburg", FRED, 60, 61)],
    routes=[(60, [FRED, (-78.0, 38.47), (-78.2, 39.1), (-77.66, 39.94), GETT], 3.5)])
 art(62.5, "gettysburg", "in_center", alt=("pickett",))
@@ -174,7 +174,7 @@ art(64, "pickett", "in_center", alt=("gettysburg",))
 art(65, "pickett", detail="the charge", focus=(.5, .5), alt=("gettysburg",))
 art(66, "gettysburg_dead", "in_center", alt=("antietam_dead",))
 art(67, "gettysburg", "out", alt=("pickett",))
-mp(69, [(69, -84, 36.5, 22)], empire=[(69, 1863, ["@UNION1863"])], rivals=[(69, 1863, ["@CSA_EAST"]), (69, 1863, ["@CSA_WEST"])],
+mp(69, [(69, -84, 36.5, 22)], empire=[(69, 1863, ["@UNION1863"])], rivals=[(69, 1863, ["@CSA_EAST", "@CSA_WEST"])],
    places=[("Gettysburg", GETT, 69, 71), ("Vicksburg", VICKS, 70, 71)], routes=[(71, MISS, 3.0)])
 art(70.5, "vicksburg", "in_center", alt=("grant",))
 art(71, "grant", "in_center", portrait=True)
@@ -193,8 +193,8 @@ ov("statement", 76, 76, "\u201cA new birth of freedom\u201d", "Gettysburg, 19 No
 # ------------------------------------------------------------------ part five: total war (77-92)
 art(77, "grant", "in_center")
 art(78, "grant", detail="his face", focus=(.5, .3))
-mp(79, [(79, -77.5, 38.0, 4)], empire=[(79, 1864, UNION)], rivals=[(79, 1864, CSA)],
-   places=[("The Wilderness", (-77.75, 38.31), 79, 82), ("Cold Harbor", (-77.28, 37.59), 79, 82), ("Petersburg", PETE, 82, 83),
+mp(79, [(79, -77.4, 37.8, 6.5)], empire=[(79, 1864, UNION)], rivals=[(79, 1864, CSA)],
+   places=[("The Wilderness", (-77.75, 38.31), 79, 82), ("Petersburg", PETE, 79, 83),
            ("Richmond", RICH, 79, 83)],
    routes=[(79, [(-77.75, 38.31), (-77.65, 38.20), (-77.28, 37.59), PETE], 3.5)])
 art(80, "cold_harbor", "in_center", alt=("camp",))
@@ -229,7 +229,7 @@ art(98, "petersburg", detail="the lines", focus=(.5, .5), alt=("cold_harbor",))
 art(99, "richmond_ruins", "in_center")
 art(100, "richmond_ruins", detail="the ruins", focus=(.5, .5))
 art(101, "lincoln_1865", "out", alt=("lincoln",))
-mp(102, [(102, -78.2, 37.5, 4)], empire=[(102, 1865, UNION)], rivals=[(102, 1865, CSA)],
+mp(102, [(102, -78.0, 37.5, 6.5)], empire=[(102, 1865, UNION)], rivals=[(102, 1865, CSA)],
    places=[("Appomattox Court House", APPO, 102, 103), ("Petersburg", PETE, 102, 103), ("Richmond", RICH, 102, 103)],
    routes=[(102, [PETE, (-77.9, 37.3), (-78.4, 37.35), APPO], 2.5)])
 art(103, "appomattox", "in_center", alt=("mclean_appomattox",))
@@ -288,14 +288,14 @@ mp(140, [(140, -88, 34.5, 14)], empire=[(140, 1866, ["@L48"])], places=[("Pulask
 art(141, "klan", "in_center", alt=("nast_worse",))
 art(142, "capitol_today", detail="the dome", focus=(.5, .3))
 art(143, "nast_worse", detail="the cartoon", focus=(.5, .5), alt=("klan",))
-mp(144, [(144, -92.3, 31.4, 5)], empire=[(144, 1873, ["@L48"])], places=[("Colfax", COLFAX, 144, 145), ("New Orleans", NOLA, 144, 145)])
+mp(144, [(144, -91.3, 30.9, 9)], empire=[(144, 1873, ["@L48"])], places=[("Colfax", COLFAX, 144, 145), ("New Orleans", NOLA, 144, 145)])
 art(145, "colfax", "in_center", alt=("klan",))
 art(146, "chart_timeline", "out")
 mp(147, [(147, -86, 34, 24)], empire=[(147, 1876, ["@L48"])], rivals=[(147, 1876, ["@SOUTH1877"])])
 art(148, "hayes", "in_center", alt=("tilden",))
 art(149, "tilden", "in_center", portrait=True, alt=("hayes",))
-mp(150, [(150, -86, 34, 26)], empire=[(150, 1876, ["@L48"])], rivals=[(150, 1876, ["@DISPUTED1876"])],
-   labels=[("SOUTH CAROLINA", -80.9, 34.0, 150, 150), ("FLORIDA", -82.4, 28.6, 150, 150), ("LOUISIANA", -92.3, 31.0, 150, 150)])
+mp(150, [(150, -86, 32.6, 26)], empire=[(150, 1876, ["@L48"])], rivals=[(150, 1876, ["@DISPUTED1876"])],
+   labels=[("SOUTH CAROLINA", -80.9, 34.0, 150, 150), ("FLORIDA", -81.7, 29.2, 150, 150), ("LOUISIANA", -92.3, 31.0, 150, 150)])
 art(151, "chart_1876", "in_center")
 art(151.5, "hayes", "in_center", portrait=True)
 art(152, "electoral_commission", "in_center", alt=("capitol_today",))
