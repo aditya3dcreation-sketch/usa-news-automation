@@ -1918,6 +1918,66 @@
    }
   },
   {
+   "start": 58,
+   "visual": {
+    "kind": "art",
+    "request": "usct",
+    "should_show": "usct",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 47
+   },
+   "chosen": {
+    "file": "usct.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Flag of the 127th U.S. Colored Troops · David Bustill Bowser, 1864",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:127th US Colored Troops banner.jpg",
+     "artist": "David Bustill Bowser",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:127th_US_Colored_Troops_banner.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/127th_US_Colored_Troops_banner.jpg/960px-127th_US_Colored_Troops_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 59,
+   "visual": {
+    "kind": "art",
+    "request": "chart_usct",
+    "should_show": "chart_usct",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_usct_2.png",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Black soldiers in the Union army",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Black soldiers in the Union army",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
    "start": 60,
    "visual": {
     "kind": "map",
@@ -2332,7 +2392,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 60
+    "reuse_of_shot": 62
    },
    "chosen": {
     "file": "grant.jpg",
@@ -2392,7 +2452,7 @@
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 62
+    "reuse_of_shot": 64
    },
    "chosen": {
     "file": "gettysburg_crowd.jpg",
@@ -2512,7 +2572,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 60
+    "reuse_of_shot": 62
    },
    "chosen": {
     "file": "grant.jpg",
@@ -2542,7 +2602,7 @@
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 60
+    "reuse_of_shot": 62
    },
    "chosen": {
     "file": "grant.jpg",
@@ -2682,7 +2742,7 @@
     "push": "out",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 60
+    "reuse_of_shot": 62
    },
    "chosen": {
     "file": "grant.jpg",
@@ -2973,7 +3033,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 76
+    "reuse_of_shot": 78
    },
    "chosen": {
     "file": "march_sea.jpg",
@@ -3003,7 +3063,7 @@
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 75
+    "reuse_of_shot": 77
    },
    "chosen": {
     "file": "sherman.jpg",
@@ -3033,7 +3093,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 76
+    "reuse_of_shot": 78
    },
    "chosen": {
     "file": "march_sea.jpg",
@@ -3049,6 +3109,66 @@
      "license": "Public domain",
      "page_url": "https://commons.wikimedia.org/wiki/File:Sherman%27s_march_to_the_sea_LCCN2003679761.jpg",
      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sherman%27s_march_to_the_sea_LCCN2003679761.jpg/960px-Sherman%27s_march_to_the_sea_LCCN2003679761.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 93,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 96,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
    }
   },
@@ -3093,7 +3213,7 @@
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 72
+    "reuse_of_shot": 74
    },
    "chosen": {
     "file": "petersburg.jpg",
@@ -3153,7 +3273,7 @@
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 84
+    "reuse_of_shot": 88
    },
    "chosen": {
     "file": "richmond_ruins.jpg",
@@ -3283,6 +3403,36 @@
    }
   },
   {
+   "start": 103,
+   "visual": {
+    "kind": "art",
+    "request": "grant",
+    "should_show": "grant",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 62
+   },
+   "chosen": {
+    "file": "grant.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Ulysses S. Grant · Brady studio, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Ulysses S. Grant",
+     "artist": "Brady studio, 1860s",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-06941/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:06900:06941v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
    "start": 104,
    "visual": {
     "kind": "art",
@@ -3343,6 +3493,36 @@
    }
   },
   {
+   "start": 106,
+   "visual": {
+    "kind": "art",
+    "request": "volunteers",
+    "should_show": "volunteers",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 11
+   },
+   "chosen": {
+    "file": "volunteers.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Union soldiers, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Union soldiers, 1860s",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-03880/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:03800:03880v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
    "start": 107,
    "visual": {
     "kind": "art",
@@ -3383,7 +3563,7 @@
     "push": "out",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 60
+    "reuse_of_shot": 62
    },
    "chosen": {
     "file": "grant.jpg",
@@ -3443,7 +3623,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 92
+    "reuse_of_shot": 98
    },
    "chosen": {
     "file": "assassination.jpg",
@@ -3473,7 +3653,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 92
+    "reuse_of_shot": 98
    },
    "chosen": {
     "file": "assassination.jpg",
@@ -3503,7 +3683,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 92
+    "reuse_of_shot": 98
    },
    "chosen": {
     "file": "assassination.jpg",
@@ -3519,6 +3699,36 @@
      "license": "Public domain",
      "page_url": "https://commons.wikimedia.org/wiki/File:Assassination_of_President_Lincoln_(color)_-_Currier_and_Ives.jpg",
      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg/960px-Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 113,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
    }
   },
@@ -3613,6 +3823,36 @@
    }
   },
   {
+   "start": 117,
+   "visual": {
+    "kind": "art",
+    "request": "chart_timeline",
+    "should_show": "chart_timeline",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_timeline.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Civil War and Reconstruction, 1861 to 1877",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "The Civil War and Reconstruction, 1861 to 1877",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
    "start": 118,
    "visual": {
     "kind": "art",
@@ -3673,6 +3913,36 @@
    }
   },
   {
+   "start": 120,
+   "visual": {
+    "kind": "art",
+    "request": "impeachment",
+    "should_show": "impeachment",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "impeachment.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "caption_line": "The impeachment trial of Andrew Johnson · Harper's Weekly, April 1868",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Senate as a court of impeachment for the trial of Andrew Johnson",
+     "artist": "Theodore R. Davis, Harper's Weekly",
+     "license": "Public domain",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
    "start": 122,
    "visual": {
     "kind": "art",
@@ -3721,7 +3991,7 @@
      0.5,
      0.5
     ],
-    "caption_line": "The United States Capitol",
+    "caption_line": "The U.S. Capitol today",
     "artist_and_date": "Public domain",
     "meta": {
      "title": "File:United States Capitol west front edit2.jpg",
@@ -3743,7 +4013,7 @@
     "push": "out",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 102
+    "reuse_of_shot": 111
    },
    "chosen": {
     "file": "United_States_Capitol_west_front_edit2.jpg",
@@ -3751,7 +4021,7 @@
      0.5,
      0.5
     ],
-    "caption_line": "The United States Capitol",
+    "caption_line": "The U.S. Capitol today",
     "artist_and_date": "Public domain",
     "meta": {
      "title": "File:United States Capitol west front edit2.jpg",
@@ -3759,6 +4029,66 @@
      "license": "Public domain",
      "page_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/960px-United_States_Capitol_west_front_edit2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 128,
+   "visual": {
+    "kind": "art",
+    "request": "impeachment",
+    "should_show": "impeachment",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 109
+   },
+   "chosen": {
+    "file": "impeachment.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "caption_line": "The impeachment trial of Andrew Johnson · Harper's Weekly, April 1868",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Senate as a court of impeachment for the trial of Andrew Johnson",
+     "artist": "Theodore R. Davis, Harper's Weekly",
+     "license": "Public domain",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 129,
+   "visual": {
+    "kind": "art",
+    "request": "impeachment",
+    "should_show": "impeachment",
+    "detail": "the Senate",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 109
+   },
+   "chosen": {
+    "file": "impeachment.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The impeachment trial of Andrew Johnson · Harper's Weekly, April 1868",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Senate as a court of impeachment for the trial of Andrew Johnson",
+     "artist": "Theodore R. Davis, Harper's Weekly",
+     "license": "Public domain",
+     "page_url": "",
+     "image_url": ""
     }
    }
   },
@@ -3803,7 +4133,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 104
+    "reuse_of_shot": 115
    },
    "chosen": {
     "file": "revels.jpg",
@@ -3833,7 +4163,7 @@
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 104
+    "reuse_of_shot": 115
    },
    "chosen": {
     "file": "revels.jpg",
@@ -3863,7 +4193,7 @@
     "push": "in_center",
     "portrait": true,
     "depth": false,
-    "reuse_of_shot": 104
+    "reuse_of_shot": 115
    },
    "chosen": {
     "file": "revels.jpg",
@@ -3920,13 +4250,13 @@
     "should_show": "chart_timeline",
     "detail": "",
     "kind_label": "",
-    "push": "in_center",
+    "push": "out",
     "portrait": false,
     "depth": false,
     "reuse_of_shot": -1
    },
    "chosen": {
-    "file": "chart_timeline.png",
+    "file": "chart_timeline_2.png",
     "focus": [
      0.5,
      0.5
@@ -3953,7 +4283,7 @@
     "push": "out",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 101
+    "reuse_of_shot": 110
    },
    "chosen": {
     "file": "nast_worse.jpg",
@@ -4018,7 +4348,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 101
+    "reuse_of_shot": 110
    },
    "chosen": {
     "file": "nast_worse.jpg",
@@ -4048,7 +4378,7 @@
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 102
+    "reuse_of_shot": 111
    },
    "chosen": {
     "file": "United_States_Capitol_west_front_edit2.jpg",
@@ -4056,7 +4386,7 @@
      0.5,
      0.3
     ],
-    "caption_line": "The United States Capitol",
+    "caption_line": "The U.S. Capitol today",
     "artist_and_date": "Public domain",
     "meta": {
      "title": "File:United States Capitol west front edit2.jpg",
@@ -4078,7 +4408,7 @@
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 101
+    "reuse_of_shot": 110
    },
    "chosen": {
     "file": "nast_worse.jpg",
@@ -4140,6 +4470,36 @@
    }
   },
   {
+   "start": 145,
+   "visual": {
+    "kind": "art",
+    "request": "nast worse",
+    "should_show": "nast worse",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 110
+   },
+   "chosen": {
+    "file": "nast_worse.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "“The Union as It Was” · Thomas Nast, Harper's Weekly, 1874",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:The Union as It Was.jpg",
+     "artist": "Thomas Nast",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Union_as_It_Was.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Union_as_It_Was.jpg/960px-The_Union_as_It_Was.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
    "start": 146,
    "visual": {
     "kind": "art",
@@ -4153,7 +4513,7 @@
     "reuse_of_shot": -1
    },
    "chosen": {
-    "file": "chart_timeline_2.png",
+    "file": "chart_timeline_3.png",
     "focus": [
      0.5,
      0.5
@@ -4207,70 +4567,10 @@
   {
    "start": 148,
    "visual": {
-    "kind": "art",
-    "request": "hayes",
-    "should_show": "hayes",
-    "detail": "",
-    "kind_label": "",
-    "push": "in_center",
-    "portrait": false,
-    "depth": false,
-    "reuse_of_shot": -1
-   },
-   "chosen": {
-    "file": "hayes.jpg",
-    "focus": [
-     0.5,
-     0.3
-    ],
-    "caption_line": "Rutherford B. Hayes · photograph, 1870s",
-    "artist_and_date": "Public domain",
-    "meta": {
-     "title": "File:President Rutherford Hayes 1870 - 1880 Restored.jpg",
-     "artist": "Mathew Benjamin Brady",
-     "license": "Public domain",
-     "page_url": "https://commons.wikimedia.org/wiki/File:President_Rutherford_Hayes_1870_-_1880_Restored.jpg",
-     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/President_Rutherford_Hayes_1870_-_1880_Restored.jpg/960px-President_Rutherford_Hayes_1870_-_1880_Restored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    }
-   }
-  },
-  {
-   "start": 149,
-   "visual": {
-    "kind": "art",
-    "request": "hayes",
-    "should_show": "hayes",
-    "detail": "",
-    "kind_label": "",
-    "push": "in_center",
-    "portrait": false,
-    "depth": false,
-    "reuse_of_shot": 118
-   },
-   "chosen": {
-    "file": "hayes.jpg",
-    "focus": [
-     0.5,
-     0.3
-    ],
-    "caption_line": "Rutherford B. Hayes · photograph, 1870s",
-    "artist_and_date": "Public domain",
-    "meta": {
-     "title": "File:President Rutherford Hayes 1870 - 1880 Restored.jpg",
-     "artist": "Mathew Benjamin Brady",
-     "license": "Public domain",
-     "page_url": "https://commons.wikimedia.org/wiki/File:President_Rutherford_Hayes_1870_-_1880_Restored.jpg",
-     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/President_Rutherford_Hayes_1870_-_1880_Restored.jpg/960px-President_Rutherford_Hayes_1870_-_1880_Restored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    }
-   }
-  },
-  {
-   "start": 150,
-   "visual": {
     "kind": "map",
     "views": [
      {
-      "at": 150,
+      "at": 148,
       "lon": -86,
       "lat": 32.6,
       "width_deg": 26
@@ -4360,9 +4660,9 @@
     "detail": "",
     "kind_label": "",
     "push": "in_center",
-    "portrait": false,
+    "portrait": true,
     "depth": false,
-    "reuse_of_shot": 118
+    "reuse_of_shot": -1
    },
    "chosen": {
     "file": "hayes.jpg",
@@ -4392,7 +4692,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 102
+    "reuse_of_shot": 111
    },
    "chosen": {
     "file": "United_States_Capitol_west_front_edit2.jpg",
@@ -4400,7 +4700,7 @@
      0.5,
      0.5
     ],
-    "caption_line": "The United States Capitol",
+    "caption_line": "The U.S. Capitol today",
     "artist_and_date": "Public domain",
     "meta": {
      "title": "File:United States Capitol west front edit2.jpg",
@@ -4422,7 +4722,7 @@
     "push": "out",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 101
+    "reuse_of_shot": 110
    },
    "chosen": {
     "file": "nast_worse.jpg",
@@ -4498,6 +4798,36 @@
      "license": "Public domain",
      "page_url": "https://commons.wikimedia.org/wiki/File:127th_US_Colored_Troops_banner.jpg",
      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/127th_US_Colored_Troops_banner.jpg/960px-127th_US_Colored_Troops_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 157,
+   "visual": {
+    "kind": "art",
+    "request": "nast worse",
+    "should_show": "nast worse",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 110
+   },
+   "chosen": {
+    "file": "nast_worse.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "“The Union as It Was” · Thomas Nast, Harper's Weekly, 1874",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:The Union as It Was.jpg",
+     "artist": "Thomas Nast",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Union_as_It_Was.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Union_as_It_Was.jpg/960px-The_Union_as_It_Was.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
    }
   },
@@ -4630,7 +4960,7 @@
     "push": "out",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 102
+    "reuse_of_shot": 111
    },
    "chosen": {
     "file": "United_States_Capitol_west_front_edit2.jpg",
@@ -4638,7 +4968,7 @@
      0.5,
      0.5
     ],
-    "caption_line": "The United States Capitol",
+    "caption_line": "The U.S. Capitol today",
     "artist_and_date": "Public domain",
     "meta": {
      "title": "File:United States Capitol west front edit2.jpg",
@@ -4919,17 +5249,6 @@
    "text1": "“The old flag never touched the ground”",
    "text2": "",
    "text3": "",
-   "year": 0,
-   "year_to": 0,
-   "eras": []
-  },
-  {
-   "type": "name_card",
-   "start": 58,
-   "end": 58,
-   "text1": "Frederick",
-   "text2": "Douglass",
-   "text3": "Escaped slavery, 1838",
    "year": 0,
    "year_to": 0,
    "eras": []
