@@ -146,7 +146,7 @@ ov("statement", 41, 41, "\u201cSomething very like it\u201d", "The New York Time
 art(44, "emancipation_reading", "in_center", alt=("lincoln",))
 art(45, "emancipation_doc", "in_center", alt=("emancipation_reading",))
 art(46, "emancipation_reading", detail="Lincoln", focus=(.45, .5), alt=("lincoln",))
-art(47, "emancipation_doc", detail="the signature", focus=(.6, .8), alt=("lincoln",))
+art(47, "emancipation_doc", detail="forever free", focus=(.5, .6), alt=("lincoln",))
 mp(48, [(48, -86, 36.5, 30)], empire=[(48, 1863, UNION)], rivals=[(48, 1863, CSA)],
    labels=[("BORDER STATES: NOT FREED", -86, 37.4, 48, 48), ("FREED ON PAPER", -86, 32.2, 49, 50)])
 art(51, "contrabands", "in_center", alt=("usct",))
