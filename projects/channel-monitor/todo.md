@@ -19,3 +19,8 @@ Done 23 Dec: 13 post-1861 Story Shorts got 3 hashtags each; new hook titles on Q
 Check ~26 Dec whether the new titles moved views.
 
 Done 26 Dec: Canada (live 24 Dec 15:00 UTC) description cleaned: credits at end, Part 2 link. Only 4 views in 37 h. No new Shorts since 24 Dec 01:30 UTC (Story of America queue ran out at Part 28).
+
+## 2026-12-27
+- Almost flat: about +6 views in 24 h across tracked videos (Canada 5, Part 2 64, Poland 10, Byzantine 727).
+- Still no new Shorts since 24 Dec 01:30 UTC (Story of America queue ended at Part 28). Restarting daily Shorts needs the user's OK.
+- USA History Part 3 rendered and kit ready (projects/usa-history-part-3/film); waiting for the user's OK to schedule for Sat 2 Jan 00:00 UTC.
