@@ -116,6 +116,36 @@
    }
   },
   {
+   "start": 2,
+   "visual": {
+    "kind": "art",
+    "request": "sumter fire",
+    "should_show": "sumter fire",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "sumter_fire.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "The bombardment of Fort Sumter · Currier & Ives, 1861",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Bombardment of Fort Sumter, Charleston Harbor: 12th & 13th of April, 1861",
+     "artist": "currier & ives",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/item/90711987/",
+     "image_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/19500/19520v.jpg"
+    }
+   }
+  },
+  {
    "start": 3,
    "visual": {
     "kind": "map",
@@ -322,29 +352,29 @@
    "start": 11,
    "visual": {
     "kind": "art",
-    "request": "sumter",
-    "should_show": "sumter",
+    "request": "sumter fire",
+    "should_show": "sumter fire",
     "detail": "the fort",
     "kind_label": "",
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 5
+    "reuse_of_shot": 1
    },
    "chosen": {
-    "file": "g_sumter.jpg",
+    "file": "sumter_fire.jpg",
     "focus": [
      0.5,
      0.5
     ],
-    "caption_line": "The bombardment of Fort Sumter, April 1861 · Currier & Ives",
-    "artist_and_date": "Public domain",
+    "caption_line": "The bombardment of Fort Sumter · Currier & Ives, 1861",
+    "artist_and_date": "Library of Congress",
     "meta": {
-     "title": "File:Bombardment of Fort Sumter.jpg",
-     "artist": "<p>Currier &amp; Ives.\n</p>\n<ul><li>Uploaded by <a href=\"//commons.wikimedia.org/wiki/User:Christophe_cag%C3%A9\" title=\"User:Christophe cagé\">Christophe cagé</a> 12:52, 6 September 2006 (UTC)</li></ul>",
-     "license": "Public domain",
-     "page_url": "https://commons.wikimedia.org/wiki/File:Bombardment_of_Fort_Sumter.jpg",
-     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bombardment_of_Fort_Sumter.jpg/960px-Bombardment_of_Fort_Sumter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+     "title": "Bombardment of Fort Sumter, Charleston Harbor: 12th & 13th of April, 1861",
+     "artist": "currier & ives",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/item/90711987/",
+     "image_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/19500/19520v.jpg"
     }
    }
   },
@@ -359,7 +389,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 4
+    "reuse_of_shot": 5
    },
    "chosen": {
     "file": "g_lincoln.jpg",
@@ -569,7 +599,7 @@
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 4
+    "reuse_of_shot": 5
    },
    "chosen": {
     "file": "g_lincoln.jpg",
@@ -658,6 +688,66 @@
    }
   },
   {
+   "start": 22,
+   "visual": {
+    "kind": "art",
+    "request": "jackson",
+    "should_show": "jackson",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "jackson.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Thomas J. Jackson as a young officer, c. 1847",
+    "artist_and_date": "CC BY-SA 4.0",
+    "meta": {
+     "title": "File:Stonewall Jackson Mexican War.jpg",
+     "artist": "Pedro Cayetano J Vera",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Stonewall_Jackson_Mexican_War.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Stonewall_Jackson_Mexican_War.jpg/960px-Stonewall_Jackson_Mexican_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 25,
+   "visual": {
+    "kind": "art",
+    "request": "jackson",
+    "should_show": "jackson",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 14
+   },
+   "chosen": {
+    "file": "jackson.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Thomas J. Jackson as a young officer, c. 1847",
+    "artist_and_date": "CC BY-SA 4.0",
+    "meta": {
+     "title": "File:Stonewall Jackson Mexican War.jpg",
+     "artist": "Pedro Cayetano J Vera",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Stonewall_Jackson_Mexican_War.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Stonewall_Jackson_Mexican_War.jpg/960px-Stonewall_Jackson_Mexican_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
    "start": 26,
    "visual": {
     "kind": "art",
@@ -684,6 +774,96 @@
      "license": "own work",
      "page_url": "",
      "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 27,
+   "visual": {
+    "kind": "art",
+    "request": "jackson",
+    "should_show": "jackson",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 14
+   },
+   "chosen": {
+    "file": "jackson.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Thomas J. Jackson as a young officer, c. 1847",
+    "artist_and_date": "CC BY-SA 4.0",
+    "meta": {
+     "title": "File:Stonewall Jackson Mexican War.jpg",
+     "artist": "Pedro Cayetano J Vera",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Stonewall_Jackson_Mexican_War.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Stonewall_Jackson_Mexican_War.jpg/960px-Stonewall_Jackson_Mexican_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 28,
+   "visual": {
+    "kind": "art",
+    "request": "monitor",
+    "should_show": "monitor",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "monitor.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Monitor and the Merrimack · Kurz & Allison, 1889",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Battle of Hampton Roads 3g01752u.jpg",
+     "artist": "Kurz and Allison",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Battle_of_Hampton_Roads_3g01752u.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Battle_of_Hampton_Roads_3g01752u.jpg/960px-Battle_of_Hampton_Roads_3g01752u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 29,
+   "visual": {
+    "kind": "art",
+    "request": "monitor",
+    "should_show": "monitor",
+    "detail": "the ironclads",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 18
+   },
+   "chosen": {
+    "file": "monitor.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "caption_line": "The Monitor and the Merrimack · Kurz & Allison, 1889",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Battle of Hampton Roads 3g01752u.jpg",
+     "artist": "Kurz and Allison",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Battle_of_Hampton_Roads_3g01752u.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Battle_of_Hampton_Roads_3g01752u.jpg/960px-Battle_of_Hampton_Roads_3g01752u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
    }
   },
@@ -735,6 +915,36 @@
     ],
     "labels": [],
     "routes": []
+   }
+  },
+  {
+   "start": 32,
+   "visual": {
+    "kind": "art",
+    "request": "jackson",
+    "should_show": "jackson",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 14
+   },
+   "chosen": {
+    "file": "jackson.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Thomas J. Jackson as a young officer, c. 1847",
+    "artist_and_date": "CC BY-SA 4.0",
+    "meta": {
+     "title": "File:Stonewall Jackson Mexican War.jpg",
+     "artist": "Pedro Cayetano J Vera",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Stonewall_Jackson_Mexican_War.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Stonewall_Jackson_Mexican_War.jpg/960px-Stonewall_Jackson_Mexican_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
    }
   },
   {
@@ -828,7 +1038,7 @@
     "push": "out",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 4
+    "reuse_of_shot": 5
    },
    "chosen": {
     "file": "g_lincoln.jpg",
@@ -858,7 +1068,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 4
+    "reuse_of_shot": 5
    },
    "chosen": {
     "file": "g_lincoln.jpg",
@@ -888,7 +1098,7 @@
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 4
+    "reuse_of_shot": 5
    },
    "chosen": {
     "file": "g_lincoln.jpg",
@@ -918,7 +1128,7 @@
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 4
+    "reuse_of_shot": 5
    },
    "chosen": {
     "file": "g_lincoln.jpg",
@@ -988,6 +1198,66 @@
    }
   },
   {
+   "start": 51,
+   "visual": {
+    "kind": "art",
+    "request": "usct",
+    "should_show": "usct",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "usct.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Flag of the 127th U.S. Colored Troops · David Bustill Bowser, 1864",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:127th US Colored Troops banner.jpg",
+     "artist": "David Bustill Bowser",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:127th_US_Colored_Troops_banner.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/127th_US_Colored_Troops_banner.jpg/960px-127th_US_Colored_Troops_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 52,
+   "visual": {
+    "kind": "art",
+    "request": "usct",
+    "should_show": "usct",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 28
+   },
+   "chosen": {
+    "file": "usct.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Flag of the 127th U.S. Colored Troops · David Bustill Bowser, 1864",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:127th US Colored Troops banner.jpg",
+     "artist": "David Bustill Bowser",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:127th_US_Colored_Troops_banner.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/127th_US_Colored_Troops_banner.jpg/960px-127th_US_Colored_Troops_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
    "start": 53,
    "visual": {
     "kind": "art",
@@ -1014,6 +1284,96 @@
      "license": "own work",
      "page_url": "",
      "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 54,
+   "visual": {
+    "kind": "art",
+    "request": "fort wagner",
+    "should_show": "fort wagner",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "fort_wagner.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Storming Fort Wagner · Kurz & Allison, 1890",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Storming Fort Wagner LCCN2012647346.jpg",
+     "artist": "Kurz & Allison.",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Storming_Fort_Wagner_LCCN2012647346.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Storming_Fort_Wagner_LCCN2012647346.jpg/960px-Storming_Fort_Wagner_LCCN2012647346.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 55,
+   "visual": {
+    "kind": "art",
+    "request": "fort wagner",
+    "should_show": "fort wagner",
+    "detail": "the charge",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 31
+   },
+   "chosen": {
+    "file": "fort_wagner.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "caption_line": "Storming Fort Wagner · Kurz & Allison, 1890",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Storming Fort Wagner LCCN2012647346.jpg",
+     "artist": "Kurz & Allison.",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Storming_Fort_Wagner_LCCN2012647346.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Storming_Fort_Wagner_LCCN2012647346.jpg/960px-Storming_Fort_Wagner_LCCN2012647346.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 56,
+   "visual": {
+    "kind": "art",
+    "request": "carney",
+    "should_show": "carney",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "carney.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Sgt. William Harvey Carney · James E. Reed, c. 1900",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:William Harvey Carney by James E Reed.jpg",
+     "artist": "Creator:James E. Reed",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:William_Harvey_Carney_by_James_E_Reed.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/William_Harvey_Carney_by_James_E_Reed.jpg/960px-William_Harvey_Carney_by_James_E_Reed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
    }
   },
@@ -1112,7 +1472,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 3
+    "reuse_of_shot": 4
    },
    "chosen": {
     "file": "gettysburg.jpg",
@@ -1142,7 +1502,7 @@
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 3
+    "reuse_of_shot": 4
    },
    "chosen": {
     "file": "gettysburg.jpg",
@@ -1172,7 +1532,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 3
+    "reuse_of_shot": 4
    },
    "chosen": {
     "file": "gettysburg.jpg",
@@ -1202,7 +1562,7 @@
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 3
+    "reuse_of_shot": 4
    },
    "chosen": {
     "file": "gettysburg.jpg",
@@ -1232,7 +1592,7 @@
     "push": "out",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 3
+    "reuse_of_shot": 4
    },
    "chosen": {
     "file": "gettysburg.jpg",
@@ -1362,6 +1722,66 @@
    }
   },
   {
+   "start": 72,
+   "visual": {
+    "kind": "art",
+    "request": "gettysburg crowd",
+    "should_show": "gettysburg crowd",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "gettysburg_crowd.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The crowd at Gettysburg, 19 November 1863",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "[Lincoln's Gettysburg Address, Gettysburg]",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/item/2012648250/",
+     "image_url": "https://tile.loc.gov/storage-services/service/pnp/ds/03100/03106v.jpg"
+    }
+   }
+  },
+  {
+   "start": 73,
+   "visual": {
+    "kind": "art",
+    "request": "gettysburg crowd",
+    "should_show": "gettysburg crowd",
+    "detail": "the crowd",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 41
+   },
+   "chosen": {
+    "file": "gettysburg_crowd.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The crowd at Gettysburg, 19 November 1863",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "[Lincoln's Gettysburg Address, Gettysburg]",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/item/2012648250/",
+     "image_url": "https://tile.loc.gov/storage-services/service/pnp/ds/03100/03106v.jpg"
+    }
+   }
+  },
+  {
    "start": 74,
    "visual": {
     "kind": "art",
@@ -1372,7 +1792,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 4
+    "reuse_of_shot": 5
    },
    "chosen": {
     "file": "g_lincoln.jpg",
@@ -1402,7 +1822,7 @@
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 4
+    "reuse_of_shot": 5
    },
    "chosen": {
     "file": "g_lincoln.jpg",
@@ -1432,7 +1852,7 @@
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 4
+    "reuse_of_shot": 5
    },
    "chosen": {
     "file": "g_lincoln.jpg",
@@ -1542,7 +1962,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 4
+    "reuse_of_shot": 5
    },
    "chosen": {
     "file": "g_lincoln.jpg",
@@ -1562,6 +1982,66 @@
    }
   },
   {
+   "start": 86,
+   "visual": {
+    "kind": "art",
+    "request": "sherman",
+    "should_show": "sherman",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "sherman.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "William Tecumseh Sherman · Mathew Brady, 1865",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:William tecumseh sherman (cropped).jpg",
+     "artist": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:William_tecumseh_sherman_(cropped).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/William_tecumseh_sherman_%28cropped%29.jpg/960px-William_tecumseh_sherman_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 86.5,
+   "visual": {
+    "kind": "art",
+    "request": "march sea",
+    "should_show": "march sea",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "march_sea.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Sherman's March to the Sea · engraving after F.O.C. Darley, 1868",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Sherman's march to the sea LCCN2003679761.jpg",
+     "artist": "Popular Graphic Arts",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sherman%27s_march_to_the_sea_LCCN2003679761.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sherman%27s_march_to_the_sea_LCCN2003679761.jpg/960px-Sherman%27s_march_to_the_sea_LCCN2003679761.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
    "start": 87,
    "visual": {
     "kind": "art",
@@ -1572,7 +2052,7 @@
     "push": "out",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 4
+    "reuse_of_shot": 5
    },
    "chosen": {
     "file": "g_lincoln.jpg",
@@ -1673,6 +2153,96 @@
    }
   },
   {
+   "start": 89,
+   "visual": {
+    "kind": "art",
+    "request": "march sea",
+    "should_show": "march sea",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 49
+   },
+   "chosen": {
+    "file": "march_sea.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Sherman's March to the Sea · engraving after F.O.C. Darley, 1868",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Sherman's march to the sea LCCN2003679761.jpg",
+     "artist": "Popular Graphic Arts",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sherman%27s_march_to_the_sea_LCCN2003679761.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sherman%27s_march_to_the_sea_LCCN2003679761.jpg/960px-Sherman%27s_march_to_the_sea_LCCN2003679761.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 90,
+   "visual": {
+    "kind": "art",
+    "request": "sherman",
+    "should_show": "sherman",
+    "detail": "his face",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 48
+   },
+   "chosen": {
+    "file": "sherman.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "William Tecumseh Sherman · Mathew Brady, 1865",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:William tecumseh sherman (cropped).jpg",
+     "artist": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:William_tecumseh_sherman_(cropped).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/William_tecumseh_sherman_%28cropped%29.jpg/960px-William_tecumseh_sherman_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 91,
+   "visual": {
+    "kind": "art",
+    "request": "march sea",
+    "should_show": "march sea",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 49
+   },
+   "chosen": {
+    "file": "march_sea.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Sherman's March to the Sea · engraving after F.O.C. Darley, 1868",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Sherman's march to the sea LCCN2003679761.jpg",
+     "artist": "Popular Graphic Arts",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sherman%27s_march_to_the_sea_LCCN2003679761.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sherman%27s_march_to_the_sea_LCCN2003679761.jpg/960px-Sherman%27s_march_to_the_sea_LCCN2003679761.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
    "start": 97,
    "visual": {
     "kind": "art",
@@ -1683,7 +2253,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 4
+    "reuse_of_shot": 5
    },
    "chosen": {
     "file": "g_lincoln.jpg",
@@ -1713,7 +2283,7 @@
     "push": "out",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 4
+    "reuse_of_shot": 5
    },
    "chosen": {
     "file": "g_lincoln.jpg",
@@ -1813,6 +2383,126 @@
    }
   },
   {
+   "start": 110,
+   "visual": {
+    "kind": "art",
+    "request": "assassination",
+    "should_show": "assassination",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "assassination.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "The assassination of President Lincoln · Currier & Ives, 1865",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Assassination of President Lincoln (color) - Currier and Ives.jpg",
+     "artist": "Currier and Ives, restored by Adam Cuerden",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Assassination_of_President_Lincoln_(color)_-_Currier_and_Ives.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg/960px-Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 111,
+   "visual": {
+    "kind": "art",
+    "request": "assassination",
+    "should_show": "assassination",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 58
+   },
+   "chosen": {
+    "file": "assassination.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "The assassination of President Lincoln · Currier & Ives, 1865",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Assassination of President Lincoln (color) - Currier and Ives.jpg",
+     "artist": "Currier and Ives, restored by Adam Cuerden",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Assassination_of_President_Lincoln_(color)_-_Currier_and_Ives.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg/960px-Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 111.5,
+   "visual": {
+    "kind": "art",
+    "request": "assassination",
+    "should_show": "assassination",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 58
+   },
+   "chosen": {
+    "file": "assassination.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "The assassination of President Lincoln · Currier & Ives, 1865",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Assassination of President Lincoln (color) - Currier and Ives.jpg",
+     "artist": "Currier and Ives, restored by Adam Cuerden",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Assassination_of_President_Lincoln_(color)_-_Currier_and_Ives.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg/960px-Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 112,
+   "visual": {
+    "kind": "art",
+    "request": "assassination",
+    "should_show": "assassination",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 58
+   },
+   "chosen": {
+    "file": "assassination.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "The assassination of President Lincoln · Currier & Ives, 1865",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Assassination of President Lincoln (color) - Currier and Ives.jpg",
+     "artist": "Currier and Ives, restored by Adam Cuerden",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Assassination_of_President_Lincoln_(color)_-_Currier_and_Ives.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg/960px-Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
    "start": 115,
    "visual": {
     "kind": "art",
@@ -1839,6 +2529,36 @@
      "license": "own work",
      "page_url": "",
      "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 122,
+   "visual": {
+    "kind": "art",
+    "request": "nast worse",
+    "should_show": "nast worse",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nast_worse.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "“The Union as It Was” · Thomas Nast, Harper's Weekly, 1874",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:The Union as It Was.jpg",
+     "artist": "Thomas Nast",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Union_as_It_Was.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Union_as_It_Was.jpg/960px-The_Union_as_It_Was.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
    }
   },
@@ -1883,7 +2603,7 @@
     "push": "out",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 40
+    "reuse_of_shot": 64
    },
    "chosen": {
     "file": "United_States_Capitol_west_front_edit2.jpg",
@@ -1903,6 +2623,36 @@
    }
   },
   {
+   "start": 135,
+   "visual": {
+    "kind": "art",
+    "request": "revels",
+    "should_show": "revels",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "revels.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Hiram Revels, the first Black U.S. senator · Brady-Handy studio, c. 1870",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Hiram Rhodes Revels Brady-Handy2.jpg",
+     "artist": "Mathew Brady or Levin Handy",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hiram_Rhodes_Revels_Brady-Handy2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Hiram_Rhodes_Revels_Brady-Handy2.jpg/960px-Hiram_Rhodes_Revels_Brady-Handy2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
    "start": 136,
    "visual": {
     "kind": "art",
@@ -1913,7 +2663,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 9
+    "reuse_of_shot": 10
    },
    "chosen": {
     "file": "g_davis.jpg",
@@ -1963,6 +2713,36 @@
    }
   },
   {
+   "start": 138,
+   "visual": {
+    "kind": "art",
+    "request": "nast worse",
+    "should_show": "nast worse",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 63
+   },
+   "chosen": {
+    "file": "nast_worse.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "“The Union as It Was” · Thomas Nast, Harper's Weekly, 1874",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:The Union as It Was.jpg",
+     "artist": "Thomas Nast",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Union_as_It_Was.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Union_as_It_Was.jpg/960px-The_Union_as_It_Was.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
    "start": 140,
    "visual": {
     "kind": "map",
@@ -1998,6 +2778,36 @@
    }
   },
   {
+   "start": 141,
+   "visual": {
+    "kind": "art",
+    "request": "nast worse",
+    "should_show": "nast worse",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 63
+   },
+   "chosen": {
+    "file": "nast_worse.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "“The Union as It Was” · Thomas Nast, Harper's Weekly, 1874",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:The Union as It Was.jpg",
+     "artist": "Thomas Nast",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Union_as_It_Was.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Union_as_It_Was.jpg/960px-The_Union_as_It_Was.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
    "start": 142,
    "visual": {
     "kind": "art",
@@ -2008,7 +2818,7 @@
     "push": "detail",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 40
+    "reuse_of_shot": 64
    },
    "chosen": {
     "file": "United_States_Capitol_west_front_edit2.jpg",
@@ -2024,6 +2834,36 @@
      "license": "Public domain",
      "page_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/960px-United_States_Capitol_west_front_edit2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 143,
+   "visual": {
+    "kind": "art",
+    "request": "nast worse",
+    "should_show": "nast worse",
+    "detail": "the cartoon",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 63
+   },
+   "chosen": {
+    "file": "nast_worse.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "“The Union as It Was” · Thomas Nast, Harper's Weekly, 1874",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:The Union as It Was.jpg",
+     "artist": "Thomas Nast",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Union_as_It_Was.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Union_as_It_Was.jpg/960px-The_Union_as_It_Was.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
    }
   },
@@ -2135,6 +2975,66 @@
    }
   },
   {
+   "start": 148,
+   "visual": {
+    "kind": "art",
+    "request": "hayes",
+    "should_show": "hayes",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "hayes.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Rutherford B. Hayes · photograph, 1870s",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:President Rutherford Hayes 1870 - 1880 Restored.jpg",
+     "artist": "Mathew Benjamin Brady",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:President_Rutherford_Hayes_1870_-_1880_Restored.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/President_Rutherford_Hayes_1870_-_1880_Restored.jpg/960px-President_Rutherford_Hayes_1870_-_1880_Restored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 149,
+   "visual": {
+    "kind": "art",
+    "request": "hayes",
+    "should_show": "hayes",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 77
+   },
+   "chosen": {
+    "file": "hayes.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Rutherford B. Hayes · photograph, 1870s",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:President Rutherford Hayes 1870 - 1880 Restored.jpg",
+     "artist": "Mathew Benjamin Brady",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:President_Rutherford_Hayes_1870_-_1880_Restored.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/President_Rutherford_Hayes_1870_-_1880_Restored.jpg/960px-President_Rutherford_Hayes_1870_-_1880_Restored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
    "start": 150,
    "visual": {
     "kind": "map",
@@ -2222,6 +3122,36 @@
    }
   },
   {
+   "start": 151.5,
+   "visual": {
+    "kind": "art",
+    "request": "hayes",
+    "should_show": "hayes",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 77
+   },
+   "chosen": {
+    "file": "hayes.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Rutherford B. Hayes · photograph, 1870s",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:President Rutherford Hayes 1870 - 1880 Restored.jpg",
+     "artist": "Mathew Benjamin Brady",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:President_Rutherford_Hayes_1870_-_1880_Restored.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/President_Rutherford_Hayes_1870_-_1880_Restored.jpg/960px-President_Rutherford_Hayes_1870_-_1880_Restored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
    "start": 152,
    "visual": {
     "kind": "art",
@@ -2232,7 +3162,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 40
+    "reuse_of_shot": 64
    },
    "chosen": {
     "file": "United_States_Capitol_west_front_edit2.jpg",
@@ -2248,6 +3178,66 @@
      "license": "Public domain",
      "page_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/960px-United_States_Capitol_west_front_edit2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 153,
+   "visual": {
+    "kind": "art",
+    "request": "nast worse",
+    "should_show": "nast worse",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 63
+   },
+   "chosen": {
+    "file": "nast_worse.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "“The Union as It Was” · Thomas Nast, Harper's Weekly, 1874",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:The Union as It Was.jpg",
+     "artist": "Thomas Nast",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Union_as_It_Was.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Union_as_It_Was.jpg/960px-The_Union_as_It_Was.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 156,
+   "visual": {
+    "kind": "art",
+    "request": "usct",
+    "should_show": "usct",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 28
+   },
+   "chosen": {
+    "file": "usct.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Flag of the 127th U.S. Colored Troops · David Bustill Bowser, 1864",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:127th US Colored Troops banner.jpg",
+     "artist": "David Bustill Bowser",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:127th_US_Colored_Troops_banner.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/127th_US_Colored_Troops_banner.jpg/960px-127th_US_Colored_Troops_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
    }
   },
@@ -2320,7 +3310,7 @@
     "push": "in_center",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 4
+    "reuse_of_shot": 5
    },
    "chosen": {
     "file": "g_lincoln.jpg",
@@ -2350,7 +3340,7 @@
     "push": "out",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 40
+    "reuse_of_shot": 64
    },
    "chosen": {
     "file": "United_States_Capitol_west_front_edit2.jpg",
@@ -2380,7 +3370,7 @@
     "push": "out",
     "portrait": false,
     "depth": false,
-    "reuse_of_shot": 3
+    "reuse_of_shot": 4
    },
    "chosen": {
     "file": "gettysburg.jpg",
