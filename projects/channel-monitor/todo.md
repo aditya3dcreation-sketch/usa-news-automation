@@ -24,3 +24,7 @@ Done 26 Dec: Canada (live 24 Dec 15:00 UTC) description cleaned: credits at end,
 - Almost flat: about +6 views in 24 h across tracked videos (Canada 5, Part 2 64, Poland 10, Byzantine 727).
 - Still no new Shorts since 24 Dec 01:30 UTC (Story of America queue ended at Part 28). Restarting daily Shorts needs the user's OK.
 - USA History Part 3 rendered and kit ready (projects/usa-history-part-3/film); waiting for the user's OK to schedule for Sat 2 Jan 00:00 UTC.
+
+## 2026-12-28
+- About +13 views in 24 h on tracked videos; Byzantine +7, Part 1 +3, Canada +1 (6 total). Shorts flat.
+- Still no new Shorts since 24 Dec. Part 3 scheduling still waiting for the user's OK (slot Sat 2 Jan 00:00 UTC).
