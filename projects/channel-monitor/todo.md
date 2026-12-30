@@ -33,3 +33,7 @@ Done 26 Dec: Canada (live 24 Dec 15:00 UTC) description cleaned: credits at end,
 - Part 3 is on the channel: vWn2nLBlLXg, uploaded by the user 28 Dec 14:15 UTC (not through Uplika). 0 views after ~14 h, so it is probably private/scheduled. Its description has chapters and hashtags but no sources line or art credits (kit: projects/usa-history-part-3/film/metadata.json).
 - Only Byzantine moved (+7). Everything else flat; no new Shorts since 24 Dec.
 - Once Part 3 is public: 3 teaser Shorts with Related video = vWn2nLBlLXg; add Part 3 link to Part 2 description (ask first).
+
+## 2026-12-30
+- Morning run hit Uplika's shared YouTube quota; re-ran 08:20 UTC.
+- Byzantine +9 (750), Part 1 +1, Part 2 +1; rest flat. Part 3 still 0 views (now has Uplika post id post_47b0fc85ea30da05, so likely scheduled).
