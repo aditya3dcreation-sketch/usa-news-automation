@@ -1,0 +1,5841 @@
+{
+ "atlas": {
+  "lon0": -128,
+  "lat0": 8,
+  "lon1": 0,
+  "lat1": 62
+ },
+ "chapter_map_center": {
+  "lon": -82,
+  "lat": 38
+ },
+ "chapter_dates": [
+  {
+   "title": "THE FIRST AMERICANS",
+   "dates": "15,000 years ago – 1492"
+  },
+  {
+   "title": "STRANGERS FROM THE SEA",
+   "dates": "1000 – 1590"
+  },
+  {
+   "title": "JAMESTOWN",
+   "dates": "1607 – 1619"
+  },
+  {
+   "title": "A CITY UPON A HILL",
+   "dates": "1620 – 1732"
+  },
+  {
+   "title": "THE WAR FOR A CONTINENT",
+   "dates": "1754 – 1763"
+  },
+  {
+   "title": "TAXES AND TEA",
+   "dates": "1765 – 1775"
+  },
+  {
+   "title": "INDEPENDENCE",
+   "dates": "1775 – 1783"
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "visual": {
+    "kind": "art",
+    "request": "yorktown",
+    "should_show": "yorktown",
+    "detail": "",
+    "kind_label": "1781",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "yorktown_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Surrender of Lord Cornwallis · John Trumbull, painted 1820",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Surrender of Lord Cornwallis",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Surrender_of_Lord_Cornwallis.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Surrender_of_Lord_Cornwallis.jpg/960px-Surrender_of_Lord_Cornwallis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 1,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 1,
+      "lon": -76.5,
+      "lat": 37.3,
+      "width_deg": 18
+     }
+    ],
+    "empire": [
+     {
+      "at": 1,
+      "year": 1783,
+      "names": [
+       "United States of America"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Yorktown",
+      "lon": -76.51,
+      "lat": 37.24,
+      "from": 1,
+      "until": 1
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 2,
+   "visual": {
+    "kind": "art",
+    "request": "yorktown",
+    "should_show": "yorktown",
+    "detail": "the British officers",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "yorktown_0.jpg",
+    "focus": [
+     0.25,
+     0.55
+    ],
+    "caption_line": "Surrender of Lord Cornwallis · John Trumbull, painted 1820",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Surrender of Lord Cornwallis",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Surrender_of_Lord_Cornwallis.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Surrender_of_Lord_Cornwallis.jpg/960px-Surrender_of_Lord_Cornwallis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 3,
+   "visual": {
+    "kind": "art",
+    "request": "bunkerhill",
+    "should_show": "bunkerhill",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "bunkerhill_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Death of General Warren at Bunker Hill · John Trumbull, 1786",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Death of General Warren at the Battle of Bunker's Hill",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg/960px-The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 4,
+   "visual": {
+    "kind": "art",
+    "request": "lexington",
+    "should_show": "lexington",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "lexington_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Battle of Lexington · Amos Doolittle, 1775",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Plate I, The Battle of Lexington, Amos Doolittle engravings of the Battle of Lexington and Concord, December 1775, reprint by Charles E. Goodspeed, Boston, 1903 - Concord Museum - Concord, MA - DSC05585",
+     "artist": "Daderot",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Plate_I,_The_Battle_of_Lexington,_Amos_Doolittle_engravings_of_the_Battle_of_Lexington_and_Concord,_December_1775,_reprint_by_Charles_E._Goodspeed,_Boston,_1903_-_Concord_Museum_-_Concord,_MA_-_DSC05585.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Plate_I%2C_The_Battle_of_Lexington%2C_Amos_Doolittle_engravings_of_the_Battle_of_Lexington_and_Concord%2C_December_1775%2C_reprint_by_Charles_E._Goodspeed%2C_Boston%2C_1903_-_Concord_Museum_-_Concord%2C_MA_-_DSC05585.JPG/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 5,
+   "visual": {
+    "kind": "art",
+    "request": "concord",
+    "should_show": "concord",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "concord_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Shot Heard 'Round the World · Domenick D'Andrea",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Shot Heard 'Round the World by Domenick D'Andrea",
+     "artist": "The National Guard",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Shot_Heard_%27Round_the_World_by_Domenick_D%27Andrea.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/The_Shot_Heard_%27Round_the_World_by_Domenick_D%27Andrea.jpg/960px-The_Shot_Heard_%27Round_the_World_by_Domenick_D%27Andrea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 6,
+   "visual": {
+    "kind": "art",
+    "request": "yorktown eng",
+    "should_show": "yorktown eng",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "yorktown_2.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "The surrender at Yorktown · 19th-century engraving after Trumbull",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Surrender of lord cornwallis at yorktown by john trumbull",
+     "artist": "Engraved by Franz Venino after a painting by John Trumbull.",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Surrender_of_lord_cornwallis_at_yorktown_by_john_trumbull.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Surrender_of_lord_cornwallis_at_yorktown_by_john_trumbull.jpg/960px-Surrender_of_lord_cornwallis_at_yorktown_by_john_trumbull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 7,
+   "visual": {
+    "kind": "art",
+    "request": "yorktown",
+    "should_show": "yorktown",
+    "detail": "the Americans",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "yorktown_0.jpg",
+    "focus": [
+     0.8,
+     0.5
+    ],
+    "caption_line": "Surrender of Lord Cornwallis · John Trumbull, painted 1820",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Surrender of Lord Cornwallis",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Surrender_of_Lord_Cornwallis.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Surrender_of_Lord_Cornwallis.jpg/960px-Surrender_of_Lord_Cornwallis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 8,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 8,
+      "lon": -76,
+      "lat": 38,
+      "width_deg": 30
+     },
+     {
+      "at": 10,
+      "lon": -95,
+      "lat": 38,
+      "width_deg": 60
+     }
+    ],
+    "empire": [
+     {
+      "at": 8,
+      "year": 1783,
+      "names": [
+       "United States of America"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 11,
+   "visual": {
+    "kind": "art",
+    "request": "washington",
+    "should_show": "washington",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Gilbert_Stuart_George_Washington_Lansdowne_portrai.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "George Washington · Gilbert Stuart, 1796",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Gilbert Stuart, George Washington (Lansdowne portrait, 1796).jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Gilbert_Stuart\" class=\"extiw\" title=\"w:en:Gilbert Stuart\"><span title=\"American painter (1755–1828)\">Gilbert Stuart</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart,_George_Washington_(Lansdowne_portrait,_1796).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Gilbert_Stuart%2C_George_Washington_%28Lansdowne_portrait%2C_1796%29.jpg/960px-Gilbert_Stuart%2C_George_Washington_%28Lansdowne_portrait%2C_1796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 13,
+   "visual": {
+    "kind": "art",
+    "request": "mesaverde",
+    "should_show": "mesaverde",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "mesaverde_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Cliff Palace, Mesa Verde, Colorado · built c. 1200",
+    "artist_and_date": "Photo: Tobi 87, CC BY-SA 4.0",
+    "meta": {
+     "title": "Cliff Palace-Colorado-Mesa Verde NP",
+     "artist": "Tobi 87",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Cliff_Palace-Colorado-Mesa_Verde_NP.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Cliff_Palace-Colorado-Mesa_Verde_NP.jpg/960px-Cliff_Palace-Colorado-Mesa_Verde_NP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 14,
+   "visual": {
+    "kind": "art",
+    "request": "delaware",
+    "should_show": "delaware",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "delaware_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Washington Crossing the Delaware · Emanuel Leutze, 1851",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Washington Crossing the Delaware by Emanuel Leutze, MMA-NYC, 1851",
+     "artist": "Emanuel Leutze",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Washington_Crossing_the_Delaware_by_Emanuel_Leutze,_MMA-NYC,_1851.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Washington_Crossing_the_Delaware_by_Emanuel_Leutze%2C_MMA-NYC%2C_1851.jpg/960px-Washington_Crossing_the_Delaware_by_Emanuel_Leutze%2C_MMA-NYC%2C_1851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 15,
+   "visual": {
+    "kind": "art",
+    "request": "declaration",
+    "should_show": "declaration",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Declaration_of_Independence_1819_by_John_Trumbull.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Declaration of Independence · John Trumbull, 1819",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Declaration of Independence (1819), by John Trumbull.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:John_Trumbull\" class=\"extiw\" title=\"w:en:John Trumbull\"><span title=\"American artist (1756–1843)\">John Trumbull</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg/960px-Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 16,
+   "visual": {
+    "kind": "art",
+    "request": "leif",
+    "should_show": "leif",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "leif_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Leif Erikson Discovers America · Christian Krohg, 1893",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Christian Krohg - Leiv Eirikson discovering America - Google Art Project",
+     "artist": "Christian Krohg",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Christian_Krohg_-_Leiv_Eirikson_discovering_America_-_Google_Art_Project.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Christian_Krohg_-_Leiv_Eirikson_discovering_America_-_Google_Art_Project.jpg/960px-Christian_Krohg_-_Leiv_Eirikson_discovering_America_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 17,
+   "visual": {
+    "kind": "art",
+    "request": "beringia",
+    "should_show": "beringia",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "beringia_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Beringia: the land bridge between Asia and America · National Park Service map",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Beringia-Map Bathymetry web72 final",
+     "artist": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Beringia-Map_Bathymetry_web72_final.png",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Beringia-Map_Bathymetry_web72_final.png/960px-Beringia-Map_Bathymetry_web72_final.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 19,
+   "visual": {
+    "kind": "art",
+    "request": "beringia",
+    "should_show": "beringia",
+    "detail": "the land bridge",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 14
+   },
+   "chosen": {
+    "file": "beringia_0.jpg",
+    "focus": [
+     0.45,
+     0.55
+    ],
+    "caption_line": "Beringia: the land bridge between Asia and America · National Park Service map",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Beringia-Map Bathymetry web72 final",
+     "artist": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Beringia-Map_Bathymetry_web72_final.png",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Beringia-Map_Bathymetry_web72_final.png/960px-Beringia-Map_Bathymetry_web72_final.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 21,
+   "visual": {
+    "kind": "art",
+    "request": "beringia2",
+    "should_show": "beringia2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "beringia_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Beringia, about 8,000 years ago, as the sea rose",
+    "artist_and_date": "Photo: Merikanto, CC BY-SA 4.0",
+    "meta": {
+     "title": "Beringia 8000bp 1",
+     "artist": "Merikanto",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Beringia_8000bp_1.png",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Beringia_8000bp_1.png/960px-Beringia_8000bp_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 23,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 23,
+      "lon": -118,
+      "lat": 42,
+      "width_deg": 28
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [],
+    "labels": [
+     {
+      "name": "PACIFIC OCEAN",
+      "lon": -124,
+      "lat": 33,
+      "from": 23,
+      "until": 23
+     }
+    ],
+    "routes": []
+   }
+  },
+  {
+   "start": 24,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 24,
+      "lon": -95,
+      "lat": 38,
+      "width_deg": 70
+     }
+    ],
+    "empire": [
+     {
+      "at": 24,
+      "year": 1500,
+      "names": [
+       "Iroquois",
+       "Cherokee",
+       "Algonquin",
+       "Apache",
+       "Navajo",
+       "Hopi",
+       "Comanche",
+       "Crow",
+       "Cheyenne",
+       "Natchez",
+       "Calusa",
+       "Huron",
+       "Delaware",
+       "Nez Perce",
+       "Pomo"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 26,
+   "visual": {
+    "kind": "art",
+    "request": "mesaverde",
+    "should_show": "mesaverde",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 10
+   },
+   "chosen": {
+    "file": "mesaverde_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Cliff Palace, Mesa Verde, Colorado · built c. 1200",
+    "artist_and_date": "Photo: Tobi 87, CC BY-SA 4.0",
+    "meta": {
+     "title": "Cliff Palace-Colorado-Mesa Verde NP",
+     "artist": "Tobi 87",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Cliff_Palace-Colorado-Mesa_Verde_NP.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Cliff_Palace-Colorado-Mesa_Verde_NP.jpg/960px-Cliff_Palace-Colorado-Mesa_Verde_NP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 27,
+   "visual": {
+    "kind": "art",
+    "request": "mesaverde2",
+    "should_show": "mesaverde2",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "mesaverde2_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Cliff dwellings at Mesa Verde",
+    "artist_and_date": "Photo: Jbjensen1, CC BY 4.0",
+    "meta": {
+     "title": "Cliff dwellings in Mesa Verde NP 12",
+     "artist": "Jbjensen1",
+     "license": "CC BY 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Cliff_dwellings_in_Mesa_Verde_NP_12.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Cliff_dwellings_in_Mesa_Verde_NP_12.jpg/960px-Cliff_dwellings_in_Mesa_Verde_NP_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 28,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 28,
+      "lon": -90,
+      "lat": 38.6,
+      "width_deg": 26
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Cahokia",
+      "lon": -90.06,
+      "lat": 38.66,
+      "from": 28,
+      "until": 31
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 29,
+   "visual": {
+    "kind": "art",
+    "request": "monks",
+    "should_show": "monks",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "monks_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Monks Mound, Cahokia, Illinois",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Cahokia Monks Mound",
+     "artist": "User: (WT-shared) Ethajek at  wts wikivoyage",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Cahokia_Monks_Mound.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Cahokia_Monks_Mound.jpg/960px-Cahokia_Monks_Mound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 30,
+   "visual": {
+    "kind": "art",
+    "request": "monks2",
+    "should_show": "monks2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "monks_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Monks Mound today",
+    "artist_and_date": "Photo: Skubasteve834, CC BY 4.0",
+    "meta": {
+     "title": "Monks Mound - Summer 2024",
+     "artist": "Skubasteve834",
+     "license": "CC BY 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Monks_Mound_-_Summer_2024.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Monks_Mound_-_Summer_2024.jpg/960px-Monks_Mound_-_Summer_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 31,
+   "visual": {
+    "kind": "art",
+    "request": "cahokia",
+    "should_show": "cahokia",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "monks_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The grounds of Cahokia",
+    "artist_and_date": "Photo: Clarinetguy097, CC BY-SA 4.0",
+    "meta": {
+     "title": "Monks Mound-55",
+     "artist": "Clarinetguy097",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Monks_Mound-55.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Monks_Mound-55.jpg/960px-Monks_Mound-55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 32,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 32,
+      "lon": -76,
+      "lat": 43,
+      "width_deg": 14
+     }
+    ],
+    "empire": [
+     {
+      "at": 32,
+      "year": 1500,
+      "names": [
+       "Iroquois"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 32,
+      "year": 1500,
+      "names": [
+       "Huron",
+       "Algonquin",
+       "Delaware"
+      ]
+     }
+    ],
+    "places": [],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 33,
+   "visual": {
+    "kind": "art",
+    "request": "chart_native",
+    "should_show": "chart_native",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_native.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "How many people?",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "How many people?",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 35,
+   "visual": {
+    "kind": "art",
+    "request": "secotan",
+    "should_show": "secotan",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "native_village_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The town of Secotan · John White, c. 1585",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "North carolina algonkin-dorf",
+     "artist": "John White",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:North_carolina_algonkin-dorf.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/North_carolina_algonkin-dorf.jpg/960px-North_carolina_algonkin-dorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 36,
+   "visual": {
+    "kind": "art",
+    "request": "secotan2",
+    "should_show": "secotan2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "native_village_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Secotan · engraving by Theodor de Bry after John White, 1590",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Village of Secotan) - T.B LCCN2001695723",
+     "artist": "Bry, Theodor de, 1528-1598, engraver; White, John, active 1585-1593, artist",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Village_of_Secotan)_-_T.B_LCCN2001695723.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Village_of_Secotan%29_-_T.B_LCCN2001695723.jpg/960px-Village_of_Secotan%29_-_T.B_LCCN2001695723.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 37,
+   "visual": {
+    "kind": "art",
+    "request": "iroquois lh",
+    "should_show": "iroquois lh",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "iroquois_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "An Iroquois longhouse · 19th-century engraving",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Long House Iroquois Allen",
+     "artist": "Unknown",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Long_House_Iroquois_Allen.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Long_House_Iroquois_Allen.jpg/960px-Long_House_Iroquois_Allen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 38,
+   "visual": {
+    "kind": "art",
+    "request": "leif",
+    "should_show": "leif",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 13
+   },
+   "chosen": {
+    "file": "leif_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Leif Erikson Discovers America · Christian Krohg, 1893",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Christian Krohg - Leiv Eirikson discovering America - Google Art Project",
+     "artist": "Christian Krohg",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Christian_Krohg_-_Leiv_Eirikson_discovering_America_-_Google_Art_Project.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Christian_Krohg_-_Leiv_Eirikson_discovering_America_-_Google_Art_Project.jpg/960px-Christian_Krohg_-_Leiv_Eirikson_discovering_America_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 39,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 39,
+      "lon": -58,
+      "lat": 50,
+      "width_deg": 18
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [
+     {
+      "name": "L'Anse aux Meadows",
+      "lon": -55.53,
+      "lat": 51.6,
+      "from": 39,
+      "until": 40
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 41,
+   "visual": {
+    "kind": "art",
+    "request": "columbus",
+    "should_show": "columbus",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "columbus_portrait_0.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Portrait said to be Christopher Columbus · Sebastiano del Piombo, 1519",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Portrait of a Man, Said to be Christopher Columbus",
+     "artist": "Sebastiano del Piombo",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man,_Said_to_be_Christopher_Columbus.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Portrait_of_a_Man%2C_Said_to_be_Christopher_Columbus.jpg/960px-Portrait_of_a_Man%2C_Said_to_be_Christopher_Columbus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 42,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 42,
+      "lon": -40,
+      "lat": 30,
+      "width_deg": 75
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Palos",
+      "lon": -6.9,
+      "lat": 37.2,
+      "from": 42,
+      "until": 44
+     },
+     {
+      "name": "San Salvador",
+      "lon": -74.5,
+      "lat": 24.1,
+      "from": 42,
+      "until": 44
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 42,
+      "points": [
+       [
+        -6.9,
+        37.2
+       ],
+       [
+        -17,
+        28
+       ],
+       [
+        -50,
+        26
+       ],
+       [
+        -74.5,
+        24.1
+       ]
+      ],
+      "seconds": 3.0
+     }
+    ]
+   }
+  },
+  {
+   "start": 43,
+   "visual": {
+    "kind": "art",
+    "request": "leif",
+    "should_show": "leif",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 13
+   },
+   "chosen": {
+    "file": "leif_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Leif Erikson Discovers America · Christian Krohg, 1893",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Christian Krohg - Leiv Eirikson discovering America - Google Art Project",
+     "artist": "Christian Krohg",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Christian_Krohg_-_Leiv_Eirikson_discovering_America_-_Google_Art_Project.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Christian_Krohg_-_Leiv_Eirikson_discovering_America_-_Google_Art_Project.jpg/960px-Christian_Krohg_-_Leiv_Eirikson_discovering_America_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 45,
+   "visual": {
+    "kind": "art",
+    "request": "staugustine",
+    "should_show": "staugustine",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "staugustine_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Castillo de San Marcos, Saint Augustine, Florida",
+    "artist_and_date": "Photo: Juliancolton, CC BY-SA 4.0",
+    "meta": {
+     "title": "San Pablo Bastion, Castillo de San Marcos",
+     "artist": "Juliancolton",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:San_Pablo_Bastion,_Castillo_de_San_Marcos.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/San_Pablo_Bastion%2C_Castillo_de_San_Marcos.jpg/960px-San_Pablo_Bastion%2C_Castillo_de_San_Marcos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 46,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 46,
+      "lon": -84,
+      "lat": 31,
+      "width_deg": 18
+     }
+    ],
+    "empire": [
+     {
+      "at": 46,
+      "year": 1600,
+      "names": [
+       "Florida (Spain)"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Saint Augustine",
+      "lon": -81.31,
+      "lat": 29.89,
+      "from": 49,
+      "until": 50
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 47,
+      "points": [
+       [
+        -84.3,
+        30.4
+       ],
+       [
+        -84,
+        34
+       ],
+       [
+        -87.5,
+        34.7
+       ],
+       [
+        -90,
+        35
+       ],
+       [
+        -93,
+        34.5
+       ],
+       [
+        -91.2,
+        33.6
+       ]
+      ],
+      "seconds": 3.5
+     }
+    ]
+   }
+  },
+  {
+   "start": 47,
+   "visual": {
+    "kind": "art",
+    "request": "desoto",
+    "should_show": "desoto",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "desoto_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Discovery of the Mississippi by De Soto · William H. Powell, 1853",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Discovery of the Mississippi",
+     "artist": "William Henry Powell",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Discovery_of_the_Mississippi.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Discovery_of_the_Mississippi.jpg/960px-Discovery_of_the_Mississippi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 48,
+   "visual": {
+    "kind": "art",
+    "request": "desoto",
+    "should_show": "desoto",
+    "detail": "de Soto",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 37
+   },
+   "chosen": {
+    "file": "desoto_1.jpg",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "caption_line": "Discovery of the Mississippi by De Soto · William H. Powell, 1853",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Discovery of the Mississippi",
+     "artist": "William Henry Powell",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Discovery_of_the_Mississippi.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Discovery_of_the_Mississippi.jpg/960px-Discovery_of_the_Mississippi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 50,
+   "visual": {
+    "kind": "art",
+    "request": "staugustine",
+    "should_show": "staugustine",
+    "detail": "the walls",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 35
+   },
+   "chosen": {
+    "file": "staugustine_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Castillo de San Marcos, Saint Augustine, Florida",
+    "artist_and_date": "Photo: Juliancolton, CC BY-SA 4.0",
+    "meta": {
+     "title": "San Pablo Bastion, Castillo de San Marcos",
+     "artist": "Juliancolton",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:San_Pablo_Bastion,_Castillo_de_San_Marcos.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/San_Pablo_Bastion%2C_Castillo_de_San_Marcos.jpg/960px-San_Pablo_Bastion%2C_Castillo_de_San_Marcos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 51,
+   "visual": {
+    "kind": "art",
+    "request": "smallpox",
+    "should_show": "smallpox",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "smallpox_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Smallpox victims · Florentine Codex, 16th century",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Healer (ticitl) tending to people suffering from smallpox in 1520 in Book 12 of the Florentine Codex, 1577",
+     "artist": "Bernardino de Sahagún.",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Healer_(ticitl)_tending_to_people_suffering_from_smallpox_in_1520_in_Book_12_of_the_Florentine_Codex,_1577.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Healer_%28ticitl%29_tending_to_people_suffering_from_smallpox_in_1520_in_Book_12_of_the_Florentine_Codex%2C_1577.jpg/960px-Healer_%28ticitl%29_tending_to_people_suffering_from_smallpox_in_1520_in_Book_12_of_the_Florentine_Codex%2C_1577.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 53,
+   "visual": {
+    "kind": "art",
+    "request": "secotan",
+    "should_show": "secotan",
+    "detail": "the village",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 27
+   },
+   "chosen": {
+    "file": "native_village_1.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "The town of Secotan · John White, c. 1585",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "North carolina algonkin-dorf",
+     "artist": "John White",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:North_carolina_algonkin-dorf.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/North_carolina_algonkin-dorf.jpg/960px-North_carolina_algonkin-dorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 54,
+   "visual": {
+    "kind": "art",
+    "request": "smallpox",
+    "should_show": "smallpox",
+    "detail": "the sick",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 40
+   },
+   "chosen": {
+    "file": "smallpox_0.jpg",
+    "focus": [
+     0.4,
+     0.6
+    ],
+    "caption_line": "Smallpox victims · Florentine Codex, 16th century",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Healer (ticitl) tending to people suffering from smallpox in 1520 in Book 12 of the Florentine Codex, 1577",
+     "artist": "Bernardino de Sahagún.",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Healer_(ticitl)_tending_to_people_suffering_from_smallpox_in_1520_in_Book_12_of_the_Florentine_Codex,_1577.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Healer_%28ticitl%29_tending_to_people_suffering_from_smallpox_in_1520_in_Book_12_of_the_Florentine_Codex%2C_1577.jpg/960px-Healer_%28ticitl%29_tending_to_people_suffering_from_smallpox_in_1520_in_Book_12_of_the_Florentine_Codex%2C_1577.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 55,
+   "visual": {
+    "kind": "art",
+    "request": "secotan2",
+    "should_show": "secotan2",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 28
+   },
+   "chosen": {
+    "file": "native_village_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Secotan · engraving by Theodor de Bry after John White, 1590",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Village of Secotan) - T.B LCCN2001695723",
+     "artist": "Bry, Theodor de, 1528-1598, engraver; White, John, active 1585-1593, artist",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Village_of_Secotan)_-_T.B_LCCN2001695723.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Village_of_Secotan%29_-_T.B_LCCN2001695723.jpg/960px-Village_of_Secotan%29_-_T.B_LCCN2001695723.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 56,
+   "visual": {
+    "kind": "art",
+    "request": "virginia map",
+    "should_show": "virginia map",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "roanoke_map_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The coast of Virginia and Carolina · John White, 1585",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Carte of all the Coast of Virginia by Theodor de Bry 1585 1586",
+     "artist": "Theodor de Bry",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Carte_of_all_the_Coast_of_Virginia_by_Theodor_de_Bry_1585_1586.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/The_Carte_of_all_the_Coast_of_Virginia_by_Theodor_de_Bry_1585_1586.jpg/960px-The_Carte_of_all_the_Coast_of_Virginia_by_Theodor_de_Bry_1585_1586.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 57,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 57,
+      "lon": -76,
+      "lat": 36,
+      "width_deg": 10
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Roanoke Island",
+      "lon": -75.7,
+      "lat": 35.91,
+      "from": 57,
+      "until": 64
+     },
+     {
+      "name": "Croatoan",
+      "lon": -75.55,
+      "lat": 35.25,
+      "from": 62,
+      "until": 64
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 58,
+   "visual": {
+    "kind": "art",
+    "request": "white ship",
+    "should_show": "white ship",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "roanoke_map_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "English ships off the Outer Banks · John White, c. 1585",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Drawing, print study, map (BM 1906,0509.1.3 6)",
+     "artist": "Unknown",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Drawing,_print_study,_map_(BM_1906,0509.1.3_6).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Drawing%2C_print_study%2C_map_%28BM_1906%2C0509.1.3_6%29.jpg/960px-Drawing%2C_print_study%2C_map_%28BM_1906%2C0509.1.3_6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 60,
+   "visual": {
+    "kind": "art",
+    "request": "roanoke",
+    "should_show": "roanoke",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "roanoke_0.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "\"CROATOAN\" carved at the abandoned colony · 19th-century illustration",
+    "artist_and_date": "Photo: Internet Archive Book Images, CC0",
+    "meta": {
+     "title": "Roanoke Croatoan mage from page 156 of Stories of American explorers - a historical reader (1906)",
+     "artist": "Internet Archive Book Images",
+     "license": "CC0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Roanoke_Croatoan_mage_from_page_156_of_Stories_of_American_explorers_-_a_historical_reader_(1906).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Roanoke_Croatoan_mage_from_page_156_of_Stories_of_American_explorers_-_a_historical_reader_%281906%29.jpg/960px-Roanoke_Croatoan_mage_from_page_156_of_Stories_of_American_explorers_-_a_historical_reader_%281906%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 62,
+   "visual": {
+    "kind": "art",
+    "request": "croatoan",
+    "should_show": "croatoan",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 47
+   },
+   "chosen": {
+    "file": "roanoke_0.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "\"CROATOAN\"",
+    "artist_and_date": "Photo: Internet Archive Book Images, CC0",
+    "meta": {
+     "title": "Roanoke Croatoan mage from page 156 of Stories of American explorers - a historical reader (1906)",
+     "artist": "Internet Archive Book Images",
+     "license": "CC0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Roanoke_Croatoan_mage_from_page_156_of_Stories_of_American_explorers_-_a_historical_reader_(1906).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Roanoke_Croatoan_mage_from_page_156_of_Stories_of_American_explorers_-_a_historical_reader_%281906%29.jpg/960px-Roanoke_Croatoan_mage_from_page_156_of_Stories_of_American_explorers_-_a_historical_reader_%281906%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 65,
+   "visual": {
+    "kind": "art",
+    "request": "virginia map",
+    "should_show": "virginia map",
+    "detail": "the coast",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 44
+   },
+   "chosen": {
+    "file": "roanoke_map_0.jpg",
+    "focus": [
+     0.45,
+     0.55
+    ],
+    "caption_line": "The coast of Virginia and Carolina · John White, 1585",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Carte of all the Coast of Virginia by Theodor de Bry 1585 1586",
+     "artist": "Theodor de Bry",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Carte_of_all_the_Coast_of_Virginia_by_Theodor_de_Bry_1585_1586.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/The_Carte_of_all_the_Coast_of_Virginia_by_Theodor_de_Bry_1585_1586.jpg/960px-The_Carte_of_all_the_Coast_of_Virginia_by_Theodor_de_Bry_1585_1586.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 67,
+   "visual": {
+    "kind": "art",
+    "request": "jamestown",
+    "should_show": "jamestown",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "jamestown_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "English settlers landing in Virginia, 1607 · illustration",
+    "artist_and_date": "Photo: Internet Archive Book Images, CC0",
+    "meta": {
+     "title": "English settlers landing in Virginia 1607 Image from page 42 of A junior class history of the United States; to which are added the Declaration of independence, and the Constitution of the United States (1899)",
+     "artist": "Internet Archive Book Images",
+     "license": "CC0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:English_settlers_landing_in_Virginia_1607_Image_from_page_42_of_A_junior_class_history_of_the_United_States;_to_which_are_added_the_Declaration_of_independence,_and_the_Constitution_of_the_United_States_(1899).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/English_settlers_landing_in_Virginia_1607_Image_from_page_42_of_A_junior_class_history_of_the_United_States%3B_to_which_are_added_the_Declaration_of_independence%2C_and_the_Constitution_of_the_United_States_%281899%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 68,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 68,
+      "lon": -76.5,
+      "lat": 37.3,
+      "width_deg": 10
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Jamestown",
+      "lon": -76.78,
+      "lat": 37.21,
+      "from": 68,
+      "until": 74
+     }
+    ],
+    "labels": [
+     {
+      "name": "VIRGINIA",
+      "lon": -78.5,
+      "lat": 37.6,
+      "from": 68,
+      "until": 74
+     }
+    ],
+    "routes": []
+   }
+  },
+  {
+   "start": 70,
+   "visual": {
+    "kind": "art",
+    "request": "jamestown fort",
+    "should_show": "jamestown fort",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "jamestown_fort_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Archaeologists at the site of James Fort",
+    "artist_and_date": "Photo: Ken Lund from Reno, Nevada, USA, CC BY-SA 2.0",
+    "meta": {
+     "title": "James Fort Site, Historic Jamestowne, Colonial National Historical Park, Jamestown, Virginia (14422228081)",
+     "artist": "Ken Lund from Reno, Nevada, USA",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:James_Fort_Site,_Historic_Jamestowne,_Colonial_National_Historical_Park,_Jamestown,_Virginia_(14422228081).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/James_Fort_Site%2C_Historic_Jamestowne%2C_Colonial_National_Historical_Park%2C_Jamestown%2C_Virginia_%2814422228081%29.jpg/960px-James_Fort_Site%2C_Historic_Jamestowne%2C_Colonial_National_Historical_Park%2C_Jamestown%2C_Virginia_%2814422228081%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 72,
+   "visual": {
+    "kind": "art",
+    "request": "jamestown",
+    "should_show": "jamestown",
+    "detail": "the swamp",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 50
+   },
+   "chosen": {
+    "file": "jamestown_0.jpg",
+    "focus": [
+     0.6,
+     0.6
+    ],
+    "caption_line": "English settlers landing in Virginia, 1607 · illustration",
+    "artist_and_date": "Photo: Internet Archive Book Images, CC0",
+    "meta": {
+     "title": "English settlers landing in Virginia 1607 Image from page 42 of A junior class history of the United States; to which are added the Declaration of independence, and the Constitution of the United States (1899)",
+     "artist": "Internet Archive Book Images",
+     "license": "CC0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:English_settlers_landing_in_Virginia_1607_Image_from_page_42_of_A_junior_class_history_of_the_United_States;_to_which_are_added_the_Declaration_of_independence,_and_the_Constitution_of_the_United_States_(1899).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/English_settlers_landing_in_Virginia_1607_Image_from_page_42_of_A_junior_class_history_of_the_United_States%3B_to_which_are_added_the_Declaration_of_independence%2C_and_the_Constitution_of_the_United_States_%281899%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 74,
+   "visual": {
+    "kind": "art",
+    "request": "jamestown fort",
+    "should_show": "jamestown fort",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 52
+   },
+   "chosen": {
+    "file": "jamestown_fort_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Archaeologists at the site of James Fort",
+    "artist_and_date": "Photo: Ken Lund from Reno, Nevada, USA, CC BY-SA 2.0",
+    "meta": {
+     "title": "James Fort Site, Historic Jamestowne, Colonial National Historical Park, Jamestown, Virginia (14422228081)",
+     "artist": "Ken Lund from Reno, Nevada, USA",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:James_Fort_Site,_Historic_Jamestowne,_Colonial_National_Historical_Park,_Jamestown,_Virginia_(14422228081).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/James_Fort_Site%2C_Historic_Jamestowne%2C_Colonial_National_Historical_Park%2C_Jamestown%2C_Virginia_%2814422228081%29.jpg/960px-James_Fort_Site%2C_Historic_Jamestowne%2C_Colonial_National_Historical_Park%2C_Jamestown%2C_Virginia_%2814422228081%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 75,
+   "visual": {
+    "kind": "art",
+    "request": "powhatan",
+    "should_show": "powhatan",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "powhatan_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Powhatan in council · from John Smith's map of Virginia, 1612",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Detail of A map of Virginia of 1612, showing Powhatan in the royal wigwam. He wears a crown of feathers LCCN2003669843",
+     "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Detail_of_A_map_of_Virginia_of_1612,_showing_Powhatan_in_the_royal_wigwam._He_wears_a_crown_of_feathers_LCCN2003669843.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Detail_of_A_map_of_Virginia_of_1612%2C_showing_Powhatan_in_the_royal_wigwam._He_wears_a_crown_of_feathers_LCCN2003669843.jpg/960px-Detail_of_A_map_of_Virginia_of_1612%2C_showing_Powhatan_in_the_royal_wigwam._He_wears_a_crown_of_feathers_LCCN2003669843.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 77,
+   "visual": {
+    "kind": "art",
+    "request": "smithmap",
+    "should_show": "smithmap",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "powhatan_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Adventures of Captain John Smith · engraving, 1624",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Adventures of Captain John Smith in Virginia 1624",
+     "artist": "John Smith / Robert Vaughan",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Adventures_of_Captain_John_Smith_in_Virginia_1624.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Adventures_of_Captain_John_Smith_in_Virginia_1624.jpg/960px-Adventures_of_Captain_John_Smith_in_Virginia_1624.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 78,
+   "visual": {
+    "kind": "art",
+    "request": "pocahontas saves",
+    "should_show": "pocahontas saves",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "pocahontas_saves_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Pocahontas saving the life of John Smith · 19th-century print",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Pocahontas saving the life of Capt. John Smith - New England Chromo. Lith. Co. LCCN95507872",
+     "artist": "New England Chromo. Lith. Co.",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Pocahontas_saving_the_life_of_Capt._John_Smith_-_New_England_Chromo._Lith._Co._LCCN95507872.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Pocahontas_saving_the_life_of_Capt._John_Smith_-_New_England_Chromo._Lith._Co._LCCN95507872.jpg/960px-Pocahontas_saving_the_life_of_Capt._John_Smith_-_New_England_Chromo._Lith._Co._LCCN95507872.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 79,
+   "visual": {
+    "kind": "art",
+    "request": "pocahontas",
+    "should_show": "pocahontas",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "pocahontas_0.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Pocahontas · Simon van de Passe, 1616",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Pocahontas by Simon van de Passe",
+     "artist": "Simon van de Passe",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Pocahontas_by_Simon_van_de_Passe.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Pocahontas_by_Simon_van_de_Passe.jpg/960px-Pocahontas_by_Simon_van_de_Passe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 80,
+   "visual": {
+    "kind": "art",
+    "request": "chart_starving",
+    "should_show": "chart_starving",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_starving.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Starving Time",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "The Starving Time",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 82,
+   "visual": {
+    "kind": "art",
+    "request": "jamestown",
+    "should_show": "jamestown",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 50
+   },
+   "chosen": {
+    "file": "jamestown_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "English settlers landing in Virginia, 1607 · illustration",
+    "artist_and_date": "Photo: Internet Archive Book Images, CC0",
+    "meta": {
+     "title": "English settlers landing in Virginia 1607 Image from page 42 of A junior class history of the United States; to which are added the Declaration of independence, and the Constitution of the United States (1899)",
+     "artist": "Internet Archive Book Images",
+     "license": "CC0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:English_settlers_landing_in_Virginia_1607_Image_from_page_42_of_A_junior_class_history_of_the_United_States;_to_which_are_added_the_Declaration_of_independence,_and_the_Constitution_of_the_United_States_(1899).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/English_settlers_landing_in_Virginia_1607_Image_from_page_42_of_A_junior_class_history_of_the_United_States%3B_to_which_are_added_the_Declaration_of_independence%2C_and_the_Constitution_of_the_United_States_%281899%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 83,
+   "visual": {
+    "kind": "art",
+    "request": "virginia map2",
+    "should_show": "virginia map2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "powhatan_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Map of Virginia · Hondius, 1630",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "1630 Hondius Map of Virginia and the Chesapeake - Geographicus - NovaVirginiaeTabula-hondius-1630",
+     "artist": "http://www.geographicus.com/mm5/cartographers/hondius.txt",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:1630_Hondius_Map_of_Virginia_and_the_Chesapeake_-_Geographicus_-_NovaVirginiaeTabula-hondius-1630.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/1630_Hondius_Map_of_Virginia_and_the_Chesapeake_-_Geographicus_-_NovaVirginiaeTabula-hondius-1630.jpg/960px-1630_Hondius_Map_of_Virginia_and_the_Chesapeake_-_Geographicus_-_NovaVirginiaeTabula-hondius-1630.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 84,
+   "visual": {
+    "kind": "art",
+    "request": "rolfe",
+    "should_show": "rolfe",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "rolfe_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Marriage of Pocahontas · Henry Brueckner, 1855",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Marriage of Pocahontas",
+     "artist": "Henry Brueckner",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Marriage_of_Pocahontas.png",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Marriage_of_Pocahontas.png/960px-Marriage_of_Pocahontas.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 86,
+   "visual": {
+    "kind": "art",
+    "request": "jamestown house",
+    "should_show": "jamestown house",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "jamestown_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Jamestown, Virginia · National Park Service",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Views of Jamestown National Historic Site, Colonial National Historical Park, Virginia (2988d4ba-15d7-41d3-a27b-4c7a54cac2da)",
+     "artist": "NPS staff",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Views_of_Jamestown_National_Historic_Site,_Colonial_National_Historical_Park,_Virginia_(2988d4ba-15d7-41d3-a27b-4c7a54cac2da).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Views_of_Jamestown_National_Historic_Site%2C_Colonial_National_Historical_Park%2C_Virginia_%282988d4ba-15d7-41d3-a27b-4c7a54cac2da%29.jpg/960px-Views_of_Jamestown_National_Historic_Site%2C_Colonial_National_Historical_Park%2C_Virginia_%282988d4ba-15d7-41d3-a27b-4c7a54cac2da%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 88,
+   "visual": {
+    "kind": "art",
+    "request": "slaveship",
+    "should_show": "slaveship",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "slaveship_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Plan of a slave ship · British, 1788",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Brookes slave ship, British Library (cropped)",
+     "artist": "Printed by James Phillips, George Yard, Lombard Street, London",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Brookes_slave_ship,_British_Library_(cropped).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Brookes_slave_ship%2C_British_Library_%28cropped%29.jpg/960px-Brookes_slave_ship%2C_British_Library_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 89,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 89,
+      "lon": -76.3,
+      "lat": 37.1,
+      "width_deg": 10
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Point Comfort",
+      "lon": -76.3,
+      "lat": 37.0,
+      "from": 89,
+      "until": 90
+     },
+     {
+      "name": "Jamestown",
+      "lon": -76.78,
+      "lat": 37.21,
+      "from": 89,
+      "until": 90
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 90,
+   "visual": {
+    "kind": "art",
+    "request": "jamestown house",
+    "should_show": "jamestown house",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 63
+   },
+   "chosen": {
+    "file": "jamestown_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Jamestown, Virginia · National Park Service",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Views of Jamestown National Historic Site, Colonial National Historical Park, Virginia (2988d4ba-15d7-41d3-a27b-4c7a54cac2da)",
+     "artist": "NPS staff",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Views_of_Jamestown_National_Historic_Site,_Colonial_National_Historical_Park,_Virginia_(2988d4ba-15d7-41d3-a27b-4c7a54cac2da).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Views_of_Jamestown_National_Historic_Site%2C_Colonial_National_Historical_Park%2C_Virginia_%282988d4ba-15d7-41d3-a27b-4c7a54cac2da%29.jpg/960px-Views_of_Jamestown_National_Historic_Site%2C_Colonial_National_Historical_Park%2C_Virginia_%282988d4ba-15d7-41d3-a27b-4c7a54cac2da%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 91,
+   "visual": {
+    "kind": "art",
+    "request": "mayflower",
+    "should_show": "mayflower",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "mayflower_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Mayflower in Plymouth Harbor · William Halsall, 1882",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Mayflower in Plymouth Harbor, by William Halsall",
+     "artist": "William Halsall",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mayflower_in_Plymouth_Harbor,_by_William_Halsall.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mayflower_in_Plymouth_Harbor%2C_by_William_Halsall.jpg/960px-Mayflower_in_Plymouth_Harbor%2C_by_William_Halsall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 92,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 92,
+      "lon": -70.5,
+      "lat": 41.8,
+      "width_deg": 6
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Cape Cod",
+      "lon": -70.1,
+      "lat": 41.9,
+      "from": 92,
+      "until": 94
+     },
+     {
+      "name": "Plymouth",
+      "lon": -70.66,
+      "lat": 41.96,
+      "from": 94,
+      "until": 96
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 93,
+   "visual": {
+    "kind": "art",
+    "request": "pilgrims",
+    "should_show": "pilgrims",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "pilgrims_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Landing of the Pilgrims · Henry Bacon, 1877",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Landing of the Pilgrims (1877) by Henry A. Bacon",
+     "artist": "Henry Bacon",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Landing_of_the_Pilgrims_(1877)_by_Henry_A._Bacon.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/The_Landing_of_the_Pilgrims_%281877%29_by_Henry_A._Bacon.jpg/960px-The_Landing_of_the_Pilgrims_%281877%29_by_Henry_A._Bacon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 95,
+   "visual": {
+    "kind": "art",
+    "request": "compact",
+    "should_show": "compact",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "compact_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Mayflower Compact, 1620 · Jean Leon Gerome Ferris",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Mayflower Compact 1620 cph.3g07155",
+     "artist": "Jean Leon Gerome Ferris",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Mayflower_Compact_1620_cph.3g07155.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/The_Mayflower_Compact_1620_cph.3g07155.jpg/960px-The_Mayflower_Compact_1620_cph.3g07155.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 96,
+   "visual": {
+    "kind": "art",
+    "request": "compact",
+    "should_show": "compact",
+    "detail": "the signatures",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 70
+   },
+   "chosen": {
+    "file": "compact_0.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "caption_line": "The Mayflower Compact, 1620 · Jean Leon Gerome Ferris",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Mayflower Compact 1620 cph.3g07155",
+     "artist": "Jean Leon Gerome Ferris",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Mayflower_Compact_1620_cph.3g07155.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/The_Mayflower_Compact_1620_cph.3g07155.jpg/960px-The_Mayflower_Compact_1620_cph.3g07155.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 97,
+   "visual": {
+    "kind": "art",
+    "request": "pilgrims",
+    "should_show": "pilgrims",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 69
+   },
+   "chosen": {
+    "file": "pilgrims_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Landing of the Pilgrims · Henry Bacon, 1877",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Landing of the Pilgrims (1877) by Henry A. Bacon",
+     "artist": "Henry Bacon",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Landing_of_the_Pilgrims_(1877)_by_Henry_A._Bacon.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/The_Landing_of_the_Pilgrims_%281877%29_by_Henry_A._Bacon.jpg/960px-The_Landing_of_the_Pilgrims_%281877%29_by_Henry_A._Bacon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 98,
+   "visual": {
+    "kind": "art",
+    "request": "squanto",
+    "should_show": "squanto",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "squanto_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Tisquantum guides the Pilgrims, 1621 · bronze relief",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Winslow and Hopkins Guided by Squanto Enter Cohannett 1621, by Ralph Davol (August 12, 1874 - April 25, 1966) - Pilgrim Congregational Church - Taunton, Massachusetts - DSC01949",
+     "artist": "Daderot",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Winslow_and_Hopkins_Guided_by_Squanto_Enter_Cohannett_1621,_by_Ralph_Davol_(August_12,_1874_-_April_25,_1966)_-_Pilgrim_Congregational_Church_-_Taunton,_Massachusetts_-_DSC01949.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Winslow_and_Hopkins_Guided_by_Squanto_Enter_Cohannett_1621%2C_by_Ralph_Davol_%28August_12%2C_1874_-_April_25%2C_1966%29_-_Pilgrim_Congregational_Church_-_Taunton%2C_Massachusetts_-_DSC01949.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 99,
+   "visual": {
+    "kind": "art",
+    "request": "thanksgiving",
+    "should_show": "thanksgiving",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "thanksgiving_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The First Thanksgiving · Jennie Brownscombe, 1914",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Thanksgiving-Brownscombe",
+     "artist": "Jennie Augusta Brownscombe",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Thanksgiving-Brownscombe.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Thanksgiving-Brownscombe.jpg/960px-Thanksgiving-Brownscombe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 100,
+   "visual": {
+    "kind": "art",
+    "request": "thanksgiving",
+    "should_show": "thanksgiving",
+    "detail": "the feast",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 74
+   },
+   "chosen": {
+    "file": "thanksgiving_0.jpg",
+    "focus": [
+     0.6,
+     0.55
+    ],
+    "caption_line": "The First Thanksgiving · Jennie Brownscombe, 1914",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Thanksgiving-Brownscombe",
+     "artist": "Jennie Augusta Brownscombe",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Thanksgiving-Brownscombe.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Thanksgiving-Brownscombe.jpg/960px-Thanksgiving-Brownscombe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 101,
+   "visual": {
+    "kind": "art",
+    "request": "ships1600",
+    "should_show": "ships1600",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "pilgrims_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A ship of the early 1600s · Adam Willaerts",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Adam Willaerts (1577-1664) - The Landing of the Pilgrims - LEAMG , A394.1953 - Royal Pump Rooms",
+     "artist": "Adam Willaerts",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Adam_Willaerts_(1577-1664)_-_The_Landing_of_the_Pilgrims_-_LEAMG_,_A394.1953_-_Royal_Pump_Rooms.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Adam_Willaerts_%281577-1664%29_-_The_Landing_of_the_Pilgrims_-_LEAMG_%2C_A394.1953_-_Royal_Pump_Rooms.jpg/960px-Adam_Willaerts_%281577-1664%29_-_The_Landing_of_the_Pilgrims_-_LEAMG_%2C_A394.1953_-_Royal_Pump_Rooms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 103,
+   "visual": {
+    "kind": "art",
+    "request": "pilgrims2",
+    "should_show": "pilgrims2",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "pilgrims_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Landing of the Pilgrims at Plymouth Rock, 1620 · Peter F. Rothermel",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Landing of the Pilgrims at Plymouth Rock, 1620",
+     "artist": "Peter Frederick Rothermel",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Landing_of_the_Pilgrims_at_Plymouth_Rock,_1620.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_Landing_of_the_Pilgrims_at_Plymouth_Rock%2C_1620.jpg/960px-The_Landing_of_the_Pilgrims_at_Plymouth_Rock%2C_1620.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 104,
+   "visual": {
+    "kind": "art",
+    "request": "chart_population",
+    "should_show": "chart_population",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_population.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The colonies grow",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "The colonies grow",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 105,
+   "visual": {
+    "kind": "art",
+    "request": "newamsterdam",
+    "should_show": "newamsterdam",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "newamsterdam_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "New Amsterdam in 1660 · the Castello Plan",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Castelloplan",
+     "artist": "John Wolcott Adams (1874–1925) and I.N. Phelps Stokes (1867–1944)",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Castelloplan.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Castelloplan.jpg/960px-Castelloplan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 106,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 106,
+      "lon": -74,
+      "lat": 41,
+      "width_deg": 12
+     }
+    ],
+    "empire": [
+     {
+      "at": 106,
+      "year": 1650,
+      "names": [
+       "New Amsterdam"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 106,
+      "year": 1650,
+      "names": [
+       "Massachusetts Bay",
+       "Virginia"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "New Amsterdam",
+      "lon": -74.0,
+      "lat": 40.71,
+      "from": 106,
+      "until": 108
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 107,
+   "visual": {
+    "kind": "art",
+    "request": "newamsterdam2",
+    "should_show": "newamsterdam2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "newamsterdam2_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Fall of New Amsterdam · Jean Leon Gerome Ferris",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The fall of New Amsterdam cph.3g12217",
+     "artist": "Jean Leon Gerome Ferris",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_fall_of_New_Amsterdam_cph.3g12217.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/The_fall_of_New_Amsterdam_cph.3g12217.jpg/960px-The_fall_of_New_Amsterdam_cph.3g12217.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 109,
+   "visual": {
+    "kind": "art",
+    "request": "penn",
+    "should_show": "penn",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "penn_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Penn's Treaty with the Indians · Benjamin West, 1771",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Benjamin West - The Treaty of Penn with the Indians - WGA25555",
+     "artist": "Benjamin West",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Benjamin_West_-_The_Treaty_of_Penn_with_the_Indians_-_WGA25555.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Benjamin_West_-_The_Treaty_of_Penn_with_the_Indians_-_WGA25555.jpg/960px-Benjamin_West_-_The_Treaty_of_Penn_with_the_Indians_-_WGA25555.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 110,
+   "visual": {
+    "kind": "art",
+    "request": "penn",
+    "should_show": "penn",
+    "detail": "the treaty",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 82
+   },
+   "chosen": {
+    "file": "penn_1.jpg",
+    "focus": [
+     0.4,
+     0.55
+    ],
+    "caption_line": "Penn's Treaty with the Indians · Benjamin West, 1771",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Benjamin West - The Treaty of Penn with the Indians - WGA25555",
+     "artist": "Benjamin West",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Benjamin_West_-_The_Treaty_of_Penn_with_the_Indians_-_WGA25555.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Benjamin_West_-_The_Treaty_of_Penn_with_the_Indians_-_WGA25555.jpg/960px-Benjamin_West_-_The_Treaty_of_Penn_with_the_Indians_-_WGA25555.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 111,
+   "visual": {
+    "kind": "art",
+    "request": "metacom",
+    "should_show": "metacom",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "metacom_0.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "Metacom, \"King Philip\" · Paul Revere engraving, 1772",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Philip King of Mount Hope by Paul Revere",
+     "artist": "Paul Revere",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Philip_King_of_Mount_Hope_by_Paul_Revere.jpeg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Philip_King_of_Mount_Hope_by_Paul_Revere.jpeg/960px-Philip_King_of_Mount_Hope_by_Paul_Revere.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 113,
+   "visual": {
+    "kind": "art",
+    "request": "metacom",
+    "should_show": "metacom",
+    "detail": "Metacom",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 84
+   },
+   "chosen": {
+    "file": "metacom_0.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Metacom, \"King Philip\" · Paul Revere engraving, 1772",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Philip King of Mount Hope by Paul Revere",
+     "artist": "Paul Revere",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Philip_King_of_Mount_Hope_by_Paul_Revere.jpeg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Philip_King_of_Mount_Hope_by_Paul_Revere.jpeg/960px-Philip_King_of_Mount_Hope_by_Paul_Revere.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 115,
+   "visual": {
+    "kind": "art",
+    "request": "metacom",
+    "should_show": "metacom",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 84
+   },
+   "chosen": {
+    "file": "metacom_0.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "Metacom, \"King Philip\" · Paul Revere engraving, 1772",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Philip King of Mount Hope by Paul Revere",
+     "artist": "Paul Revere",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Philip_King_of_Mount_Hope_by_Paul_Revere.jpeg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Philip_King_of_Mount_Hope_by_Paul_Revere.jpeg/960px-Philip_King_of_Mount_Hope_by_Paul_Revere.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 116,
+   "visual": {
+    "kind": "art",
+    "request": "salem",
+    "should_show": "salem",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "salem_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Examination of a Witch · Tompkins Matteson, 1853",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Examination of a Witch - Tompkins Matteson (cropped)",
+     "artist": "T. H. Matteson",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Examination_of_a_Witch_-_Tompkins_Matteson_(cropped).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Examination_of_a_Witch_-_Tompkins_Matteson_%28cropped%29.jpg/960px-Examination_of_a_Witch_-_Tompkins_Matteson_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 117,
+   "visual": {
+    "kind": "art",
+    "request": "salem",
+    "should_show": "salem",
+    "detail": "the accused",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 87
+   },
+   "chosen": {
+    "file": "salem_0.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "caption_line": "Examination of a Witch · Tompkins Matteson, 1853",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Examination of a Witch - Tompkins Matteson (cropped)",
+     "artist": "T. H. Matteson",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Examination_of_a_Witch_-_Tompkins_Matteson_(cropped).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Examination_of_a_Witch_-_Tompkins_Matteson_%28cropped%29.jpg/960px-Examination_of_a_Witch_-_Tompkins_Matteson_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 118,
+   "visual": {
+    "kind": "art",
+    "request": "salem2",
+    "should_show": "salem2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Salem_witch2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Salem witch trials · 19th-century illustration",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Salem witch2.jpg",
+     "artist": "Joseph E., ca. 1837-1914, artist.",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Salem_witch2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Salem_witch2.jpg/960px-Salem_witch2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 119,
+   "visual": {
+    "kind": "art",
+    "request": "salem2",
+    "should_show": "salem2",
+    "detail": "the hanging",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 89
+   },
+   "chosen": {
+    "file": "Salem_witch2.jpg",
+    "focus": [
+     0.55,
+     0.45
+    ],
+    "caption_line": "The Salem witch trials · 19th-century illustration",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Salem witch2.jpg",
+     "artist": "Joseph E., ca. 1837-1914, artist.",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Salem_witch2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Salem_witch2.jpg/960px-Salem_witch2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 120,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 120,
+      "lon": -76,
+      "lat": 38,
+      "width_deg": 22
+     }
+    ],
+    "empire": [
+     {
+      "at": 120,
+      "year": 1715,
+      "names": [
+       "British American colonies"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 120,
+      "year": 1715,
+      "names": [
+       "Florida (Spain)",
+       "Louisiana"
+      ]
+     }
+    ],
+    "places": [],
+    "labels": [
+     {
+      "name": "THIRTEEN COLONIES",
+      "lon": -78,
+      "lat": 39.5,
+      "from": 120,
+      "until": 120
+     }
+    ],
+    "routes": []
+   }
+  },
+  {
+   "start": 121,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 121,
+      "lon": -85,
+      "lat": 40,
+      "width_deg": 40
+     },
+     {
+      "at": 124,
+      "lon": -81,
+      "lat": 40.5,
+      "width_deg": 12
+     }
+    ],
+    "empire": [
+     {
+      "at": 121,
+      "year": 1715,
+      "names": [
+       "British American colonies"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 121,
+      "year": 1715,
+      "names": [
+       "Louisiana"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Quebec",
+      "lon": -71.21,
+      "lat": 46.81,
+      "from": 122,
+      "until": 123
+     },
+     {
+      "name": "New Orleans",
+      "lon": -90.07,
+      "lat": 29.95,
+      "from": 122,
+      "until": 123
+     },
+     {
+      "name": "Forks of the Ohio",
+      "lon": -80.0,
+      "lat": 40.44,
+      "from": 124,
+      "until": 125
+     }
+    ],
+    "labels": [
+     {
+      "name": "NEW FRANCE",
+      "lon": -84,
+      "lat": 46,
+      "from": 121,
+      "until": 124
+     }
+    ],
+    "routes": []
+   }
+  },
+  {
+   "start": 125,
+   "visual": {
+    "kind": "art",
+    "request": "map1763",
+    "should_show": "map1763",
+    "detail": "the Ohio country",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "treaty1763_0.jpg",
+    "focus": [
+     0.62,
+     0.42
+    ],
+    "caption_line": "A New Map of North America, 1763",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "New Map of North America (1763)",
+     "artist": "Sayer, Robert, 1725-1794 -- Cartographer ;Anville, Jean Baptiste Bourguignon d', 1697-1782 -- CartographerRobert de Vaugondy, Didier, 1723-1786 -- Cartographer",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:New_Map_of_North_America_(1763).JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/New_Map_of_North_America_%281763%29.JPG/960px-New_Map_of_North_America_%281763%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 126,
+   "visual": {
+    "kind": "art",
+    "request": "washington young",
+    "should_show": "washington young",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "washington_young_1.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "George Washington in 1772 · Charles Willson Peale",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Washington 1772FXD",
+     "artist": "Charles Willson Peale",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Washington_1772FXD.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Washington_1772FXD.jpg/960px-Washington_1772FXD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 127,
+   "visual": {
+    "kind": "art",
+    "request": "jumonville",
+    "should_show": "jumonville",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "jumonville_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The skirmish at Jumonville Glen, 1754 · French engraving",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Assassinat de Jumonville-2",
+     "artist": "Assassinat_de_Jumonville.png: unknown illustrator\nderivative work: Saibo (Δ)",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Assassinat_de_Jumonville-2.png",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Assassinat_de_Jumonville-2.png/960px-Assassinat_de_Jumonville-2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 128,
+   "visual": {
+    "kind": "art",
+    "request": "jumonville",
+    "should_show": "jumonville",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 95
+   },
+   "chosen": {
+    "file": "jumonville_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The skirmish at Jumonville Glen, 1754 · French engraving",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Assassinat de Jumonville-2",
+     "artist": "Assassinat_de_Jumonville.png: unknown illustrator\nderivative work: Saibo (Δ)",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Assassinat_de_Jumonville-2.png",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Assassinat_de_Jumonville-2.png/960px-Assassinat_de_Jumonville-2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 129,
+   "visual": {
+    "kind": "art",
+    "request": "braddock",
+    "should_show": "braddock",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "braddock_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Defeat of General Braddock, 1755 · engraving",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Defeat of General Braddock, in the French and Indian War, in Virginia in 1755 - John Andrew, sc. LCCN2006691550",
+     "artist": "Andrew, John, 1815-1870, engraver",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Defeat_of_General_Braddock,_in_the_French_and_Indian_War,_in_Virginia_in_1755_-_John_Andrew,_sc._LCCN2006691550.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Defeat_of_General_Braddock%2C_in_the_French_and_Indian_War%2C_in_Virginia_in_1755_-_John_Andrew%2C_sc._LCCN2006691550.jpg/960px-Defeat_of_General_Braddock%2C_in_the_French_and_Indian_War%2C_in_Virginia_in_1755_-_John_Andrew%2C_sc._LCCN2006691550.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 130,
+   "visual": {
+    "kind": "art",
+    "request": "braddock",
+    "should_show": "braddock",
+    "detail": "the battle",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 97
+   },
+   "chosen": {
+    "file": "braddock_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Defeat of General Braddock, 1755 · engraving",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Defeat of General Braddock, in the French and Indian War, in Virginia in 1755 - John Andrew, sc. LCCN2006691550",
+     "artist": "Andrew, John, 1815-1870, engraver",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Defeat_of_General_Braddock,_in_the_French_and_Indian_War,_in_Virginia_in_1755_-_John_Andrew,_sc._LCCN2006691550.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Defeat_of_General_Braddock%2C_in_the_French_and_Indian_War%2C_in_Virginia_in_1755_-_John_Andrew%2C_sc._LCCN2006691550.jpg/960px-Defeat_of_General_Braddock%2C_in_the_French_and_Indian_War%2C_in_Virginia_in_1755_-_John_Andrew%2C_sc._LCCN2006691550.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 132,
+   "visual": {
+    "kind": "art",
+    "request": "map1763",
+    "should_show": "map1763",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 93
+   },
+   "chosen": {
+    "file": "treaty1763_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A New Map of North America, 1763",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "New Map of North America (1763)",
+     "artist": "Sayer, Robert, 1725-1794 -- Cartographer ;Anville, Jean Baptiste Bourguignon d', 1697-1782 -- CartographerRobert de Vaugondy, Didier, 1723-1786 -- Cartographer",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:New_Map_of_North_America_(1763).JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/New_Map_of_North_America_%281763%29.JPG/960px-New_Map_of_North_America_%281763%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 133,
+   "visual": {
+    "kind": "art",
+    "request": "wolfe",
+    "should_show": "wolfe",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "wolfe_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Death of General Wolfe · Benjamin West, 1770",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Benjamin West 005",
+     "artist": "Benjamin West",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Benjamin_West_005.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Benjamin_West_005.jpg/960px-Benjamin_West_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 134,
+   "visual": {
+    "kind": "art",
+    "request": "wolfe",
+    "should_show": "wolfe",
+    "detail": "Wolfe",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 100
+   },
+   "chosen": {
+    "file": "wolfe_1.jpg",
+    "focus": [
+     0.45,
+     0.6
+    ],
+    "caption_line": "The Death of General Wolfe · Benjamin West, 1770",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Benjamin West 005",
+     "artist": "Benjamin West",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Benjamin_West_005.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Benjamin_West_005.jpg/960px-Benjamin_West_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 135,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 135,
+      "lon": -80,
+      "lat": 45,
+      "width_deg": 45
+     }
+    ],
+    "empire": [
+     {
+      "at": 135,
+      "year": 1783,
+      "names": [
+       "United States of America",
+       "Quebec",
+       "Rupert's Land",
+       "Acadian Peninsula (UK)"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 135,
+      "year": 1783,
+      "names": [
+       "Luisiana",
+       "Viceroyalty of New Spain"
+      ]
+     }
+    ],
+    "places": [],
+    "labels": [
+     {
+      "name": "BRITISH NORTH AMERICA",
+      "lon": -80,
+      "lat": 47,
+      "from": 135,
+      "until": 136
+     }
+    ],
+    "routes": []
+   }
+  },
+  {
+   "start": 137,
+   "visual": {
+    "kind": "art",
+    "request": "chart_debt",
+    "should_show": "chart_debt",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_debt.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Britain's war debt",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Britain's war debt",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 139,
+   "visual": {
+    "kind": "art",
+    "request": "georgeiii",
+    "should_show": "georgeiii",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "georgeiii_0.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "King George III · Allan Ramsay, 1762",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Allan Ramsay (1713-84) - George III (1738-1820) - RCIN 405307 - Royal Collection",
+     "artist": "Allan Ramsay",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_(1713-84)_-_George_III_(1738-1820)_-_RCIN_405307_-_Royal_Collection.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Allan_Ramsay_%281713-84%29_-_George_III_%281738-1820%29_-_RCIN_405307_-_Royal_Collection.jpg/960px-Allan_Ramsay_%281713-84%29_-_George_III_%281738-1820%29_-_RCIN_405307_-_Royal_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 140,
+   "visual": {
+    "kind": "art",
+    "request": "map1763b",
+    "should_show": "map1763b",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "treaty1763_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A new and correct map of North America, 1763",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "A new and correct map of North America; with the West India Islands. Divided according to the last treaty of peace, concluded at Paris. 10th. Feby. 1763. Wherein are particularly distinguished, the LOC 75691628",
+     "artist": "Pownall, Thomas; Robert Sayer And John Bennett (Firm)",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:A_new_and_correct_map_of_North_America;_with_the_West_India_Islands._Divided_according_to_the_last_treaty_of_peace,_concluded_at_Paris._10th._Feby._1763._Wherein_are_particularly_distinguished,_the_LOC_75691628.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/A_new_and_correct_map_of_North_America%3B_with_the_West_India_Islands._Divided_according_to_the_last_treaty_of_peace%2C_concluded_at_Paris._10th._Feby._1763._Wherein_are_particularly_distinguished%2C_the_LOC_75691628.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 142,
+   "visual": {
+    "kind": "art",
+    "request": "stamp",
+    "should_show": "stamp",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "stamp_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Bostonians reading the Stamp Act · 19th-century engraving",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Bostonians reading the Stamp Act in 1765",
+     "artist": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bostonians_reading_the_Stamp_Act_in_1765.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bostonians_reading_the_Stamp_Act_in_1765.jpg/960px-Bostonians_reading_the_Stamp_Act_in_1765.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 143,
+   "visual": {
+    "kind": "art",
+    "request": "stamp act",
+    "should_show": "stamp act",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "stamp_2.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "The Stamp Act, 1765",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "1765 Stamp Act",
+     "artist": "British Parliament in 1765",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:1765_Stamp_Act.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/1765_Stamp_Act.jpg/960px-1765_Stamp_Act.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 144,
+   "visual": {
+    "kind": "art",
+    "request": "stamp riot",
+    "should_show": "stamp riot",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "stamp_riot_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Stamp Act riots in Boston · 19th-century engraving",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "P45 THE STAMP ACT RIOTS AT BOSTON, IN AMERICA",
+     "artist": "John Cassell",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:P45_THE_STAMP_ACT_RIOTS_AT_BOSTON,_IN_AMERICA.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/P45_THE_STAMP_ACT_RIOTS_AT_BOSTON%2C_IN_AMERICA.jpg/960px-P45_THE_STAMP_ACT_RIOTS_AT_BOSTON%2C_IN_AMERICA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 146,
+   "visual": {
+    "kind": "art",
+    "request": "liberty tree",
+    "should_show": "liberty tree",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "liberty_tree_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Liberty Tree, Boston · engraving",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Grandfathers Chair-1896-0203",
+     "artist": "Nathaniel Hawthorne",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Grandfathers_Chair-1896-0203.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Grandfathers_Chair-1896-0203.jpg/960px-Grandfathers_Chair-1896-0203.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 148,
+   "visual": {
+    "kind": "art",
+    "request": "stamp riot",
+    "should_show": "stamp riot",
+    "detail": "the mob",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 108
+   },
+   "chosen": {
+    "file": "stamp_riot_0.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "caption_line": "The Stamp Act riots in Boston · 19th-century engraving",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "P45 THE STAMP ACT RIOTS AT BOSTON, IN AMERICA",
+     "artist": "John Cassell",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:P45_THE_STAMP_ACT_RIOTS_AT_BOSTON,_IN_AMERICA.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/P45_THE_STAMP_ACT_RIOTS_AT_BOSTON%2C_IN_AMERICA.jpg/960px-P45_THE_STAMP_ACT_RIOTS_AT_BOSTON%2C_IN_AMERICA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 150,
+   "visual": {
+    "kind": "art",
+    "request": "georgeiii",
+    "should_show": "georgeiii",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 104
+   },
+   "chosen": {
+    "file": "georgeiii_0.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "King George III · Allan Ramsay, 1762",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Allan Ramsay (1713-84) - George III (1738-1820) - RCIN 405307 - Royal Collection",
+     "artist": "Allan Ramsay",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_(1713-84)_-_George_III_(1738-1820)_-_RCIN_405307_-_Royal_Collection.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Allan_Ramsay_%281713-84%29_-_George_III_%281738-1820%29_-_RCIN_405307_-_Royal_Collection.jpg/960px-Allan_Ramsay_%281713-84%29_-_George_III_%281738-1820%29_-_RCIN_405307_-_Royal_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 152,
+   "visual": {
+    "kind": "art",
+    "request": "massacre",
+    "should_show": "massacre",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "massacre_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Bloody Massacre · Paul Revere, 1770",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Boston Massacre high-res",
+     "artist": "Engrav'd Printed & Sold by Paul Revere Boston.\n\nThe print was copied by Revere from a design by Henry Pelham for an engraving eventually published under the title \"The Fruits of Arbitrary Power, or the Bloody Massacre,\" of which only two impressions could be located by Brigham. Revere's print appeared on or about March 28, 1770.",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Boston_Massacre_high-res.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Boston_Massacre_high-res.jpg/960px-Boston_Massacre_high-res.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 153,
+   "visual": {
+    "kind": "art",
+    "request": "massacre",
+    "should_show": "massacre",
+    "detail": "the crowd",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 112
+   },
+   "chosen": {
+    "file": "massacre_0.jpg",
+    "focus": [
+     0.75,
+     0.55
+    ],
+    "caption_line": "The Bloody Massacre · Paul Revere, 1770",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Boston Massacre high-res",
+     "artist": "Engrav'd Printed & Sold by Paul Revere Boston.\n\nThe print was copied by Revere from a design by Henry Pelham for an engraving eventually published under the title \"The Fruits of Arbitrary Power, or the Bloody Massacre,\" of which only two impressions could be located by Brigham. Revere's print appeared on or about March 28, 1770.",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Boston_Massacre_high-res.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Boston_Massacre_high-res.jpg/960px-Boston_Massacre_high-res.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 154,
+   "visual": {
+    "kind": "art",
+    "request": "massacre",
+    "should_show": "massacre",
+    "detail": "the soldiers",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 112
+   },
+   "chosen": {
+    "file": "massacre_0.jpg",
+    "focus": [
+     0.25,
+     0.5
+    ],
+    "caption_line": "The Bloody Massacre · Paul Revere, 1770",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Boston Massacre high-res",
+     "artist": "Engrav'd Printed & Sold by Paul Revere Boston.\n\nThe print was copied by Revere from a design by Henry Pelham for an engraving eventually published under the title \"The Fruits of Arbitrary Power, or the Bloody Massacre,\" of which only two impressions could be located by Brigham. Revere's print appeared on or about March 28, 1770.",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Boston_Massacre_high-res.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Boston_Massacre_high-res.jpg/960px-Boston_Massacre_high-res.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 156,
+   "visual": {
+    "kind": "art",
+    "request": "attucks",
+    "should_show": "attucks",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Crispus_Attucks.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Crispus Attucks · later illustration",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Crispus Attucks.jpg",
+     "artist": "Original uploader was <a href=\"https://en.wikipedia.org/wiki/en:User:Mav\" class=\"extiw\" title=\"w:en:User:Mav\">Mav</a> at <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Crispus_Attucks.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Crispus_Attucks.jpg/960px-Crispus_Attucks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 158,
+   "visual": {
+    "kind": "art",
+    "request": "teaparty",
+    "should_show": "teaparty",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "teaparty_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Destruction of Tea at Boston Harbor · Currier, 1846",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Boston Tea Party Currier colored",
+     "artist": "Nathaniel Currier",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_Currier_colored.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Boston_Tea_Party_Currier_colored.jpg/960px-Boston_Tea_Party_Currier_colored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 159,
+   "visual": {
+    "kind": "art",
+    "request": "teaparty2",
+    "should_show": "teaparty2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "teaparty2_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Boston Tea Party · Currier lithograph",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Boston Tea Party Currier colored",
+     "artist": "Nathaniel Currier",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_Currier_colored.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Boston_Tea_Party_Currier_colored.jpg/960px-Boston_Tea_Party_Currier_colored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 160,
+   "visual": {
+    "kind": "art",
+    "request": "teaparty",
+    "should_show": "teaparty",
+    "detail": "the chests",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 116
+   },
+   "chosen": {
+    "file": "teaparty_0.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "caption_line": "The Destruction of Tea at Boston Harbor · Currier, 1846",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Boston Tea Party Currier colored",
+     "artist": "Nathaniel Currier",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_Currier_colored.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Boston_Tea_Party_Currier_colored.jpg/960px-Boston_Tea_Party_Currier_colored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 161,
+   "visual": {
+    "kind": "art",
+    "request": "teaparty2",
+    "should_show": "teaparty2",
+    "detail": "the harbour",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 117
+   },
+   "chosen": {
+    "file": "teaparty2_3.jpg",
+    "focus": [
+     0.6,
+     0.45
+    ],
+    "caption_line": "The Boston Tea Party · Currier lithograph",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Boston Tea Party Currier colored",
+     "artist": "Nathaniel Currier",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_Currier_colored.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Boston_Tea_Party_Currier_colored.jpg/960px-Boston_Tea_Party_Currier_colored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 163,
+   "visual": {
+    "kind": "art",
+    "request": "chart_timeline",
+    "should_show": "chart_timeline",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_timeline.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The road to independence",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "The road to independence",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 164,
+   "visual": {
+    "kind": "art",
+    "request": "revere",
+    "should_show": "revere",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "revere_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Midnight Ride of Paul Revere · William Robinson Leigh",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "William Robinson Leigh - The Midnight Ride of Paul Revere",
+     "artist": "William Robinson Leigh",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:William_Robinson_Leigh_-_The_Midnight_Ride_of_Paul_Revere.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/William_Robinson_Leigh_-_The_Midnight_Ride_of_Paul_Revere.jpg/960px-William_Robinson_Leigh_-_The_Midnight_Ride_of_Paul_Revere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 165,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 165,
+      "lon": -71.5,
+      "lat": 42.4,
+      "width_deg": 9
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Boston",
+      "lon": -71.06,
+      "lat": 42.36,
+      "from": 165,
+      "until": 170
+     },
+     {
+      "name": "Lexington",
+      "lon": -71.23,
+      "lat": 42.45,
+      "from": 166,
+      "until": 170
+     },
+     {
+      "name": "Concord",
+      "lon": -71.35,
+      "lat": 42.46,
+      "from": 165,
+      "until": 170
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 164,
+      "points": [
+       [
+        -71.06,
+        42.36
+       ],
+       [
+        -71.23,
+        42.45
+       ],
+       [
+        -71.35,
+        42.46
+       ]
+      ],
+      "seconds": 3.0
+     }
+    ]
+   }
+  },
+  {
+   "start": 166,
+   "visual": {
+    "kind": "art",
+    "request": "lexington",
+    "should_show": "lexington",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 4
+   },
+   "chosen": {
+    "file": "lexington_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Battle of Lexington · Amos Doolittle, 1775",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Plate I, The Battle of Lexington, Amos Doolittle engravings of the Battle of Lexington and Concord, December 1775, reprint by Charles E. Goodspeed, Boston, 1903 - Concord Museum - Concord, MA - DSC05585",
+     "artist": "Daderot",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Plate_I,_The_Battle_of_Lexington,_Amos_Doolittle_engravings_of_the_Battle_of_Lexington_and_Concord,_December_1775,_reprint_by_Charles_E._Goodspeed,_Boston,_1903_-_Concord_Museum_-_Concord,_MA_-_DSC05585.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Plate_I%2C_The_Battle_of_Lexington%2C_Amos_Doolittle_engravings_of_the_Battle_of_Lexington_and_Concord%2C_December_1775%2C_reprint_by_Charles_E._Goodspeed%2C_Boston%2C_1903_-_Concord_Museum_-_Concord%2C_MA_-_DSC05585.JPG/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 167,
+   "visual": {
+    "kind": "art",
+    "request": "lexington",
+    "should_show": "lexington",
+    "detail": "the volley",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 4
+   },
+   "chosen": {
+    "file": "lexington_0.jpg",
+    "focus": [
+     0.35,
+     0.55
+    ],
+    "caption_line": "The Battle of Lexington · Amos Doolittle, 1775",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Plate I, The Battle of Lexington, Amos Doolittle engravings of the Battle of Lexington and Concord, December 1775, reprint by Charles E. Goodspeed, Boston, 1903 - Concord Museum - Concord, MA - DSC05585",
+     "artist": "Daderot",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Plate_I,_The_Battle_of_Lexington,_Amos_Doolittle_engravings_of_the_Battle_of_Lexington_and_Concord,_December_1775,_reprint_by_Charles_E._Goodspeed,_Boston,_1903_-_Concord_Museum_-_Concord,_MA_-_DSC05585.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Plate_I%2C_The_Battle_of_Lexington%2C_Amos_Doolittle_engravings_of_the_Battle_of_Lexington_and_Concord%2C_December_1775%2C_reprint_by_Charles_E._Goodspeed%2C_Boston%2C_1903_-_Concord_Museum_-_Concord%2C_MA_-_DSC05585.JPG/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 169,
+   "visual": {
+    "kind": "art",
+    "request": "concord",
+    "should_show": "concord",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 5
+   },
+   "chosen": {
+    "file": "concord_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Shot Heard 'Round the World · Domenick D'Andrea",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Shot Heard 'Round the World by Domenick D'Andrea",
+     "artist": "The National Guard",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Shot_Heard_%27Round_the_World_by_Domenick_D%27Andrea.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/The_Shot_Heard_%27Round_the_World_by_Domenick_D%27Andrea.jpg/960px-The_Shot_Heard_%27Round_the_World_by_Domenick_D%27Andrea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 170,
+   "visual": {
+    "kind": "art",
+    "request": "concord",
+    "should_show": "concord",
+    "detail": "the fight",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 5
+   },
+   "chosen": {
+    "file": "concord_1.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "caption_line": "The Shot Heard 'Round the World · Domenick D'Andrea",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Shot Heard 'Round the World by Domenick D'Andrea",
+     "artist": "The National Guard",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Shot_Heard_%27Round_the_World_by_Domenick_D%27Andrea.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/The_Shot_Heard_%27Round_the_World_by_Domenick_D%27Andrea.jpg/960px-The_Shot_Heard_%27Round_the_World_by_Domenick_D%27Andrea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 171,
+   "visual": {
+    "kind": "art",
+    "request": "lexington",
+    "should_show": "lexington",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 4
+   },
+   "chosen": {
+    "file": "lexington_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Battle of Lexington · Amos Doolittle, 1775",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Plate I, The Battle of Lexington, Amos Doolittle engravings of the Battle of Lexington and Concord, December 1775, reprint by Charles E. Goodspeed, Boston, 1903 - Concord Museum - Concord, MA - DSC05585",
+     "artist": "Daderot",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Plate_I,_The_Battle_of_Lexington,_Amos_Doolittle_engravings_of_the_Battle_of_Lexington_and_Concord,_December_1775,_reprint_by_Charles_E._Goodspeed,_Boston,_1903_-_Concord_Museum_-_Concord,_MA_-_DSC05585.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Plate_I%2C_The_Battle_of_Lexington%2C_Amos_Doolittle_engravings_of_the_Battle_of_Lexington_and_Concord%2C_December_1775%2C_reprint_by_Charles_E._Goodspeed%2C_Boston%2C_1903_-_Concord_Museum_-_Concord%2C_MA_-_DSC05585.JPG/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 172,
+   "visual": {
+    "kind": "art",
+    "request": "bunkerhill",
+    "should_show": "bunkerhill",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 3
+   },
+   "chosen": {
+    "file": "bunkerhill_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Death of General Warren at Bunker Hill · John Trumbull, 1786",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Death of General Warren at the Battle of Bunker's Hill",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg/960px-The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 173,
+   "visual": {
+    "kind": "art",
+    "request": "washington",
+    "should_show": "washington",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 9
+   },
+   "chosen": {
+    "file": "Gilbert_Stuart_George_Washington_Lansdowne_portrai.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "George Washington · Gilbert Stuart, 1796",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Gilbert Stuart, George Washington (Lansdowne portrait, 1796).jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Gilbert_Stuart\" class=\"extiw\" title=\"w:en:Gilbert Stuart\"><span title=\"American painter (1755–1828)\">Gilbert Stuart</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart,_George_Washington_(Lansdowne_portrait,_1796).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Gilbert_Stuart%2C_George_Washington_%28Lansdowne_portrait%2C_1796%29.jpg/960px-Gilbert_Stuart%2C_George_Washington_%28Lansdowne_portrait%2C_1796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 174,
+   "visual": {
+    "kind": "art",
+    "request": "bunkerhill",
+    "should_show": "bunkerhill",
+    "detail": "the battle",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 3
+   },
+   "chosen": {
+    "file": "bunkerhill_0.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "caption_line": "The Death of General Warren at Bunker Hill · John Trumbull, 1786",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Death of General Warren at the Battle of Bunker's Hill",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg/960px-The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 175,
+   "visual": {
+    "kind": "art",
+    "request": "commonsense",
+    "should_show": "commonsense",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Commonsense.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "Common Sense · Thomas Paine, 1776",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Commonsense.jpg",
+     "artist": "Scanned by uploader, originally by Thomas Paine.",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Commonsense.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Commonsense.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    }
+   }
+  },
+  {
+   "start": 176,
+   "visual": {
+    "kind": "art",
+    "request": "paine",
+    "should_show": "paine",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "paine_1.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Thomas Paine · John Wesley Jarvis, c. 1806",
+    "artist_and_date": "Photo: John Wesley Jarvis, CC0",
+    "meta": {
+     "title": "John Wesley Jarvis, Thomas Paine, c. 1806-1807, NGA 38935",
+     "artist": "John Wesley Jarvis",
+     "license": "CC0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:John_Wesley_Jarvis,_Thomas_Paine,_c._1806-1807,_NGA_38935.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/John_Wesley_Jarvis%2C_Thomas_Paine%2C_c._1806-1807%2C_NGA_38935.jpg/960px-John_Wesley_Jarvis%2C_Thomas_Paine%2C_c._1806-1807%2C_NGA_38935.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 177,
+   "visual": {
+    "kind": "art",
+    "request": "declaration",
+    "should_show": "declaration",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 12
+   },
+   "chosen": {
+    "file": "Declaration_of_Independence_1819_by_John_Trumbull.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Declaration of Independence · John Trumbull, 1819",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Declaration of Independence (1819), by John Trumbull.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:John_Trumbull\" class=\"extiw\" title=\"w:en:John Trumbull\"><span title=\"American artist (1756–1843)\">John Trumbull</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg/960px-Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 178,
+   "visual": {
+    "kind": "art",
+    "request": "jefferson",
+    "should_show": "jefferson",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Thomas_Jefferson_by_Rembrandt_Peale_1800.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Thomas Jefferson · Rembrandt Peale, 1800",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Thomas Jefferson by Rembrandt Peale, 1800.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Rembrandt_Peale\" class=\"extiw\" title=\"w:en:Rembrandt Peale\"><span title=\"American painter (1778-1860)\">Rembrandt Peale</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Thomas_Jefferson_by_Rembrandt_Peale,_1800.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Thomas_Jefferson_by_Rembrandt_Peale%2C_1800.jpg/960px-Thomas_Jefferson_by_Rembrandt_Peale%2C_1800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 179,
+   "visual": {
+    "kind": "art",
+    "request": "declaration doc",
+    "should_show": "declaration doc",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "declaration_doc_1.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "The Declaration of Independence · first printing, July 1776",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "US-original-Declaration-1776",
+     "artist": "Continental Congress",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:US-original-Declaration-1776.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/US-original-Declaration-1776.jpg/960px-US-original-Declaration-1776.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 180,
+   "visual": {
+    "kind": "art",
+    "request": "declaration",
+    "should_show": "declaration",
+    "detail": "the committee",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 12
+   },
+   "chosen": {
+    "file": "Declaration_of_Independence_1819_by_John_Trumbull.jpg",
+    "focus": [
+     0.4,
+     0.55
+    ],
+    "caption_line": "Declaration of Independence · John Trumbull, 1819",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Declaration of Independence (1819), by John Trumbull.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:John_Trumbull\" class=\"extiw\" title=\"w:en:John Trumbull\"><span title=\"American artist (1756–1843)\">John Trumbull</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg/960px-Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 181,
+   "visual": {
+    "kind": "art",
+    "request": "monticello",
+    "should_show": "monticello",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Monticello_2010_10_29.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Monticello, Jefferson's plantation in Virginia",
+    "artist_and_date": "Photo: YF12s, CC BY-SA 3.0",
+    "meta": {
+     "title": "File:Monticello 2010-10-29.jpg",
+     "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:YF12s&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:YF12s (page does not exist)\">YF12s</a>",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Monticello_2010-10-29.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Monticello_2010-10-29.jpg/960px-Monticello_2010-10-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 183,
+   "visual": {
+    "kind": "art",
+    "request": "bunkerhill",
+    "should_show": "bunkerhill",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 3
+   },
+   "chosen": {
+    "file": "bunkerhill_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Death of General Warren at Bunker Hill · John Trumbull, 1786",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Death of General Warren at the Battle of Bunker's Hill",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg/960px-The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 184,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 184,
+      "lon": -74.5,
+      "lat": 40.6,
+      "width_deg": 12
+     }
+    ],
+    "empire": [],
+    "rivals": [],
+    "places": [
+     {
+      "name": "New York",
+      "lon": -74.0,
+      "lat": 40.71,
+      "from": 184,
+      "until": 186
+     },
+     {
+      "name": "Trenton",
+      "lon": -74.76,
+      "lat": 40.22,
+      "from": 187,
+      "until": 188
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 184,
+      "points": [
+       [
+        -74.0,
+        40.71
+       ],
+       [
+        -74.3,
+        40.5
+       ],
+       [
+        -74.76,
+        40.22
+       ]
+      ],
+      "seconds": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "start": 186,
+   "visual": {
+    "kind": "art",
+    "request": "trenton",
+    "should_show": "trenton",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "trenton_0.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "George Washington before the Battle of Trenton · John Trumbull",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "George Washington before the Battle of Trenton by John Trumbull at The Met",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:George_Washington_before_the_Battle_of_Trenton_by_John_Trumbull_at_The_Met.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/George_Washington_before_the_Battle_of_Trenton_by_John_Trumbull_at_The_Met.jpg/960px-George_Washington_before_the_Battle_of_Trenton_by_John_Trumbull_at_The_Met.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 187,
+   "visual": {
+    "kind": "art",
+    "request": "delaware",
+    "should_show": "delaware",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 11
+   },
+   "chosen": {
+    "file": "delaware_0.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Washington Crossing the Delaware · Emanuel Leutze, 1851",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Washington Crossing the Delaware by Emanuel Leutze, MMA-NYC, 1851",
+     "artist": "Emanuel Leutze",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Washington_Crossing_the_Delaware_by_Emanuel_Leutze,_MMA-NYC,_1851.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Washington_Crossing_the_Delaware_by_Emanuel_Leutze%2C_MMA-NYC%2C_1851.jpg/960px-Washington_Crossing_the_Delaware_by_Emanuel_Leutze%2C_MMA-NYC%2C_1851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 188,
+   "visual": {
+    "kind": "art",
+    "request": "delaware",
+    "should_show": "delaware",
+    "detail": "the boats",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 11
+   },
+   "chosen": {
+    "file": "delaware_0.jpg",
+    "focus": [
+     0.3,
+     0.6
+    ],
+    "caption_line": "Washington Crossing the Delaware · Emanuel Leutze, 1851",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Washington Crossing the Delaware by Emanuel Leutze, MMA-NYC, 1851",
+     "artist": "Emanuel Leutze",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Washington_Crossing_the_Delaware_by_Emanuel_Leutze,_MMA-NYC,_1851.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Washington_Crossing_the_Delaware_by_Emanuel_Leutze%2C_MMA-NYC%2C_1851.jpg/960px-Washington_Crossing_the_Delaware_by_Emanuel_Leutze%2C_MMA-NYC%2C_1851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 189,
+   "visual": {
+    "kind": "art",
+    "request": "trenton",
+    "should_show": "trenton",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 140
+   },
+   "chosen": {
+    "file": "trenton_0.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "George Washington before the Battle of Trenton · John Trumbull",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "George Washington before the Battle of Trenton by John Trumbull at The Met",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:George_Washington_before_the_Battle_of_Trenton_by_John_Trumbull_at_The_Met.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/George_Washington_before_the_Battle_of_Trenton_by_John_Trumbull_at_The_Met.jpg/960px-George_Washington_before_the_Battle_of_Trenton_by_John_Trumbull_at_The_Met.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 190,
+   "visual": {
+    "kind": "art",
+    "request": "saratoga",
+    "should_show": "saratoga",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Surrender_of_General_Burgoyne.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Surrender of General Burgoyne · John Trumbull, 1821",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Surrender of General Burgoyne.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:John_Trumbull\" class=\"extiw\" title=\"w:en:John Trumbull\"><span title=\"American artist (1756–1843)\">John Trumbull</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Surrender_of_General_Burgoyne.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Surrender_of_General_Burgoyne.jpg/960px-Surrender_of_General_Burgoyne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 191,
+   "visual": {
+    "kind": "art",
+    "request": "franklin",
+    "should_show": "franklin",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "franklin_0.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Benjamin Franklin, America's envoy to France · Joseph Duplessis, 1778",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project",
+     "artist": "Joseph-Siffred Duplessis",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg/960px-Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 192,
+   "visual": {
+    "kind": "art",
+    "request": "valleyforge",
+    "should_show": "valleyforge",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "valleyforge2_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Washington and Lafayette at Valley Forge · John Ward Dunsmore, 1907",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Washington and Lafayette at Valley Forge",
+     "artist": "John Ward Dunsmore",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Washington_and_Lafayette_at_Valley_Forge.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Washington_and_Lafayette_at_Valley_Forge.jpg/960px-Washington_and_Lafayette_at_Valley_Forge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 193,
+   "visual": {
+    "kind": "art",
+    "request": "valleyforge2",
+    "should_show": "valleyforge2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "valleyforge2_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Soldiers' huts at Valley Forge (reconstructed)",
+    "artist_and_date": "Photo: Thomas from Philadelphia Area, USA, CC BY-SA 2.0",
+    "meta": {
+     "title": "Valley Forge Winter (11661067154)",
+     "artist": "Thomas from Philadelphia Area, USA",
+     "license": "CC BY-SA 2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Valley_Forge_Winter_(11661067154).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Valley_Forge_Winter_%2811661067154%29.jpg/960px-Valley_Forge_Winter_%2811661067154%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 195,
+   "visual": {
+    "kind": "art",
+    "request": "valleyforge",
+    "should_show": "valleyforge",
+    "detail": "the camp",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 146
+   },
+   "chosen": {
+    "file": "valleyforge2_3.jpg",
+    "focus": [
+     0.6,
+     0.55
+    ],
+    "caption_line": "Washington and Lafayette at Valley Forge · John Ward Dunsmore, 1907",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Washington and Lafayette at Valley Forge",
+     "artist": "John Ward Dunsmore",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Washington_and_Lafayette_at_Valley_Forge.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Washington_and_Lafayette_at_Valley_Forge.jpg/960px-Washington_and_Lafayette_at_Valley_Forge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 196,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 196,
+      "lon": -76.5,
+      "lat": 37.8,
+      "width_deg": 12
+     }
+    ],
+    "empire": [
+     {
+      "at": 196,
+      "year": 1783,
+      "names": [
+       "United States of America"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Yorktown",
+      "lon": -76.51,
+      "lat": 37.24,
+      "from": 196,
+      "until": 200
+     },
+     {
+      "name": "New York",
+      "lon": -74.0,
+      "lat": 40.71,
+      "from": 196,
+      "until": 198
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 196,
+      "points": [
+       [
+        -74.2,
+        40.6
+       ],
+       [
+        -75.3,
+        39.7
+       ],
+       [
+        -76.4,
+        38.8
+       ],
+       [
+        -76.51,
+        37.24
+       ]
+      ],
+      "seconds": 3.0
+     }
+    ]
+   }
+  },
+  {
+   "start": 197,
+   "visual": {
+    "kind": "art",
+    "request": "lafayette",
+    "should_show": "lafayette",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Gilbert_du_Motier_Marquis_de_Lafayette.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "The Marquis de Lafayette · Joseph-Désiré Court, 1834",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Gilbert du Motier Marquis de Lafayette.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Joseph-D%C3%A9sir%C3%A9_Court\" class=\"extiw\" title=\"w:en:Joseph-Désiré Court\"><span title=\"painter (1797-1865)\">Joseph-Désiré Court</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gilbert_du_Motier_Marquis_de_Lafayette.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Gilbert_du_Motier_Marquis_de_Lafayette.jpg/960px-Gilbert_du_Motier_Marquis_de_Lafayette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 198,
+   "visual": {
+    "kind": "art",
+    "request": "yorktown2",
+    "should_show": "yorktown2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "yorktown_3.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Surrender of Lord Cornwallis at Yorktown · 19th-century print",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Surrender of Lord Cornwallis at Yorktown Va. Oct. 19th. 1781 LCCN2002695775",
+     "artist": "Popular Graphic Arts",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Surrender_of_Lord_Cornwallis_at_Yorktown_Va._Oct._19th._1781_LCCN2002695775.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Surrender_of_Lord_Cornwallis_at_Yorktown_Va._Oct._19th._1781_LCCN2002695775.jpg/960px-Surrender_of_Lord_Cornwallis_at_Yorktown_Va._Oct._19th._1781_LCCN2002695775.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 199,
+   "visual": {
+    "kind": "art",
+    "request": "yorktown eng",
+    "should_show": "yorktown eng",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "yorktown_2.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "The surrender at Yorktown · 19th-century engraving after Trumbull",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Surrender of lord cornwallis at yorktown by john trumbull",
+     "artist": "Engraved by Franz Venino after a painting by John Trumbull.",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Surrender_of_lord_cornwallis_at_yorktown_by_john_trumbull.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Surrender_of_lord_cornwallis_at_yorktown_by_john_trumbull.jpg/960px-Surrender_of_lord_cornwallis_at_yorktown_by_john_trumbull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 200,
+   "visual": {
+    "kind": "art",
+    "request": "yorktown",
+    "should_show": "yorktown",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "yorktown_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Surrender of Lord Cornwallis · John Trumbull, painted 1820",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Surrender of Lord Cornwallis",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Surrender_of_Lord_Cornwallis.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Surrender_of_Lord_Cornwallis.jpg/960px-Surrender_of_Lord_Cornwallis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 201,
+   "visual": {
+    "kind": "art",
+    "request": "yorktown",
+    "should_show": "yorktown",
+    "detail": "the surrender",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "yorktown_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Surrender of Lord Cornwallis · John Trumbull, painted 1820",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Surrender of Lord Cornwallis",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Surrender_of_Lord_Cornwallis.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Surrender_of_Lord_Cornwallis.jpg/960px-Surrender_of_Lord_Cornwallis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 202,
+   "visual": {
+    "kind": "art",
+    "request": "treaty1783",
+    "should_show": "treaty1783",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Treaty_of_Paris_by_Benjamin_West_1783.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The American delegation at the Treaty of Paris · Benjamin West, unfinished",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Treaty of Paris by Benjamin West 1783.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Benjamin_West\" class=\"extiw\" title=\"w:en:Benjamin West\"><span title=\"18th- and 19th-century English painter (1738–1820)\">Benjamin West</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Treaty_of_Paris_by_Benjamin_West_1783.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Treaty_of_Paris_by_Benjamin_West_1783.jpg/960px-Treaty_of_Paris_by_Benjamin_West_1783.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 203,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 203,
+      "lon": -85,
+      "lat": 38,
+      "width_deg": 38
+     }
+    ],
+    "empire": [
+     {
+      "at": 203,
+      "year": 1783,
+      "names": [
+       "United States of America"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 203,
+      "year": 1783,
+      "names": [
+       "Quebec",
+       "Florida (Spain)",
+       "Luisiana"
+      ]
+     }
+    ],
+    "places": [],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 204,
+   "visual": {
+    "kind": "art",
+    "request": "washington",
+    "should_show": "washington",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 9
+   },
+   "chosen": {
+    "file": "Gilbert_Stuart_George_Washington_Lansdowne_portrai.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "George Washington · Gilbert Stuart, 1796",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Gilbert Stuart, George Washington (Lansdowne portrait, 1796).jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Gilbert_Stuart\" class=\"extiw\" title=\"w:en:Gilbert Stuart\"><span title=\"American painter (1755–1828)\">Gilbert Stuart</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart,_George_Washington_(Lansdowne_portrait,_1796).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Gilbert_Stuart%2C_George_Washington_%28Lansdowne_portrait%2C_1796%29.jpg/960px-Gilbert_Stuart%2C_George_Washington_%28Lansdowne_portrait%2C_1796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 205,
+   "visual": {
+    "kind": "art",
+    "request": "franklin",
+    "should_show": "franklin",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 145
+   },
+   "chosen": {
+    "file": "franklin_0.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Benjamin Franklin, America's envoy to France · Joseph Duplessis, 1778",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project",
+     "artist": "Joseph-Siffred Duplessis",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg/960px-Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 206,
+   "visual": {
+    "kind": "art",
+    "request": "valleyforge",
+    "should_show": "valleyforge",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 146
+   },
+   "chosen": {
+    "file": "valleyforge2_3.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Washington and Lafayette at Valley Forge · John Ward Dunsmore, 1907",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Washington and Lafayette at Valley Forge",
+     "artist": "John Ward Dunsmore",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Washington_and_Lafayette_at_Valley_Forge.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Washington_and_Lafayette_at_Valley_Forge.jpg/960px-Washington_and_Lafayette_at_Valley_Forge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 207,
+   "visual": {
+    "kind": "art",
+    "request": "declaration",
+    "should_show": "declaration",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 12
+   },
+   "chosen": {
+    "file": "Declaration_of_Independence_1819_by_John_Trumbull.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Declaration of Independence · John Trumbull, 1819",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Declaration of Independence (1819), by John Trumbull.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:John_Trumbull\" class=\"extiw\" title=\"w:en:John Trumbull\"><span title=\"American artist (1756–1843)\">John Trumbull</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg/960px-Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  }
+ ],
+ "overlays": [
+  {
+   "type": "year_title",
+   "start": 0,
+   "end": 0,
+   "text1": "Yorktown, Virginia",
+   "text2": "",
+   "text3": "",
+   "year": 1781,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 4,
+   "end": 5,
+   "text1": "Six years earlier · no army",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 6,
+   "end": 7,
+   "text1": "\"The World Turned Upside Down\" · legend",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "title_card",
+   "start": 11,
+   "end": 12,
+   "text1": "The entire history of",
+   "text2": "The USA",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 13,
+   "end": 13,
+   "text1": "Part one",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 17,
+   "end": 17,
+   "text1": "The Ice Age",
+   "text2": "",
+   "text3": "",
+   "year": -13000,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 21,
+   "end": 21,
+   "text1": "Historians disagree",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 29,
+   "end": 29,
+   "text1": "Cahokia",
+   "text2": "",
+   "text3": "",
+   "year": 1100,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 38,
+   "end": 38,
+   "text1": "The Norse in America",
+   "text2": "",
+   "text3": "",
+   "year": 1000,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 41,
+   "end": 41,
+   "text1": "Columbus",
+   "text2": "",
+   "text3": "",
+   "year": 1492,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 49,
+   "end": 49,
+   "text1": "Saint Augustine",
+   "text2": "",
+   "text3": "",
+   "year": 1565,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 51,
+   "end": 52,
+   "text1": "Smallpox · measles · influenza",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 57,
+   "end": 57,
+   "text1": "Roanoke Island",
+   "text2": "",
+   "text3": "",
+   "year": 1587,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 63,
+   "end": 63,
+   "text1": "CROATOAN",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 67,
+   "end": 67,
+   "text1": "Jamestown",
+   "text2": "",
+   "text3": "",
+   "year": 1607,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 75,
+   "end": 76,
+   "text1": "Wahunsenacah",
+   "text2": "Powhatan",
+   "text3": "Paramount chief",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 77,
+   "end": 77,
+   "text1": "John",
+   "text2": "Smith",
+   "text3": "Colonist and captain",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 78,
+   "end": 78,
+   "text1": "The legend · historians doubt it",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 79,
+   "end": 79,
+   "text1": "Pocahontas",
+   "text2": "",
+   "text3": "c. 1596 – 1617",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 86,
+   "end": 86,
+   "text1": "Virginia",
+   "text2": "",
+   "text3": "",
+   "year": 1619,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 88,
+   "end": 88,
+   "text1": "\"Twenty and odd\" Africans",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 91,
+   "end": 91,
+   "text1": "Cape Cod",
+   "text2": "",
+   "text3": "",
+   "year": 1620,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 98,
+   "end": 98,
+   "text1": "Tisquantum",
+   "text2": "",
+   "text3": "Squanto · Wampanoag",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 99,
+   "end": 99,
+   "text1": "Plymouth",
+   "text2": "",
+   "text3": "",
+   "year": 1621,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 102,
+   "end": 102,
+   "text1": "John",
+   "text2": "Winthrop",
+   "text3": "Governor of Massachusetts Bay",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 103,
+   "end": 103,
+   "text1": "\"A city upon a hill\"",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 107,
+   "end": 107,
+   "text1": "New Amsterdam → New York",
+   "text2": "",
+   "text3": "",
+   "year": 1664,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 112,
+   "end": 112,
+   "text1": "Metacom",
+   "text2": "",
+   "text3": "\"King Philip\" · Wampanoag",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 116,
+   "end": 116,
+   "text1": "Salem, Massachusetts",
+   "text2": "",
+   "text3": "",
+   "year": 1692,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 118,
+   "end": 119,
+   "text1": "19 hanged · 1 pressed to death",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 124,
+   "end": 124,
+   "text1": "The Ohio Valley",
+   "text2": "",
+   "text3": "",
+   "year": 1754,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 126,
+   "end": 126,
+   "text1": "George",
+   "text2": "Washington",
+   "text3": "Age 22 · Virginia militia",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 129,
+   "end": 129,
+   "text1": "\"Set the world on fire\" · Horace Walpole",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 133,
+   "end": 133,
+   "text1": "Quebec",
+   "text2": "",
+   "text3": "",
+   "year": 1759,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 135,
+   "end": 135,
+   "text1": "Treaty of Paris",
+   "text2": "",
+   "text3": "",
+   "year": 1763,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 139,
+   "end": 139,
+   "text1": "King",
+   "text2": "George III",
+   "text3": "King of Great Britain",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 142,
+   "end": 142,
+   "text1": "The Stamp Act",
+   "text2": "",
+   "text3": "",
+   "year": 1765,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 147,
+   "end": 147,
+   "text1": "No taxation without representation",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 152,
+   "end": 152,
+   "text1": "Boston",
+   "text2": "",
+   "text3": "",
+   "year": 1770,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 156,
+   "end": 156,
+   "text1": "Crispus",
+   "text2": "Attucks",
+   "text3": "Killed 5 March 1770",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 159,
+   "end": 159,
+   "text1": "Boston harbour",
+   "text2": "",
+   "text3": "",
+   "year": 1773,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 160,
+   "end": 160,
+   "text1": "342 chests of tea",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 164,
+   "end": 164,
+   "text1": "April 18th",
+   "text2": "",
+   "text3": "",
+   "year": 1775,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 173,
+   "end": 173,
+   "text1": "Commander in chief",
+   "text2": "",
+   "text3": "",
+   "year": 1775,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 176,
+   "end": 176,
+   "text1": "Thomas",
+   "text2": "Paine",
+   "text3": "Common Sense, 1776",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 177,
+   "end": 177,
+   "text1": "Philadelphia",
+   "text2": "",
+   "text3": "",
+   "year": 1776,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 178,
+   "end": 178,
+   "text1": "Thomas",
+   "text2": "Jefferson",
+   "text3": "Age 33",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 187,
+   "end": 187,
+   "text1": "Christmas night",
+   "text2": "",
+   "text3": "",
+   "year": 1776,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 190,
+   "end": 190,
+   "text1": "Saratoga",
+   "text2": "",
+   "text3": "",
+   "year": 1777,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 193,
+   "end": 193,
+   "text1": "About 2,000 dead · mostly disease",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 196,
+   "end": 196,
+   "text1": "Yorktown",
+   "text2": "",
+   "text3": "",
+   "year": 1781,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 202,
+   "end": 202,
+   "text1": "Treaty of Paris",
+   "text2": "",
+   "text3": "",
+   "year": 1783,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 204,
+   "end": 204,
+   "text1": "Winning a war ≠ building a country",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "title_card",
+   "start": 207,
+   "end": 207,
+   "text1": "To be continued",
+   "text2": "Part Two",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  }
+ ],
+ "music": {
+  "calm": [
+   [
+    16,
+    37
+   ],
+   [
+    67,
+    74
+   ],
+   [
+    91,
+    104
+   ],
+   [
+    172,
+    179
+   ],
+   [
+    204,
+    207
+   ]
+  ],
+  "pulse": [
+   [
+    0,
+    15
+   ],
+   [
+    51,
+    66
+   ],
+   [
+    80,
+    82
+   ],
+   [
+    111,
+    119
+   ],
+   [
+    124,
+    136
+   ],
+   [
+    152,
+    171
+   ],
+   [
+    183,
+    201
+   ]
+  ],
+  "hits": [
+   0,
+   10,
+   15,
+   41,
+   60,
+   63,
+   82,
+   88,
+   115,
+   118,
+   126,
+   134,
+   154,
+   160,
+   167,
+   177,
+   189,
+   200,
+   203
+  ],
+  "drops": [
+   [
+    62,
+    63
+   ],
+   [
+    114,
+    115
+   ],
+   [
+    166,
+    167
+   ],
+   [
+    200,
+    201
+   ]
+  ]
+ }
+}

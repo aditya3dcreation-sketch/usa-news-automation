@@ -1,0 +1,355 @@
+March 23rd, 2023. Podgorica, Montenegro.
+
+A small airport in a small country. Two Korean men walk up to passport control. They are booked on a private flight to Dubai.
+
+They hand over passports from Costa Rica.
+
+The passports are fake.
+
+One of the two men is thirty-one years old. Less than a year earlier, he had been one of the most famous people in crypto. His followers called themselves Lunatics. Investors called him a genius. And he called his critics poor.
+
+His name is Do Kwon.
+
+Ten months before that morning in Montenegro, the coins he created lost around forty billion dollars of value in a single week. Not over years. In days.
+
+A judge would later call it a fraud on an epic, generational scale.
+
+How does a young engineer build one of the biggest projects in crypto, convince hundreds of thousands of people that their money is safe, and then watch it all turn to dust?
+
+And what happens to the man at the centre of it, when the whole world comes looking for him?
+
+This is the story of Do Kwon, and the forty billion dollar collapse.
+
+[CHAPTER: PART ONE | THE PROMISE]
+
+Do Kwon was born in Seoul, South Korea, in 1991.
+
+He was clever, and he knew it. He went to an elite foreign language high school in Seoul, and then to Stanford University in California, where he studied computer science.
+
+After Stanford, he worked as a software engineer, and then went back to Korea to start his own company. Something about wireless networks.
+
+It was fine. It was not big.
+
+But in the late 2010s, there was one place where young, confident engineers could become very rich, very fast.
+
+Crypto.
+
+In 2018, Kwon co-founded a company called Terraform Labs, together with a well-known Korean entrepreneur, Daniel Shin.
+
+Their idea was simple to say and hard to do.
+
+Bitcoin was exciting. But nobody wants to buy a coffee with money that might be worth thirty percent less by next week.
+
+What crypto needed, they argued, was a stable coin. A digital dollar. A coin that would always be worth exactly one dollar, but would live on a blockchain, free from banks.
+
+Stablecoins already existed. But most of them worked in a boring way. For every digital dollar, a company kept a real dollar, or something like it, in a bank account.
+
+Kwon had a different idea.
+
+[CHAPTER: PART TWO | THE MACHINE]
+
+Kwon's system had two coins.
+
+The first was a stablecoin. It would later be called TerraUSD, or UST. It was supposed to be worth one dollar. Always.
+
+The second coin was called Luna. Luna's price could go up and down like any other crypto.
+
+And the two were tied together by a rule.
+
+At any moment, you could swap one UST for one dollar's worth of Luna. And you could swap one dollar's worth of Luna for one UST.
+
+Here is why that mattered.
+
+If UST dropped to ninety-nine cents, traders could buy it cheap, swap it for a full dollar of Luna, and keep the difference. That buying would push UST back up to a dollar.
+
+If UST went above a dollar, traders could do the opposite.
+
+No bank account. No real dollars in a vault. Just code, and people chasing small profits, keeping the price in place.
+
+Kwon called it an algorithmic stablecoin.
+
+His critics had another way to describe it.
+
+The only thing holding UST up was Luna. And the only thing giving Luna its value was that people wanted UST.
+
+As long as people believed, the machine worked.
+
+If they stopped believing, at the same time, there was nothing underneath.
+
+[CHAPTER: PART THREE | TWENTY PERCENT]
+
+For a while, the machine worked beautifully.
+
+In 2021, Terraform launched a platform called Anchor.
+
+Anchor made an offer that sounded almost too good to be true.
+
+Deposit your UST, your digital dollars, and earn close to twenty percent interest a year.
+
+At the time, a normal bank savings account paid well under one percent.
+
+Twenty percent. On a coin that was supposed to be as safe as a dollar.
+
+Money poured in.
+
+People moved their savings into UST. Some moved their whole savings. In Korea, in America, all over the world.
+
+And as people bought UST, the system created it by burning Luna. Less Luna in the world. Higher Luna price.
+
+In early April 2022, Luna hit its highest price ever. Almost one hundred and twenty dollars.
+
+Together, Luna and UST were worth around sixty billion dollars.
+
+Do Kwon was the king of crypto.
+
+He was everywhere. On podcasts, on conference stages, and above all, on Twitter.
+
+His fans called themselves Lunatics. And he loved to fight.
+
+When a British economist, Frances Coppola, criticised the way his stablecoin worked, Kwon answered with one line.
+
+"I don't debate the poor on Twitter, and sorry I don't have any change on me for her at the moment."
+
+He told doubters they would stay poor. He made public bets that Luna would keep rising.
+
+To protect the peg, Kwon also set up a foundation, the Luna Foundation Guard. In early 2022 it began buying bitcoin. Billions of dollars of it. A war chest, in case UST ever wobbled.
+
+If you're enjoying this story, a like really helps the video reach more people.
+
+Now, there was something the Lunatics did not know.
+
+[CHAPTER: PART FOUR | THE SECRET]
+
+The machine had already broken once.
+
+In May 2021, a year before the famous collapse, UST slipped well below one dollar.
+
+It was a scary moment. And then, after a few days, the price came back.
+
+Kwon and Terraform told the world that this was proof. The algorithm worked. The system had healed itself.
+
+That was not true.
+
+Years later, in American courts, a very different story came out.
+
+According to prosecutors, while UST was falling, Kwon had arranged for a large trading firm to secretly buy millions of dollars of UST and push the price back up.
+
+It was not the code that saved the peg.
+
+It was a deal, kept hidden from the people who were putting their savings into the system.
+
+And they kept pouring in, because they believed what they had been told.
+
+The machine could not fail.
+
+[CHAPTER: PART FIVE | THE RUN]
+
+Saturday, May 7th, 2022.
+
+Large amounts of UST start leaving the market. Hundreds of millions of dollars, sold or moved out in a short space of time.
+
+On Sunday, UST slips. Ninety-nine cents. Ninety-eight.
+
+It does not sound like much.
+
+But in a system built entirely on belief, every cent is a warning.
+
+People start to pull their money out of Anchor. They sell their UST. And as they sell, the machine does exactly what it was designed to do.
+
+It swaps their UST for Luna.
+
+More and more Luna.
+
+On Monday, May 9th, UST falls far below a dollar. The Luna Foundation Guard starts spending its bitcoin reserve to defend the price.
+
+It is not enough.
+
+Every UST that is sold creates more Luna. More Luna makes Luna cheaper. Cheaper Luna makes people more afraid. More afraid people sell more UST.
+
+Economists call this a death spiral.
+
+It is a bank run. But a bank run that happens in hours, not weeks. And with no central bank to step in.
+
+As the price falls, Kwon tweets: "Deploying more capital - steady lads."
+
+On May 11th, the Luna Foundation Guard's defence almost holds, and then gives way.
+
+By May 12th, panic is everywhere.
+
+A week earlier, there were around three hundred and fifty million Luna coins. By the end, there are more than six trillion.
+
+Luna, the coin that had been worth almost one hundred and twenty dollars, is now worth a tiny fraction of a cent.
+
+UST, the coin that was supposed to be worth one dollar forever, is worth a few cents.
+
+The Terra blockchain is stopped. Exchanges remove Luna. It is over.
+
+Around forty billion dollars of value is gone. In about a week.
+
+[CHAPTER: PART SIX | THE DAMAGE]
+
+The numbers are enormous. But behind them were people.
+
+Hundreds of thousands of them. Possibly far more. At sentencing, the judge would estimate there may have been a million victims.
+
+People who had been told this was the safest place to keep their savings.
+
+One victim later stood up in a courtroom in New York and described watching eighty-one thousand dollars turn into thirteen dollars, in the palm of his hand.
+
+The damage did not stop with Terra.
+
+Crypto lenders and funds had made huge bets on Luna and UST. Over the following months, one after another, they collapsed.
+
+Crypto lenders froze customer withdrawals. Then a major crypto hedge fund, Three Arrows Capital, went under. Then lenders that had lent to it.
+
+By November 2022, the crisis had reached one of the biggest crypto exchanges in the world, FTX.
+
+The crypto market lost hundreds of billions of dollars in 2022.
+
+Terra was not the only cause. But it was the first domino.
+
+In Korea, Terra had been a national story. Anger was huge. A man was reported to have broken into the building where Kwon's family lived. Kwon's wife asked the police for protection.
+
+And Do Kwon?
+
+He was no longer in Korea.
+
+[CHAPTER: PART SEVEN | NOT ON THE RUN]
+
+A few weeks after the crash, Kwon was already working on a plan.
+
+A new blockchain. A new Luna. Terra 2.0.
+
+Holders of the old coins would get some of the new ones. The old chain would live on as Terra Classic.
+
+Many people were furious. Others, astonishingly, bought in again.
+
+Kwon was living in Singapore.
+
+In Korea, prosecutors were investigating. Investors were suing. And in September 2022, a court in Seoul issued a warrant for his arrest.
+
+Korean prosecutors said he was obviously on the run.
+
+Kwon replied on Twitter that he was not on the run. That he was making no effort to hide.
+
+But he did not say where he was.
+
+Days later, Interpol issued a red notice. A request to police all over the world to find and arrest him.
+
+Korea cancelled his passport.
+
+Singapore said he was no longer in the country.
+
+For months, nobody officially knew where Do Kwon was.
+
+Then, in early 2023, American regulators sued him for fraud.
+
+And on March 23rd, at the airport in Podgorica, a passport check failed.
+
+[CHAPTER: PART EIGHT | MONTENEGRO]
+
+Montenegro is a country of around six hundred thousand people, on the Adriatic coast of Europe.
+
+It is not where you would expect one of the world's most wanted men to show up.
+
+Police said Kwon and his companion had tried to board a flight to Dubai with forged Costa Rican passports. They also found fake Belgian passports.
+
+The man who had once been the king of crypto was now a prisoner in the Balkans.
+
+A Montenegrin court sentenced him to four months in prison for using a forged document.
+
+But that was only the beginning.
+
+Two countries wanted him. South Korea, his home. And the United States, where prosecutors had charged him with fraud.
+
+And where he went mattered. In the United States, fraud on this scale can mean decades in prison.
+
+So began a legal battle that went on for almost two years.
+
+Courts in Montenegro said yes to one country, then the decision was overturned, then the case went back again. Korea. America. Korea. America.
+
+Kwon stayed in a Montenegrin prison the whole time.
+
+Finally, at the end of 2024, Montenegro made its decision.
+
+On December 31st, 2024, at Podgorica airport, Do Kwon was handed over to American agents.
+
+The next time he arrived somewhere, it was New York.
+
+[CHAPTER: PART NINE | THE PLEA]
+
+In January 2025, Kwon stood in a courtroom in Manhattan and pleaded not guilty.
+
+There was already a lot of evidence against him.
+
+The year before, the US Securities and Exchange Commission had taken Terraform and Kwon to a civil trial in New York. A jury had found them liable for fraud. Terraform, already bankrupt, agreed to pay around four and a half billion dollars.
+
+The secret of May 2021 was now in court records for everyone to read.
+
+On August 12th, 2025, Do Kwon changed his plea.
+
+He admitted to conspiracy and to wire fraud.
+
+In court, he said that he had made false and misleading statements about why UST had regained its peg in 2021. He admitted he had not told people that a trading firm had stepped in.
+
+He said he was sorry.
+
+Under his deal, prosecutors agreed to ask for no more than twelve years.
+
+His lawyers asked for five.
+
+[CHAPTER: PART TEN | THE SENTENCE]
+
+December 11th, 2025. New York.
+
+Judge Paul Engelmayer had read letters from victims all over the world.
+
+He called what Kwon had done a fraud on an epic, generational scale.
+
+He told Kwon that his crime had caused real people to lose forty billion dollars. Real money. Not a paper loss.
+
+He said that he believed Kwon had been bitten by the crypto bug, and that he did not think that had changed.
+
+He called the defence's request for five years utterly unthinkable.
+
+And he said that even the twelve years the prosecutors were asking for was too lenient.
+
+His sentence was fifteen years in prison.
+
+Kwon also had to give up millions of dollars and property.
+
+And his story may not be over. Under the deal, after serving half of his American sentence, he can ask to be transferred to South Korea.
+
+Where prosecutors are still waiting for him, with their own charges.
+
+[CHAPTER: PART ELEVEN | WHAT REMAINS]
+
+So what was Terra?
+
+Was it a fraud from the very first day? Or a real idea that got out of control, and was then covered up when it started to fail?
+
+The courts did not have to answer that question completely. Kwon pleaded guilty to specific lies, at specific times.
+
+But the lesson is not only about one man.
+
+Terra promised something that sounds impossible. Money that is as safe as a dollar, that pays twenty percent a year, with nothing solid underneath.
+
+Hundreds of thousands of people believed it. Some of them were experts. Some of them were giant funds.
+
+Because the price kept going up. And because the man in charge was so certain.
+
+Since the collapse, governments around the world have written new rules for stablecoins. Most of them now say that a digital dollar must be backed by something real.
+
+In a way, that is Terra's legacy.
+
+A rule written because of it.
+
+Do Kwon wanted to build money that could never break.
+
+He built a machine that ran on belief.
+
+And when the belief ran out, so did forty billion dollars.
+
+In the end, the man who would not debate the poor made a great many people poorer.
+
+And the coin called Luna, named after the moon, came crashing back to earth.

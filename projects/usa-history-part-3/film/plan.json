@@ -1,0 +1,5761 @@
+{
+ "atlas": {
+  "lon0": -132,
+  "lat0": 14,
+  "lon1": -60,
+  "lat1": 54
+ },
+ "chapter_map_center": {
+  "lon": -84,
+  "lat": 36
+ },
+ "chapter_dates": [
+  {
+   "title": "THE PICNIC WAR",
+   "dates": "1861"
+  },
+  {
+   "title": "THE BLOODIEST DAY",
+   "dates": "1861 – 1862"
+  },
+  {
+   "title": "FOREVER FREE",
+   "dates": "1862 – 1863"
+  },
+  {
+   "title": "THREE DAYS IN JULY",
+   "dates": "1863"
+  },
+  {
+   "title": "TOTAL WAR",
+   "dates": "1864"
+  },
+  {
+   "title": "FIVE DAYS IN APRIL",
+   "dates": "1865"
+  },
+  {
+   "title": "THE SECOND FOUNDING",
+   "dates": "1865 – 1870"
+  },
+  {
+   "title": "THE UNFINISHED WAR",
+   "dates": "1866 – 1877"
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 0,
+      "lon": -92,
+      "lat": 37.5,
+      "width_deg": 44
+     },
+     {
+      "at": 1,
+      "lon": -79,
+      "lat": 38.2,
+      "width_deg": 14
+     }
+    ],
+    "empire": [
+     {
+      "at": 0,
+      "year": 1861,
+      "names": [
+       "@UNION1861B"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 0,
+      "year": 1861,
+      "names": [
+       "@CSA11"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Manassas",
+      "lon": -77.47,
+      "lat": 38.75,
+      "from": 1,
+      "until": 3
+     },
+     {
+      "name": "Washington",
+      "lon": -77.04,
+      "lat": 38.9,
+      "from": 1,
+      "until": 3
+     }
+    ],
+    "labels": [
+     {
+      "name": "THE UNION",
+      "lon": -92,
+      "lat": 42.5,
+      "from": 0,
+      "until": 0
+     },
+     {
+      "name": "THE CONFEDERACY",
+      "lon": -88,
+      "lat": 32.0,
+      "from": 0,
+      "until": 0
+     }
+    ],
+    "routes": []
+   }
+  },
+  {
+   "start": 2,
+   "visual": {
+    "kind": "art",
+    "request": "sumter fire",
+    "should_show": "sumter fire",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "sumter_fire.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "The bombardment of Fort Sumter · Currier & Ives, 1861",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Bombardment of Fort Sumter, Charleston Harbor: 12th & 13th of April, 1861",
+     "artist": "currier & ives",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/item/90711987/",
+     "image_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/19500/19520v.jpg"
+    }
+   }
+  },
+  {
+   "start": 3,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 3,
+      "lon": -77.9,
+      "lat": 38.0,
+      "width_deg": 8
+     }
+    ],
+    "empire": [
+     {
+      "at": 3,
+      "year": 1861,
+      "names": [
+       "@UNION1861B"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 3,
+      "year": 1861,
+      "names": [
+       "@CSA11"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Manassas",
+      "lon": -77.47,
+      "lat": 38.75,
+      "from": 3,
+      "until": 4
+     },
+     {
+      "name": "Appomattox Court House",
+      "lon": -78.8,
+      "lat": 37.38,
+      "from": 3,
+      "until": 4
+     },
+     {
+      "name": "Richmond",
+      "lon": -77.44,
+      "lat": 37.54,
+      "from": 3,
+      "until": 4
+     },
+     {
+      "name": "Washington",
+      "lon": -77.04,
+      "lat": 38.9,
+      "from": 3,
+      "until": 4
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 3,
+      "points": [
+       [
+        -77.47,
+        38.75
+       ],
+       [
+        -78.1,
+        38.1
+       ],
+       [
+        -78.8,
+        37.38
+       ]
+      ],
+      "seconds": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "start": 5,
+   "visual": {
+    "kind": "art",
+    "request": "appomattox lee",
+    "should_show": "appomattox lee",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "appomattox_lee.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Robert E. Lee in Richmond, days after the surrender · Mathew Brady, April 1865",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Robert E. Lee in Richmond, days after the surrender",
+     "artist": "Mathew Brady, April 1865",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-04406/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:04400:04406v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 6,
+   "visual": {
+    "kind": "art",
+    "request": "chart_deaths",
+    "should_show": "chart_deaths",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_deaths.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "America's deadliest war",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "America's deadliest war",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 7,
+   "visual": {
+    "kind": "art",
+    "request": "gettysburg",
+    "should_show": "gettysburg",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "gettysburg.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Battle of Gettysburg · Thure de Thulstrup, 1887",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Thure de Thulstrup - L. Prang and Co. - Battle of Gettysburg - Restoration by Adam Cuerden.jpg",
+     "artist": "",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 8,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 9,
+   "visual": {
+    "kind": "art",
+    "request": "antietam dead",
+    "should_show": "antietam dead",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "antietam_dead.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Dead in the Sunken Road, Antietam · Alexander Gardner, September 1862",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Dead in the Sunken Road, Antietam",
+     "artist": "Alexander Gardner, September 1862",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01088/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01000:01088v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 10,
+   "visual": {
+    "kind": "art",
+    "request": "sumter",
+    "should_show": "sumter",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "g_sumter.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The bombardment of Fort Sumter, April 1861 · Currier & Ives",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Bombardment of Fort Sumter.jpg",
+     "artist": "<p>Currier &amp; Ives.\n</p>\n<ul><li>Uploaded by <a href=\"//commons.wikimedia.org/wiki/User:Christophe_cag%C3%A9\" title=\"User:Christophe cagé\">Christophe cagé</a> 12:52, 6 September 2006 (UTC)</li></ul>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bombardment_of_Fort_Sumter.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bombardment_of_Fort_Sumter.jpg/960px-Bombardment_of_Fort_Sumter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 11,
+   "visual": {
+    "kind": "art",
+    "request": "sumter fire",
+    "should_show": "sumter fire",
+    "detail": "the fort",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 1
+   },
+   "chosen": {
+    "file": "sumter_fire.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The bombardment of Fort Sumter · Currier & Ives, 1861",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Bombardment of Fort Sumter, Charleston Harbor: 12th & 13th of April, 1861",
+     "artist": "currier & ives",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/item/90711987/",
+     "image_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/19500/19520v.jpg"
+    }
+   }
+  },
+  {
+   "start": 12,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 13,
+   "visual": {
+    "kind": "art",
+    "request": "volunteers",
+    "should_show": "volunteers",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "volunteers.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Union soldiers, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Union soldiers, 1860s",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-03880/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:03800:03880v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 14,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 14,
+      "lon": -85,
+      "lat": 35.5,
+      "width_deg": 38
+     }
+    ],
+    "empire": [
+     {
+      "at": 14,
+      "year": 1861,
+      "names": [
+       "@UNION1861B"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 14,
+      "year": 1861,
+      "names": [
+       "@CSA1861"
+      ]
+     },
+     {
+      "at": 14.5,
+      "year": 1861,
+      "names": [
+       "@CSA11"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Richmond",
+      "lon": -77.44,
+      "lat": 37.54,
+      "from": 15,
+      "until": 15
+     },
+     {
+      "name": "Washington",
+      "lon": -77.04,
+      "lat": 38.9,
+      "from": 15,
+      "until": 15
+     }
+    ],
+    "labels": [
+     {
+      "name": "VIRGINIA",
+      "lon": -78.6,
+      "lat": 37.6,
+      "from": 14,
+      "until": 15
+     },
+     {
+      "name": "NORTH CAROLINA",
+      "lon": -78.2,
+      "lat": 35.3,
+      "from": 14,
+      "until": 15
+     },
+     {
+      "name": "TENNESSEE",
+      "lon": -88.3,
+      "lat": 35.4,
+      "from": 14,
+      "until": 15
+     },
+     {
+      "name": "ARKANSAS",
+      "lon": -92.4,
+      "lat": 34.9,
+      "from": 14,
+      "until": 15
+     }
+    ],
+    "routes": []
+   }
+  },
+  {
+   "start": 16,
+   "visual": {
+    "kind": "art",
+    "request": "davis",
+    "should_show": "davis",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "g_davis.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Jefferson Davis, president of the Confederacy",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Jefferson Davis.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Mathew_Brady\" class=\"extiw\" title=\"w:en:Mathew Brady\"><span title=\"American photographer (c. 1823 – 1896)\">Mathew Benjamin Brady</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Jefferson_Davis.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Jefferson_Davis.jpg/960px-Jefferson_Davis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 16.5,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 16.5,
+      "lon": -83,
+      "lat": 38.6,
+      "width_deg": 22
+     }
+    ],
+    "empire": [
+     {
+      "at": 16.5,
+      "year": 1861,
+      "names": [
+       "@UNION1861B"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 16.5,
+      "year": 1861,
+      "names": [
+       "@CSA11"
+      ]
+     }
+    ],
+    "places": [],
+    "labels": [
+     {
+      "name": "DELAWARE",
+      "lon": -74.6,
+      "lat": 38.4,
+      "from": 17,
+      "until": 18
+     },
+     {
+      "name": "MARYLAND",
+      "lon": -77.9,
+      "lat": 39.75,
+      "from": 17,
+      "until": 18
+     },
+     {
+      "name": "KENTUCKY",
+      "lon": -85.3,
+      "lat": 37.5,
+      "from": 17,
+      "until": 18
+     },
+     {
+      "name": "MISSOURI",
+      "lon": -92.5,
+      "lat": 38.4,
+      "from": 17,
+      "until": 18
+     }
+    ],
+    "routes": []
+   }
+  },
+  {
+   "start": 18,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "his face",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 19,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 19,
+      "lon": -77.3,
+      "lat": 38.8,
+      "width_deg": 5
+     }
+    ],
+    "empire": [
+     {
+      "at": 19,
+      "year": 1861,
+      "names": [
+       "@UNION1861B"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 19,
+      "year": 1861,
+      "names": [
+       "@CSA11"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Washington",
+      "lon": -77.04,
+      "lat": 38.9,
+      "from": 19,
+      "until": 23
+     },
+     {
+      "name": "Manassas",
+      "lon": -77.47,
+      "lat": 38.75,
+      "from": 19,
+      "until": 23
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 19,
+      "points": [
+       [
+        -77.04,
+        38.9
+       ],
+       [
+        -77.25,
+        38.82
+       ],
+       [
+        -77.47,
+        38.75
+       ]
+      ],
+      "seconds": 3.0
+     }
+    ]
+   }
+  },
+  {
+   "start": 20,
+   "visual": {
+    "kind": "art",
+    "request": "volunteers",
+    "should_show": "volunteers",
+    "detail": "the spectators",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 11
+   },
+   "chosen": {
+    "file": "volunteers.jpg",
+    "focus": [
+     0.3,
+     0.55
+    ],
+    "caption_line": "Union soldiers, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Union soldiers, 1860s",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-03880/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:03800:03880v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 21,
+   "visual": {
+    "kind": "art",
+    "request": "volunteers",
+    "should_show": "volunteers",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 11
+   },
+   "chosen": {
+    "file": "volunteers.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Union soldiers, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Union soldiers, 1860s",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-03880/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:03800:03880v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 22,
+   "visual": {
+    "kind": "art",
+    "request": "jackson",
+    "should_show": "jackson",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "jackson.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Thomas J. Jackson as a young officer, c. 1847",
+    "artist_and_date": "CC BY-SA 4.0",
+    "meta": {
+     "title": "File:Stonewall Jackson Mexican War.jpg",
+     "artist": "Pedro Cayetano J Vera",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Stonewall_Jackson_Mexican_War.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Stonewall_Jackson_Mexican_War.jpg/960px-Stonewall_Jackson_Mexican_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 23,
+   "visual": {
+    "kind": "art",
+    "request": "volunteers",
+    "should_show": "volunteers",
+    "detail": "the retreat",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 11
+   },
+   "chosen": {
+    "file": "volunteers.jpg",
+    "focus": [
+     0.7,
+     0.55
+    ],
+    "caption_line": "Union soldiers, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Union soldiers, 1860s",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-03880/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:03800:03880v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 24,
+   "visual": {
+    "kind": "art",
+    "request": "camp",
+    "should_show": "camp",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "camp.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Union army camp, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "A Union army camp, 1860s",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01410/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01400:01410v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 25,
+   "visual": {
+    "kind": "art",
+    "request": "jackson",
+    "should_show": "jackson",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 19
+   },
+   "chosen": {
+    "file": "jackson.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Thomas J. Jackson as a young officer, c. 1847",
+    "artist_and_date": "CC BY-SA 4.0",
+    "meta": {
+     "title": "File:Stonewall Jackson Mexican War.jpg",
+     "artist": "Pedro Cayetano J Vera",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Stonewall_Jackson_Mexican_War.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Stonewall_Jackson_Mexican_War.jpg/960px-Stonewall_Jackson_Mexican_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 26,
+   "visual": {
+    "kind": "art",
+    "request": "chart_sides",
+    "should_show": "chart_sides",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_sides.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "North against South, 1861",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "North against South, 1861",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 27,
+   "visual": {
+    "kind": "art",
+    "request": "lee",
+    "should_show": "lee",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "lee.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Robert E. Lee · Mathew Brady, April 1865",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Robert E. Lee",
+     "artist": "Mathew Brady, April 1865",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-04402/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:04400:04402v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 28,
+   "visual": {
+    "kind": "art",
+    "request": "monitor",
+    "should_show": "monitor",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "monitor.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Monitor and the Merrimack · Kurz & Allison, 1889",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Battle of Hampton Roads 3g01752u.jpg",
+     "artist": "Kurz and Allison",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Battle_of_Hampton_Roads_3g01752u.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Battle_of_Hampton_Roads_3g01752u.jpg/960px-Battle_of_Hampton_Roads_3g01752u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 29,
+   "visual": {
+    "kind": "art",
+    "request": "monitor",
+    "should_show": "monitor",
+    "detail": "the ironclads",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 25
+   },
+   "chosen": {
+    "file": "monitor.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "caption_line": "The Monitor and the Merrimack · Kurz & Allison, 1889",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Battle of Hampton Roads 3g01752u.jpg",
+     "artist": "Kurz and Allison",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Battle_of_Hampton_Roads_3g01752u.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Battle_of_Hampton_Roads_3g01752u.jpg/960px-Battle_of_Hampton_Roads_3g01752u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 30,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 30,
+      "lon": -87.5,
+      "lat": 35.5,
+      "width_deg": 10
+     }
+    ],
+    "empire": [
+     {
+      "at": 30,
+      "year": 1862,
+      "names": [
+       "@UNION1861B"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 30,
+      "year": 1862,
+      "names": [
+       "@CSA11"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Shiloh",
+      "lon": -88.33,
+      "lat": 35.15,
+      "from": 30,
+      "until": 31
+     },
+     {
+      "name": "Memphis",
+      "lon": -90.05,
+      "lat": 35.15,
+      "from": 30,
+      "until": 31
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 30.5,
+   "visual": {
+    "kind": "art",
+    "request": "antietam painting",
+    "should_show": "antietam painting",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "antietam_painting.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Dead awaiting burial, Antietam · Alexander Gardner, September 1862",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Dead awaiting burial, Antietam",
+     "artist": "Alexander Gardner, September 1862",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01094/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01000:01094v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 31,
+   "visual": {
+    "kind": "art",
+    "request": "camp",
+    "should_show": "camp",
+    "detail": "the fighting",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 21
+   },
+   "chosen": {
+    "file": "camp.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "caption_line": "A Union army camp, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "A Union army camp, 1860s",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01410/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01400:01410v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 32,
+   "visual": {
+    "kind": "art",
+    "request": "lee",
+    "should_show": "lee",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 24
+   },
+   "chosen": {
+    "file": "lee.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Robert E. Lee · Mathew Brady, April 1865",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Robert E. Lee",
+     "artist": "Mathew Brady, April 1865",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-04402/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:04400:04402v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 33,
+   "visual": {
+    "kind": "art",
+    "request": "lee",
+    "should_show": "lee",
+    "detail": "his face",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 24
+   },
+   "chosen": {
+    "file": "lee.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Robert E. Lee · Mathew Brady, April 1865",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Robert E. Lee",
+     "artist": "Mathew Brady, April 1865",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-04402/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:04400:04402v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 34,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 34,
+      "lon": -77.5,
+      "lat": 38.7,
+      "width_deg": 7.5
+     }
+    ],
+    "empire": [
+     {
+      "at": 34,
+      "year": 1862,
+      "names": [
+       "@UNION1861B"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 34,
+      "year": 1862,
+      "names": [
+       "@CSA11"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Sharpsburg (Antietam)",
+      "lon": -77.74,
+      "lat": 39.47,
+      "from": 35,
+      "until": 37
+     },
+     {
+      "name": "Washington",
+      "lon": -77.04,
+      "lat": 38.9,
+      "from": 34,
+      "until": 37
+     },
+     {
+      "name": "Richmond",
+      "lon": -77.44,
+      "lat": 37.54,
+      "from": 34,
+      "until": 35
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 35,
+      "points": [
+       [
+        -77.5,
+        38.3
+       ],
+       [
+        -77.56,
+        39.12
+       ],
+       [
+        -77.41,
+        39.41
+       ],
+       [
+        -77.74,
+        39.47
+       ]
+      ],
+      "seconds": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "start": 36,
+   "visual": {
+    "kind": "art",
+    "request": "antietam painting",
+    "should_show": "antietam painting",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 28
+   },
+   "chosen": {
+    "file": "antietam_painting.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Dead awaiting burial, Antietam · Alexander Gardner, September 1862",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Dead awaiting burial, Antietam",
+     "artist": "Alexander Gardner, September 1862",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01094/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01000:01094v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 37,
+   "visual": {
+    "kind": "art",
+    "request": "antietam painting",
+    "should_show": "antietam painting",
+    "detail": "the battle line",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 28
+   },
+   "chosen": {
+    "file": "antietam_painting.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "caption_line": "Dead awaiting burial, Antietam · Alexander Gardner, September 1862",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Dead awaiting burial, Antietam",
+     "artist": "Alexander Gardner, September 1862",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01094/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01000:01094v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 38,
+   "visual": {
+    "kind": "art",
+    "request": "antietam bridge",
+    "should_show": "antietam bridge",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "antietam_bridge.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Dead along the Hagerstown Pike, Antietam · Alexander Gardner, September 1862",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Dead along the Hagerstown Pike, Antietam",
+     "artist": "Alexander Gardner, September 1862",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01092/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01000:01092v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 39,
+   "visual": {
+    "kind": "art",
+    "request": "antietam dead",
+    "should_show": "antietam dead",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 7
+   },
+   "chosen": {
+    "file": "antietam_dead.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Dead in the Sunken Road, Antietam · Alexander Gardner, September 1862",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Dead in the Sunken Road, Antietam",
+     "artist": "Alexander Gardner, September 1862",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01088/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01000:01088v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 40,
+   "visual": {
+    "kind": "art",
+    "request": "antietam dead",
+    "should_show": "antietam dead",
+    "detail": "the dead",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 7
+   },
+   "chosen": {
+    "file": "antietam_dead.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "caption_line": "Dead in the Sunken Road, Antietam · Alexander Gardner, September 1862",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Dead in the Sunken Road, Antietam",
+     "artist": "Alexander Gardner, September 1862",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01088/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01000:01088v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 41,
+   "visual": {
+    "kind": "art",
+    "request": "brady",
+    "should_show": "brady",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "brady.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Dead near the Dunker Church, Antietam · Alexander Gardner, September 1862",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Dead near the Dunker Church, Antietam",
+     "artist": "Alexander Gardner, September 1862",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01099/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01000:01099v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 42,
+   "visual": {
+    "kind": "art",
+    "request": "lee",
+    "should_show": "lee",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 24
+   },
+   "chosen": {
+    "file": "lee.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Robert E. Lee · Mathew Brady, April 1865",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Robert E. Lee",
+     "artist": "Mathew Brady, April 1865",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-04402/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:04400:04402v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 43,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 44,
+   "visual": {
+    "kind": "art",
+    "request": "emancipation reading",
+    "should_show": "emancipation reading",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "emancipation_reading.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Lincoln at Antietam, October 1862 · Alexander Gardner",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Lincoln at Antietam, October 1862",
+     "artist": "Alexander Gardner",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-04326/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:04300:04326v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 45,
+   "visual": {
+    "kind": "art",
+    "request": "emancipation doc",
+    "should_show": "emancipation doc",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "emancipation_doc.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "The Emancipation Proclamation, 1 January 1863 · National Archives",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Emancipation proclamation document.jpg",
+     "artist": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Emancipation_proclamation_document.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Emancipation_proclamation_document.jpg/960px-Emancipation_proclamation_document.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 46,
+   "visual": {
+    "kind": "art",
+    "request": "emancipation reading",
+    "should_show": "emancipation reading",
+    "detail": "Lincoln",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 41
+   },
+   "chosen": {
+    "file": "emancipation_reading.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "caption_line": "Lincoln at Antietam, October 1862 · Alexander Gardner",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Lincoln at Antietam, October 1862",
+     "artist": "Alexander Gardner",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-04326/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:04300:04326v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 47,
+   "visual": {
+    "kind": "art",
+    "request": "emancipation doc",
+    "should_show": "emancipation doc",
+    "detail": "forever free",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 42
+   },
+   "chosen": {
+    "file": "emancipation_doc.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "caption_line": "The Emancipation Proclamation, 1 January 1863 · National Archives",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Emancipation proclamation document.jpg",
+     "artist": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Emancipation_proclamation_document.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Emancipation_proclamation_document.jpg/960px-Emancipation_proclamation_document.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 48,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 48,
+      "lon": -86,
+      "lat": 36.5,
+      "width_deg": 30
+     }
+    ],
+    "empire": [
+     {
+      "at": 48,
+      "year": 1863,
+      "names": [
+       "@UNION1861B"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 48,
+      "year": 1863,
+      "names": [
+       "@CSA11"
+      ]
+     }
+    ],
+    "places": [],
+    "labels": [
+     {
+      "name": "BORDER STATES: NOT FREED",
+      "lon": -86,
+      "lat": 37.4,
+      "from": 48,
+      "until": 48
+     },
+     {
+      "name": "FREED ON PAPER",
+      "lon": -86,
+      "lat": 32.2,
+      "from": 49,
+      "until": 50
+     }
+    ],
+    "routes": []
+   }
+  },
+  {
+   "start": 51,
+   "visual": {
+    "kind": "art",
+    "request": "contrabands",
+    "should_show": "contrabands",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "contrabands.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Freedom seekers behind Union lines, Virginia, 1862",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Freedom seekers behind Union lines, Virginia, 1862",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01005/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01000:01005v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 52,
+   "visual": {
+    "kind": "art",
+    "request": "usct",
+    "should_show": "usct",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "usct.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Flag of the 127th U.S. Colored Troops · David Bustill Bowser, 1864",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:127th US Colored Troops banner.jpg",
+     "artist": "David Bustill Bowser",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:127th_US_Colored_Troops_banner.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/127th_US_Colored_Troops_banner.jpg/960px-127th_US_Colored_Troops_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 53,
+   "visual": {
+    "kind": "art",
+    "request": "chart_usct",
+    "should_show": "chart_usct",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_usct.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Black soldiers in the Union army",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Black soldiers in the Union army",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 54,
+   "visual": {
+    "kind": "art",
+    "request": "fort wagner",
+    "should_show": "fort wagner",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "fort_wagner.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Storming Fort Wagner · Kurz & Allison, 1890",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Storming Fort Wagner LCCN2012647346.jpg",
+     "artist": "Kurz & Allison.",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Storming_Fort_Wagner_LCCN2012647346.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Storming_Fort_Wagner_LCCN2012647346.jpg/960px-Storming_Fort_Wagner_LCCN2012647346.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 55,
+   "visual": {
+    "kind": "art",
+    "request": "fort wagner",
+    "should_show": "fort wagner",
+    "detail": "the charge",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 49
+   },
+   "chosen": {
+    "file": "fort_wagner.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "caption_line": "Storming Fort Wagner · Kurz & Allison, 1890",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Storming Fort Wagner LCCN2012647346.jpg",
+     "artist": "Kurz & Allison.",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Storming_Fort_Wagner_LCCN2012647346.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Storming_Fort_Wagner_LCCN2012647346.jpg/960px-Storming_Fort_Wagner_LCCN2012647346.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 56,
+   "visual": {
+    "kind": "art",
+    "request": "carney",
+    "should_show": "carney",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "carney.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Sgt. William Harvey Carney · James E. Reed, c. 1900",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:William Harvey Carney by James E Reed.jpg",
+     "artist": "Creator:James E. Reed",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:William_Harvey_Carney_by_James_E_Reed.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/William_Harvey_Carney_by_James_E_Reed.jpg/960px-William_Harvey_Carney_by_James_E_Reed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 58,
+   "visual": {
+    "kind": "art",
+    "request": "usct",
+    "should_show": "usct",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 47
+   },
+   "chosen": {
+    "file": "usct.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Flag of the 127th U.S. Colored Troops · David Bustill Bowser, 1864",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:127th US Colored Troops banner.jpg",
+     "artist": "David Bustill Bowser",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:127th_US_Colored_Troops_banner.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/127th_US_Colored_Troops_banner.jpg/960px-127th_US_Colored_Troops_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 59,
+   "visual": {
+    "kind": "art",
+    "request": "chart_usct",
+    "should_show": "chart_usct",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_usct_2.png",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Black soldiers in the Union army",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Black soldiers in the Union army",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 60,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 60,
+      "lon": -77.6,
+      "lat": 39.1,
+      "width_deg": 9
+     }
+    ],
+    "empire": [
+     {
+      "at": 60,
+      "year": 1863,
+      "names": [
+       "@UNION1861B"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 60,
+      "year": 1863,
+      "names": [
+       "@CSA11"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Gettysburg",
+      "lon": -77.23,
+      "lat": 39.83,
+      "from": 61,
+      "until": 62
+     },
+     {
+      "name": "Washington",
+      "lon": -77.04,
+      "lat": 38.9,
+      "from": 60,
+      "until": 62
+     },
+     {
+      "name": "Fredericksburg",
+      "lon": -77.46,
+      "lat": 38.3,
+      "from": 60,
+      "until": 61
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 60,
+      "points": [
+       [
+        -77.46,
+        38.3
+       ],
+       [
+        -78.0,
+        38.47
+       ],
+       [
+        -78.2,
+        39.1
+       ],
+       [
+        -77.66,
+        39.94
+       ],
+       [
+        -77.23,
+        39.83
+       ]
+      ],
+      "seconds": 3.5
+     }
+    ]
+   }
+  },
+  {
+   "start": 62.5,
+   "visual": {
+    "kind": "art",
+    "request": "gettysburg",
+    "should_show": "gettysburg",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 5
+   },
+   "chosen": {
+    "file": "gettysburg.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Battle of Gettysburg · Thure de Thulstrup, 1887",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Thure de Thulstrup - L. Prang and Co. - Battle of Gettysburg - Restoration by Adam Cuerden.jpg",
+     "artist": "",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 63,
+   "visual": {
+    "kind": "art",
+    "request": "gettysburg",
+    "should_show": "gettysburg",
+    "detail": "the fighting",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 5
+   },
+   "chosen": {
+    "file": "gettysburg.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "caption_line": "The Battle of Gettysburg · Thure de Thulstrup, 1887",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Thure de Thulstrup - L. Prang and Co. - Battle of Gettysburg - Restoration by Adam Cuerden.jpg",
+     "artist": "",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 64,
+   "visual": {
+    "kind": "art",
+    "request": "gettysburg",
+    "should_show": "gettysburg",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 5
+   },
+   "chosen": {
+    "file": "gettysburg.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Battle of Gettysburg · Thure de Thulstrup, 1887",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Thure de Thulstrup - L. Prang and Co. - Battle of Gettysburg - Restoration by Adam Cuerden.jpg",
+     "artist": "",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 65,
+   "visual": {
+    "kind": "art",
+    "request": "gettysburg",
+    "should_show": "gettysburg",
+    "detail": "the charge",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 5
+   },
+   "chosen": {
+    "file": "gettysburg.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Battle of Gettysburg · Thure de Thulstrup, 1887",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Thure de Thulstrup - L. Prang and Co. - Battle of Gettysburg - Restoration by Adam Cuerden.jpg",
+     "artist": "",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 66,
+   "visual": {
+    "kind": "art",
+    "request": "antietam dead",
+    "should_show": "antietam dead",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 7
+   },
+   "chosen": {
+    "file": "antietam_dead.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Dead in the Sunken Road, Antietam · Alexander Gardner, September 1862",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Dead in the Sunken Road, Antietam",
+     "artist": "Alexander Gardner, September 1862",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01088/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01000:01088v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 67,
+   "visual": {
+    "kind": "art",
+    "request": "gettysburg",
+    "should_show": "gettysburg",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 5
+   },
+   "chosen": {
+    "file": "gettysburg.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Battle of Gettysburg · Thure de Thulstrup, 1887",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Thure de Thulstrup - L. Prang and Co. - Battle of Gettysburg - Restoration by Adam Cuerden.jpg",
+     "artist": "",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 69,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 69,
+      "lon": -84,
+      "lat": 36.5,
+      "width_deg": 22
+     }
+    ],
+    "empire": [
+     {
+      "at": 69,
+      "year": 1863,
+      "names": [
+       "@UNION1863"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 69,
+      "year": 1863,
+      "names": [
+       "@CSA_EAST",
+       "@CSA_WEST"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Gettysburg",
+      "lon": -77.23,
+      "lat": 39.83,
+      "from": 69,
+      "until": 71
+     },
+     {
+      "name": "Vicksburg",
+      "lon": -90.88,
+      "lat": 32.35,
+      "from": 70,
+      "until": 71
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 71,
+      "points": [
+       [
+        -91.2,
+        43.0
+       ],
+       [
+        -90.6,
+        41.5
+       ],
+       [
+        -91.4,
+        40.4
+       ],
+       [
+        -90.2,
+        38.6
+       ],
+       [
+        -89.15,
+        37.0
+       ],
+       [
+        -89.5,
+        36.5
+       ],
+       [
+        -90.05,
+        35.15
+       ],
+       [
+        -90.6,
+        34.6
+       ],
+       [
+        -91.15,
+        33.4
+       ],
+       [
+        -91.05,
+        32.3
+       ],
+       [
+        -91.4,
+        31.5
+       ],
+       [
+        -91.15,
+        30.45
+       ],
+       [
+        -90.07,
+        29.95
+       ]
+      ],
+      "seconds": 3.0
+     }
+    ]
+   }
+  },
+  {
+   "start": 70.5,
+   "visual": {
+    "kind": "art",
+    "request": "grant",
+    "should_show": "grant",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "grant.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Ulysses S. Grant · Brady studio, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Ulysses S. Grant",
+     "artist": "Brady studio, 1860s",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-06941/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:06900:06941v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 71,
+   "visual": {
+    "kind": "art",
+    "request": "grant",
+    "should_show": "grant",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 62
+   },
+   "chosen": {
+    "file": "grant.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Ulysses S. Grant · Brady studio, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Ulysses S. Grant",
+     "artist": "Brady studio, 1860s",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-06941/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:06900:06941v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 72,
+   "visual": {
+    "kind": "art",
+    "request": "gettysburg crowd",
+    "should_show": "gettysburg crowd",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "gettysburg_crowd.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The crowd at Gettysburg, 19 November 1863",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "[Lincoln's Gettysburg Address, Gettysburg]",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/item/2012648250/",
+     "image_url": "https://tile.loc.gov/storage-services/service/pnp/ds/03100/03106v.jpg"
+    }
+   }
+  },
+  {
+   "start": 73,
+   "visual": {
+    "kind": "art",
+    "request": "gettysburg crowd",
+    "should_show": "gettysburg crowd",
+    "detail": "the crowd",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 64
+   },
+   "chosen": {
+    "file": "gettysburg_crowd.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The crowd at Gettysburg, 19 November 1863",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "[Lincoln's Gettysburg Address, Gettysburg]",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/item/2012648250/",
+     "image_url": "https://tile.loc.gov/storage-services/service/pnp/ds/03100/03106v.jpg"
+    }
+   }
+  },
+  {
+   "start": 74,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 75,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "the text",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 76,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "his face",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 77,
+   "visual": {
+    "kind": "art",
+    "request": "grant",
+    "should_show": "grant",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 62
+   },
+   "chosen": {
+    "file": "grant.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Ulysses S. Grant · Brady studio, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Ulysses S. Grant",
+     "artist": "Brady studio, 1860s",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-06941/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:06900:06941v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 78,
+   "visual": {
+    "kind": "art",
+    "request": "grant",
+    "should_show": "grant",
+    "detail": "his face",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 62
+   },
+   "chosen": {
+    "file": "grant.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Ulysses S. Grant · Brady studio, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Ulysses S. Grant",
+     "artist": "Brady studio, 1860s",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-06941/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:06900:06941v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 79,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 79,
+      "lon": -77.4,
+      "lat": 37.8,
+      "width_deg": 6.5
+     }
+    ],
+    "empire": [
+     {
+      "at": 79,
+      "year": 1864,
+      "names": [
+       "@UNION1861B"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 79,
+      "year": 1864,
+      "names": [
+       "@CSA11"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "The Wilderness",
+      "lon": -77.75,
+      "lat": 38.31,
+      "from": 79,
+      "until": 82
+     },
+     {
+      "name": "Petersburg",
+      "lon": -77.4,
+      "lat": 37.23,
+      "from": 79,
+      "until": 83
+     },
+     {
+      "name": "Richmond",
+      "lon": -77.44,
+      "lat": 37.54,
+      "from": 79,
+      "until": 83
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 79,
+      "points": [
+       [
+        -77.75,
+        38.31
+       ],
+       [
+        -77.65,
+        38.2
+       ],
+       [
+        -77.28,
+        37.59
+       ],
+       [
+        -77.4,
+        37.23
+       ]
+      ],
+      "seconds": 3.5
+     }
+    ]
+   }
+  },
+  {
+   "start": 80,
+   "visual": {
+    "kind": "art",
+    "request": "camp",
+    "should_show": "camp",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 21
+   },
+   "chosen": {
+    "file": "camp.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Union army camp, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "A Union army camp, 1860s",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01410/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01400:01410v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 81,
+   "visual": {
+    "kind": "art",
+    "request": "grant",
+    "should_show": "grant",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 62
+   },
+   "chosen": {
+    "file": "grant.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Ulysses S. Grant · Brady studio, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Ulysses S. Grant",
+     "artist": "Brady studio, 1860s",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-06941/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:06900:06941v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 83,
+   "visual": {
+    "kind": "art",
+    "request": "petersburg",
+    "should_show": "petersburg",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "petersburg.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Defences at Petersburg, Virginia, 1865",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Defences at Petersburg, Virginia, 1865",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-02604/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:02600:02604v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 84,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 85,
+   "visual": {
+    "kind": "art",
+    "request": "mcclellan",
+    "should_show": "mcclellan",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "mcclellan.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Lincoln and General George McClellan at Antietam · Alexander Gardner, October 1862",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Lincoln and General George McClellan at Antietam",
+     "artist": "Alexander Gardner, October 1862",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-04351/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:04300:04351v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 86,
+   "visual": {
+    "kind": "art",
+    "request": "sherman",
+    "should_show": "sherman",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "sherman.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "William Tecumseh Sherman · Mathew Brady, 1865",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:William tecumseh sherman (cropped).jpg",
+     "artist": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:William_tecumseh_sherman_(cropped).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/William_tecumseh_sherman_%28cropped%29.jpg/960px-William_tecumseh_sherman_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 86.5,
+   "visual": {
+    "kind": "art",
+    "request": "march sea",
+    "should_show": "march sea",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "march_sea.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Sherman's March to the Sea · engraving after F.O.C. Darley, 1868",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Sherman's march to the sea LCCN2003679761.jpg",
+     "artist": "Popular Graphic Arts",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sherman%27s_march_to_the_sea_LCCN2003679761.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sherman%27s_march_to_the_sea_LCCN2003679761.jpg/960px-Sherman%27s_march_to_the_sea_LCCN2003679761.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 87,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 88,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 88,
+      "lon": -83,
+      "lat": 32.9,
+      "width_deg": 6
+     }
+    ],
+    "empire": [
+     {
+      "at": 88,
+      "year": 1864,
+      "names": [
+       "@UNION1861B"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 88,
+      "year": 1864,
+      "names": [
+       "@CSA11"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Atlanta",
+      "lon": -84.39,
+      "lat": 33.75,
+      "from": 88,
+      "until": 92
+     },
+     {
+      "name": "Savannah",
+      "lon": -81.1,
+      "lat": 32.08,
+      "from": 88,
+      "until": 92
+     }
+    ],
+    "labels": [
+     {
+      "name": "GEORGIA",
+      "lon": -83.6,
+      "lat": 32.3,
+      "from": 88,
+      "until": 89
+     }
+    ],
+    "routes": [
+     {
+      "at": 88,
+      "points": [
+       [
+        -84.39,
+        33.75
+       ],
+       [
+        -83.23,
+        33.08
+       ],
+       [
+        -81.95,
+        32.8
+       ],
+       [
+        -81.1,
+        32.08
+       ]
+      ],
+      "seconds": 4.0
+     }
+    ]
+   }
+  },
+  {
+   "start": 89,
+   "visual": {
+    "kind": "art",
+    "request": "march sea",
+    "should_show": "march sea",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 78
+   },
+   "chosen": {
+    "file": "march_sea.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Sherman's March to the Sea · engraving after F.O.C. Darley, 1868",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Sherman's march to the sea LCCN2003679761.jpg",
+     "artist": "Popular Graphic Arts",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sherman%27s_march_to_the_sea_LCCN2003679761.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sherman%27s_march_to_the_sea_LCCN2003679761.jpg/960px-Sherman%27s_march_to_the_sea_LCCN2003679761.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 90,
+   "visual": {
+    "kind": "art",
+    "request": "sherman",
+    "should_show": "sherman",
+    "detail": "his face",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 77
+   },
+   "chosen": {
+    "file": "sherman.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "William Tecumseh Sherman · Mathew Brady, 1865",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:William tecumseh sherman (cropped).jpg",
+     "artist": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:William_tecumseh_sherman_(cropped).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/William_tecumseh_sherman_%28cropped%29.jpg/960px-William_tecumseh_sherman_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 91,
+   "visual": {
+    "kind": "art",
+    "request": "march sea",
+    "should_show": "march sea",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 78
+   },
+   "chosen": {
+    "file": "march_sea.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Sherman's March to the Sea · engraving after F.O.C. Darley, 1868",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Sherman's march to the sea LCCN2003679761.jpg",
+     "artist": "Popular Graphic Arts",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sherman%27s_march_to_the_sea_LCCN2003679761.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sherman%27s_march_to_the_sea_LCCN2003679761.jpg/960px-Sherman%27s_march_to_the_sea_LCCN2003679761.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 93,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 96,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 97,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 98,
+   "visual": {
+    "kind": "art",
+    "request": "petersburg",
+    "should_show": "petersburg",
+    "detail": "the lines",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 74
+   },
+   "chosen": {
+    "file": "petersburg.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Defences at Petersburg, Virginia, 1865",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Defences at Petersburg, Virginia, 1865",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-02604/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:02600:02604v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 99,
+   "visual": {
+    "kind": "art",
+    "request": "richmond ruins",
+    "should_show": "richmond ruins",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "richmond_ruins.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Richmond in ruins, April 1865",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Richmond in ruins, April 1865",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-02704/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:02700:02704v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 100,
+   "visual": {
+    "kind": "art",
+    "request": "richmond ruins",
+    "should_show": "richmond ruins",
+    "detail": "the ruins",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 88
+   },
+   "chosen": {
+    "file": "richmond_ruins.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Richmond in ruins, April 1865",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Richmond in ruins, April 1865",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-02704/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:02700:02704v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 101,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 102,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 102,
+      "lon": -78.0,
+      "lat": 37.5,
+      "width_deg": 6.5
+     }
+    ],
+    "empire": [
+     {
+      "at": 102,
+      "year": 1865,
+      "names": [
+       "@UNION1861B"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 102,
+      "year": 1865,
+      "names": [
+       "@CSA11"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Appomattox Court House",
+      "lon": -78.8,
+      "lat": 37.38,
+      "from": 102,
+      "until": 103
+     },
+     {
+      "name": "Petersburg",
+      "lon": -77.4,
+      "lat": 37.23,
+      "from": 102,
+      "until": 103
+     },
+     {
+      "name": "Richmond",
+      "lon": -77.44,
+      "lat": 37.54,
+      "from": 102,
+      "until": 103
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 102,
+      "points": [
+       [
+        -77.4,
+        37.23
+       ],
+       [
+        -77.9,
+        37.3
+       ],
+       [
+        -78.4,
+        37.35
+       ],
+       [
+        -78.8,
+        37.38
+       ]
+      ],
+      "seconds": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "start": 103,
+   "visual": {
+    "kind": "art",
+    "request": "grant",
+    "should_show": "grant",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 62
+   },
+   "chosen": {
+    "file": "grant.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Ulysses S. Grant · Brady studio, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Ulysses S. Grant",
+     "artist": "Brady studio, 1860s",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-06941/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:06900:06941v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 104,
+   "visual": {
+    "kind": "art",
+    "request": "appomattox lee",
+    "should_show": "appomattox lee",
+    "detail": "Grant and Lee",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 3
+   },
+   "chosen": {
+    "file": "appomattox_lee.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Robert E. Lee in Richmond, days after the surrender · Mathew Brady, April 1865",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Robert E. Lee in Richmond, days after the surrender",
+     "artist": "Mathew Brady, April 1865",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-04406/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:04400:04406v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 105,
+   "visual": {
+    "kind": "art",
+    "request": "appomattox lee",
+    "should_show": "appomattox lee",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 3
+   },
+   "chosen": {
+    "file": "appomattox_lee.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Robert E. Lee in Richmond, days after the surrender · Mathew Brady, April 1865",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Robert E. Lee in Richmond, days after the surrender",
+     "artist": "Mathew Brady, April 1865",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-04406/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:04400:04406v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 106,
+   "visual": {
+    "kind": "art",
+    "request": "volunteers",
+    "should_show": "volunteers",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 11
+   },
+   "chosen": {
+    "file": "volunteers.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Union soldiers, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Union soldiers, 1860s",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-03880/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:03800:03880v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 107,
+   "visual": {
+    "kind": "art",
+    "request": "camp",
+    "should_show": "camp",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 21
+   },
+   "chosen": {
+    "file": "camp.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Union army camp, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "A Union army camp, 1860s",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01410/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01400:01410v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 108,
+   "visual": {
+    "kind": "art",
+    "request": "grant",
+    "should_show": "grant",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 62
+   },
+   "chosen": {
+    "file": "grant.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Ulysses S. Grant · Brady studio, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Ulysses S. Grant",
+     "artist": "Brady studio, 1860s",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-06941/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:06900:06941v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 110,
+   "visual": {
+    "kind": "art",
+    "request": "assassination",
+    "should_show": "assassination",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "assassination.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "The assassination of President Lincoln · Currier & Ives, 1865",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Assassination of President Lincoln (color) - Currier and Ives.jpg",
+     "artist": "Currier and Ives, restored by Adam Cuerden",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Assassination_of_President_Lincoln_(color)_-_Currier_and_Ives.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg/960px-Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 111,
+   "visual": {
+    "kind": "art",
+    "request": "assassination",
+    "should_show": "assassination",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 98
+   },
+   "chosen": {
+    "file": "assassination.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "The assassination of President Lincoln · Currier & Ives, 1865",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Assassination of President Lincoln (color) - Currier and Ives.jpg",
+     "artist": "Currier and Ives, restored by Adam Cuerden",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Assassination_of_President_Lincoln_(color)_-_Currier_and_Ives.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg/960px-Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 111.5,
+   "visual": {
+    "kind": "art",
+    "request": "assassination",
+    "should_show": "assassination",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 98
+   },
+   "chosen": {
+    "file": "assassination.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "The assassination of President Lincoln · Currier & Ives, 1865",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Assassination of President Lincoln (color) - Currier and Ives.jpg",
+     "artist": "Currier and Ives, restored by Adam Cuerden",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Assassination_of_President_Lincoln_(color)_-_Currier_and_Ives.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg/960px-Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 112,
+   "visual": {
+    "kind": "art",
+    "request": "assassination",
+    "should_show": "assassination",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 98
+   },
+   "chosen": {
+    "file": "assassination.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "The assassination of President Lincoln · Currier & Ives, 1865",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Assassination of President Lincoln (color) - Currier and Ives.jpg",
+     "artist": "Currier and Ives, restored by Adam Cuerden",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Assassination_of_President_Lincoln_(color)_-_Currier_and_Ives.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg/960px-Assassination_of_President_Lincoln_%28color%29_-_Currier_and_Ives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 113,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 114,
+   "visual": {
+    "kind": "art",
+    "request": "camp",
+    "should_show": "camp",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 21
+   },
+   "chosen": {
+    "file": "camp.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Union army camp, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "A Union army camp, 1860s",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01410/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01400:01410v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 115,
+   "visual": {
+    "kind": "art",
+    "request": "chart_deaths",
+    "should_show": "chart_deaths",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_deaths_2.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "America's deadliest war",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "America's deadliest war",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 116,
+   "visual": {
+    "kind": "art",
+    "request": "antietam dead",
+    "should_show": "antietam dead",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 7
+   },
+   "chosen": {
+    "file": "antietam_dead.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Dead in the Sunken Road, Antietam · Alexander Gardner, September 1862",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Dead in the Sunken Road, Antietam",
+     "artist": "Alexander Gardner, September 1862",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01088/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01000:01088v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 117,
+   "visual": {
+    "kind": "art",
+    "request": "chart_timeline",
+    "should_show": "chart_timeline",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_timeline.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Civil War and Reconstruction, 1861 to 1877",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "The Civil War and Reconstruction, 1861 to 1877",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 118,
+   "visual": {
+    "kind": "art",
+    "request": "contrabands",
+    "should_show": "contrabands",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 46
+   },
+   "chosen": {
+    "file": "contrabands.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Freedom seekers behind Union lines, Virginia, 1862",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Freedom seekers behind Union lines, Virginia, 1862",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01005/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01000:01005v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 119,
+   "visual": {
+    "kind": "art",
+    "request": "contrabands",
+    "should_show": "contrabands",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 46
+   },
+   "chosen": {
+    "file": "contrabands.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Freedom seekers behind Union lines, Virginia, 1862",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Freedom seekers behind Union lines, Virginia, 1862",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01005/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01000:01005v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 120,
+   "visual": {
+    "kind": "art",
+    "request": "impeachment",
+    "should_show": "impeachment",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "impeachment.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "caption_line": "The impeachment trial of Andrew Johnson · Harper's Weekly, April 1868",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Senate as a court of impeachment for the trial of Andrew Johnson",
+     "artist": "Theodore R. Davis, Harper's Weekly",
+     "license": "Public domain",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 122,
+   "visual": {
+    "kind": "art",
+    "request": "nast worse",
+    "should_show": "nast worse",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "nast_worse.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "“The Union as It Was” · Thomas Nast, Harper's Weekly, 1874",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:The Union as It Was.jpg",
+     "artist": "Thomas Nast",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Union_as_It_Was.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Union_as_It_Was.jpg/960px-The_Union_as_It_Was.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 123,
+   "visual": {
+    "kind": "art",
+    "request": "capitol today",
+    "should_show": "capitol today",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "United_States_Capitol_west_front_edit2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The U.S. Capitol today",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:United States Capitol west front edit2.jpg",
+     "artist": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg\" title=\"File:United States Capitol - west front.jpg\">United_States_Capitol_-_west_front.jpg</a>: <a href=\"https://en.wikipedia.org/wiki/Architect_of_the_Capitol\" class=\"extiw\" title=\"w:Architect of the Capitol\">Architect of the Capitol</a></li>\n<li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Ottojula\" title=\"User:Ottojula\">O.J.</a></li></ul>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/960px-United_States_Capitol_west_front_edit2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 126,
+   "visual": {
+    "kind": "art",
+    "request": "capitol today",
+    "should_show": "capitol today",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 111
+   },
+   "chosen": {
+    "file": "United_States_Capitol_west_front_edit2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The U.S. Capitol today",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:United States Capitol west front edit2.jpg",
+     "artist": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg\" title=\"File:United States Capitol - west front.jpg\">United_States_Capitol_-_west_front.jpg</a>: <a href=\"https://en.wikipedia.org/wiki/Architect_of_the_Capitol\" class=\"extiw\" title=\"w:Architect of the Capitol\">Architect of the Capitol</a></li>\n<li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Ottojula\" title=\"User:Ottojula\">O.J.</a></li></ul>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/960px-United_States_Capitol_west_front_edit2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 128,
+   "visual": {
+    "kind": "art",
+    "request": "impeachment",
+    "should_show": "impeachment",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 109
+   },
+   "chosen": {
+    "file": "impeachment.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "caption_line": "The impeachment trial of Andrew Johnson · Harper's Weekly, April 1868",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Senate as a court of impeachment for the trial of Andrew Johnson",
+     "artist": "Theodore R. Davis, Harper's Weekly",
+     "license": "Public domain",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 129,
+   "visual": {
+    "kind": "art",
+    "request": "impeachment",
+    "should_show": "impeachment",
+    "detail": "the Senate",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 109
+   },
+   "chosen": {
+    "file": "impeachment.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The impeachment trial of Andrew Johnson · Harper's Weekly, April 1868",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "The Senate as a court of impeachment for the trial of Andrew Johnson",
+     "artist": "Theodore R. Davis, Harper's Weekly",
+     "license": "Public domain",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 130,
+   "visual": {
+    "kind": "art",
+    "request": "first_colored_senator",
+    "should_show": "first_colored_senator",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "revels.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Hiram Revels, the first Black U.S. senator · Brady-Handy studio, c. 1870",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Hiram Rhodes Revels Brady-Handy2.jpg",
+     "artist": "Mathew Brady or Levin Handy",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hiram_Rhodes_Revels_Brady-Handy2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Hiram_Rhodes_Revels_Brady-Handy2.jpg/960px-Hiram_Rhodes_Revels_Brady-Handy2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 132,
+   "visual": {
+    "kind": "art",
+    "request": "first_colored_senator",
+    "should_show": "first_colored_senator",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 115
+   },
+   "chosen": {
+    "file": "revels.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Hiram Revels, the first Black U.S. senator · Brady-Handy studio, c. 1870",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Hiram Rhodes Revels Brady-Handy2.jpg",
+     "artist": "Mathew Brady or Levin Handy",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hiram_Rhodes_Revels_Brady-Handy2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Hiram_Rhodes_Revels_Brady-Handy2.jpg/960px-Hiram_Rhodes_Revels_Brady-Handy2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 134,
+   "visual": {
+    "kind": "art",
+    "request": "first_colored_senator",
+    "should_show": "first_colored_senator",
+    "detail": "the members",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 115
+   },
+   "chosen": {
+    "file": "revels.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Hiram Revels, the first Black U.S. senator · Brady-Handy studio, c. 1870",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Hiram Rhodes Revels Brady-Handy2.jpg",
+     "artist": "Mathew Brady or Levin Handy",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hiram_Rhodes_Revels_Brady-Handy2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Hiram_Rhodes_Revels_Brady-Handy2.jpg/960px-Hiram_Rhodes_Revels_Brady-Handy2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 135,
+   "visual": {
+    "kind": "art",
+    "request": "revels",
+    "should_show": "revels",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": 115
+   },
+   "chosen": {
+    "file": "revels.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Hiram Revels, the first Black U.S. senator · Brady-Handy studio, c. 1870",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Hiram Rhodes Revels Brady-Handy2.jpg",
+     "artist": "Mathew Brady or Levin Handy",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hiram_Rhodes_Revels_Brady-Handy2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Hiram_Rhodes_Revels_Brady-Handy2.jpg/960px-Hiram_Rhodes_Revels_Brady-Handy2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 136,
+   "visual": {
+    "kind": "art",
+    "request": "davis",
+    "should_show": "davis",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 13
+   },
+   "chosen": {
+    "file": "g_davis.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Jefferson Davis, president of the Confederacy",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Jefferson Davis.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Mathew_Brady\" class=\"extiw\" title=\"w:en:Mathew Brady\"><span title=\"American photographer (c. 1823 – 1896)\">Mathew Benjamin Brady</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Jefferson_Davis.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Jefferson_Davis.jpg/960px-Jefferson_Davis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 137,
+   "visual": {
+    "kind": "art",
+    "request": "chart_timeline",
+    "should_show": "chart_timeline",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_timeline_2.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Civil War and Reconstruction, 1861 to 1877",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "The Civil War and Reconstruction, 1861 to 1877",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 138,
+   "visual": {
+    "kind": "art",
+    "request": "nast worse",
+    "should_show": "nast worse",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 110
+   },
+   "chosen": {
+    "file": "nast_worse.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "“The Union as It Was” · Thomas Nast, Harper's Weekly, 1874",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:The Union as It Was.jpg",
+     "artist": "Thomas Nast",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Union_as_It_Was.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Union_as_It_Was.jpg/960px-The_Union_as_It_Was.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 140,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 140,
+      "lon": -88,
+      "lat": 34.5,
+      "width_deg": 14
+     }
+    ],
+    "empire": [
+     {
+      "at": 140,
+      "year": 1866,
+      "names": [
+       "@L48"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Pulaski, Tennessee",
+      "lon": -87.03,
+      "lat": 35.2,
+      "from": 140,
+      "until": 140
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 141,
+   "visual": {
+    "kind": "art",
+    "request": "nast worse",
+    "should_show": "nast worse",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 110
+   },
+   "chosen": {
+    "file": "nast_worse.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "“The Union as It Was” · Thomas Nast, Harper's Weekly, 1874",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:The Union as It Was.jpg",
+     "artist": "Thomas Nast",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Union_as_It_Was.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Union_as_It_Was.jpg/960px-The_Union_as_It_Was.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 142,
+   "visual": {
+    "kind": "art",
+    "request": "capitol today",
+    "should_show": "capitol today",
+    "detail": "the dome",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 111
+   },
+   "chosen": {
+    "file": "United_States_Capitol_west_front_edit2.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "The U.S. Capitol today",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:United States Capitol west front edit2.jpg",
+     "artist": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg\" title=\"File:United States Capitol - west front.jpg\">United_States_Capitol_-_west_front.jpg</a>: <a href=\"https://en.wikipedia.org/wiki/Architect_of_the_Capitol\" class=\"extiw\" title=\"w:Architect of the Capitol\">Architect of the Capitol</a></li>\n<li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Ottojula\" title=\"User:Ottojula\">O.J.</a></li></ul>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/960px-United_States_Capitol_west_front_edit2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 143,
+   "visual": {
+    "kind": "art",
+    "request": "nast worse",
+    "should_show": "nast worse",
+    "detail": "the cartoon",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 110
+   },
+   "chosen": {
+    "file": "nast_worse.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "“The Union as It Was” · Thomas Nast, Harper's Weekly, 1874",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:The Union as It Was.jpg",
+     "artist": "Thomas Nast",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Union_as_It_Was.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Union_as_It_Was.jpg/960px-The_Union_as_It_Was.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 144,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 144,
+      "lon": -91.3,
+      "lat": 30.9,
+      "width_deg": 9
+     }
+    ],
+    "empire": [
+     {
+      "at": 144,
+      "year": 1873,
+      "names": [
+       "@L48"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [
+     {
+      "name": "Colfax",
+      "lon": -92.69,
+      "lat": 31.52,
+      "from": 144,
+      "until": 145
+     },
+     {
+      "name": "New Orleans",
+      "lon": -90.07,
+      "lat": 29.95,
+      "from": 144,
+      "until": 145
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 145,
+   "visual": {
+    "kind": "art",
+    "request": "nast worse",
+    "should_show": "nast worse",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 110
+   },
+   "chosen": {
+    "file": "nast_worse.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "“The Union as It Was” · Thomas Nast, Harper's Weekly, 1874",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:The Union as It Was.jpg",
+     "artist": "Thomas Nast",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Union_as_It_Was.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Union_as_It_Was.jpg/960px-The_Union_as_It_Was.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 146,
+   "visual": {
+    "kind": "art",
+    "request": "chart_timeline",
+    "should_show": "chart_timeline",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_timeline_3.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Civil War and Reconstruction, 1861 to 1877",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "The Civil War and Reconstruction, 1861 to 1877",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 147,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 147,
+      "lon": -86,
+      "lat": 34,
+      "width_deg": 24
+     }
+    ],
+    "empire": [
+     {
+      "at": 147,
+      "year": 1876,
+      "names": [
+       "@L48"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 147,
+      "year": 1876,
+      "names": [
+       "@SOUTH1877"
+      ]
+     }
+    ],
+    "places": [],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 148,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 148,
+      "lon": -86,
+      "lat": 32.6,
+      "width_deg": 26
+     }
+    ],
+    "empire": [
+     {
+      "at": 150,
+      "year": 1876,
+      "names": [
+       "@L48"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 150,
+      "year": 1876,
+      "names": [
+       "@DISPUTED1876"
+      ]
+     }
+    ],
+    "places": [],
+    "labels": [
+     {
+      "name": "SOUTH CAROLINA",
+      "lon": -80.9,
+      "lat": 34.0,
+      "from": 150,
+      "until": 150
+     },
+     {
+      "name": "FLORIDA",
+      "lon": -81.7,
+      "lat": 29.2,
+      "from": 150,
+      "until": 150
+     },
+     {
+      "name": "LOUISIANA",
+      "lon": -92.3,
+      "lat": 31.0,
+      "from": 150,
+      "until": 150
+     }
+    ],
+    "routes": []
+   }
+  },
+  {
+   "start": 151,
+   "visual": {
+    "kind": "art",
+    "request": "chart_1876",
+    "should_show": "chart_1876",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_1876.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The electoral count, 1877",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "The electoral count, 1877",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 151.5,
+   "visual": {
+    "kind": "art",
+    "request": "hayes",
+    "should_show": "hayes",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "hayes.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Rutherford B. Hayes · photograph, 1870s",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:President Rutherford Hayes 1870 - 1880 Restored.jpg",
+     "artist": "Mathew Benjamin Brady",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:President_Rutherford_Hayes_1870_-_1880_Restored.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/President_Rutherford_Hayes_1870_-_1880_Restored.jpg/960px-President_Rutherford_Hayes_1870_-_1880_Restored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 152,
+   "visual": {
+    "kind": "art",
+    "request": "capitol today",
+    "should_show": "capitol today",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 111
+   },
+   "chosen": {
+    "file": "United_States_Capitol_west_front_edit2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The U.S. Capitol today",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:United States Capitol west front edit2.jpg",
+     "artist": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg\" title=\"File:United States Capitol - west front.jpg\">United_States_Capitol_-_west_front.jpg</a>: <a href=\"https://en.wikipedia.org/wiki/Architect_of_the_Capitol\" class=\"extiw\" title=\"w:Architect of the Capitol\">Architect of the Capitol</a></li>\n<li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Ottojula\" title=\"User:Ottojula\">O.J.</a></li></ul>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/960px-United_States_Capitol_west_front_edit2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 153,
+   "visual": {
+    "kind": "art",
+    "request": "nast worse",
+    "should_show": "nast worse",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 110
+   },
+   "chosen": {
+    "file": "nast_worse.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "“The Union as It Was” · Thomas Nast, Harper's Weekly, 1874",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:The Union as It Was.jpg",
+     "artist": "Thomas Nast",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Union_as_It_Was.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Union_as_It_Was.jpg/960px-The_Union_as_It_Was.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 155,
+   "visual": {
+    "kind": "art",
+    "request": "camp",
+    "should_show": "camp",
+    "detail": "the march",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 21
+   },
+   "chosen": {
+    "file": "camp.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "A Union army camp, 1860s",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "A Union army camp, 1860s",
+     "artist": "",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-01410/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:01400:01410v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 156,
+   "visual": {
+    "kind": "art",
+    "request": "usct",
+    "should_show": "usct",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 47
+   },
+   "chosen": {
+    "file": "usct.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Flag of the 127th U.S. Colored Troops · David Bustill Bowser, 1864",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:127th US Colored Troops banner.jpg",
+     "artist": "David Bustill Bowser",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:127th_US_Colored_Troops_banner.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/127th_US_Colored_Troops_banner.jpg/960px-127th_US_Colored_Troops_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 157,
+   "visual": {
+    "kind": "art",
+    "request": "nast worse",
+    "should_show": "nast worse",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 110
+   },
+   "chosen": {
+    "file": "nast_worse.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "“The Union as It Was” · Thomas Nast, Harper's Weekly, 1874",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:The Union as It Was.jpg",
+     "artist": "Thomas Nast",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Union_as_It_Was.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Union_as_It_Was.jpg/960px-The_Union_as_It_Was.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 158,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 158,
+      "lon": -97,
+      "lat": 39,
+      "width_deg": 62
+     }
+    ],
+    "empire": [
+     {
+      "at": 158,
+      "year": 1877,
+      "names": [
+       "@L48"
+      ]
+     }
+    ],
+    "rivals": [],
+    "places": [],
+    "labels": [],
+    "routes": [
+     {
+      "at": 159,
+      "points": [
+       [
+        -74.0,
+        40.7
+       ],
+       [
+        -87.6,
+        41.9
+       ],
+       [
+        -95.9,
+        41.3
+       ],
+       [
+        -112.55,
+        41.62
+       ],
+       [
+        -121.5,
+        38.6
+       ],
+       [
+        -122.4,
+        37.8
+       ]
+      ],
+      "seconds": 3.5
+     }
+    ]
+   }
+  },
+  {
+   "start": 162,
+   "visual": {
+    "kind": "art",
+    "request": "appomattox lee",
+    "should_show": "appomattox lee",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 3
+   },
+   "chosen": {
+    "file": "appomattox_lee.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Robert E. Lee in Richmond, days after the surrender · Mathew Brady, April 1865",
+    "artist_and_date": "Library of Congress",
+    "meta": {
+     "title": "Robert E. Lee in Richmond, days after the surrender",
+     "artist": "Mathew Brady, April 1865",
+     "license": "No known restrictions (Library of Congress)",
+     "page_url": "https://www.loc.gov/pictures/item/LC-DIG-cwpb-04406/",
+     "image_url": "https://tile.loc.gov/image-services/iiif/service:pnp:cwpb:04400:04406v/full/pct:100/0/default.jpg"
+    }
+   }
+  },
+  {
+   "start": 163,
+   "visual": {
+    "kind": "art",
+    "request": "lincoln",
+    "should_show": "lincoln",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "g_lincoln.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Abraham Lincoln · photograph, 1863",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Abraham Lincoln O-77 matte collodion print.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)\" class=\"extiw\" title=\"w:en:Alexander Gardner (photographer)\"><span title=\"Scottish photographer (1821–1882)\">Alexander Gardner</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 164,
+   "visual": {
+    "kind": "art",
+    "request": "capitol today",
+    "should_show": "capitol today",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 111
+   },
+   "chosen": {
+    "file": "United_States_Capitol_west_front_edit2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The U.S. Capitol today",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:United States Capitol west front edit2.jpg",
+     "artist": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg\" title=\"File:United States Capitol - west front.jpg\">United_States_Capitol_-_west_front.jpg</a>: <a href=\"https://en.wikipedia.org/wiki/Architect_of_the_Capitol\" class=\"extiw\" title=\"w:Architect of the Capitol\">Architect of the Capitol</a></li>\n<li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Ottojula\" title=\"User:Ottojula\">O.J.</a></li></ul>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/960px-United_States_Capitol_west_front_edit2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 165,
+   "visual": {
+    "kind": "art",
+    "request": "gettysburg",
+    "should_show": "gettysburg",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 5
+   },
+   "chosen": {
+    "file": "gettysburg.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Battle of Gettysburg · Thure de Thulstrup, 1887",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Thure de Thulstrup - L. Prang and Co. - Battle of Gettysburg - Restoration by Adam Cuerden.jpg",
+     "artist": "",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+     "image_url": ""
+    }
+   }
+  }
+ ],
+ "overlays": [
+  {
+   "type": "hook",
+   "start": 0,
+   "end": 0,
+   "text1": "620,000 dead",
+   "text2": "One country",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 1,
+   "end": 2,
+   "text1": "Manassas, Virginia",
+   "text2": "",
+   "text3": "",
+   "year": 1861,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 5,
+   "end": 5,
+   "text1": "Appomattox Court House",
+   "text2": "",
+   "text3": "",
+   "year": 1865,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "title_card",
+   "start": 9,
+   "end": 9,
+   "text1": "America against",
+   "text2": "America",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 10,
+   "end": 10,
+   "text1": "Charleston harbour · April",
+   "text2": "",
+   "text3": "",
+   "year": 1861,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 12,
+   "end": 12,
+   "text1": "75,000 men · 90 days",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "note",
+   "start": 18,
+   "end": 18,
+   "text1": "Attributed",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 19,
+   "end": 20,
+   "text1": "Bull Run · 21 July",
+   "text2": "",
+   "text3": "",
+   "year": 1861,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 22,
+   "end": 22,
+   "text1": "Thomas",
+   "text2": "Jackson",
+   "text3": "“Stonewall”",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 24,
+   "end": 24,
+   "text1": "Nearly 5,000 casualties",
+   "text2": "dead, wounded or missing",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 28,
+   "end": 28,
+   "text1": "Hampton Roads · March",
+   "text2": "",
+   "text3": "",
+   "year": 1862,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 30.5,
+   "end": 31,
+   "text1": "Shiloh · April",
+   "text2": "",
+   "text3": "",
+   "year": 1862,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 31,
+   "end": 31,
+   "text1": "23,000 casualties",
+   "text2": "in two days",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 33,
+   "end": 33,
+   "text1": "Robert E.",
+   "text2": "Lee",
+   "text3": "Commander, Army of Northern Virginia",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 36,
+   "end": 36,
+   "text1": "Antietam · 17 September",
+   "text2": "",
+   "text3": "",
+   "year": 1862,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 38,
+   "end": 38,
+   "text1": "The bloodiest day",
+   "text2": "in American history",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 41,
+   "end": 41,
+   "text1": "“Something very like it”",
+   "text2": "The New York Times, 1862",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 44,
+   "end": 44,
+   "text1": "January 1, 1863",
+   "text2": "“thenceforward, and forever free”",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 47,
+   "end": 47,
+   "text1": "“If my name ever goes into history…”",
+   "text2": "Abraham Lincoln, 1 January 1863",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 54,
+   "end": 55,
+   "text1": "Fort Wagner · 18 July",
+   "text2": "",
+   "text3": "",
+   "year": 1863,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 56,
+   "end": 56,
+   "text1": "William",
+   "text2": "Carney",
+   "text3": "Sergeant, 54th Massachusetts",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 57,
+   "end": 57,
+   "text1": "“The old flag never touched the ground”",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 62.5,
+   "end": 63,
+   "text1": "Gettysburg · 1–3 July",
+   "text2": "",
+   "text3": "",
+   "year": 1863,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 68,
+   "end": 68,
+   "text1": "About 51,000 casualties",
+   "text2": "in three days",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 70.5,
+   "end": 71,
+   "text1": "Vicksburg · 4 July",
+   "text2": "",
+   "text3": "",
+   "year": 1863,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 71,
+   "end": 71,
+   "text1": "Ulysses S.",
+   "text2": "Grant",
+   "text3": "Union general",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 74,
+   "end": 74,
+   "text1": "272 words · about 2 minutes",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 76,
+   "end": 76,
+   "text1": "“A new birth of freedom”",
+   "text2": "Gettysburg, 19 November 1863",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 77,
+   "end": 77,
+   "text1": "Lieutenant General Grant",
+   "text2": "",
+   "text3": "",
+   "year": 1864,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 80,
+   "end": 80,
+   "text1": "55,000 casualties",
+   "text2": "in six weeks",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 85,
+   "end": 85,
+   "text1": "George",
+   "text2": "McClellan",
+   "text3": "Democratic candidate, 1864",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 86,
+   "end": 86,
+   "text1": "William T.",
+   "text2": "Sherman",
+   "text3": "Union general",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 86.5,
+   "end": 87,
+   "text1": "Atlanta · 2 September",
+   "text2": "",
+   "text3": "",
+   "year": 1864,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 90,
+   "end": 90,
+   "text1": "“War is cruelty”",
+   "text2": "William T. Sherman, 1864",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 92,
+   "end": 92,
+   "text1": "“A Christmas gift”",
+   "text2": "telegram to Lincoln, 22 December 1864",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 93,
+   "end": 93,
+   "text1": "The House · 31 January",
+   "text2": "",
+   "text3": "",
+   "year": 1865,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 97,
+   "end": 97,
+   "text1": "“With malice toward none”",
+   "text2": "Second inaugural, 4 March 1865",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 99,
+   "end": 99,
+   "text1": "Richmond · 2–3 April",
+   "text2": "",
+   "text3": "",
+   "year": 1865,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 102,
+   "end": 103,
+   "text1": "Appomattox · 9 April",
+   "text2": "",
+   "text3": "",
+   "year": 1865,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 109,
+   "end": 109,
+   "text1": "“Our countrymen again”",
+   "text2": "Ulysses S. Grant",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 110,
+   "end": 110,
+   "text1": "Ford's Theatre · 14 April",
+   "text2": "",
+   "text3": "",
+   "year": 1865,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 111.5,
+   "end": 111.5,
+   "text1": "John Wilkes",
+   "text2": "Booth",
+   "text3": "Actor",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 116,
+   "end": 116,
+   "text1": "About 1 in 50 Americans",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 118,
+   "end": 118,
+   "text1": "4,000,000 people",
+   "text2": "no longer property",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 120,
+   "end": 120,
+   "text1": "Andrew",
+   "text2": "Johnson",
+   "text3": "17th president, 1865–1869",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 127,
+   "end": 127,
+   "text1": "The 14th Amendment",
+   "text2": "citizenship and equal protection",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 128,
+   "end": 129,
+   "text1": "Impeachment",
+   "text2": "",
+   "text3": "",
+   "year": 1868,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 131,
+   "end": 131,
+   "text1": "The 15th Amendment",
+   "text2": "the vote, whatever your race",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 135,
+   "end": 135,
+   "text1": "Hiram",
+   "text2": "Revels",
+   "text3": "Senator from Mississippi, 1870",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 136,
+   "end": 136,
+   "text1": "Jefferson",
+   "text2": "Davis",
+   "text3": "Senator from Mississippi until 1861",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 140,
+   "end": 140,
+   "text1": "Pulaski, Tennessee",
+   "text2": "",
+   "text3": "",
+   "year": 1866,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 144,
+   "end": 145,
+   "text1": "Colfax, Louisiana · Easter Sunday",
+   "text2": "",
+   "text3": "",
+   "year": 1873,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 148,
+   "end": 149,
+   "text1": "The disputed election",
+   "text2": "",
+   "text3": "",
+   "year": 1876,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 149,
+   "end": 149,
+   "text1": "Samuel",
+   "text2": "Tilden",
+   "text3": "Democrat · won the popular vote",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 151.5,
+   "end": 151.5,
+   "text1": "Rutherford B.",
+   "text2": "Hayes",
+   "text3": "Republican · 19th president",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 153,
+   "end": 153,
+   "text1": "Reconstruction is over",
+   "text2": "April 1877",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 159.5,
+   "end": 160,
+   "text1": "Promontory Summit, Utah",
+   "text2": "",
+   "text3": "",
+   "year": 1869,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "title_card",
+   "start": 165,
+   "end": 165,
+   "text1": "Part four:",
+   "text2": "the gilded age",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  }
+ ],
+ "music": {
+  "calm": [
+   [
+    10,
+    18
+   ],
+   [
+    26,
+    33
+   ],
+   [
+    44,
+    53
+   ],
+   [
+    72,
+    77
+   ],
+   [
+    93,
+    97
+   ],
+   [
+    117,
+    137
+   ],
+   [
+    155,
+    165
+   ]
+  ],
+  "pulse": [
+   [
+    0,
+    9
+   ],
+   [
+    19,
+    25
+   ],
+   [
+    34,
+    41
+   ],
+   [
+    54,
+    57
+   ],
+   [
+    60,
+    71
+   ],
+   [
+    77,
+    92
+   ],
+   [
+    98,
+    113
+   ],
+   [
+    138,
+    153
+   ]
+  ],
+  "hits": [
+   0,
+   2,
+   5,
+   9,
+   21,
+   24,
+   36,
+   38,
+   44,
+   54,
+   57,
+   62,
+   64,
+   68,
+   70,
+   86,
+   92,
+   98,
+   102,
+   111,
+   115,
+   128,
+   141,
+   144,
+   152,
+   163
+  ],
+  "drops": [
+   [
+    8,
+    9
+   ],
+   [
+    112,
+    113
+   ],
+   [
+    153,
+    154
+   ]
+  ]
+ }
+}

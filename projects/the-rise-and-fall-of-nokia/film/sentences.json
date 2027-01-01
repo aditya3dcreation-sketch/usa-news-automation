@@ -1,0 +1,2336 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.56,
+  "text": "September 3rd, 2013."
+ },
+ {
+  "i": 1,
+  "start": 2.8,
+  "end": 4.272,
+  "text": "Espoo, Finland."
+ },
+ {
+  "i": 2,
+  "start": 4.722,
+  "end": 6.151,
+  "text": "A press conference."
+ },
+ {
+  "i": 3,
+  "start": 6.391,
+  "end": 7.543,
+  "text": "Two companies."
+ },
+ {
+  "i": 4,
+  "start": 7.783,
+  "end": 8.85,
+  "text": "One deal."
+ },
+ {
+  "i": 5,
+  "start": 9.3,
+  "end": 13.076,
+  "text": "Microsoft is buying the mobile phone business of Nokia."
+ },
+ {
+  "i": 6,
+  "start": 13.316,
+  "end": 16.239,
+  "text": "The price is five point four billion euros."
+ },
+ {
+  "i": 7,
+  "start": 16.689,
+  "end": 21.681,
+  "text": "Six years earlier, one in every two smartphones sold on Earth was a Nokia."
+ },
+ {
+  "i": 8,
+  "start": 21.921,
+  "end": 27.147,
+  "text": "At its peak, the company was worth more than two hundred and fifty billion dollars."
+ },
+ {
+  "i": 9,
+  "start": 27.387,
+  "end": 29.819,
+  "text": "The most valuable company in Europe."
+ },
+ {
+  "i": 10,
+  "start": 30.269,
+  "end": 34.109,
+  "text": "Now its phones were being sold for less than three percent of that."
+ },
+ {
+  "i": 11,
+  "start": 34.559,
+  "end": 37.695,
+  "text": "There is a line that people still share about that day."
+ },
+ {
+  "i": 12,
+  "start": 37.935,
+  "end": 42.863,
+  "text": "The CEO of Nokia, the story goes, ended his speech with these words."
+ },
+ {
+  "i": 13,
+  "start": 43.103,
+  "end": 45.002,
+  "text": "\"We didn't do anything wrong."
+ },
+ {
+  "i": 14,
+  "start": 45.242,
+  "end": 46.885,
+  "text": "But somehow, we lost.\""
+ },
+ {
+  "i": 15,
+  "start": 47.335,
+  "end": 50.471,
+  "text": "Nobody has ever found a recording of him saying it."
+ },
+ {
+  "i": 16,
+  "start": 50.711,
+  "end": 52.567,
+  "text": "It is probably not real."
+ },
+ {
+  "i": 17,
+  "start": 53.017,
+  "end": 54.873,
+  "text": "But the question inside it is."
+ },
+ {
+  "i": 18,
+  "start": 55.113,
+  "end": 60.126,
+  "text": "How does the biggest phone company in history lose everything in six years?"
+ },
+ {
+  "i": 19,
+  "start": 60.576,
+  "end": 62.581,
+  "text": "This is the story of Nokia."
+ },
+ {
+  "i": 20,
+  "start": 62.821,
+  "end": 66.576,
+  "text": "A company that started as a paper mill on a Finnish river."
+ },
+ {
+  "i": 21,
+  "start": 66.816,
+  "end": 70.421,
+  "text": "That sold rubber boots, car tyres and toilet paper."
+ },
+ {
+  "i": 22,
+  "start": 70.661,
+  "end": 73.392,
+  "text": "That put a phone in the hands of half the planet."
+ },
+ {
+  "i": 23,
+  "start": 73.632,
+  "end": 75.851,
+  "text": "And that then watched it slip away."
+ },
+ {
+  "i": 24,
+  "start": 76.301,
+  "end": 77.367,
+  "text": "The rise."
+ },
+ {
+  "i": 25,
+  "start": 77.607,
+  "end": 78.567,
+  "text": "The fall."
+ },
+ {
+  "i": 26,
+  "start": 78.807,
+  "end": 81.282,
+  "text": "And the part almost nobody knows."
+ },
+ {
+  "i": 27,
+  "start": 81.522,
+  "end": 82.973,
+  "text": "What happened after."
+ },
+ {
+  "i": 28,
+  "start": 85.413,
+  "end": 91.045,
+  "text": "To understand Nokia, we have to go back to 1865."
+ },
+ {
+  "i": 29,
+  "start": 91.465,
+  "end": 93.918,
+  "text": "To a country that does not exist yet."
+ },
+ {
+  "i": 30,
+  "start": 94.768,
+  "end": 101.637,
+  "text": "Finland in 1865 is a Grand Duchy of the Russian Empire."
+ },
+ {
+  "i": 31,
+  "start": 102.057,
+  "end": 104.916,
+  "text": "It is cold, poor, and covered in forest."
+ },
+ {
+  "i": 32,
+  "start": 105.336,
+  "end": 111.139,
+  "text": "And in the town of Tampere, a mining engineer named Fredrik Idestam has an idea."
+ },
+ {
+  "i": 33,
+  "start": 111.989,
+  "end": 116.831,
+  "text": "He has seen how mills in Germany grind wood into pulp to make paper."
+ },
+ {
+  "i": 34,
+  "start": 117.251,
+  "end": 120.878,
+  "text": "Finland has more trees than almost anywhere in Europe."
+ },
+ {
+  "i": 35,
+  "start": 121.298,
+  "end": 127.933,
+  "text": "So Idestam builds a groundwood pulp mill on the Tammerkoski rapids, right in the middle of Tampere."
+ },
+ {
+  "i": 36,
+  "start": 128.783,
+  "end": 129.828,
+  "text": "It works."
+ },
+ {
+  "i": 37,
+  "start": 130.248,
+  "end": 138.675,
+  "text": "A few years later, in 1868, he builds a second mill, about fifteen kilometres to the west."
+ },
+ {
+  "i": 38,
+  "start": 139.095,
+  "end": 142.295,
+  "text": "It stands next to a river called the Nokianvirta."
+ },
+ {
+  "i": 39,
+  "start": 143.145,
+  "end": 145.47,
+  "text": "The river gives the place its name."
+ },
+ {
+  "i": 40,
+  "start": 145.89,
+  "end": 148.599,
+  "text": "And the place will give the company its name."
+ },
+ {
+  "i": 41,
+  "start": 149.019,
+  "end": 155.867,
+  "text": "In old Finnish, a \"nokia\" was probably a small dark furry animal, a sable or a marten."
+ },
+ {
+  "i": 42,
+  "start": 156.287,
+  "end": 163.114,
+  "text": "So the most famous phone brand of the twentieth century is, quite possibly, named after a weasel."
+ },
+ {
+  "i": 43,
+  "start": 163.964,
+  "end": 171.665,
+  "text": "In 1871, Idestam and his friend Leo Mechelin turn the business into a company."
+ },
+ {
+  "i": 44,
+  "start": 172.085,
+  "end": 173.835,
+  "text": "They call it Nokia Ab."
+ },
+ {
+  "i": 45,
+  "start": 174.685,
+  "end": 177.138,
+  "text": "Mechelin is the dreamer of the two."
+ },
+ {
+  "i": 46,
+  "start": 177.558,
+  "end": 180.246,
+  "text": "He wants Nokia to do more than paper."
+ },
+ {
+  "i": 47,
+  "start": 180.666,
+  "end": 182.415,
+  "text": "He wants electricity."
+ },
+ {
+  "i": 48,
+  "start": 182.835,
+  "end": 184.99,
+  "text": "Idestam says no, for years."
+ },
+ {
+  "i": 49,
+  "start": 185.41,
+  "end": 192.919,
+  "text": "But in the end Mechelin wins, and by the early 1900s Nokia is also generating power."
+ },
+ {
+  "i": 50,
+  "start": 193.769,
+  "end": 195.711,
+  "text": "Remember that argument."
+ },
+ {
+  "i": 51,
+  "start": 196.131,
+  "end": 202.531,
+  "text": "The careful founder who wants to stay with what works, and the partner who keeps pushing into something new."
+ },
+ {
+  "i": 52,
+  "start": 202.951,
+  "end": 206.407,
+  "text": "Nokia will have it again, a hundred years later."
+ },
+ {
+  "i": 53,
+  "start": 206.827,
+  "end": 208.533,
+  "text": "With much more at stake."
+ },
+ {
+  "i": 54,
+  "start": 211.153,
+  "end": 214.865,
+  "text": "Nokia was not the only company in that little town."
+ },
+ {
+  "i": 55,
+  "start": 215.715,
+  "end": 217.614,
+  "text": "Next to it grew two others."
+ },
+ {
+  "i": 56,
+  "start": 218.034,
+  "end": 223.602,
+  "text": "The Finnish Rubber Works, which made galoshes, rubber boots and, later, car tyres."
+ },
+ {
+  "i": 57,
+  "start": 224.022,
+  "end": 229.569,
+  "text": "And the Finnish Cable Works, in Helsinki, which made telephone and power cables."
+ },
+ {
+  "i": 58,
+  "start": 230.419,
+  "end": 233.235,
+  "text": "The three companies became tangled together."
+ },
+ {
+  "i": 59,
+  "start": 233.655,
+  "end": 237.452,
+  "text": "They shared owners, then shareholdings, then managers."
+ },
+ {
+  "i": 60,
+  "start": 237.872,
+  "end": 244.037,
+  "text": "And in 1967 they finally merged into one: Nokia Corporation."
+ },
+ {
+  "i": 61,
+  "start": 244.887,
+  "end": 246.85,
+  "text": "What did this new Nokia make?"
+ },
+ {
+  "i": 62,
+  "start": 247.35,
+  "end": 248.971,
+  "text": "Almost everything."
+ },
+ {
+  "i": 63,
+  "start": 249.391,
+  "end": 250.309,
+  "text": "Paper."
+ },
+ {
+  "i": 64,
+  "start": 250.729,
+  "end": 251.945,
+  "text": "Toilet paper."
+ },
+ {
+  "i": 65,
+  "start": 252.365,
+  "end": 253.495,
+  "text": "Rubber boots."
+ },
+ {
+  "i": 66,
+  "start": 253.915,
+  "end": 254.918,
+  "text": "Tyres."
+ },
+ {
+  "i": 67,
+  "start": 255.338,
+  "end": 256.341,
+  "text": "Cables."
+ },
+ {
+  "i": 68,
+  "start": 256.761,
+  "end": 257.593,
+  "text": "Power."
+ },
+ {
+  "i": 69,
+  "start": 258.013,
+  "end": 260.487,
+  "text": "Later, televisions and computers."
+ },
+ {
+  "i": 70,
+  "start": 261.337,
+  "end": 267.695,
+  "text": "If you grew up in Finland in the 1970s, you probably wore Nokia boots."
+ },
+ {
+  "i": 71,
+  "start": 268.115,
+  "end": 271.443,
+  "text": "It was a brand for wet feet, not for phones."
+ },
+ {
+  "i": 72,
+  "start": 272.293,
+  "end": 275.578,
+  "text": "But there was one strange little corner of the company."
+ },
+ {
+  "i": 73,
+  "start": 275.998,
+  "end": 282.462,
+  "text": "In the 1960s, the cable people had started a small electronics department."
+ },
+ {
+  "i": 74,
+  "start": 282.882,
+  "end": 284.738,
+  "text": "They built radio equipment."
+ },
+ {
+  "i": 75,
+  "start": 285.158,
+  "end": 287.227,
+  "text": "Some of it for the Finnish army."
+ },
+ {
+  "i": 76,
+  "start": 288.077,
+  "end": 289.165,
+  "text": "Radios."
+ },
+ {
+  "i": 77,
+  "start": 289.585,
+  "end": 290.887,
+  "text": "That was the seed."
+ },
+ {
+  "i": 78,
+  "start": 293.507,
+  "end": 296.621,
+  "text": "The man who grew that seed was Kari Kairamo."
+ },
+ {
+  "i": 79,
+  "start": 297.471,
+  "end": 303.743,
+  "text": "He became chief executive in 1977, and he had one big belief."
+ },
+ {
+  "i": 80,
+  "start": 304.163,
+  "end": 313.038,
+  "text": "Finland was a small country squeezed between East and West, and a small country's companies had to go global or disappear."
+ },
+ {
+  "i": 81,
+  "start": 313.458,
+  "end": 315.101,
+  "text": "So Kairamo bought."
+ },
+ {
+  "i": 82,
+  "start": 315.521,
+  "end": 316.95,
+  "text": "Television makers."
+ },
+ {
+  "i": 83,
+  "start": 317.37,
+  "end": 318.863,
+  "text": "Computer makers."
+ },
+ {
+  "i": 84,
+  "start": 319.283,
+  "end": 321.843,
+  "text": "Electronics companies across Europe."
+ },
+ {
+  "i": 85,
+  "start": 322.263,
+  "end": 328.087,
+  "text": "In ten years, Nokia became one of the biggest technology groups in the Nordic countries."
+ },
+ {
+  "i": 86,
+  "start": 328.937,
+  "end": 334.036,
+  "text": "One of those deals gave Nokia a mobile phone maker called Mobira."
+ },
+ {
+  "i": 87,
+  "start": 334.886,
+  "end": 338.747,
+  "text": "In 1982, Mobira launched the Senator."
+ },
+ {
+  "i": 88,
+  "start": 339.167,
+  "end": 340.831,
+  "text": "It was a car phone."
+ },
+ {
+  "i": 89,
+  "start": 341.251,
+  "end": 343.427,
+  "text": "It weighed about ten kilograms."
+ },
+ {
+  "i": 90,
+  "start": 343.847,
+  "end": 345.469,
+  "text": "You did not carry it."
+ },
+ {
+  "i": 91,
+  "start": 345.889,
+  "end": 347.553,
+  "text": "It came with the car."
+ },
+ {
+  "i": 92,
+  "start": 348.403,
+  "end": 350.749,
+  "text": "Five years later came something new."
+ },
+ {
+  "i": 93,
+  "start": 351.169,
+  "end": 354.711,
+  "text": "The Mobira Cityman, in 1987."
+ },
+ {
+  "i": 94,
+  "start": 355.131,
+  "end": 357.413,
+  "text": "A phone you could hold in one hand."
+ },
+ {
+  "i": 95,
+  "start": 357.833,
+  "end": 366.687,
+  "text": "It weighed about eight hundred grams and cost about twenty-four thousand Finnish marks, several months of an average salary."
+ },
+ {
+  "i": 96,
+  "start": 367.537,
+  "end": 371.099,
+  "text": "And then it got the best advert in the world, for free."
+ },
+ {
+  "i": 97,
+  "start": 371.519,
+  "end": 380.565,
+  "text": "A photograph of Mikhail Gorbachev, the leader of the Soviet Union, holding a Cityman to his ear on a visit to Helsinki."
+ },
+ {
+  "i": 98,
+  "start": 380.985,
+  "end": 383.417,
+  "text": "In Finland, the phone got a nickname."
+ },
+ {
+  "i": 99,
+  "start": 383.837,
+  "end": 384.861,
+  "text": "The Gorba."
+ },
+ {
+  "i": 100,
+  "start": 385.711,
+  "end": 389.188,
+  "text": "It looked like Kairamo had been right about everything."
+ },
+ {
+  "i": 101,
+  "start": 390.038,
+  "end": 392.171,
+  "text": "But the buying spree had a cost."
+ },
+ {
+  "i": 102,
+  "start": 392.591,
+  "end": 397.562,
+  "text": "Nokia was spread across dozens of businesses, many of them losing money."
+ },
+ {
+  "i": 103,
+  "start": 397.982,
+  "end": 399.497,
+  "text": "The board was split."
+ },
+ {
+  "i": 104,
+  "start": 399.917,
+  "end": 402.135,
+  "text": "And the pressure fell on one man."
+ },
+ {
+  "i": 105,
+  "start": 402.985,
+  "end": 408.041,
+  "text": "In December 1988, Kari Kairamo took his own life."
+ },
+ {
+  "i": 106,
+  "start": 408.891,
+  "end": 410.79,
+  "text": "Nokia had lost its leader."
+ },
+ {
+  "i": 107,
+  "start": 411.21,
+  "end": 413.215,
+  "text": "And the worst was still to come."
+ },
+ {
+  "i": 108,
+  "start": 415.835,
+  "end": 419.931,
+  "text": "In 1991, the Soviet Union collapsed."
+ },
+ {
+  "i": 109,
+  "start": 420.781,
+  "end": 424.109,
+  "text": "For Finland, this was not just news from abroad."
+ },
+ {
+  "i": 110,
+  "start": 424.529,
+  "end": 429.009,
+  "text": "The Soviet Union had been one of Finland's biggest trading partners."
+ },
+ {
+  "i": 111,
+  "start": 429.429,
+  "end": 432.629,
+  "text": "Overnight, a huge part of that trade disappeared."
+ },
+ {
+  "i": 112,
+  "start": 433.049,
+  "end": 437.593,
+  "text": "At the same time, Finnish banks were collapsing after a credit boom."
+ },
+ {
+  "i": 113,
+  "start": 438.443,
+  "end": 445.526,
+  "text": "What followed was one of the worst depressions any rich country had seen since the 1930s."
+ },
+ {
+  "i": 114,
+  "start": 445.946,
+  "end": 449.807,
+  "text": "Unemployment in Finland climbed towards twenty percent."
+ },
+ {
+  "i": 115,
+  "start": 450.657,
+  "end": 452.172,
+  "text": "Nokia was bleeding."
+ },
+ {
+  "i": 116,
+  "start": 452.592,
+  "end": 454.619,
+  "text": "The televisions lost money."
+ },
+ {
+  "i": 117,
+  "start": 455.039,
+  "end": 456.98,
+  "text": "The computers lost money."
+ },
+ {
+  "i": 118,
+  "start": 457.4,
+  "end": 462.925,
+  "text": "The company's own leaders talked about selling parts of it, the phone business included."
+ },
+ {
+  "i": 119,
+  "start": 463.775,
+  "end": 467.146,
+  "text": "But in the middle of this disaster, two things happened."
+ },
+ {
+  "i": 120,
+  "start": 467.996,
+  "end": 476.615,
+  "text": "On July 1st, 1991, the Finnish prime minister, Harri Holkeri, picked up a phone and made a call."
+ },
+ {
+  "i": 121,
+  "start": 477.035,
+  "end": 482.347,
+  "text": "It was the first call ever made on a new digital network called GSM."
+ },
+ {
+  "i": 122,
+  "start": 482.767,
+  "end": 485.647,
+  "text": "The network was built with Nokia equipment."
+ },
+ {
+  "i": 123,
+  "start": 486.497,
+  "end": 491.766,
+  "text": "GSM was a European standard, agreed by many countries at once."
+ },
+ {
+  "i": 124,
+  "start": 492.186,
+  "end": 499.973,
+  "text": "A phone that worked on GSM in Finland would work in Germany, in Italy, and soon in most of the world."
+ },
+ {
+  "i": 125,
+  "start": 500.393,
+  "end": 504.318,
+  "text": "For a company that made phones, this was the starting gun."
+ },
+ {
+  "i": 126,
+  "start": 505.168,
+  "end": 507.045,
+  "text": "The second thing was a person."
+ },
+ {
+  "i": 127,
+  "start": 507.465,
+  "end": 512.82,
+  "text": "In January 1992, Nokia got a new chief executive."
+ },
+ {
+  "i": 128,
+  "start": 513.24,
+  "end": 515.224,
+  "text": "He was forty-one years old."
+ },
+ {
+  "i": 129,
+  "start": 515.644,
+  "end": 520.167,
+  "text": "He had been running the phone division, and he had argued against selling it."
+ },
+ {
+  "i": 130,
+  "start": 521.017,
+  "end": 523.363,
+  "text": "His name was Jorma Ollila."
+ },
+ {
+  "i": 131,
+  "start": 525.983,
+  "end": 528.138,
+  "text": "Ollila's plan fit in one word."
+ },
+ {
+  "i": 132,
+  "start": 528.558,
+  "end": 529.731,
+  "text": "Telecoms."
+ },
+ {
+  "i": 133,
+  "start": 530.581,
+  "end": 532.437,
+  "text": "Everything else would go."
+ },
+ {
+  "i": 134,
+  "start": 532.857,
+  "end": 542.137,
+  "text": "Over the next few years, Nokia sold or spun off the paper, the rubber, the tyres, the cables, the computers and the televisions."
+ },
+ {
+  "i": 135,
+  "start": 542.557,
+  "end": 546.611,
+  "text": "A company that had done everything decided to do one thing."
+ },
+ {
+  "i": 136,
+  "start": 547.461,
+  "end": 549.253,
+  "text": "It was a huge gamble."
+ },
+ {
+  "i": 137,
+  "start": 549.673,
+  "end": 555.539,
+  "text": "In 1992, mobile phones were still expensive toys for businessmen."
+ },
+ {
+  "i": 138,
+  "start": 555.959,
+  "end": 559.671,
+  "text": "Ollila was betting that one day everyone would have one."
+ },
+ {
+  "i": 139,
+  "start": 560.521,
+  "end": 565.769,
+  "text": "In November 1992, Nokia launched the 1011."
+ },
+ {
+  "i": 140,
+  "start": 566.189,
+  "end": 570.029,
+  "text": "One of the first mass-produced GSM phones in the world."
+ },
+ {
+  "i": 141,
+  "start": 570.879,
+  "end": 574.143,
+  "text": "Then came the details that made Nokia, Nokia."
+ },
+ {
+  "i": 142,
+  "start": 574.993,
+  "end": 581.073,
+  "text": "In 1994, the Nokia 2110 came with a ringtone."
+ },
+ {
+  "i": 143,
+  "start": 581.493,
+  "end": 589.493,
+  "text": "A few notes from a guitar piece by the Spanish composer Francisco T\u00e1rrega, written in the 1800s."
+ },
+ {
+  "i": 144,
+  "start": 589.913,
+  "end": 591.833,
+  "text": "It became the Nokia Tune."
+ },
+ {
+  "i": 145,
+  "start": 592.253,
+  "end": 597.48,
+  "text": "Within a few years, it was one of the most heard pieces of music on the planet."
+ },
+ {
+  "i": 146,
+  "start": 598.33,
+  "end": 604.325,
+  "text": "In 1997, the Nokia 6110 came with a game."
+ },
+ {
+  "i": 147,
+  "start": 604.745,
+  "end": 609.545,
+  "text": "A line that eats dots and grows longer until it crashes into itself."
+ },
+ {
+  "i": 148,
+  "start": 609.965,
+  "end": 610.861,
+  "text": "Snake."
+ },
+ {
+  "i": 149,
+  "start": 611.281,
+  "end": 615.291,
+  "text": "Millions of people played their first mobile game on a Nokia."
+ },
+ {
+  "i": 150,
+  "start": 615.711,
+  "end": 618.442,
+  "text": "Many of them did it in a boring meeting."
+ },
+ {
+  "i": 151,
+  "start": 619.292,
+  "end": 621.639,
+  "text": "Nokia phones were simple to use."
+ },
+ {
+  "i": 152,
+  "start": 622.059,
+  "end": 623.232,
+  "text": "They were tough."
+ },
+ {
+  "i": 153,
+  "start": 623.652,
+  "end": 625.679,
+  "text": "The batteries lasted for days."
+ },
+ {
+  "i": 154,
+  "start": 626.099,
+  "end": 628.936,
+  "text": "And they were cheap enough to sell to everyone."
+ },
+ {
+  "i": 155,
+  "start": 629.786,
+  "end": 633.583,
+  "text": "In 1998, Nokia passed Motorola."
+ },
+ {
+  "i": 156,
+  "start": 634.003,
+  "end": 637.758,
+  "text": "It was now the biggest mobile phone maker in the world."
+ },
+ {
+  "i": 157,
+  "start": 638.608,
+  "end": 643.707,
+  "text": "If you like stories like this one, a like helps the video reach more people."
+ },
+ {
+  "i": 158,
+  "start": 644.127,
+  "end": 645.94,
+  "text": "Now, back to Finland."
+ },
+ {
+  "i": 159,
+  "start": 646.36,
+  "end": 651.715,
+  "text": "Because Nokia is about to become the biggest thing the country has ever had."
+ },
+ {
+  "i": 160,
+  "start": 654.335,
+  "end": 659.092,
+  "text": "In the year 2000, Nokia launched the 3310."
+ },
+ {
+  "i": 161,
+  "start": 659.942,
+  "end": 661.435,
+  "text": "Today it is a meme."
+ },
+ {
+  "i": 162,
+  "start": 661.855,
+  "end": 664.01,
+  "text": "The phone that could survive anything."
+ },
+ {
+  "i": 163,
+  "start": 664.43,
+  "end": 666.755,
+  "text": "But it was also a monster seller."
+ },
+ {
+  "i": 164,
+  "start": 667.175,
+  "end": 669.501,
+  "text": "More than a hundred million were sold."
+ },
+ {
+  "i": 165,
+  "start": 670.351,
+  "end": 674.831,
+  "text": "That same year, Nokia's value on the stock market reached its peak."
+ },
+ {
+  "i": 166,
+  "start": 675.251,
+  "end": 678.387,
+  "text": "Around two hundred and fifty billion dollars."
+ },
+ {
+  "i": 167,
+  "start": 678.807,
+  "end": 681.281,
+  "text": "More than any other company in Europe."
+ },
+ {
+  "i": 168,
+  "start": 682.131,
+  "end": 687.849,
+  "text": "For Finland, a country of five million people, this was almost hard to measure."
+ },
+ {
+  "i": 169,
+  "start": 688.269,
+  "end": 694.242,
+  "text": "In 2000, Nokia alone made up about four percent of the whole Finnish economy."
+ },
+ {
+  "i": 170,
+  "start": 694.662,
+  "end": 697.457,
+  "text": "About a fifth of all the country's exports."
+ },
+ {
+  "i": 171,
+  "start": 697.877,
+  "end": 702.655,
+  "text": "And about seventy percent of the value of the Helsinki stock exchange."
+ },
+ {
+  "i": 172,
+  "start": 703.505,
+  "end": 709.308,
+  "text": "When people asked how Finland was doing, they were really asking how Nokia was doing."
+ },
+ {
+  "i": 173,
+  "start": 710.158,
+  "end": 711.95,
+  "text": "And Nokia kept going."
+ },
+ {
+  "i": 174,
+  "start": 712.37,
+  "end": 717.191,
+  "text": "In 2003 it released the Nokia 1100."
+ },
+ {
+  "i": 175,
+  "start": 717.611,
+  "end": 726.977,
+  "text": "A tiny, basic phone with a flashlight, made for people buying their very first phone, in India, in Nigeria, in Brazil."
+ },
+ {
+  "i": 176,
+  "start": 727.397,
+  "end": 730.746,
+  "text": "It sold more than two hundred and fifty million units."
+ },
+ {
+  "i": 177,
+  "start": 731.166,
+  "end": 734.089,
+  "text": "It is still the best-selling phone in history."
+ },
+ {
+  "i": 178,
+  "start": 734.939,
+  "end": 738.757,
+  "text": "In 2005, Nokia sold its billionth phone."
+ },
+ {
+  "i": 179,
+  "start": 739.177,
+  "end": 742.121,
+  "text": "It was a Nokia 1100."
+ },
+ {
+  "i": 180,
+  "start": 742.541,
+  "end": 744.056,
+  "text": "Bought in Nigeria."
+ },
+ {
+  "i": 181,
+  "start": 744.906,
+  "end": 747.231,
+  "text": "Here is the part that people forget."
+ },
+ {
+  "i": 182,
+  "start": 747.651,
+  "end": 750.702,
+  "text": "Nokia was not only the king of cheap phones."
+ },
+ {
+  "i": 183,
+  "start": 751.122,
+  "end": 753.874,
+  "text": "It was also years ahead on smart ones."
+ },
+ {
+  "i": 184,
+  "start": 754.724,
+  "end": 760.228,
+  "text": "In 1996, it released the Nokia 9000 Communicator."
+ },
+ {
+  "i": 185,
+  "start": 760.648,
+  "end": 766.579,
+  "text": "A phone that opened like a tiny laptop, with a keyboard, email and a web browser."
+ },
+ {
+  "i": 186,
+  "start": 766.999,
+  "end": 769.281,
+  "text": "Eleven years before the iPhone."
+ },
+ {
+  "i": 187,
+  "start": 769.701,
+  "end": 775.589,
+  "text": "Nokia also led a group behind an operating system for smartphones called Symbian."
+ },
+ {
+  "i": 188,
+  "start": 776.439,
+  "end": 788.663,
+  "text": "And by around 2004, according to people who worked there, Nokia engineers had already built prototypes of a phone with a large touchscreen that could go on the internet."
+ },
+ {
+  "i": 189,
+  "start": 789.513,
+  "end": 790.836,
+  "text": "They had the money."
+ },
+ {
+  "i": 190,
+  "start": 791.256,
+  "end": 792.813,
+  "text": "They had the engineers."
+ },
+ {
+  "i": 191,
+  "start": 793.233,
+  "end": 795.367,
+  "text": "They had the factories and the brand."
+ },
+ {
+  "i": 192,
+  "start": 795.787,
+  "end": 797.877,
+  "text": "They had even built the future."
+ },
+ {
+  "i": 193,
+  "start": 798.727,
+  "end": 800.221,
+  "text": "So what went wrong?"
+ },
+ {
+  "i": 194,
+  "start": 802.921,
+  "end": 813.438,
+  "text": "On January 9th, 2007, Steve Jobs walked onto a stage in San Francisco and said Apple was going to reinvent the phone."
+ },
+ {
+  "i": 195,
+  "start": 814.288,
+  "end": 818.064,
+  "text": "The iPhone had one big screen and almost no buttons."
+ },
+ {
+  "i": 196,
+  "start": 818.484,
+  "end": 820.319,
+  "text": "You touched it with your finger."
+ },
+ {
+  "i": 197,
+  "start": 820.739,
+  "end": 824.387,
+  "text": "It had a real web browser that showed real websites."
+ },
+ {
+  "i": 198,
+  "start": 825.237,
+  "end": 829.098,
+  "text": "And if you were at Nokia, it was easy not to be scared."
+ },
+ {
+  "i": 199,
+  "start": 829.948,
+  "end": 836.647,
+  "text": "The first iPhone could not even use the fast 3G networks that Nokia phones already used."
+ },
+ {
+  "i": 200,
+  "start": 837.067,
+  "end": 838.965,
+  "text": "It had no app store yet."
+ },
+ {
+  "i": 201,
+  "start": 839.385,
+  "end": 841.455,
+  "text": "You could not copy and paste."
+ },
+ {
+  "i": 202,
+  "start": 841.875,
+  "end": 846.611,
+  "text": "It was expensive, and in America it worked with only one carrier."
+ },
+ {
+  "i": 203,
+  "start": 847.461,
+  "end": 849.402,
+  "text": "The numbers looked even better."
+ },
+ {
+  "i": 204,
+  "start": 849.822,
+  "end": 855.027,
+  "text": "In 2007, Apple sold a little over one million iPhones."
+ },
+ {
+  "i": 205,
+  "start": 855.447,
+  "end": 858.733,
+  "text": "Nokia sold more than four hundred million phones."
+ },
+ {
+  "i": 206,
+  "start": 859.153,
+  "end": 863.718,
+  "text": "In smartphones, Nokia had close to half of the whole world market."
+ },
+ {
+  "i": 207,
+  "start": 864.568,
+  "end": 868.216,
+  "text": "That same year, Nokia was selling the N95."
+ },
+ {
+  "i": 208,
+  "start": 868.636,
+  "end": 870.151,
+  "text": "A brilliant phone."
+ },
+ {
+  "i": 209,
+  "start": 870.571,
+  "end": 873.387,
+  "text": "Good camera, GPS, fast internet."
+ },
+ {
+  "i": 210,
+  "start": 873.807,
+  "end": 876.964,
+  "text": "Many reviewers liked it more than the iPhone."
+ },
+ {
+  "i": 211,
+  "start": 877.814,
+  "end": 880.587,
+  "text": "But Nokia had seen the iPhone as a phone."
+ },
+ {
+  "i": 212,
+  "start": 881.007,
+  "end": 882.778,
+  "text": "It was really a computer."
+ },
+ {
+  "i": 213,
+  "start": 883.198,
+  "end": 886.057,
+  "text": "A computer that people would build things for."
+ },
+ {
+  "i": 214,
+  "start": 886.907,
+  "end": 891.045,
+  "text": "The next year, in 2008, Apple opened the App Store."
+ },
+ {
+  "i": 215,
+  "start": 891.465,
+  "end": 899.487,
+  "text": "And a phone came out running something called Android, made by Google, and given to any phone maker that wanted it."
+ },
+ {
+  "i": 216,
+  "start": 900.337,
+  "end": 902.406,
+  "text": "Now Nokia had two problems."
+ },
+ {
+  "i": 217,
+  "start": 902.826,
+  "end": 906.645,
+  "text": "Apple was making the most desirable phone in the world."
+ },
+ {
+  "i": 218,
+  "start": 907.065,
+  "end": 910.478,
+  "text": "And Google was giving away the software to make one."
+ },
+ {
+  "i": 219,
+  "start": 910.898,
+  "end": 912.455,
+  "text": "To everybody else."
+ },
+ {
+  "i": 220,
+  "start": 915.075,
+  "end": 918.041,
+  "text": "Nokia's answer was supposed to be Symbian."
+ },
+ {
+  "i": 221,
+  "start": 918.891,
+  "end": 920.491,
+  "text": "Symbian was old."
+ },
+ {
+  "i": 222,
+  "start": 920.911,
+  "end": 925.007,
+  "text": "It had been designed in an age of small screens and keypads."
+ },
+ {
+  "i": 223,
+  "start": 925.427,
+  "end": 930.952,
+  "text": "Making it work with big touchscreens was like adding a jet engine to a horse cart."
+ },
+ {
+  "i": 224,
+  "start": 931.372,
+  "end": 933.441,
+  "text": "Every new version took longer."
+ },
+ {
+  "i": 225,
+  "start": 933.861,
+  "end": 936.848,
+  "text": "Developers found it painful to build apps for."
+ },
+ {
+  "i": 226,
+  "start": 937.698,
+  "end": 943.949,
+  "text": "In 2009, Nokia released the N97, its flagship touchscreen phone."
+ },
+ {
+  "i": 227,
+  "start": 944.369,
+  "end": 946.417,
+  "text": "On paper it had everything."
+ },
+ {
+  "i": 228,
+  "start": 946.837,
+  "end": 950.207,
+  "text": "In real life it was slow, and buyers complained."
+ },
+ {
+  "i": 229,
+  "start": 950.627,
+  "end": 953.955,
+  "text": "Even Nokia's own people were not happy with it."
+ },
+ {
+  "i": 230,
+  "start": 954.805,
+  "end": 958.176,
+  "text": "So why didn't anyone stop and change direction?"
+ },
+ {
+  "i": 231,
+  "start": 959.026,
+  "end": 963.634,
+  "text": "Years later, two researchers tried to answer exactly that question."
+ },
+ {
+  "i": 232,
+  "start": 964.054,
+  "end": 974.166,
+  "text": "Timo Vuori from Aalto University and Quy Huy from the business school INSEAD interviewed dozens of Nokia managers and engineers."
+ },
+ {
+  "i": 233,
+  "start": 974.586,
+  "end": 978.341,
+  "text": "In 2016, they published what they found."
+ },
+ {
+  "i": 234,
+  "start": 979.191,
+  "end": 981.473,
+  "text": "Their answer was not laziness."
+ },
+ {
+  "i": 235,
+  "start": 981.893,
+  "end": 983.685,
+  "text": "It was not stupidity."
+ },
+ {
+  "i": 236,
+  "start": 984.105,
+  "end": 985.321,
+  "text": "It was fear."
+ },
+ {
+  "i": 237,
+  "start": 986.171,
+  "end": 992.678,
+  "text": "Top managers were afraid of losing to Apple, and they put enormous pressure on the people below them."
+ },
+ {
+  "i": 238,
+  "start": 993.098,
+  "end": 996.255,
+  "text": "The middle managers were afraid of their bosses."
+ },
+ {
+  "i": 239,
+  "start": 996.675,
+  "end": 1000.814,
+  "text": "So when news went up the ladder, it got softer along the way."
+ },
+ {
+  "i": 240,
+  "start": 1001.234,
+  "end": 1003.495,
+  "text": "Delays became \"small delays\"."
+ },
+ {
+  "i": 241,
+  "start": 1003.915,
+  "end": 1006.006,
+  "text": "Problems became \"challenges\"."
+ },
+ {
+  "i": 242,
+  "start": 1006.426,
+  "end": 1013.786,
+  "text": "The people at the top ended up with a far rosier picture of their own technology than the engineers had."
+ },
+ {
+  "i": 243,
+  "start": 1014.636,
+  "end": 1016.428,
+  "text": "Nokia was not blind."
+ },
+ {
+  "i": 244,
+  "start": 1016.848,
+  "end": 1018.277,
+  "text": "It was flinching."
+ },
+ {
+  "i": 245,
+  "start": 1019.127,
+  "end": 1021.474,
+  "text": "And it had a chance to change course."
+ },
+ {
+  "i": 246,
+  "start": 1021.894,
+  "end": 1023.515,
+  "text": "Android was free."
+ },
+ {
+  "i": 247,
+  "start": 1023.935,
+  "end": 1025.919,
+  "text": "Any phone maker could use it."
+ },
+ {
+  "i": 248,
+  "start": 1026.339,
+  "end": 1029.219,
+  "text": "Samsung did, and became the new giant."
+ },
+ {
+  "i": 249,
+  "start": 1030.069,
+  "end": 1031.797,
+  "text": "Nokia did not want to."
+ },
+ {
+  "i": 250,
+  "start": 1032.217,
+  "end": 1037.977,
+  "text": "It did not want to become just another company putting Google's software in a box."
+ },
+ {
+  "i": 251,
+  "start": 1038.397,
+  "end": 1046.76,
+  "text": "One of its top executives, Anssi Vanjoki, was reported to have compared using Android to an old Finnish saying."
+ },
+ {
+  "i": 252,
+  "start": 1047.18,
+  "end": 1050.423,
+  "text": "A boy who wets his pants to keep warm in winter."
+ },
+ {
+  "i": 253,
+  "start": 1050.843,
+  "end": 1052.72,
+  "text": "It feels good for a moment."
+ },
+ {
+  "i": 254,
+  "start": 1053.14,
+  "end": 1054.889,
+  "text": "Then it gets very cold."
+ },
+ {
+  "i": 255,
+  "start": 1055.739,
+  "end": 1060.241,
+  "text": "Nokia also had its own new software in the works, called MeeGo."
+ },
+ {
+  "i": 256,
+  "start": 1060.661,
+  "end": 1063.199,
+  "text": "Many of its engineers believed in it."
+ },
+ {
+  "i": 257,
+  "start": 1063.619,
+  "end": 1064.963,
+  "text": "But it was late."
+ },
+ {
+  "i": 258,
+  "start": 1065.383,
+  "end": 1067.495,
+  "text": "Everything at Nokia was late."
+ },
+ {
+  "i": 259,
+  "start": 1068.345,
+  "end": 1070.265,
+  "text": "Meanwhile the world moved."
+ },
+ {
+  "i": 260,
+  "start": 1070.685,
+  "end": 1075.891,
+  "text": "Android phones from Samsung, HTC and others flooded the market."
+ },
+ {
+  "i": 261,
+  "start": 1076.311,
+  "end": 1079.084,
+  "text": "Apple's iPhone became a status symbol."
+ },
+ {
+  "i": 262,
+  "start": 1079.504,
+  "end": 1084.389,
+  "text": "Nokia was still selling huge numbers of phones, but mostly cheap ones."
+ },
+ {
+  "i": 263,
+  "start": 1084.809,
+  "end": 1088.073,
+  "text": "The profitable top of the market was slipping away."
+ },
+ {
+  "i": 264,
+  "start": 1088.923,
+  "end": 1093.403,
+  "text": "In September 2010, the board made a dramatic choice."
+ },
+ {
+  "i": 265,
+  "start": 1093.823,
+  "end": 1098.346,
+  "text": "For the first time, Nokia would be run by someone who was not Finnish."
+ },
+ {
+  "i": 266,
+  "start": 1099.196,
+  "end": 1101.18,
+  "text": "He came from Microsoft."
+ },
+ {
+  "i": 267,
+  "start": 1101.6,
+  "end": 1103.584,
+  "text": "His name was Stephen Elop."
+ },
+ {
+  "i": 268,
+  "start": 1106.204,
+  "end": 1114.055,
+  "text": "In February 2011, a few months into the job, Elop sent a memo to every Nokia employee."
+ },
+ {
+  "i": 269,
+  "start": 1114.905,
+  "end": 1121.689,
+  "text": "It began with a story about a man on an oil platform in the North Sea, woken at night by a fire."
+ },
+ {
+  "i": 270,
+  "start": 1122.109,
+  "end": 1123.986,
+  "text": "Flames all around him."
+ },
+ {
+  "i": 271,
+  "start": 1124.406,
+  "end": 1126.262,
+  "text": "He could stay and burn."
+ },
+ {
+  "i": 272,
+  "start": 1126.682,
+  "end": 1129.669,
+  "text": "Or he could jump into the freezing water below."
+ },
+ {
+  "i": 273,
+  "start": 1130.519,
+  "end": 1131.564,
+  "text": "He jumped."
+ },
+ {
+  "i": 274,
+  "start": 1132.414,
+  "end": 1136.766,
+  "text": "Then Elop wrote: \"We too, are standing on a 'burning platform'.\""
+ },
+ {
+  "i": 275,
+  "start": 1137.616,
+  "end": 1140.539,
+  "text": "The memo was leaked to the press within days."
+ },
+ {
+  "i": 276,
+  "start": 1140.959,
+  "end": 1145.737,
+  "text": "Nokia's own boss had just told the world that its phones were on fire."
+ },
+ {
+  "i": 277,
+  "start": 1146.587,
+  "end": 1151.814,
+  "text": "On February 11th, 2011, Nokia announced its new plan."
+ },
+ {
+  "i": 278,
+  "start": 1152.234,
+  "end": 1154.794,
+  "text": "It would stop betting on its own software."
+ },
+ {
+  "i": 279,
+  "start": 1155.214,
+  "end": 1157.859,
+  "text": "Its smartphones would run Windows Phone."
+ },
+ {
+  "i": 280,
+  "start": 1158.279,
+  "end": 1159.815,
+  "text": "From Microsoft."
+ },
+ {
+  "i": 281,
+  "start": 1160.235,
+  "end": 1161.942,
+  "text": "Elop's old company."
+ },
+ {
+  "i": 282,
+  "start": 1162.792,
+  "end": 1166.184,
+  "text": "That day, Nokia's shares fell about fourteen percent."
+ },
+ {
+  "i": 283,
+  "start": 1167.034,
+  "end": 1169.445,
+  "text": "Some engineers walked out of the building."
+ },
+ {
+  "i": 284,
+  "start": 1169.865,
+  "end": 1174.345,
+  "text": "In Finland, the day got a name, a mix of Elop and apocalypse."
+ },
+ {
+  "i": 285,
+  "start": 1174.765,
+  "end": 1176.109,
+  "text": "Elopocalypse."
+ },
+ {
+  "i": 286,
+  "start": 1176.959,
+  "end": 1179.113,
+  "text": "The plan had a fatal flaw."
+ },
+ {
+  "i": 287,
+  "start": 1179.533,
+  "end": 1182.371,
+  "text": "The new Windows phones were not ready yet."
+ },
+ {
+  "i": 288,
+  "start": 1182.791,
+  "end": 1189.148,
+  "text": "But Nokia had just told everybody that its current phones, the Symbian ones, were finished."
+ },
+ {
+  "i": 289,
+  "start": 1189.568,
+  "end": 1191.808,
+  "text": "So why would anyone buy one?"
+ },
+ {
+  "i": 290,
+  "start": 1192.658,
+  "end": 1193.703,
+  "text": "They didn't."
+ },
+ {
+  "i": 291,
+  "start": 1194.123,
+  "end": 1198.155,
+  "text": "Symbian sales collapsed months before the replacements arrived."
+ },
+ {
+  "i": 292,
+  "start": 1199.005,
+  "end": 1201.096,
+  "text": "And then there was the N9."
+ },
+ {
+  "i": 293,
+  "start": 1201.516,
+  "end": 1206.636,
+  "text": "In June 2011, Nokia finally released its MeeGo phone."
+ },
+ {
+  "i": 294,
+  "start": 1207.056,
+  "end": 1214.715,
+  "text": "It had a clean, all-screen design and a way of using it with swipes, years before that became normal."
+ },
+ {
+  "i": 295,
+  "start": 1215.135,
+  "end": 1216.649,
+  "text": "Reviewers loved it."
+ },
+ {
+  "i": 296,
+  "start": 1217.069,
+  "end": 1220.184,
+  "text": "Some called it the best phone Nokia had ever made."
+ },
+ {
+  "i": 297,
+  "start": 1221.034,
+  "end": 1224.81,
+  "text": "But Nokia had already announced that MeeGo had no future."
+ },
+ {
+  "i": 298,
+  "start": 1225.23,
+  "end": 1230.542,
+  "text": "The N9 was released in only some countries and was quietly left to die."
+ },
+ {
+  "i": 299,
+  "start": 1230.962,
+  "end": 1237.49,
+  "text": "Its engineers watched the best thing they had ever built become a dead end on the day it was born."
+ },
+ {
+  "i": 300,
+  "start": 1238.34,
+  "end": 1244.655,
+  "text": "The first Nokia Windows phones, the Lumia range, came at the end of 2011."
+ },
+ {
+  "i": 301,
+  "start": 1245.075,
+  "end": 1246.419,
+  "text": "They were beautiful."
+ },
+ {
+  "i": 302,
+  "start": 1246.839,
+  "end": 1248.844,
+  "text": "Bright colours, great cameras."
+ },
+ {
+  "i": 303,
+  "start": 1249.264,
+  "end": 1250.715,
+  "text": "Critics liked them."
+ },
+ {
+  "i": 304,
+  "start": 1251.565,
+  "end": 1254.914,
+  "text": "But the people buying phones had already chosen."
+ },
+ {
+  "i": 305,
+  "start": 1255.334,
+  "end": 1256.998,
+  "text": "Apple or Android."
+ },
+ {
+  "i": 306,
+  "start": 1257.418,
+  "end": 1263.199,
+  "text": "And app makers had no reason to build for a third system with so few users."
+ },
+ {
+  "i": 307,
+  "start": 1263.619,
+  "end": 1265.603,
+  "text": "Few apps meant few buyers."
+ },
+ {
+  "i": 308,
+  "start": 1266.023,
+  "end": 1267.922,
+  "text": "Few buyers meant few apps."
+ },
+ {
+  "i": 309,
+  "start": 1268.772,
+  "end": 1270.585,
+  "text": "Nokia closed factories."
+ },
+ {
+  "i": 310,
+  "start": 1271.005,
+  "end": 1273.459,
+  "text": "It cut tens of thousands of jobs."
+ },
+ {
+  "i": 311,
+  "start": 1273.879,
+  "end": 1280.599,
+  "text": "In Salo, a Finnish town where Nokia had made phones for decades, the factory went quiet."
+ },
+ {
+  "i": 312,
+  "start": 1281.449,
+  "end": 1287.358,
+  "text": "By 2013, Nokia's share of the smartphone market was only a few percent."
+ },
+ {
+  "i": 313,
+  "start": 1288.208,
+  "end": 1294.437,
+  "text": "Some critics later called Elop a \"Trojan horse\", sent to weaken Nokia for Microsoft."
+ },
+ {
+  "i": 314,
+  "start": 1294.857,
+  "end": 1297.652,
+  "text": "No evidence has ever been shown for that."
+ },
+ {
+  "i": 315,
+  "start": 1298.072,
+  "end": 1302.083,
+  "text": "What is clear is that the bet he chose was a very big one."
+ },
+ {
+  "i": 316,
+  "start": 1302.503,
+  "end": 1303.783,
+  "text": "And it lost."
+ },
+ {
+  "i": 317,
+  "start": 1306.403,
+  "end": 1308.557,
+  "text": "Which brings us back to Espoo."
+ },
+ {
+  "i": 318,
+  "start": 1308.977,
+  "end": 1311.729,
+  "text": "September 3rd, 2013."
+ },
+ {
+  "i": 319,
+  "start": 1312.579,
+  "end": 1319.299,
+  "text": "Microsoft agreed to buy Nokia's phone business for five point four four billion euros."
+ },
+ {
+  "i": 320,
+  "start": 1319.719,
+  "end": 1322.514,
+  "text": "Elop went with it, back to Microsoft."
+ },
+ {
+  "i": 321,
+  "start": 1322.934,
+  "end": 1326.219,
+  "text": "The deal closed in April 2014."
+ },
+ {
+  "i": 322,
+  "start": 1326.639,
+  "end": 1332.506,
+  "text": "About thirty thousand Nokia employees became Microsoft employees overnight."
+ },
+ {
+  "i": 323,
+  "start": 1333.356,
+  "end": 1336.215,
+  "text": "It did not end well for Microsoft either."
+ },
+ {
+  "i": 324,
+  "start": 1337.065,
+  "end": 1344.446,
+  "text": "In 2015, Microsoft wrote off about seven point six billion dollars on the phone business."
+ },
+ {
+  "i": 325,
+  "start": 1344.866,
+  "end": 1346.338,
+  "text": "More than it had paid."
+ },
+ {
+  "i": 326,
+  "start": 1346.758,
+  "end": 1348.806,
+  "text": "It cut thousands of jobs."
+ },
+ {
+  "i": 327,
+  "start": 1349.226,
+  "end": 1352.554,
+  "text": "Within a couple of years, Windows phones were gone."
+ },
+ {
+  "i": 328,
+  "start": 1353.404,
+  "end": 1355.473,
+  "text": "And the Nokia name on phones?"
+ },
+ {
+  "i": 329,
+  "start": 1355.973,
+  "end": 1364.528,
+  "text": "In 2016, a new Finnish company called HMD Global got the right to make phones under the Nokia brand."
+ },
+ {
+  "i": 330,
+  "start": 1364.948,
+  "end": 1373.801,
+  "text": "In 2017, at a big tech show in Barcelona, it brought back a new version of the 3310."
+ },
+ {
+  "i": 331,
+  "start": 1374.651,
+  "end": 1375.91,
+  "text": "People loved it."
+ },
+ {
+  "i": 332,
+  "start": 1376.33,
+  "end": 1378.399,
+  "text": "Not because it was a good phone."
+ },
+ {
+  "i": 333,
+  "start": 1378.819,
+  "end": 1381.785,
+  "text": "Because it reminded them of when they were younger."
+ },
+ {
+  "i": 334,
+  "start": 1382.635,
+  "end": 1385.749,
+  "text": "That was where most people stopped following the story."
+ },
+ {
+  "i": 335,
+  "start": 1386.169,
+  "end": 1387.471,
+  "text": "Nokia lost."
+ },
+ {
+  "i": 336,
+  "start": 1387.891,
+  "end": 1388.872,
+  "text": "The end."
+ },
+ {
+  "i": 337,
+  "start": 1389.722,
+  "end": 1391.493,
+  "text": "But it was not the end."
+ },
+ {
+  "i": 338,
+  "start": 1394.113,
+  "end": 1399.915,
+  "text": "Remember the very first call on the GSM network, in 1991?"
+ },
+ {
+  "i": 339,
+  "start": 1400.415,
+  "end": 1403.274,
+  "text": "That network was built with Nokia equipment."
+ },
+ {
+  "i": 340,
+  "start": 1404.124,
+  "end": 1408.561,
+  "text": "While everyone was watching the phones, Nokia had another business."
+ },
+ {
+  "i": 341,
+  "start": 1408.981,
+  "end": 1410.432,
+  "text": "The invisible one."
+ },
+ {
+  "i": 342,
+  "start": 1410.852,
+  "end": 1415.289,
+  "text": "The towers, antennas and switches that mobile networks run on."
+ },
+ {
+  "i": 343,
+  "start": 1416.139,
+  "end": 1419.745,
+  "text": "After selling the phones, Nokia went all in on that."
+ },
+ {
+  "i": 344,
+  "start": 1420.165,
+  "end": 1426.735,
+  "text": "In 2013 it bought out its German partner Siemens from their joint network company."
+ },
+ {
+  "i": 345,
+  "start": 1427.155,
+  "end": 1436.158,
+  "text": "And in 2016 it bought Alcatel-Lucent, a French-American rival, for about fifteen and a half billion euros."
+ },
+ {
+  "i": 346,
+  "start": 1437.008,
+  "end": 1439.632,
+  "text": "With that deal came something remarkable."
+ },
+ {
+  "i": 347,
+  "start": 1440.052,
+  "end": 1441.161,
+  "text": "Bell Labs."
+ },
+ {
+  "i": 348,
+  "start": 1441.581,
+  "end": 1446.403,
+  "text": "The legendary American research lab where the transistor was invented."
+ },
+ {
+  "i": 349,
+  "start": 1446.823,
+  "end": 1450.321,
+  "text": "Where the laser and the first solar cells came from."
+ },
+ {
+  "i": 350,
+  "start": 1450.741,
+  "end": 1453.792,
+  "text": "Its work has won several Nobel prizes."
+ },
+ {
+  "i": 351,
+  "start": 1454.212,
+  "end": 1456.196,
+  "text": "Today, it belongs to Nokia."
+ },
+ {
+  "i": 352,
+  "start": 1457.046,
+  "end": 1458.71,
+  "text": "So Nokia is still here."
+ },
+ {
+  "i": 353,
+  "start": 1459.13,
+  "end": 1465.594,
+  "text": "It is one of the few companies in the world that can build a whole 4G or 5G network."
+ },
+ {
+  "i": 354,
+  "start": 1466.014,
+  "end": 1473.353,
+  "text": "When you make a call or load a video, there is a good chance part of the signal passes through Nokia equipment."
+ },
+ {
+  "i": 355,
+  "start": 1474.203,
+  "end": 1476.955,
+  "text": "It is just not in your pocket anymore."
+ },
+ {
+  "i": 356,
+  "start": 1479.575,
+  "end": 1480.791,
+  "text": "And Finland?"
+ },
+ {
+  "i": 357,
+  "start": 1481.641,
+  "end": 1485.779,
+  "text": "When Nokia's phone business fell, Finland's economy felt it."
+ },
+ {
+  "i": 358,
+  "start": 1486.199,
+  "end": 1487.586,
+  "text": "Exports fell."
+ },
+ {
+  "i": 359,
+  "start": 1488.006,
+  "end": 1489.307,
+  "text": "Jobs vanished."
+ },
+ {
+  "i": 360,
+  "start": 1489.727,
+  "end": 1492.714,
+  "text": "In towns like Salo, it hurt for years."
+ },
+ {
+  "i": 361,
+  "start": 1493.564,
+  "end": 1495.697,
+  "text": "But the people did not disappear."
+ },
+ {
+  "i": 362,
+  "start": 1496.117,
+  "end": 1499.189,
+  "text": "Thousands of skilled engineers were suddenly free."
+ },
+ {
+  "i": 363,
+  "start": 1499.609,
+  "end": 1507.844,
+  "text": "Nokia ran a programme to help its departing workers start their own companies, and hundreds of new start-ups came out of it."
+ },
+ {
+  "i": 364,
+  "start": 1508.264,
+  "end": 1512.189,
+  "text": "Finland's tech scene grew into one of the busiest in Europe."
+ },
+ {
+  "i": 365,
+  "start": 1513.039,
+  "end": 1514.767,
+  "text": "So what is the lesson?"
+ },
+ {
+  "i": 366,
+  "start": 1515.617,
+  "end": 1518.497,
+  "text": "Nokia did not lose because it was lazy."
+ },
+ {
+  "i": 367,
+  "start": 1518.917,
+  "end": 1520.859,
+  "text": "It worked incredibly hard."
+ },
+ {
+  "i": 368,
+  "start": 1521.279,
+  "end": 1524.159,
+  "text": "It did not lose because it lacked ideas."
+ },
+ {
+  "i": 369,
+  "start": 1524.579,
+  "end": 1529.997,
+  "text": "It had touchscreens, smartphones and mobile internet before almost anyone."
+ },
+ {
+  "i": 370,
+  "start": 1530.847,
+  "end": 1535.178,
+  "text": "It lost because it was afraid to break the things that had made it great."
+ },
+ {
+  "i": 371,
+  "start": 1535.598,
+  "end": 1536.601,
+  "text": "Symbian."
+ },
+ {
+  "i": 372,
+  "start": 1537.021,
+  "end": 1538.151,
+  "text": "The keypad."
+ },
+ {
+  "i": 373,
+  "start": 1538.571,
+  "end": 1540.235,
+  "text": "The cheap tough phone."
+ },
+ {
+  "i": 374,
+  "start": 1540.655,
+  "end": 1548.613,
+  "text": "And because, when it finally jumped, it jumped all at once, into water that was colder than anyone expected."
+ },
+ {
+  "i": 375,
+  "start": 1549.463,
+  "end": 1550.871,
+  "text": "Back to that line."
+ },
+ {
+  "i": 376,
+  "start": 1551.291,
+  "end": 1553.253,
+  "text": "\"We didn't do anything wrong."
+ },
+ {
+  "i": 377,
+  "start": 1553.673,
+  "end": 1555.423,
+  "text": "But somehow, we lost.\""
+ },
+ {
+  "i": 378,
+  "start": 1556.273,
+  "end": 1559.046,
+  "text": "Nobody can prove the words were ever said."
+ },
+ {
+  "i": 379,
+  "start": 1559.896,
+  "end": 1563.203,
+  "text": "But maybe that is why people keep sharing them."
+ },
+ {
+  "i": 380,
+  "start": 1563.623,
+  "end": 1565.543,
+  "text": "Because they are almost true."
+ },
+ {
+  "i": 381,
+  "start": 1565.963,
+  "end": 1569.547,
+  "text": "Nokia did very little wrong, for a very long time."
+ },
+ {
+  "i": 382,
+  "start": 1569.967,
+  "end": 1572.697,
+  "text": "And then the world changed in a single year."
+ },
+ {
+  "i": 383,
+  "start": 1573.547,
+  "end": 1575.318,
+  "text": "It started with a river."
+ },
+ {
+  "i": 384,
+  "start": 1576.168,
+  "end": 1577.341,
+  "text": "A pulp mill."
+ },
+ {
+  "i": 385,
+  "start": 1577.761,
+  "end": 1578.892,
+  "text": "Rubber boots."
+ },
+ {
+  "i": 386,
+  "start": 1579.312,
+  "end": 1581.104,
+  "text": "A phone that wouldn't break."
+ },
+ {
+  "i": 387,
+  "start": 1581.954,
+  "end": 1583.49,
+  "text": "And it is still here."
+ },
+ {
+  "i": 388,
+  "start": 1584.34,
+  "end": 1586.217,
+  "text": "Just not in your pocket."
+ }
+]

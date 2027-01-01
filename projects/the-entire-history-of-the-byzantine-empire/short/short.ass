@@ -1,0 +1,75 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Cinzel,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,2,0,1,5,3,8,40,40,250,1
+Style: Gold,Cinzel,92,&H0050AAD6,&H0050AAD6,&H00000000,&H64000000,1,0,0,0,100,100,2,0,1,5,3,8,40,40,360,1
+Style: Cap,Inter Display Black,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,7,4,5,40,40,0,1
+Style: End,Cinzel,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,4,2,5,60,60,0,1
+Style: EndGold,Inter Display Black,64,&H0050AAD6,&H0050AAD6,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,5,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:56.00,Title,,0,0,0,,{\fad(300,300)}ROME DIDN'T FALL
+Dialogue: 1,0:00:00.00,0:00:56.00,Gold,,0,0,0,,{\fad(300,300)}IN 476?
+Dialogue: 2,0:00:00.00,0:00:02.40,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MAY 29TH,
+Dialogue: 2,0:00:02.40,0:00:04.08,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}1453.
+Dialogue: 2,0:00:04.08,0:00:05.42,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TWO HOURS BEFORE
+Dialogue: 2,0:00:05.42,0:00:06.13,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DAWN.
+Dialogue: 2,0:00:06.13,0:00:07.76,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}CONSTANTINOPLE.
+Dialogue: 2,0:00:08.06,0:00:09.05,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}FOR SEVEN WEEKS,
+Dialogue: 2,0:00:09.05,0:00:10.22,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}THE BIGGEST CANNONS
+Dialogue: 2,0:00:10.22,0:00:11.03,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}THE WORLD HAD
+Dialogue: 2,0:00:11.03,0:00:11.91,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}EVER SEEN HAVE
+Dialogue: 2,0:00:11.91,0:00:12.96,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BEEN SMASHING THE
+Dialogue: 2,0:00:12.96,0:00:13.61,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}WALLS.
+Dialogue: 2,0:00:13.61,0:00:14.58,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}NOW THE FINAL
+Dialogue: 2,0:00:14.58,0:00:16.07,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ATTACK IS COMING.
+Dialogue: 2,0:00:16.07,0:00:16.87,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}AND ON THOSE
+Dialogue: 2,0:00:16.87,0:00:17.80,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}WALLS STANDS A
+Dialogue: 2,0:00:17.80,0:00:18.48,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MAN IN HIS
+Dialogue: 2,0:00:18.48,0:00:19.34,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}LATE FORTIES,
+Dialogue: 2,0:00:19.34,0:00:20.15,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}WITH A SWORD
+Dialogue: 2,0:00:20.15,0:00:21.10,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}IN HIS HAND.
+Dialogue: 2,0:00:21.40,0:00:22.34,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}HIS NAME IS
+Dialogue: 2,0:00:22.34,0:00:23.60,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}CONSTANTINE.
+Dialogue: 2,0:00:23.60,0:00:24.27,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}HE IS THE
+Dialogue: 2,0:00:24.27,0:00:25.27,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}EMPEROR OF THE
+Dialogue: 2,0:00:25.27,0:00:25.95,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ROMANS.
+Dialogue: 2,0:00:26.25,0:00:27.15,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}THAT SHOULD BE
+Dialogue: 2,0:00:27.15,0:00:28.11,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}IMPOSSIBLE.
+Dialogue: 2,0:00:28.11,0:00:29.94,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}EVERY TEXTBOOK SAYS
+Dialogue: 2,0:00:29.94,0:00:31.50,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}THE ROMAN EMPIRE
+Dialogue: 2,0:00:31.50,0:00:32.60,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}FELL IN THE
+Dialogue: 2,0:00:32.60,0:00:33.75,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}YEAR 476.
+Dialogue: 2,0:00:33.75,0:00:34.44,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SO WHY IS
+Dialogue: 2,0:00:34.44,0:00:35.41,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}THERE STILL A
+Dialogue: 2,0:00:35.41,0:00:36.45,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ROMAN EMPEROR,
+Dialogue: 2,0:00:36.45,0:00:37.69,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ALMOST A THOUSAND
+Dialogue: 2,0:00:37.69,0:00:38.59,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}YEARS LATER,
+Dialogue: 2,0:00:38.59,0:00:39.56,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}STANDING ON A
+Dialogue: 2,0:00:39.56,0:00:40.46,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}WALL IN WHAT
+Dialogue: 2,0:00:40.46,0:00:41.92,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}IS TODAY ISTANBUL?
+Dialogue: 2,0:00:42.22,0:00:43.07,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BY SUNRISE,
+Dialogue: 2,0:00:43.07,0:00:43.85,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}HE WILL BE
+Dialogue: 2,0:00:43.85,0:00:44.51,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}GONE.
+Dialogue: 2,0:00:44.51,0:00:46.06,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}NOBODY KNOWS EXACTLY
+Dialogue: 2,0:00:46.06,0:00:47.27,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}HOW HE DIED.
+Dialogue: 2,0:00:47.27,0:00:48.21,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}HIS BODY WAS
+Dialogue: 2,0:00:48.21,0:00:49.73,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}NEVER IDENTIFIED FOR
+Dialogue: 2,0:00:49.73,0:00:50.62,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}CERTAIN.
+Dialogue: 2,0:00:50.62,0:00:51.38,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}AND THE MAN
+Dialogue: 2,0:00:51.38,0:00:52.20,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}WHO TOOK HIS
+Dialogue: 2,0:00:52.20,0:00:53.34,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}CITY GAVE HIMSELF
+Dialogue: 2,0:00:53.34,0:00:54.40,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}A NEW TITLE.
+Dialogue: 2,0:00:54.40,0:00:55.94,Cap,,0,0,0,,{\pos(540,1480)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}CAESAR OF ROME.
+Dialogue: 2,0:00:56.24,0:00:57.11,Cap,,0,0,0,,{\pos(540,1520)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}THIS IS THE
+Dialogue: 2,0:00:57.11,0:00:58.41,Cap,,0,0,0,,{\pos(540,1520)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ENTIRE HISTORY OF
+Dialogue: 2,0:00:58.41,0:01:00.23,Cap,,0,0,0,,{\pos(540,1520)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}THE BYZANTINE EMPIRE.
+Dialogue: 2,0:01:00.23,0:01:00.60,Cap,,0,0,0,,{\pos(540,1520)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}THE ROMAN
+Dialogue: 1,0:00:56.30,0:01:00.60,End,,0,0,0,,{\pos(540,700)\fad(400,0)}THE ENTIRE HISTORY\NOF THE\NBYZANTINE EMPIRE
+Dialogue: 1,0:00:56.80,0:01:00.60,EndGold,,0,0,0,,{\pos(540,1080)\fad(400,0)}FULL 45-MINUTE FILM\NON THE CHANNEL

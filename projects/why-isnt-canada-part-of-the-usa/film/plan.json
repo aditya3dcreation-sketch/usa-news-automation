@@ -1,0 +1,3948 @@
+{
+ "atlas": {
+  "lon0": -170,
+  "lat0": 22,
+  "lon1": -46,
+  "lat1": 72
+ },
+ "chapter_map_center": {
+  "lon": -85,
+  "lat": 46
+ },
+ "chapter_dates": [
+  {
+   "title": "THE FOURTEENTH COLONY",
+   "dates": "1775"
+  },
+  {
+   "title": "THE LAW THAT CHANGED EVERYTHING",
+   "dates": "1774"
+  },
+  {
+   "title": "THE INVASION OF 1775",
+   "dates": "1775 – 1776"
+  },
+  {
+   "title": "THE REFUGEES WHO BUILT CANADA",
+   "dates": "1783 – 1791"
+  },
+  {
+   "title": "A MERE MATTER OF MARCHING",
+   "dates": "1812 – 1814"
+  },
+  {
+   "title": "THE WAR NOBODY WON",
+   "dates": "1814 – 1815"
+  },
+  {
+   "title": "CLOSE CALLS",
+   "dates": "1844 – 1867"
+  },
+  {
+   "title": "THE SECRET PLAN",
+   "dates": "1921 – 1930"
+  },
+  {
+   "title": "SO, WHY NOT?",
+   "dates": "today"
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "visual": {
+    "kind": "art",
+    "request": "montgomery death",
+    "should_show": "montgomery death",
+    "detail": "",
+    "kind_label": "1775",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "quebec_attack_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Death of General Montgomery in the Attack on Quebec · John Trumbull, 1786",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "John Trumbull - The Death of General Montgomery in the Attack on Quebec, December 31, 1775 - 1832.2 - Yale University Art Gallery",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec,_December_31,_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec%2C_December_31%2C_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg/960px-John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec%2C_December_31%2C_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 1,
+   "visual": {
+    "kind": "art",
+    "request": "quebec walls",
+    "should_show": "quebec walls",
+    "detail": "",
+    "kind_label": "",
+    "push": "pan_right",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "quebec_walls_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The walls of Quebec City",
+    "artist_and_date": "Photo: The Cosmonaut, CC BY-SA 2.5 ca",
+    "meta": {
+     "title": "Remparts de Québec",
+     "artist": "The Cosmonaut",
+     "license": "CC BY-SA 2.5 ca",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Remparts_de_Qu%C3%A9bec.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Remparts_de_Qu%C3%A9bec.jpg/960px-Remparts_de_Qu%C3%A9bec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 2,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 2,
+      "lon": -72,
+      "lat": 45,
+      "width_deg": 16
+     }
+    ],
+    "empire": [
+     {
+      "at": 2,
+      "year": 1783,
+      "names": [
+       "United States of America"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 2,
+      "year": 1783,
+      "names": [
+       "Quebec",
+       "Acadian Peninsula (UK)"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Quebec",
+      "lon": -71.21,
+      "lat": 46.81,
+      "from": 2,
+      "until": 3
+     },
+     {
+      "name": "Boston",
+      "lon": -71.06,
+      "lat": 42.36,
+      "from": 2,
+      "until": 3
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 2,
+      "points": [
+       [
+        -69.8,
+        43.9
+       ],
+       [
+        -70.2,
+        45.4
+       ],
+       [
+        -71.21,
+        46.81
+       ]
+      ],
+      "seconds": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "start": 4,
+   "visual": {
+    "kind": "art",
+    "request": "montgomery death",
+    "should_show": "montgomery death",
+    "detail": "the general",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "quebec_attack_1.jpg",
+    "focus": [
+     0.62,
+     0.62
+    ],
+    "caption_line": "The Death of General Montgomery in the Attack on Quebec · John Trumbull, 1786",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "John Trumbull - The Death of General Montgomery in the Attack on Quebec, December 31, 1775 - 1832.2 - Yale University Art Gallery",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec,_December_31,_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec%2C_December_31%2C_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg/960px-John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec%2C_December_31%2C_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 5,
+   "visual": {
+    "kind": "art",
+    "request": "montgomery death",
+    "should_show": "montgomery death",
+    "detail": "the soldiers",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "quebec_attack_1.jpg",
+    "focus": [
+     0.25,
+     0.5
+    ],
+    "caption_line": "The Death of General Montgomery in the Attack on Quebec · John Trumbull, 1786",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "John Trumbull - The Death of General Montgomery in the Attack on Quebec, December 31, 1775 - 1832.2 - Yale University Art Gallery",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec,_December_31,_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec%2C_December_31%2C_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg/960px-John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec%2C_December_31%2C_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 6,
+   "visual": {
+    "kind": "art",
+    "request": "quebec walls2",
+    "should_show": "quebec walls2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "quebec_walls_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Porte Saint-Louis, the fortifications of Quebec",
+    "artist_and_date": "Photo: Marc-Lautenbacher, CC BY-SA 4.0",
+    "meta": {
+     "title": "Fortifications of Québec National Historic Site of Canada, Porte Saint-Louis 02",
+     "artist": "Marc-Lautenbacher",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fortifications_of_Qu%C3%A9bec_National_Historic_Site_of_Canada,_Porte_Saint-Louis_02.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Fortifications_of_Qu%C3%A9bec_National_Historic_Site_of_Canada%2C_Porte_Saint-Louis_02.jpg/960px-Fortifications_of_Qu%C3%A9bec_National_Historic_Site_of_Canada%2C_Porte_Saint-Louis_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 7,
+   "visual": {
+    "kind": "art",
+    "request": "burn wash",
+    "should_show": "burn wash",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Burning_of_Washington_1814.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The burning of Washington, August 1814 · engraving",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Burning of Washington 1814.jpg",
+     "artist": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Burning_of_Washington_1814.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Burning_of_Washington_1814.jpg/960px-Burning_of_Washington_1814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 8,
+   "visual": {
+    "kind": "art",
+    "request": "queenston",
+    "should_show": "queenston",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "queenston_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Battle of Queenston Heights, 1812",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Battle of Queenston Heights, Artist Unknown",
+     "artist": "James B. Dennis (1788–1855)",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Battle_of_Queenston_Heights,_Artist_Unknown.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Battle_of_Queenston_Heights%2C_Artist_Unknown.jpg/960px-Battle_of_Queenston_Heights%2C_Artist_Unknown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 9,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 9,
+      "lon": -95,
+      "lat": 48,
+      "width_deg": 70
+     }
+    ],
+    "empire": [
+     {
+      "at": 9,
+      "year": 1938,
+      "names": [
+       "United States"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 9,
+      "year": 1938,
+      "names": [
+       "Canada",
+       "Dominion of Newfoundland"
+      ]
+     }
+    ],
+    "places": [],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 10,
+   "visual": {
+    "kind": "art",
+    "request": "chart_border",
+    "should_show": "chart_border",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_border.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The longest border",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "The longest border",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 11,
+   "visual": {
+    "kind": "art",
+    "request": "congress1774",
+    "should_show": "congress1774",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "congress1774_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The First Continental Congress, Philadelphia, 1774",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "1st-continental-congress-1",
+     "artist": "Henry Samuel Sadd",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:1st-continental-congress-1.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/1st-continental-congress-1.jpg/960px-1st-continental-congress-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 12,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 12,
+      "lon": -72,
+      "lat": 44,
+      "width_deg": 30
+     }
+    ],
+    "empire": [
+     {
+      "at": 12,
+      "year": 1783,
+      "names": [
+       "United States of America"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 12,
+      "year": 1783,
+      "names": [
+       "Quebec",
+       "Acadian Peninsula (UK)",
+       "Rupert's Land"
+      ]
+     }
+    ],
+    "places": [],
+    "labels": [
+     {
+      "name": "PROVINCE OF QUEBEC",
+      "lon": -77,
+      "lat": 48.5,
+      "from": 13,
+      "until": 13
+     },
+     {
+      "name": "THIRTEEN COLONIES",
+      "lon": -78,
+      "lat": 38,
+      "from": 12,
+      "until": 13
+     }
+    ],
+    "routes": []
+   }
+  },
+  {
+   "start": 14,
+   "visual": {
+    "kind": "art",
+    "request": "wolfe",
+    "should_show": "wolfe",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "wolfe_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Death of General Wolfe · Benjamin West, 1770",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Benjamin West 005",
+     "artist": "Benjamin West",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Benjamin_West_005.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Benjamin_West_005.jpg/960px-Benjamin_West_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 16,
+   "visual": {
+    "kind": "art",
+    "request": "georgeiii",
+    "should_show": "georgeiii",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "georgeiii_0.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "King George III · Allan Ramsay, 1762",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Allan Ramsay (1713-84) - George III (1738-1820) - RCIN 405307 - Royal Collection",
+     "artist": "Allan Ramsay",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_(1713-84)_-_George_III_(1738-1820)_-_RCIN_405307_-_Royal_Collection.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Allan_Ramsay_%281713-84%29_-_George_III_%281738-1820%29_-_RCIN_405307_-_Royal_Collection.jpg/960px-Allan_Ramsay_%281713-84%29_-_George_III_%281738-1820%29_-_RCIN_405307_-_Royal_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 17,
+   "visual": {
+    "kind": "art",
+    "request": "articles doc",
+    "should_show": "articles doc",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Articles_page1.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "The Articles of Confederation, 1777",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Articles page1.jpg",
+     "artist": "The U.S. Government.",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Articles_page1.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Articles_page1.jpg/960px-Articles_page1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 18,
+   "visual": {
+    "kind": "art",
+    "request": "chart_article11",
+    "should_show": "chart_article11",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_article11.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Article XI",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Article XI",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 21,
+   "visual": {
+    "kind": "art",
+    "request": "congress1774",
+    "should_show": "congress1774",
+    "detail": "the delegates",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 10
+   },
+   "chosen": {
+    "file": "congress1774_1.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "caption_line": "The First Continental Congress, Philadelphia, 1774",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "1st-continental-congress-1",
+     "artist": "Henry Samuel Sadd",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:1st-continental-congress-1.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/1st-continental-congress-1.jpg/960px-1st-continental-congress-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 22,
+   "visual": {
+    "kind": "art",
+    "request": "quebec city",
+    "should_show": "quebec city",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "quebec_walls_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The fortified city of Quebec",
+    "artist_and_date": "Photo: Jean Gagnon, CC BY-SA 3.0",
+    "meta": {
+     "title": "Fortifications de Quebec",
+     "artist": "Jean Gagnon",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fortifications_de_Quebec.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Fortifications_de_Quebec.JPG/960px-Fortifications_de_Quebec.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 23,
+   "visual": {
+    "kind": "art",
+    "request": "quebec city",
+    "should_show": "quebec city",
+    "detail": "the town",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 17
+   },
+   "chosen": {
+    "file": "quebec_walls_2.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "caption_line": "The fortified city of Quebec",
+    "artist_and_date": "Photo: Jean Gagnon, CC BY-SA 3.0",
+    "meta": {
+     "title": "Fortifications de Quebec",
+     "artist": "Jean Gagnon",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fortifications_de_Quebec.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Fortifications_de_Quebec.JPG/960px-Fortifications_de_Quebec.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 24,
+   "visual": {
+    "kind": "art",
+    "request": "georgeiii",
+    "should_show": "georgeiii",
+    "detail": "the king",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 13
+   },
+   "chosen": {
+    "file": "georgeiii_0.jpg",
+    "focus": [
+     0.5,
+     0.25
+    ],
+    "caption_line": "King George III · Allan Ramsay, 1762",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Allan Ramsay (1713-84) - George III (1738-1820) - RCIN 405307 - Royal Collection",
+     "artist": "Allan Ramsay",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_(1713-84)_-_George_III_(1738-1820)_-_RCIN_405307_-_Royal_Collection.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Allan_Ramsay_%281713-84%29_-_George_III_%281738-1820%29_-_RCIN_405307_-_Royal_Collection.jpg/960px-Allan_Ramsay_%281713-84%29_-_George_III_%281738-1820%29_-_RCIN_405307_-_Royal_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 25,
+   "visual": {
+    "kind": "art",
+    "request": "quebec_act",
+    "should_show": "quebec_act",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Guy_Carleton.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Guy Carleton, who pushed for the Quebec Act of 1774",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Guy Carleton.jpg",
+     "artist": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Guy_Carleton.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Guy_Carleton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    }
+   }
+  },
+  {
+   "start": 26,
+   "visual": {
+    "kind": "art",
+    "request": "quebec church",
+    "should_show": "quebec church",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Basilique_cath_drale_Notre_Dame_de_Qu_bec.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Notre-Dame de Québec, the oldest cathedral north of Mexico",
+    "artist_and_date": "Photo: The Cosmonaut, CC BY-SA 2.5 ca",
+    "meta": {
+     "title": "File:Basilique-cathédrale Notre-Dame de Québec.jpg",
+     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:The_Cosmonaut\" title=\"User:The Cosmonaut\">The Cosmonaut</a>",
+     "license": "CC BY-SA 2.5 ca",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Basilique-cath%C3%A9drale_Notre-Dame_de_Qu%C3%A9bec.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Basilique-cath%C3%A9drale_Notre-Dame_de_Qu%C3%A9bec.jpg/960px-Basilique-cath%C3%A9drale_Notre-Dame_de_Qu%C3%A9bec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 28,
+   "visual": {
+    "kind": "art",
+    "request": "congress1774",
+    "should_show": "congress1774",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 10
+   },
+   "chosen": {
+    "file": "congress1774_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The First Continental Congress, Philadelphia, 1774",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "1st-continental-congress-1",
+     "artist": "Henry Samuel Sadd",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:1st-continental-congress-1.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/1st-continental-congress-1.jpg/960px-1st-continental-congress-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 29,
+   "visual": {
+    "kind": "art",
+    "request": "address",
+    "should_show": "address",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "congress1774_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The First Continental Congress, 1774 · Allyn Cox mural, US Capitol",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Flickr - USCapitol - The First Continental Congress, 1774",
+     "artist": "USCapitol",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_The_First_Continental_Congress,_1774.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flickr_-_USCapitol_-_The_First_Continental_Congress%2C_1774.jpg/960px-Flickr_-_USCapitol_-_The_First_Continental_Congress%2C_1774.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 30,
+   "visual": {
+    "kind": "art",
+    "request": "quebec church",
+    "should_show": "quebec church",
+    "detail": "the church",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 21
+   },
+   "chosen": {
+    "file": "Basilique_cath_drale_Notre_Dame_de_Qu_bec.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Notre-Dame de Québec, the oldest cathedral north of Mexico",
+    "artist_and_date": "Photo: The Cosmonaut, CC BY-SA 2.5 ca",
+    "meta": {
+     "title": "File:Basilique-cathédrale Notre-Dame de Québec.jpg",
+     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:The_Cosmonaut\" title=\"User:The Cosmonaut\">The Cosmonaut</a>",
+     "license": "CC BY-SA 2.5 ca",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Basilique-cath%C3%A9drale_Notre-Dame_de_Qu%C3%A9bec.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Basilique-cath%C3%A9drale_Notre-Dame_de_Qu%C3%A9bec.jpg/960px-Basilique-cath%C3%A9drale_Notre-Dame_de_Qu%C3%A9bec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 31,
+   "visual": {
+    "kind": "art",
+    "request": "quebec city",
+    "should_show": "quebec city",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 17
+   },
+   "chosen": {
+    "file": "quebec_walls_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The fortified city of Quebec",
+    "artist_and_date": "Photo: Jean Gagnon, CC BY-SA 3.0",
+    "meta": {
+     "title": "Fortifications de Quebec",
+     "artist": "Jean Gagnon",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fortifications_de_Quebec.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Fortifications_de_Quebec.JPG/960px-Fortifications_de_Quebec.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 32,
+   "visual": {
+    "kind": "art",
+    "request": "congress1774",
+    "should_show": "congress1774",
+    "detail": "Congress",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 10
+   },
+   "chosen": {
+    "file": "congress1774_1.jpg",
+    "focus": [
+     0.4,
+     0.45
+    ],
+    "caption_line": "The First Continental Congress, Philadelphia, 1774",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "1st-continental-congress-1",
+     "artist": "Henry Samuel Sadd",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:1st-continental-congress-1.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/1st-continental-congress-1.jpg/960px-1st-continental-congress-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 33,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 33,
+      "lon": -72,
+      "lat": 44.5,
+      "width_deg": 14
+     }
+    ],
+    "empire": [
+     {
+      "at": 33,
+      "year": 1783,
+      "names": [
+       "United States of America"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 33,
+      "year": 1783,
+      "names": [
+       "Quebec",
+       "Acadian Peninsula (UK)"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Montreal",
+      "lon": -73.57,
+      "lat": 45.5,
+      "from": 34,
+      "until": 39
+     },
+     {
+      "name": "Quebec",
+      "lon": -71.21,
+      "lat": 46.81,
+      "from": 33,
+      "until": 39
+     },
+     {
+      "name": "Lake Champlain",
+      "lon": -73.3,
+      "lat": 44.6,
+      "from": 34,
+      "until": 34
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 34,
+      "points": [
+       [
+        -73.7,
+        43.0
+       ],
+       [
+        -73.3,
+        44.6
+       ],
+       [
+        -73.57,
+        45.5
+       ]
+      ],
+      "seconds": 2.5
+     },
+     {
+      "at": 35,
+      "points": [
+       [
+        -69.8,
+        43.9
+       ],
+       [
+        -70.2,
+        45.4
+       ],
+       [
+        -71.21,
+        46.81
+       ]
+      ],
+      "seconds": 3.0
+     }
+    ]
+   }
+  },
+  {
+   "start": 35,
+   "visual": {
+    "kind": "art",
+    "request": "arnold",
+    "should_show": "arnold",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Benedict_Arnold_1color.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Benedict Arnold · engraving, 1776",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Benedict Arnold 1color.jpg",
+     "artist": "<div class=\"fn value\">\nThomas Hart</div>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Benedict_Arnold_1color.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Benedict_Arnold_1color.jpg/960px-Benedict_Arnold_1color.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 36,
+   "visual": {
+    "kind": "art",
+    "request": "chart_arnold",
+    "should_show": "chart_arnold",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_arnold.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Arnold's march",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Arnold's march",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 37,
+   "visual": {
+    "kind": "art",
+    "request": "quebec walls",
+    "should_show": "quebec walls",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 1
+   },
+   "chosen": {
+    "file": "quebec_walls_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The walls of Quebec City",
+    "artist_and_date": "Photo: The Cosmonaut, CC BY-SA 2.5 ca",
+    "meta": {
+     "title": "Remparts de Québec",
+     "artist": "The Cosmonaut",
+     "license": "CC BY-SA 2.5 ca",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Remparts_de_Qu%C3%A9bec.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Remparts_de_Qu%C3%A9bec.jpg/960px-Remparts_de_Qu%C3%A9bec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 39,
+   "visual": {
+    "kind": "art",
+    "request": "montgomery death",
+    "should_show": "montgomery death",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "quebec_attack_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Death of General Montgomery in the Attack on Quebec · John Trumbull, 1786",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "John Trumbull - The Death of General Montgomery in the Attack on Quebec, December 31, 1775 - 1832.2 - Yale University Art Gallery",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec,_December_31,_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec%2C_December_31%2C_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg/960px-John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec%2C_December_31%2C_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 40,
+   "visual": {
+    "kind": "art",
+    "request": "montgomery",
+    "should_show": "montgomery",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "montgomery_3.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "General Richard Montgomery · engraving",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Richard Montgomery (NYPL b12349139-420826)",
+     "artist": "Scan by NYPL",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Richard_Montgomery_(NYPL_b12349139-420826).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Richard_Montgomery_%28NYPL_b12349139-420826%29.jpg/960px-Richard_Montgomery_%28NYPL_b12349139-420826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 41,
+   "visual": {
+    "kind": "art",
+    "request": "arnold",
+    "should_show": "arnold",
+    "detail": "Arnold",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 28
+   },
+   "chosen": {
+    "file": "Benedict_Arnold_1color.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "caption_line": "Benedict Arnold · engraving, 1776",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Benedict Arnold 1color.jpg",
+     "artist": "<div class=\"fn value\">\nThomas Hart</div>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Benedict_Arnold_1color.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Benedict_Arnold_1color.jpg/960px-Benedict_Arnold_1color.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 42,
+   "visual": {
+    "kind": "art",
+    "request": "morgan",
+    "should_show": "morgan",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Daniel_Morgan.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Daniel Morgan · Charles Willson Peale",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Daniel Morgan.jpg",
+     "artist": "Scan by NYPL",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Daniel_Morgan.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Daniel_Morgan.jpg/960px-Daniel_Morgan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 43,
+   "visual": {
+    "kind": "art",
+    "request": "montgomery death",
+    "should_show": "montgomery death",
+    "detail": "the fallen",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "quebec_attack_1.jpg",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "caption_line": "The Death of General Montgomery in the Attack on Quebec · John Trumbull, 1786",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "John Trumbull - The Death of General Montgomery in the Attack on Quebec, December 31, 1775 - 1832.2 - Yale University Art Gallery",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec,_December_31,_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec%2C_December_31%2C_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg/960px-John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec%2C_December_31%2C_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 44,
+   "visual": {
+    "kind": "art",
+    "request": "quebec walls2",
+    "should_show": "quebec walls2",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 5
+   },
+   "chosen": {
+    "file": "quebec_walls_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Porte Saint-Louis, the fortifications of Quebec",
+    "artist_and_date": "Photo: Marc-Lautenbacher, CC BY-SA 4.0",
+    "meta": {
+     "title": "Fortifications of Québec National Historic Site of Canada, Porte Saint-Louis 02",
+     "artist": "Marc-Lautenbacher",
+     "license": "CC BY-SA 4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fortifications_of_Qu%C3%A9bec_National_Historic_Site_of_Canada,_Porte_Saint-Louis_02.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Fortifications_of_Qu%C3%A9bec_National_Historic_Site_of_Canada%2C_Porte_Saint-Louis_02.jpg/960px-Fortifications_of_Qu%C3%A9bec_National_Historic_Site_of_Canada%2C_Porte_Saint-Louis_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 45,
+   "visual": {
+    "kind": "art",
+    "request": "franklin",
+    "should_show": "franklin",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "franklin_paris_0.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Benjamin Franklin · David Martin, 1767",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Benjamin Franklin 1767",
+     "artist": "David Martin",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_1767.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Benjamin_Franklin_1767.jpg/960px-Benjamin_Franklin_1767.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 47,
+   "visual": {
+    "kind": "art",
+    "request": "carleton",
+    "should_show": "carleton",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": 20
+   },
+   "chosen": {
+    "file": "Guy_Carleton.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Guy Carleton, governor of Quebec",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Guy Carleton.jpg",
+     "artist": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Guy_Carleton.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Guy_Carleton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    }
+   }
+  },
+  {
+   "start": 48,
+   "visual": {
+    "kind": "art",
+    "request": "quebec city",
+    "should_show": "quebec city",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 17
+   },
+   "chosen": {
+    "file": "quebec_walls_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The fortified city of Quebec",
+    "artist_and_date": "Photo: Jean Gagnon, CC BY-SA 3.0",
+    "meta": {
+     "title": "Fortifications de Quebec",
+     "artist": "Jean Gagnon",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fortifications_de_Quebec.JPG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Fortifications_de_Quebec.JPG/960px-Fortifications_de_Quebec.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 49,
+   "visual": {
+    "kind": "art",
+    "request": "yorktown",
+    "should_show": "yorktown",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "yorktown_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Surrender of Lord Cornwallis · John Trumbull, painted 1820",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Surrender of Lord Cornwallis",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Surrender_of_Lord_Cornwallis.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Surrender_of_Lord_Cornwallis.jpg/960px-Surrender_of_Lord_Cornwallis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 50,
+   "visual": {
+    "kind": "art",
+    "request": "treaty1783",
+    "should_show": "treaty1783",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Treaty_of_Paris_by_Benjamin_West_1783.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The American delegation at the Treaty of Paris · Benjamin West, unfinished",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Treaty of Paris by Benjamin West 1783.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Benjamin_West\" class=\"extiw\" title=\"w:en:Benjamin West\"><span title=\"18th- and 19th-century English painter (1738–1820)\">Benjamin West</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Treaty_of_Paris_by_Benjamin_West_1783.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Treaty_of_Paris_by_Benjamin_West_1783.jpg/960px-Treaty_of_Paris_by_Benjamin_West_1783.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 52,
+   "visual": {
+    "kind": "art",
+    "request": "loyalists",
+    "should_show": "loyalists",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "loyalists_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Coming of the Loyalists · Henry Sandham",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Henry Sandham - The Coming of the Loyalists",
+     "artist": "Henry Sandham",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Henry_Sandham_-_The_Coming_of_the_Loyalists.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Henry_Sandham_-_The_Coming_of_the_Loyalists.jpg/960px-Henry_Sandham_-_The_Coming_of_the_Loyalists.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 54,
+   "visual": {
+    "kind": "art",
+    "request": "loyalists2",
+    "should_show": "loyalists2",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "loyalist_camp_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Encampment of the Loyalists at Johnstown, 1784 · James Peachey",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "PeacheyEncampmentLoyalistsJohnstown",
+     "artist": "James Peachey",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:PeacheyEncampmentLoyalistsJohnstown.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/PeacheyEncampmentLoyalistsJohnstown.jpg/960px-PeacheyEncampmentLoyalistsJohnstown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 55,
+   "visual": {
+    "kind": "art",
+    "request": "chart_loyalists",
+    "should_show": "chart_loyalists",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_loyalists.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Where the Loyalists went",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Where the Loyalists went",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 56,
+   "visual": {
+    "kind": "art",
+    "request": "loyalists",
+    "should_show": "loyalists",
+    "detail": "the boats",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 42
+   },
+   "chosen": {
+    "file": "loyalists_0.jpg",
+    "focus": [
+     0.4,
+     0.6
+    ],
+    "caption_line": "The Coming of the Loyalists · Henry Sandham",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Henry Sandham - The Coming of the Loyalists",
+     "artist": "Henry Sandham",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Henry_Sandham_-_The_Coming_of_the_Loyalists.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Henry_Sandham_-_The_Coming_of_the_Loyalists.jpg/960px-Henry_Sandham_-_The_Coming_of_the_Loyalists.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 57,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 57,
+      "lon": -70,
+      "lat": 45,
+      "width_deg": 14
+     },
+     {
+      "at": 59,
+      "lon": -78,
+      "lat": 44.5,
+      "width_deg": 14
+     }
+    ],
+    "empire": [
+     {
+      "at": 57,
+      "year": 1800,
+      "names": [
+       "Quebec",
+       "Acadian Peninsula (UK)"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 57,
+      "year": 1800,
+      "names": [
+       "United States of America"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Saint John",
+      "lon": -66.06,
+      "lat": 45.27,
+      "from": 57,
+      "until": 58
+     },
+     {
+      "name": "Kingston",
+      "lon": -76.48,
+      "lat": 44.23,
+      "from": 59,
+      "until": 59
+     },
+     {
+      "name": "York (Toronto)",
+      "lon": -79.38,
+      "lat": 43.65,
+      "from": 59,
+      "until": 59
+     }
+    ],
+    "labels": [
+     {
+      "name": "NEW BRUNSWICK",
+      "lon": -66.5,
+      "lat": 46.6,
+      "from": 58,
+      "until": 58
+     },
+     {
+      "name": "UPPER CANADA",
+      "lon": -79,
+      "lat": 45.4,
+      "from": 59,
+      "until": 59
+     }
+    ],
+    "routes": []
+   }
+  },
+  {
+   "start": 60,
+   "visual": {
+    "kind": "art",
+    "request": "loyalists2",
+    "should_show": "loyalists2",
+    "detail": "the settlers",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 43
+   },
+   "chosen": {
+    "file": "loyalist_camp_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Encampment of the Loyalists at Johnstown, 1784 · James Peachey",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "PeacheyEncampmentLoyalistsJohnstown",
+     "artist": "James Peachey",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:PeacheyEncampmentLoyalistsJohnstown.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/PeacheyEncampmentLoyalistsJohnstown.jpg/960px-PeacheyEncampmentLoyalistsJohnstown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 61,
+   "visual": {
+    "kind": "art",
+    "request": "simcoe",
+    "should_show": "simcoe",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "simcoe_2.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "John Graves Simcoe, first governor of Upper Canada",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "ColonelSimcoe",
+     "artist": "George Theodore Berthon",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:ColonelSimcoe.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/ColonelSimcoe.jpg/960px-ColonelSimcoe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 63,
+   "visual": {
+    "kind": "art",
+    "request": "loyalists",
+    "should_show": "loyalists",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 42
+   },
+   "chosen": {
+    "file": "loyalists_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Coming of the Loyalists · Henry Sandham",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Henry Sandham - The Coming of the Loyalists",
+     "artist": "Henry Sandham",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Henry_Sandham_-_The_Coming_of_the_Loyalists.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Henry_Sandham_-_The_Coming_of_the_Loyalists.jpg/960px-Henry_Sandham_-_The_Coming_of_the_Loyalists.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 64,
+   "visual": {
+    "kind": "art",
+    "request": "madison",
+    "should_show": "madison",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "James_Madison.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "President James Madison · John Vanderlyn, 1816",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:James Madison.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:John_Vanderlyn\" class=\"extiw\" title=\"w:en:John Vanderlyn\"><span title=\"American artist (1775 -1852)\">John Vanderlyn</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:James_Madison.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/James_Madison.jpg/960px-James_Madison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 65,
+   "visual": {
+    "kind": "art",
+    "request": "impressment",
+    "should_show": "impressment",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "USS_Constitution_v_HMS_Guerriere.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "USS Constitution vs HMS Guerriere, 1812 · Thomas Birch",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:USS Constitution v HMS Guerriere.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anton_Otto_Fischer\" class=\"extiw\" title=\"w:en:Anton Otto Fischer\"><span title=\"American artist (1882-1962)\">Anton Otto Fischer</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:USS_Constitution_v_HMS_Guerriere.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/USS_Constitution_v_HMS_Guerriere.jpg/960px-USS_Constitution_v_HMS_Guerriere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 67,
+   "visual": {
+    "kind": "art",
+    "request": "ship",
+    "should_show": "ship",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 51
+   },
+   "chosen": {
+    "file": "USS_Constitution_v_HMS_Guerriere.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The war at sea",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:USS Constitution v HMS Guerriere.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anton_Otto_Fischer\" class=\"extiw\" title=\"w:en:Anton Otto Fischer\"><span title=\"American artist (1882-1962)\">Anton Otto Fischer</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:USS_Constitution_v_HMS_Guerriere.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/USS_Constitution_v_HMS_Guerriere.jpg/960px-USS_Constitution_v_HMS_Guerriere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 68,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 68,
+      "lon": -78,
+      "lat": 43,
+      "width_deg": 20
+     }
+    ],
+    "empire": [
+     {
+      "at": 68,
+      "year": 1800,
+      "names": [
+       "United States of America"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 68,
+      "year": 1800,
+      "names": [
+       "Quebec",
+       "Acadian Peninsula (UK)"
+      ]
+     }
+    ],
+    "places": [],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 69,
+   "visual": {
+    "kind": "art",
+    "request": "jefferson",
+    "should_show": "jefferson",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Thomas_Jefferson_by_Rembrandt_Peale_1800.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Thomas Jefferson · Rembrandt Peale, 1800",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Thomas Jefferson by Rembrandt Peale, 1800.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Rembrandt_Peale\" class=\"extiw\" title=\"w:en:Rembrandt Peale\"><span title=\"American painter (1778-1860)\">Rembrandt Peale</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Thomas_Jefferson_by_Rembrandt_Peale,_1800.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Thomas_Jefferson_by_Rembrandt_Peale%2C_1800.jpg/960px-Thomas_Jefferson_by_Rembrandt_Peale%2C_1800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 70,
+   "visual": {
+    "kind": "art",
+    "request": "queenston",
+    "should_show": "queenston",
+    "detail": "the fight",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 7
+   },
+   "chosen": {
+    "file": "queenston_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Battle of Queenston Heights, 1812",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Battle of Queenston Heights, Artist Unknown",
+     "artist": "James B. Dennis (1788–1855)",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Battle_of_Queenston_Heights,_Artist_Unknown.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Battle_of_Queenston_Heights%2C_Artist_Unknown.jpg/960px-Battle_of_Queenston_Heights%2C_Artist_Unknown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 71,
+   "visual": {
+    "kind": "art",
+    "request": "hull",
+    "should_show": "hull",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "William_Hull.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "General William Hull",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:William Hull.jpg",
+     "artist": "<div class=\"fn value\">\n<b>James Sharples Sr.</b> (1751-1811)</div>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:William_Hull.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/William_Hull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    }
+   }
+  },
+  {
+   "start": 72,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 72,
+      "lon": -82,
+      "lat": 42.5,
+      "width_deg": 12
+     }
+    ],
+    "empire": [
+     {
+      "at": 72,
+      "year": 1800,
+      "names": [
+       "United States of America"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 72,
+      "year": 1800,
+      "names": [
+       "Quebec",
+       "Acadian Peninsula (UK)"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Detroit",
+      "lon": -83.05,
+      "lat": 42.33,
+      "from": 72,
+      "until": 72
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 73,
+   "visual": {
+    "kind": "art",
+    "request": "queenston",
+    "should_show": "queenston",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 7
+   },
+   "chosen": {
+    "file": "queenston_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Battle of Queenston Heights, 1812",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Battle of Queenston Heights, Artist Unknown",
+     "artist": "James B. Dennis (1788–1855)",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Battle_of_Queenston_Heights,_Artist_Unknown.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Battle_of_Queenston_Heights%2C_Artist_Unknown.jpg/960px-Battle_of_Queenston_Heights%2C_Artist_Unknown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 74,
+   "visual": {
+    "kind": "art",
+    "request": "brock",
+    "should_show": "brock",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "brock_1.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Major-General Sir Isaac Brock",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Portrait painting of Sir Isaac Brock, KB (HS85-10-9833)",
+     "artist": "John W.L. Forster",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Portrait_painting_of_Sir_Isaac_Brock,_KB_(HS85-10-9833).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Portrait_painting_of_Sir_Isaac_Brock%2C_KB_%28HS85-10-9833%29.jpg/960px-Portrait_painting_of_Sir_Isaac_Brock%2C_KB_%28HS85-10-9833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 75,
+   "visual": {
+    "kind": "art",
+    "request": "niagara",
+    "should_show": "niagara",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "niagara_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Falls of Niagara · 19th-century print",
+    "artist_and_date": "Photo: Edward Hicks, CC0",
+    "meta": {
+     "title": "The Falls of Niagara MET DT5509",
+     "artist": "Edward Hicks",
+     "license": "CC0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Falls_of_Niagara_MET_DT5509.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Falls_of_Niagara_MET_DT5509.jpg/960px-The_Falls_of_Niagara_MET_DT5509.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 77,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 77,
+      "lon": -80.5,
+      "lat": 43.2,
+      "width_deg": 12
+     }
+    ],
+    "empire": [
+     {
+      "at": 77,
+      "year": 1800,
+      "names": [
+       "United States of America"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 77,
+      "year": 1800,
+      "names": [
+       "Quebec",
+       "Acadian Peninsula (UK)"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "York (Toronto)",
+      "lon": -79.38,
+      "lat": 43.65,
+      "from": 77,
+      "until": 77
+     },
+     {
+      "name": "Lake Erie",
+      "lon": -82.8,
+      "lat": 41.65,
+      "from": 78,
+      "until": 78
+     }
+    ],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 78,
+   "visual": {
+    "kind": "art",
+    "request": "perry",
+    "should_show": "perry",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Battle_erie.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Perry's victory on Lake Erie, 1813",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Battle erie.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:William_Henry_Powell_(artist)\" class=\"extiw\" title=\"w:en:William Henry Powell (artist)\"><span title=\"American artist (1823–1879)\">William Henry Powell</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Battle_erie.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Battle_erie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    }
+   }
+  },
+  {
+   "start": 79,
+   "visual": {
+    "kind": "art",
+    "request": "tecumseh death",
+    "should_show": "tecumseh death",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Death_of_Tecumseh.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Death of Tecumseh, Battle of the Thames, 1813",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Death of Tecumseh.jpg",
+     "artist": "<div class=\"fn value\">\nArchitect of the Capitol</div>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Death_of_Tecumseh.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Death_of_Tecumseh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    }
+   }
+  },
+  {
+   "start": 81,
+   "visual": {
+    "kind": "art",
+    "request": "burn wash",
+    "should_show": "burn wash",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "Burning_of_Washington_1814.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The burning of Washington, August 1814 · engraving",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Burning of Washington 1814.jpg",
+     "artist": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Burning_of_Washington_1814.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Burning_of_Washington_1814.jpg/960px-Burning_of_Washington_1814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 82,
+   "visual": {
+    "kind": "art",
+    "request": "capitol",
+    "should_show": "capitol",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 6
+   },
+   "chosen": {
+    "file": "Burning_of_Washington_1814.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Capitol in flames",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Burning of Washington 1814.jpg",
+     "artist": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Burning_of_Washington_1814.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Burning_of_Washington_1814.jpg/960px-Burning_of_Washington_1814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 83,
+   "visual": {
+    "kind": "art",
+    "request": "ghent",
+    "should_show": "ghent",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "brock_death_2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The War of 1812",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "War of 1812 Montage",
+     "artist": "Clockwise, from top: George Munger, John David Kelly, Anton Otto Fischer, William Emmons, Edward Percy Moran",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:War_of_1812_Montage.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/War_of_1812_Montage.jpg/960px-War_of_1812_Montage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 86,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 86,
+      "lon": -80,
+      "lat": 44,
+      "width_deg": 30
+     }
+    ],
+    "empire": [
+     {
+      "at": 86,
+      "year": 1815,
+      "names": [
+       "Canada"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 86,
+      "year": 1815,
+      "names": [
+       "United States"
+      ]
+     }
+    ],
+    "places": [],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 88,
+   "visual": {
+    "kind": "art",
+    "request": "fort_mchenry",
+    "should_show": "fort_mchenry",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 51
+   },
+   "chosen": {
+    "file": "USS_Constitution_v_HMS_Guerriere.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "USS Constitution, 'Old Ironsides'",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:USS Constitution v HMS Guerriere.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anton_Otto_Fischer\" class=\"extiw\" title=\"w:en:Anton Otto Fischer\"><span title=\"American artist (1882-1962)\">Anton Otto Fischer</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:USS_Constitution_v_HMS_Guerriere.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/USS_Constitution_v_HMS_Guerriere.jpg/960px-USS_Constitution_v_HMS_Guerriere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 89,
+   "visual": {
+    "kind": "art",
+    "request": "new orleans",
+    "should_show": "new orleans",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Battle_of_New_Orleans.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Battle of New Orleans, January 1815",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Battle of New Orleans.jpg",
+     "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Edward_Percy_Moran\" class=\"extiw\" title=\"w:en:Edward Percy Moran\"><span title=\"American artist (1862-1935)\">Edward Percy Moran</span></a></bdi>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Battle_of_New_Orleans.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Battle_of_New_Orleans.jpg/960px-Battle_of_New_Orleans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 90,
+   "visual": {
+    "kind": "art",
+    "request": "brock death",
+    "should_show": "brock death",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "queenston_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Death of General Brock at Queenston Heights, 13 October 1812",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Death of General Brock at the Battle of Queenstown Heights, October 13th, 1812",
+     "artist": "Charles Richard Tuttle (b. 1848)",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Death_of_General_Brock_at_the_Battle_of_Queenstown_Heights,_October_13th,_1812.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Death_of_General_Brock_at_the_Battle_of_Queenstown_Heights%2C_October_13th%2C_1812.jpg/960px-Death_of_General_Brock_at_the_Battle_of_Queenstown_Heights%2C_October_13th%2C_1812.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 91,
+   "visual": {
+    "kind": "art",
+    "request": "tecumseh",
+    "should_show": "tecumseh",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Tecumseh02.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Tecumseh, Shawnee leader",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Tecumseh02.jpg",
+     "artist": "<div class=\"fn value\">\nattributed to <a href=\"https://en.wikipedia.org/wiki/Owen_Staples\" class=\"extiw\" title=\"w:Owen Staples\">Owen Staples</a> (1866–1949), based on the engraving published by <a href=\"https://en.wikipedia.org/wiki/Benson_John_Lossing\" class=\"extiw\" title=\"w:Benson John Lossing\">Benson John Lossing</a><sup id=\"cite_ref-TPL_1-2\" class=\"reference\"><a href=\"#cite_note-TPL-1\"><span class=\"cite-bracket\">[</span>1<span class=\"cite-bracket\">]</span></a></sup></div>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Tecumseh02.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Tecumseh02.jpg/960px-Tecumseh02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 92,
+   "visual": {
+    "kind": "art",
+    "request": "secord",
+    "should_show": "secord",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "secord_1.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "Laura Secord in later life",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Mrs James Secord",
+     "artist": "AnonymousUnknown author",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mrs_James_Secord.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Mrs_James_Secord.jpg/960px-Mrs_James_Secord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 93,
+   "visual": {
+    "kind": "art",
+    "request": "queenston",
+    "should_show": "queenston",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 7
+   },
+   "chosen": {
+    "file": "queenston_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Battle of Queenston Heights, 1812",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Battle of Queenston Heights, Artist Unknown",
+     "artist": "James B. Dennis (1788–1855)",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Battle_of_Queenston_Heights,_Artist_Unknown.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Battle_of_Queenston_Heights%2C_Artist_Unknown.jpg/960px-Battle_of_Queenston_Heights%2C_Artist_Unknown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 94,
+   "visual": {
+    "kind": "art",
+    "request": "polk",
+    "should_show": "polk",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": true,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "James_Polk_restored.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "caption_line": "President James K. Polk",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:James Polk restored.jpg",
+     "artist": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:James_Polk.jpg\" title=\"File:James Polk.jpg\">James_Polk.jpg</a>: Brady, Mathew B., 1823 (ca.)-1896, photographer.</li>\n<li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Superwikifan\" title=\"User:Superwikifan\">Superwikifan</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Superwikifan\" title=\"User talk:Superwikifan\"><span class=\"signature-talk\">talk</span></a>)</li></ul>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:James_Polk_restored.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/James_Polk_restored.jpg/960px-James_Polk_restored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 95,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 95,
+      "lon": -122,
+      "lat": 48,
+      "width_deg": 22
+     }
+    ],
+    "empire": [
+     {
+      "at": 95,
+      "year": 1880,
+      "names": [
+       "Canada"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 95,
+      "year": 1880,
+      "names": [
+       "United States of America"
+      ]
+     }
+    ],
+    "places": [],
+    "labels": [
+     {
+      "name": "54° 40′",
+      "lon": -131,
+      "lat": 54.7,
+      "from": 95,
+      "until": 95
+     },
+     {
+      "name": "49th PARALLEL",
+      "lon": -118,
+      "lat": 49.6,
+      "from": 96,
+      "until": 96
+     }
+    ],
+    "routes": []
+   }
+  },
+  {
+   "start": 98,
+   "visual": {
+    "kind": "art",
+    "request": "fenian",
+    "should_show": "fenian",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Battle_of_Ridgeway.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Battle of Ridgeway, 1866",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Battle of Ridgeway.jpg",
+     "artist": "",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Battle_of_Ridgeway.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Battle_of_Ridgeway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    }
+   }
+  },
+  {
+   "start": 99,
+   "visual": {
+    "kind": "art",
+    "request": "confederation",
+    "should_show": "confederation",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Fathers_of_Confederation_LAC_c001855.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Fathers of Confederation · after Robert Harris",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Fathers of Confederation LAC c001855.jpg",
+     "artist": "<div class=\"fn value\">\nPhotographer: James Ashfield</div>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fathers_of_Confederation_LAC_c001855.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fathers_of_Confederation_LAC_c001855.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    }
+   }
+  },
+  {
+   "start": 101,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 101,
+      "lon": -110,
+      "lat": 55,
+      "width_deg": 60
+     }
+    ],
+    "empire": [
+     {
+      "at": 101,
+      "year": 1880,
+      "names": [
+       "Canada"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 101,
+      "year": 1880,
+      "names": [
+       "United States of America"
+      ]
+     }
+    ],
+    "places": [],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 102,
+   "visual": {
+    "kind": "art",
+    "request": "alaska check",
+    "should_show": "alaska check",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "alaska_check_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The $7.2 million cheque for Alaska, 1868",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Alaska Purchase (hi-res)",
+     "artist": "Edouard de Stoeckl and William H. Seward",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Alaska_Purchase_(hi-res).jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Alaska_Purchase_%28hi-res%29.jpg/960px-Alaska_Purchase_%28hi-res%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 103,
+   "visual": {
+    "kind": "art",
+    "request": "war plan red",
+    "should_show": "war plan red",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "war_plan_red_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Colour codes of the US war plans of the 1920s and 30s",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "War Plan Red colour designation map",
+     "artist": "Taifarious1",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:War_Plan_Red_colour_designation_map.PNG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/War_Plan_Red_colour_designation_map.PNG/960px-War_Plan_Red_colour_designation_map.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 105,
+   "visual": {
+    "kind": "art",
+    "request": "war plan red",
+    "should_show": "war plan red",
+    "detail": "the plan",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 80
+   },
+   "chosen": {
+    "file": "war_plan_red_0.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "caption_line": "Colour codes of the US war plans of the 1920s and 30s",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "War Plan Red colour designation map",
+     "artist": "Taifarious1",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:War_Plan_Red_colour_designation_map.PNG",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/War_Plan_Red_colour_designation_map.PNG/960px-War_Plan_Red_colour_designation_map.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 106,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 106,
+      "lon": -72,
+      "lat": 44,
+      "width_deg": 26
+     }
+    ],
+    "empire": [
+     {
+      "at": 106,
+      "year": 1938,
+      "names": [
+       "United States"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 106,
+      "year": 1938,
+      "names": [
+       "Canada"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Halifax",
+      "lon": -63.57,
+      "lat": 44.65,
+      "from": 107,
+      "until": 109
+     },
+     {
+      "name": "Montreal",
+      "lon": -73.57,
+      "lat": 45.5,
+      "from": 108,
+      "until": 109
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 107,
+      "points": [
+       [
+        -71.06,
+        42.36
+       ],
+       [
+        -63.57,
+        44.65
+       ]
+      ],
+      "seconds": 2.0
+     },
+     {
+      "at": 108,
+      "points": [
+       [
+        -78,
+        42.5
+       ],
+       [
+        -79.4,
+        43.7
+       ]
+      ],
+      "seconds": 2.0
+     }
+    ]
+   }
+  },
+  {
+   "start": 110,
+   "visual": {
+    "kind": "art",
+    "request": "ottawa",
+    "should_show": "ottawa",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Ottawa_ON_Parliament_Hill.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Parliament Hill, Ottawa",
+    "artist_and_date": "Photo: Wladyslaw [Disk.], CC BY-SA 3.0",
+    "meta": {
+     "title": "File:Ottawa - ON - Parliament Hill.jpg",
+     "artist": "<a href=\"https://de.wikipedia.org/wiki/Benutzer:Taxiarchos228\" class=\"extiw\" title=\"de:Benutzer:Taxiarchos228\">Wladyslaw</a> <a href=\"https://de.wikipedia.org/wiki/Benutzer_Diskussion:Taxiarchos228\" class=\"extiw\" title=\"de:Benutzer Diskussion:Taxiarchos228\"><small>[Disk.]</small></a>",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ottawa_-_ON_-_Parliament_Hill.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Ottawa_-_ON_-_Parliament_Hill.jpg/960px-Ottawa_-_ON_-_Parliament_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 111,
+   "visual": {
+    "kind": "art",
+    "request": "chart_plans",
+    "should_show": "chart_plans",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_plans.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Two secret plans",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Two secret plans",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 112,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 112,
+      "lon": -100,
+      "lat": 46,
+      "width_deg": 60
+     }
+    ],
+    "empire": [
+     {
+      "at": 112,
+      "year": 1938,
+      "names": [
+       "Canada"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 112,
+      "year": 1938,
+      "names": [
+       "United States"
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Seattle",
+      "lon": -122.33,
+      "lat": 47.6,
+      "from": 112,
+      "until": 112
+     },
+     {
+      "name": "Spokane",
+      "lon": -117.4,
+      "lat": 47.66,
+      "from": 112,
+      "until": 112
+     },
+     {
+      "name": "Albany",
+      "lon": -73.75,
+      "lat": 42.65,
+      "from": 112,
+      "until": 112
+     }
+    ],
+    "labels": [],
+    "routes": [
+     {
+      "at": 112,
+      "points": [
+       [
+        -123,
+        49.2
+       ],
+       [
+        -122.33,
+        47.6
+       ]
+      ],
+      "seconds": 1.5
+     },
+     {
+      "at": 112,
+      "points": [
+       [
+        -117.4,
+        49.0
+       ],
+       [
+        -117.4,
+        47.66
+       ]
+      ],
+      "seconds": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "start": 113,
+   "visual": {
+    "kind": "art",
+    "request": "chart_plans",
+    "should_show": "chart_plans",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_plans_2.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Two secret plans",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Two secret plans",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 114,
+   "visual": {
+    "kind": "art",
+    "request": "peace arch",
+    "should_show": "peace arch",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "Peace_Arch.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Peace Arch on the Canada–US border",
+    "artist_and_date": "Photo: P1xbym3, CC BY-SA 3.0",
+    "meta": {
+     "title": "File:Peace Arch.jpg",
+     "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:P1xbym3&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:P1xbym3 (page does not exist)\">P1xbym3</a>",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Peace_Arch.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Peace_Arch.jpg/960px-Peace_Arch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 115,
+   "visual": {
+    "kind": "art",
+    "request": "chart_timeline",
+    "should_show": "chart_timeline",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "chart_timeline.png",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Canada and the USA, 1774 to 1930",
+    "artist_and_date": "Chart: approximate figures",
+    "meta": {
+     "title": "Canada and the USA, 1774 to 1930",
+     "artist": "HistoryStudio",
+     "license": "own work",
+     "page_url": "",
+     "image_url": ""
+    }
+   }
+  },
+  {
+   "start": 116,
+   "visual": {
+    "kind": "art",
+    "request": "quebec church",
+    "should_show": "quebec church",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 21
+   },
+   "chosen": {
+    "file": "Basilique_cath_drale_Notre_Dame_de_Qu_bec.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption_line": "Notre-Dame de Québec, the oldest cathedral north of Mexico",
+    "artist_and_date": "Photo: The Cosmonaut, CC BY-SA 2.5 ca",
+    "meta": {
+     "title": "File:Basilique-cathédrale Notre-Dame de Québec.jpg",
+     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:The_Cosmonaut\" title=\"User:The Cosmonaut\">The Cosmonaut</a>",
+     "license": "CC BY-SA 2.5 ca",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Basilique-cath%C3%A9drale_Notre-Dame_de_Qu%C3%A9bec.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Basilique-cath%C3%A9drale_Notre-Dame_de_Qu%C3%A9bec.jpg/960px-Basilique-cath%C3%A9drale_Notre-Dame_de_Qu%C3%A9bec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 117,
+   "visual": {
+    "kind": "art",
+    "request": "loyalists",
+    "should_show": "loyalists",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 42
+   },
+   "chosen": {
+    "file": "loyalists_0.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Coming of the Loyalists · Henry Sandham",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "Henry Sandham - The Coming of the Loyalists",
+     "artist": "Henry Sandham",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Henry_Sandham_-_The_Coming_of_the_Loyalists.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Henry_Sandham_-_The_Coming_of_the_Loyalists.jpg/960px-Henry_Sandham_-_The_Coming_of_the_Loyalists.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 118,
+   "visual": {
+    "kind": "art",
+    "request": "montgomery death",
+    "should_show": "montgomery death",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "quebec_attack_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Death of General Montgomery in the Attack on Quebec · John Trumbull, 1786",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "John Trumbull - The Death of General Montgomery in the Attack on Quebec, December 31, 1775 - 1832.2 - Yale University Art Gallery",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec,_December_31,_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec%2C_December_31%2C_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg/960px-John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec%2C_December_31%2C_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 119,
+   "visual": {
+    "kind": "art",
+    "request": "confederation",
+    "should_show": "confederation",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 77
+   },
+   "chosen": {
+    "file": "Fathers_of_Confederation_LAC_c001855.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Fathers of Confederation · after Robert Harris",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:Fathers of Confederation LAC c001855.jpg",
+     "artist": "<div class=\"fn value\">\nPhotographer: James Ashfield</div>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fathers_of_Confederation_LAC_c001855.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fathers_of_Confederation_LAC_c001855.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    }
+   }
+  },
+  {
+   "start": 120,
+   "visual": {
+    "kind": "art",
+    "request": "ottawa",
+    "should_show": "ottawa",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 83
+   },
+   "chosen": {
+    "file": "Ottawa_ON_Parliament_Hill.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Parliament Hill, Ottawa",
+    "artist_and_date": "Photo: Wladyslaw [Disk.], CC BY-SA 3.0",
+    "meta": {
+     "title": "File:Ottawa - ON - Parliament Hill.jpg",
+     "artist": "<a href=\"https://de.wikipedia.org/wiki/Benutzer:Taxiarchos228\" class=\"extiw\" title=\"de:Benutzer:Taxiarchos228\">Wladyslaw</a> <a href=\"https://de.wikipedia.org/wiki/Benutzer_Diskussion:Taxiarchos228\" class=\"extiw\" title=\"de:Benutzer Diskussion:Taxiarchos228\"><small>[Disk.]</small></a>",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ottawa_-_ON_-_Parliament_Hill.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Ottawa_-_ON_-_Parliament_Hill.jpg/960px-Ottawa_-_ON_-_Parliament_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 121,
+   "visual": {
+    "kind": "art",
+    "request": "capitol today",
+    "should_show": "capitol today",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "United_States_Capitol_west_front_edit2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The United States Capitol",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "File:United States Capitol west front edit2.jpg",
+     "artist": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg\" title=\"File:United States Capitol - west front.jpg\">United_States_Capitol_-_west_front.jpg</a>: <a href=\"https://en.wikipedia.org/wiki/Architect_of_the_Capitol\" class=\"extiw\" title=\"w:Architect of the Capitol\">Architect of the Capitol</a></li>\n<li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Ottojula\" title=\"User:Ottojula\">O.J.</a></li></ul>",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/960px-United_States_Capitol_west_front_edit2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 122,
+   "visual": {
+    "kind": "art",
+    "request": "parliament",
+    "should_show": "parliament",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 83
+   },
+   "chosen": {
+    "file": "Ottawa_ON_Parliament_Hill.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "Canada's Parliament, Ottawa",
+    "artist_and_date": "Photo: Wladyslaw [Disk.], CC BY-SA 3.0",
+    "meta": {
+     "title": "File:Ottawa - ON - Parliament Hill.jpg",
+     "artist": "<a href=\"https://de.wikipedia.org/wiki/Benutzer:Taxiarchos228\" class=\"extiw\" title=\"de:Benutzer:Taxiarchos228\">Wladyslaw</a> <a href=\"https://de.wikipedia.org/wiki/Benutzer_Diskussion:Taxiarchos228\" class=\"extiw\" title=\"de:Benutzer Diskussion:Taxiarchos228\"><small>[Disk.]</small></a>",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ottawa_-_ON_-_Parliament_Hill.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Ottawa_-_ON_-_Parliament_Hill.jpg/960px-Ottawa_-_ON_-_Parliament_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 123,
+   "visual": {
+    "kind": "map",
+    "views": [
+     {
+      "at": 123,
+      "lon": -98,
+      "lat": 50,
+      "width_deg": 75
+     }
+    ],
+    "empire": [
+     {
+      "at": 123,
+      "year": 1938,
+      "names": [
+       "Canada"
+      ]
+     }
+    ],
+    "rivals": [
+     {
+      "at": 123,
+      "year": 1938,
+      "names": [
+       "United States"
+      ]
+     }
+    ],
+    "places": [],
+    "labels": [],
+    "routes": []
+   }
+  },
+  {
+   "start": 125,
+   "visual": {
+    "kind": "art",
+    "request": "border",
+    "should_show": "border",
+    "detail": "",
+    "kind_label": "",
+    "push": "in_center",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": -1
+   },
+   "chosen": {
+    "file": "border_marker_1.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Canada–US border at the Rainbow Bridge, Niagara",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "U.S.-Canada border, Rainbow Bridge",
+     "artist": "Vidor",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:U.S.-Canada_border,_Rainbow_Bridge.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/U.S.-Canada_border%2C_Rainbow_Bridge.jpg/960px-U.S.-Canada_border%2C_Rainbow_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 126,
+   "visual": {
+    "kind": "art",
+    "request": "peace arch",
+    "should_show": "peace arch",
+    "detail": "",
+    "kind_label": "",
+    "push": "out",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 87
+   },
+   "chosen": {
+    "file": "Peace_Arch.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "caption_line": "The Peace Arch on the Canada–US border",
+    "artist_and_date": "Photo: P1xbym3, CC BY-SA 3.0",
+    "meta": {
+     "title": "File:Peace Arch.jpg",
+     "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:P1xbym3&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:P1xbym3 (page does not exist)\">P1xbym3</a>",
+     "license": "CC BY-SA 3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Peace_Arch.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Peace_Arch.jpg/960px-Peace_Arch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  },
+  {
+   "start": 127,
+   "visual": {
+    "kind": "art",
+    "request": "montgomery death",
+    "should_show": "montgomery death",
+    "detail": "Quebec",
+    "kind_label": "",
+    "push": "detail",
+    "portrait": false,
+    "depth": false,
+    "reuse_of_shot": 0
+   },
+   "chosen": {
+    "file": "quebec_attack_1.jpg",
+    "focus": [
+     0.4,
+     0.45
+    ],
+    "caption_line": "The Death of General Montgomery in the Attack on Quebec · John Trumbull, 1786",
+    "artist_and_date": "Public domain",
+    "meta": {
+     "title": "John Trumbull - The Death of General Montgomery in the Attack on Quebec, December 31, 1775 - 1832.2 - Yale University Art Gallery",
+     "artist": "John Trumbull",
+     "license": "Public domain",
+     "page_url": "https://commons.wikimedia.org/wiki/File:John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec,_December_31,_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg",
+     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec%2C_December_31%2C_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg/960px-John_Trumbull_-_The_Death_of_General_Montgomery_in_the_Attack_on_Quebec%2C_December_31%2C_1775_-_1832.2_-_Yale_University_Art_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+   }
+  }
+ ],
+ "overlays": [
+  {
+   "type": "year_title",
+   "start": 0,
+   "end": 1,
+   "text1": "Quebec City · December 31st",
+   "text2": "",
+   "text3": "",
+   "year": 1775,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 3,
+   "end": 3,
+   "text1": "The fourteenth colony?",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "title_card",
+   "start": 9,
+   "end": 9,
+   "text1": "Why isn't Canada part of",
+   "text2": "The USA?",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 13,
+   "end": 13,
+   "text1": "Won from France",
+   "text2": "",
+   "text3": "",
+   "year": 1763,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 17,
+   "end": 17,
+   "text1": "Articles of Confederation",
+   "text2": "",
+   "text3": "",
+   "year": 1777,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 25,
+   "end": 25,
+   "text1": "The Quebec Act",
+   "text2": "",
+   "text3": "",
+   "year": 1774,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 26,
+   "end": 27,
+   "text1": "Catholic faith · French civil law",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 29,
+   "end": 29,
+   "text1": "\"Impiety, bigotry, persecution, murder and rebellion\"",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 35,
+   "end": 35,
+   "text1": "Benedict",
+   "text2": "Arnold",
+   "text3": "Yes, that Benedict Arnold",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 39,
+   "end": 39,
+   "text1": "December 31st",
+   "text2": "",
+   "text3": "",
+   "year": 1775,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 40,
+   "end": 40,
+   "text1": "Richard",
+   "text2": "Montgomery",
+   "text3": "Killed at Quebec",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 42,
+   "end": 42,
+   "text1": "Daniel",
+   "text2": "Morgan",
+   "text3": "Captured at Quebec",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 43,
+   "end": 43,
+   "text1": "About 400 captured",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 47,
+   "end": 47,
+   "text1": "Guy",
+   "text2": "Carleton",
+   "text3": "Governor of Quebec",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 50,
+   "end": 50,
+   "text1": "Paris",
+   "text2": "",
+   "text3": "",
+   "year": 1783,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 54,
+   "end": 54,
+   "text1": "Loyalists",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 57,
+   "end": 57,
+   "text1": "New Brunswick",
+   "text2": "",
+   "text3": "",
+   "year": 1784,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 59,
+   "end": 59,
+   "text1": "Upper Canada",
+   "text2": "",
+   "text3": "",
+   "year": 1791,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 64,
+   "end": 64,
+   "text1": "War of 1812",
+   "text2": "",
+   "text3": "",
+   "year": 1812,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 69,
+   "end": 69,
+   "text1": "\"A mere matter of marching\" · Thomas Jefferson",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 71,
+   "end": 71,
+   "text1": "William",
+   "text2": "Hull",
+   "text3": "US general",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 72,
+   "end": 72,
+   "text1": "Detroit surrendered · August 1812",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 73,
+   "end": 73,
+   "text1": "Queenston Heights",
+   "text2": "",
+   "text3": "",
+   "year": 1812,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 74,
+   "end": 74,
+   "text1": "Isaac",
+   "text2": "Brock",
+   "text3": "British general · killed 1812",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 77,
+   "end": 77,
+   "text1": "York (Toronto)",
+   "text2": "",
+   "text3": "",
+   "year": 1813,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 81,
+   "end": 81,
+   "text1": "Washington",
+   "text2": "",
+   "text3": "",
+   "year": 1814,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 83,
+   "end": 83,
+   "text1": "Christmas Eve",
+   "text2": "",
+   "text3": "",
+   "year": 1814,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 85,
+   "end": 85,
+   "text1": "Borders changed: none",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 91,
+   "end": 91,
+   "text1": "Tecumseh",
+   "text2": "",
+   "text3": "Shawnee leader · killed 1813",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "name_card",
+   "start": 92,
+   "end": 92,
+   "text1": "Laura",
+   "text2": "Secord",
+   "text3": "Walked ~20 miles · 1813",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 95,
+   "end": 95,
+   "text1": "\"Fifty-four forty or fight!\"",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 96,
+   "end": 96,
+   "text1": "Oregon Treaty",
+   "text2": "",
+   "text3": "",
+   "year": 1846,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 98,
+   "end": 98,
+   "text1": "Fenian raids",
+   "text2": "",
+   "text3": "",
+   "year": 1866,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 99,
+   "end": 99,
+   "text1": "Confederation",
+   "text2": "",
+   "text3": "",
+   "year": 1867,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 104,
+   "end": 104,
+   "text1": "War Plan Red",
+   "text2": "",
+   "text3": "",
+   "year": 1930,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "year_title",
+   "start": 112,
+   "end": 112,
+   "text1": "Defence Scheme No. 1",
+   "text2": "",
+   "text3": "",
+   "year": 1921,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 116,
+   "end": 116,
+   "text1": "1 · a better deal",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 117,
+   "end": 117,
+   "text1": "2 · the Loyalists",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 118,
+   "end": 118,
+   "text1": "3 · two failed invasions",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 119,
+   "end": 119,
+   "text1": "4 · a country of its own",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 124,
+   "end": 124,
+   "text1": "~5,525 miles",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  },
+  {
+   "type": "statement",
+   "start": 127,
+   "end": 128,
+   "text1": "Should Canada have joined in 1775?",
+   "text2": "",
+   "text3": "",
+   "year": 0,
+   "year_to": 0,
+   "eras": []
+  }
+ ],
+ "music": {
+  "calm": [
+   [
+    11,
+    31
+   ],
+   [
+    49,
+    63
+   ],
+   [
+    94,
+    102
+   ],
+   [
+    115,
+    128
+   ]
+  ],
+  "pulse": [
+   [
+    0,
+    10
+   ],
+   [
+    32,
+    48
+   ],
+   [
+    64,
+    82
+   ],
+   [
+    103,
+    114
+   ]
+  ],
+  "hits": [
+   0,
+   4,
+   9,
+   18,
+   25,
+   40,
+   48,
+   58,
+   70,
+   72,
+   81,
+   85,
+   105,
+   111,
+   125
+  ],
+  "drops": [
+   [
+    21,
+    22
+   ],
+   [
+    69,
+    70
+   ],
+   [
+    84,
+    85
+   ]
+  ]
+ }
+}

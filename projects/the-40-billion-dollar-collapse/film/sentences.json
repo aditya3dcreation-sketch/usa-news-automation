@@ -1,0 +1,1580 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.88,
+  "text": "March 23rd, 2023."
+ },
+ {
+  "i": 1,
+  "start": 3.12,
+  "end": 4.933,
+  "text": "Podgorica, Montenegro."
+ },
+ {
+  "i": 2,
+  "start": 5.383,
+  "end": 7.858,
+  "text": "A small airport in a small country."
+ },
+ {
+  "i": 3,
+  "start": 8.098,
+  "end": 11.106,
+  "text": "Two Korean men walk up to passport control."
+ },
+ {
+  "i": 4,
+  "start": 11.346,
+  "end": 13.906,
+  "text": "They are booked on a private flight to Dubai."
+ },
+ {
+  "i": 5,
+  "start": 14.356,
+  "end": 17.279,
+  "text": "They hand over passports from Costa Rica."
+ },
+ {
+  "i": 6,
+  "start": 17.729,
+  "end": 19.478,
+  "text": "The passports are fake."
+ },
+ {
+  "i": 7,
+  "start": 19.928,
+  "end": 22.68,
+  "text": "One of the two men is thirty-one years old."
+ },
+ {
+  "i": 8,
+  "start": 22.92,
+  "end": 27.549,
+  "text": "Less than a year earlier, he had been one of the most famous people in crypto."
+ },
+ {
+  "i": 9,
+  "start": 27.789,
+  "end": 30.264,
+  "text": "His followers called themselves Lunatics."
+ },
+ {
+  "i": 10,
+  "start": 30.504,
+  "end": 32.467,
+  "text": "Investors called him a genius."
+ },
+ {
+  "i": 11,
+  "start": 32.707,
+  "end": 34.477,
+  "text": "And he called his critics poor."
+ },
+ {
+  "i": 12,
+  "start": 34.927,
+  "end": 36.506,
+  "text": "His name is Do Kwon."
+ },
+ {
+  "i": 13,
+  "start": 36.956,
+  "end": 45.575,
+  "text": "Ten months before that morning in Montenegro, the coins he created lost around forty billion dollars of value in a single week."
+ },
+ {
+  "i": 14,
+  "start": 45.815,
+  "end": 47.18,
+  "text": "Not over years."
+ },
+ {
+  "i": 15,
+  "start": 47.42,
+  "end": 48.444,
+  "text": "In days."
+ },
+ {
+  "i": 16,
+  "start": 48.894,
+  "end": 53.545,
+  "text": "A judge would later call it a fraud on an epic, generational scale."
+ },
+ {
+  "i": 17,
+  "start": 53.995,
+  "end": 65.216,
+  "text": "How does a young engineer build one of the biggest projects in crypto, convince hundreds of thousands of people that their money is safe, and then watch it all turn to dust?"
+ },
+ {
+  "i": 18,
+  "start": 65.666,
+  "end": 70.807,
+  "text": "And what happens to the man at the centre of it, when the whole world comes looking for him?"
+ },
+ {
+  "i": 19,
+  "start": 71.257,
+  "end": 75.759,
+  "text": "This is the story of Do Kwon, and the forty billion dollar collapse."
+ },
+ {
+  "i": 20,
+  "start": 78.199,
+  "end": 83.447,
+  "text": "Do Kwon was born in Seoul, South Korea, in 1991."
+ },
+ {
+  "i": 21,
+  "start": 84.297,
+  "end": 86.217,
+  "text": "He was clever, and he knew it."
+ },
+ {
+  "i": 22,
+  "start": 86.637,
+  "end": 96.493,
+  "text": "He went to an elite foreign language high school in Seoul, and then to Stanford University in California, where he studied computer science."
+ },
+ {
+  "i": 23,
+  "start": 97.343,
+  "end": 104.383,
+  "text": "After Stanford, he worked as a software engineer, and then went back to Korea to start his own company."
+ },
+ {
+  "i": 24,
+  "start": 104.803,
+  "end": 106.936,
+  "text": "Something about wireless networks."
+ },
+ {
+  "i": 25,
+  "start": 107.786,
+  "end": 109.13,
+  "text": "It was fine."
+ },
+ {
+  "i": 26,
+  "start": 109.55,
+  "end": 111.043,
+  "text": "It was not big."
+ },
+ {
+  "i": 27,
+  "start": 111.893,
+  "end": 120.683,
+  "text": "But in the late 2010s, there was one place where young, confident engineers could become very rich, very fast."
+ },
+ {
+  "i": 28,
+  "start": 121.533,
+  "end": 122.514,
+  "text": "Crypto."
+ },
+ {
+  "i": 29,
+  "start": 123.364,
+  "end": 133.305,
+  "text": "In 2018, Kwon co-founded a company called Terraform Labs, together with a well-known Korean entrepreneur, Daniel Shin."
+ },
+ {
+  "i": 30,
+  "start": 134.155,
+  "end": 137.334,
+  "text": "Their idea was simple to say and hard to do."
+ },
+ {
+  "i": 31,
+  "start": 138.184,
+  "end": 139.869,
+  "text": "Bitcoin was exciting."
+ },
+ {
+  "i": 32,
+  "start": 140.289,
+  "end": 146.455,
+  "text": "But nobody wants to buy a coffee with money that might be worth thirty percent less by next week."
+ },
+ {
+  "i": 33,
+  "start": 147.305,
+  "end": 150.995,
+  "text": "What crypto needed, they argued, was a stable coin."
+ },
+ {
+  "i": 34,
+  "start": 151.415,
+  "end": 152.866,
+  "text": "A digital dollar."
+ },
+ {
+  "i": 35,
+  "start": 153.286,
+  "end": 160.049,
+  "text": "A coin that would always be worth exactly one dollar, but would live on a blockchain, free from banks."
+ },
+ {
+  "i": 36,
+  "start": 160.899,
+  "end": 163.245,
+  "text": "Stablecoins already existed."
+ },
+ {
+  "i": 37,
+  "start": 163.665,
+  "end": 166.268,
+  "text": "But most of them worked in a boring way."
+ },
+ {
+  "i": 38,
+  "start": 166.688,
+  "end": 173.301,
+  "text": "For every digital dollar, a company kept a real dollar, or something like it, in a bank account."
+ },
+ {
+  "i": 39,
+  "start": 174.151,
+  "end": 175.986,
+  "text": "Kwon had a different idea."
+ },
+ {
+  "i": 40,
+  "start": 178.606,
+  "end": 180.697,
+  "text": "Kwon's system had two coins."
+ },
+ {
+  "i": 41,
+  "start": 181.547,
+  "end": 183.573,
+  "text": "The first was a stablecoin."
+ },
+ {
+  "i": 42,
+  "start": 183.993,
+  "end": 187.172,
+  "text": "It would later be called TerraUSD, or UST."
+ },
+ {
+  "i": 43,
+  "start": 187.592,
+  "end": 190.067,
+  "text": "It was supposed to be worth one dollar."
+ },
+ {
+  "i": 44,
+  "start": 190.487,
+  "end": 191.596,
+  "text": "Always."
+ },
+ {
+  "i": 45,
+  "start": 192.446,
+  "end": 194.537,
+  "text": "The second coin was called Luna."
+ },
+ {
+  "i": 46,
+  "start": 194.957,
+  "end": 198.754,
+  "text": "Luna's price could go up and down like any other crypto."
+ },
+ {
+  "i": 47,
+  "start": 199.604,
+  "end": 202.335,
+  "text": "And the two were tied together by a rule."
+ },
+ {
+  "i": 48,
+  "start": 203.185,
+  "end": 208.369,
+  "text": "At any moment, you could swap one UST for one dollar's worth of Luna."
+ },
+ {
+  "i": 49,
+  "start": 208.789,
+  "end": 213.077,
+  "text": "And you could swap one dollar's worth of Luna for one UST."
+ },
+ {
+  "i": 50,
+  "start": 213.927,
+  "end": 215.804,
+  "text": "Here is why that mattered."
+ },
+ {
+  "i": 51,
+  "start": 216.654,
+  "end": 225.635,
+  "text": "If UST dropped to ninety-nine cents, traders could buy it cheap, swap it for a full dollar of Luna, and keep the difference."
+ },
+ {
+  "i": 52,
+  "start": 226.055,
+  "end": 229.255,
+  "text": "That buying would push UST back up to a dollar."
+ },
+ {
+  "i": 53,
+  "start": 230.105,
+  "end": 234.265,
+  "text": "If UST went above a dollar, traders could do the opposite."
+ },
+ {
+  "i": 54,
+  "start": 235.115,
+  "end": 236.566,
+  "text": "No bank account."
+ },
+ {
+  "i": 55,
+  "start": 236.986,
+  "end": 238.991,
+  "text": "No real dollars in a vault."
+ },
+ {
+  "i": 56,
+  "start": 239.411,
+  "end": 244.403,
+  "text": "Just code, and people chasing small profits, keeping the price in place."
+ },
+ {
+  "i": 57,
+  "start": 245.253,
+  "end": 248.091,
+  "text": "Kwon called it an algorithmic stablecoin."
+ },
+ {
+  "i": 58,
+  "start": 248.941,
+  "end": 251.757,
+  "text": "His critics had another way to describe it."
+ },
+ {
+  "i": 59,
+  "start": 252.607,
+  "end": 255.657,
+  "text": "The only thing holding UST up was Luna."
+ },
+ {
+  "i": 60,
+  "start": 256.077,
+  "end": 261.261,
+  "text": "And the only thing giving Luna its value was that people wanted UST."
+ },
+ {
+  "i": 61,
+  "start": 262.111,
+  "end": 265.183,
+  "text": "As long as people believed, the machine worked."
+ },
+ {
+  "i": 62,
+  "start": 266.033,
+  "end": 270.471,
+  "text": "If they stopped believing, at the same time, there was nothing underneath."
+ },
+ {
+  "i": 63,
+  "start": 273.091,
+  "end": 275.693,
+  "text": "For a while, the machine worked beautifully."
+ },
+ {
+  "i": 64,
+  "start": 276.543,
+  "end": 281.407,
+  "text": "In 2021, Terraform launched a platform called Anchor."
+ },
+ {
+  "i": 65,
+  "start": 282.257,
+  "end": 286.247,
+  "text": "Anchor made an offer that sounded almost too good to be true."
+ },
+ {
+  "i": 66,
+  "start": 287.097,
+  "end": 293.731,
+  "text": "Deposit your UST, your digital dollars, and earn close to twenty percent interest a year."
+ },
+ {
+  "i": 67,
+  "start": 294.581,
+  "end": 299.36,
+  "text": "At the time, a normal bank savings account paid well under one percent."
+ },
+ {
+  "i": 68,
+  "start": 300.21,
+  "end": 301.533,
+  "text": "Twenty percent."
+ },
+ {
+  "i": 69,
+  "start": 301.953,
+  "end": 305.409,
+  "text": "On a coin that was supposed to be as safe as a dollar."
+ },
+ {
+  "i": 70,
+  "start": 306.259,
+  "end": 307.603,
+  "text": "Money poured in."
+ },
+ {
+  "i": 71,
+  "start": 308.453,
+  "end": 311.247,
+  "text": "People moved their savings into UST."
+ },
+ {
+  "i": 72,
+  "start": 311.667,
+  "end": 313.566,
+  "text": "Some moved their whole savings."
+ },
+ {
+  "i": 73,
+  "start": 313.986,
+  "end": 317.015,
+  "text": "In Korea, in America, all over the world."
+ },
+ {
+  "i": 74,
+  "start": 317.865,
+  "end": 322.857,
+  "text": "And as people bought UST, the system created it by burning Luna."
+ },
+ {
+  "i": 75,
+  "start": 323.277,
+  "end": 324.963,
+  "text": "Less Luna in the world."
+ },
+ {
+  "i": 76,
+  "start": 325.383,
+  "end": 327.047,
+  "text": "Higher Luna price."
+ },
+ {
+  "i": 77,
+  "start": 327.897,
+  "end": 333.145,
+  "text": "In early April 2022, Luna hit its highest price ever."
+ },
+ {
+  "i": 78,
+  "start": 333.565,
+  "end": 336.146,
+  "text": "Almost one hundred and twenty dollars."
+ },
+ {
+  "i": 79,
+  "start": 336.996,
+  "end": 341.604,
+  "text": "Together, Luna and UST were worth around sixty billion dollars."
+ },
+ {
+  "i": 80,
+  "start": 342.454,
+  "end": 344.673,
+  "text": "Do Kwon was the king of crypto."
+ },
+ {
+  "i": 81,
+  "start": 345.523,
+  "end": 346.888,
+  "text": "He was everywhere."
+ },
+ {
+  "i": 82,
+  "start": 347.308,
+  "end": 351.788,
+  "text": "On podcasts, on conference stages, and above all, on Twitter."
+ },
+ {
+  "i": 83,
+  "start": 352.638,
+  "end": 355.113,
+  "text": "His fans called themselves Lunatics."
+ },
+ {
+  "i": 84,
+  "start": 355.533,
+  "end": 357.197,
+  "text": "And he loved to fight."
+ },
+ {
+  "i": 85,
+  "start": 358.047,
+  "end": 366.175,
+  "text": "When a British economist, Frances Coppola, criticised the way his stablecoin worked, Kwon answered with one line."
+ },
+ {
+  "i": 86,
+  "start": 367.025,
+  "end": 373.339,
+  "text": "\"I don't debate the poor on Twitter, and sorry I don't have any change on me for her at the moment.\""
+ },
+ {
+  "i": 87,
+  "start": 374.189,
+  "end": 376.451,
+  "text": "He told doubters they would stay poor."
+ },
+ {
+  "i": 88,
+  "start": 376.871,
+  "end": 379.985,
+  "text": "He made public bets that Luna would keep rising."
+ },
+ {
+  "i": 89,
+  "start": 380.835,
+  "end": 386.617,
+  "text": "To protect the peg, Kwon also set up a foundation, the Luna Foundation Guard."
+ },
+ {
+  "i": 90,
+  "start": 387.037,
+  "end": 391.261,
+  "text": "In early 2022 it began buying bitcoin."
+ },
+ {
+  "i": 91,
+  "start": 391.681,
+  "end": 393.515,
+  "text": "Billions of dollars of it."
+ },
+ {
+  "i": 92,
+  "start": 393.935,
+  "end": 397.178,
+  "text": "A war chest, in case UST ever wobbled."
+ },
+ {
+  "i": 93,
+  "start": 398.028,
+  "end": 403.084,
+  "text": "If you're enjoying this story, a like really helps the video reach more people."
+ },
+ {
+  "i": 94,
+  "start": 403.934,
+  "end": 407.347,
+  "text": "Now, there was something the Lunatics did not know."
+ },
+ {
+  "i": 95,
+  "start": 409.967,
+  "end": 412.463,
+  "text": "The machine had already broken once."
+ },
+ {
+  "i": 96,
+  "start": 413.313,
+  "end": 420.78,
+  "text": "In May 2021, a year before the famous collapse, UST slipped well below one dollar."
+ },
+ {
+  "i": 97,
+  "start": 421.63,
+  "end": 423.443,
+  "text": "It was a scary moment."
+ },
+ {
+  "i": 98,
+  "start": 423.863,
+  "end": 427.042,
+  "text": "And then, after a few days, the price came back."
+ },
+ {
+  "i": 99,
+  "start": 427.892,
+  "end": 431.455,
+  "text": "Kwon and Terraform told the world that this was proof."
+ },
+ {
+  "i": 100,
+  "start": 431.875,
+  "end": 433.517,
+  "text": "The algorithm worked."
+ },
+ {
+  "i": 101,
+  "start": 433.937,
+  "end": 435.921,
+  "text": "The system had healed itself."
+ },
+ {
+  "i": 102,
+  "start": 436.771,
+  "end": 438.329,
+  "text": "That was not true."
+ },
+ {
+  "i": 103,
+  "start": 439.179,
+  "end": 443.765,
+  "text": "Years later, in American courts, a very different story came out."
+ },
+ {
+  "i": 104,
+  "start": 444.615,
+  "end": 457.223,
+  "text": "According to prosecutors, while UST was falling, Kwon had arranged for a large trading firm to secretly buy millions of dollars of UST and push the price back up."
+ },
+ {
+  "i": 105,
+  "start": 458.073,
+  "end": 460.591,
+  "text": "It was not the code that saved the peg."
+ },
+ {
+  "i": 106,
+  "start": 461.441,
+  "end": 466.859,
+  "text": "It was a deal, kept hidden from the people who were putting their savings into the system."
+ },
+ {
+  "i": 107,
+  "start": 467.709,
+  "end": 472.211,
+  "text": "And they kept pouring in, because they believed what they had been told."
+ },
+ {
+  "i": 108,
+  "start": 473.061,
+  "end": 475.066,
+  "text": "The machine could not fail."
+ },
+ {
+  "i": 109,
+  "start": 477.686,
+  "end": 480.843,
+  "text": "Saturday, May 7th, 2022."
+ },
+ {
+  "i": 110,
+  "start": 481.693,
+  "end": 485.469,
+  "text": "Large amounts of UST start leaving the market."
+ },
+ {
+  "i": 111,
+  "start": 485.889,
+  "end": 491.201,
+  "text": "Hundreds of millions of dollars, sold or moved out in a short space of time."
+ },
+ {
+  "i": 112,
+  "start": 492.051,
+  "end": 494.142,
+  "text": "On Sunday, UST slips."
+ },
+ {
+  "i": 113,
+  "start": 494.562,
+  "end": 496.162,
+  "text": "Ninety-nine cents."
+ },
+ {
+  "i": 114,
+  "start": 496.582,
+  "end": 497.755,
+  "text": "Ninety-eight."
+ },
+ {
+  "i": 115,
+  "start": 498.605,
+  "end": 500.483,
+  "text": "It does not sound like much."
+ },
+ {
+  "i": 116,
+  "start": 501.333,
+  "end": 506.09,
+  "text": "But in a system built entirely on belief, every cent is a warning."
+ },
+ {
+  "i": 117,
+  "start": 506.94,
+  "end": 509.671,
+  "text": "People start to pull their money out of Anchor."
+ },
+ {
+  "i": 118,
+  "start": 510.091,
+  "end": 511.755,
+  "text": "They sell their UST."
+ },
+ {
+  "i": 119,
+  "start": 512.175,
+  "end": 516.911,
+  "text": "And as they sell, the machine does exactly what it was designed to do."
+ },
+ {
+  "i": 120,
+  "start": 517.761,
+  "end": 520.043,
+  "text": "It swaps their UST for Luna."
+ },
+ {
+  "i": 121,
+  "start": 520.893,
+  "end": 522.28,
+  "text": "More and more Luna."
+ },
+ {
+  "i": 122,
+  "start": 523.13,
+  "end": 527.354,
+  "text": "On Monday, May 9th, UST falls far below a dollar."
+ },
+ {
+  "i": 123,
+  "start": 527.774,
+  "end": 533.278,
+  "text": "The Luna Foundation Guard starts spending its bitcoin reserve to defend the price."
+ },
+ {
+  "i": 124,
+  "start": 534.128,
+  "end": 535.685,
+  "text": "It is not enough."
+ },
+ {
+  "i": 125,
+  "start": 536.535,
+  "end": 539.693,
+  "text": "Every UST that is sold creates more Luna."
+ },
+ {
+  "i": 126,
+  "start": 540.113,
+  "end": 542.225,
+  "text": "More Luna makes Luna cheaper."
+ },
+ {
+  "i": 127,
+  "start": 542.645,
+  "end": 545.333,
+  "text": "Cheaper Luna makes people more afraid."
+ },
+ {
+  "i": 128,
+  "start": 545.753,
+  "end": 548.355,
+  "text": "More afraid people sell more UST."
+ },
+ {
+  "i": 129,
+  "start": 549.205,
+  "end": 551.893,
+  "text": "Economists call this a death spiral."
+ },
+ {
+  "i": 130,
+  "start": 552.743,
+  "end": 554.322,
+  "text": "It is a bank run."
+ },
+ {
+  "i": 131,
+  "start": 554.742,
+  "end": 558.241,
+  "text": "But a bank run that happens in hours, not weeks."
+ },
+ {
+  "i": 132,
+  "start": 558.661,
+  "end": 561.199,
+  "text": "And with no central bank to step in."
+ },
+ {
+  "i": 133,
+  "start": 562.049,
+  "end": 567.233,
+  "text": "As the price falls, Kwon tweets: \"Deploying more capital - steady lads.\""
+ },
+ {
+  "i": 134,
+  "start": 568.083,
+  "end": 574.675,
+  "text": "On May 11th, the Luna Foundation Guard's defence almost holds, and then gives way."
+ },
+ {
+  "i": 135,
+  "start": 575.525,
+  "end": 577.915,
+  "text": "By May 12th, panic is everywhere."
+ },
+ {
+  "i": 136,
+  "start": 578.765,
+  "end": 583.607,
+  "text": "A week earlier, there were around three hundred and fifty million Luna coins."
+ },
+ {
+  "i": 137,
+  "start": 584.027,
+  "end": 586.758,
+  "text": "By the end, there are more than six trillion."
+ },
+ {
+  "i": 138,
+  "start": 587.608,
+  "end": 595.352,
+  "text": "Luna, the coin that had been worth almost one hundred and twenty dollars, is now worth a tiny fraction of a cent."
+ },
+ {
+  "i": 139,
+  "start": 596.202,
+  "end": 601.77,
+  "text": "UST, the coin that was supposed to be worth one dollar forever, is worth a few cents."
+ },
+ {
+  "i": 140,
+  "start": 602.62,
+  "end": 604.732,
+  "text": "The Terra blockchain is stopped."
+ },
+ {
+  "i": 141,
+  "start": 605.152,
+  "end": 607.2,
+  "text": "Exchanges remove Luna."
+ },
+ {
+  "i": 142,
+  "start": 607.62,
+  "end": 608.857,
+  "text": "It is over."
+ },
+ {
+  "i": 143,
+  "start": 609.707,
+  "end": 613.035,
+  "text": "Around forty billion dollars of value is gone."
+ },
+ {
+  "i": 144,
+  "start": 613.455,
+  "end": 614.842,
+  "text": "In about a week."
+ },
+ {
+  "i": 145,
+  "start": 617.462,
+  "end": 619.297,
+  "text": "The numbers are enormous."
+ },
+ {
+  "i": 146,
+  "start": 619.717,
+  "end": 621.637,
+  "text": "But behind them were people."
+ },
+ {
+  "i": 147,
+  "start": 622.487,
+  "end": 624.535,
+  "text": "Hundreds of thousands of them."
+ },
+ {
+  "i": 148,
+  "start": 624.955,
+  "end": 626.597,
+  "text": "Possibly far more."
+ },
+ {
+  "i": 149,
+  "start": 627.017,
+  "end": 632.137,
+  "text": "At sentencing, the judge would estimate there may have been a million victims."
+ },
+ {
+  "i": 150,
+  "start": 632.987,
+  "end": 637.638,
+  "text": "People who had been told this was the safest place to keep their savings."
+ },
+ {
+  "i": 151,
+  "start": 638.488,
+  "end": 649.389,
+  "text": "One victim later stood up in a courtroom in New York and described watching eighty-one thousand dollars turn into thirteen dollars, in the palm of his hand."
+ },
+ {
+  "i": 152,
+  "start": 650.239,
+  "end": 652.565,
+  "text": "The damage did not stop with Terra."
+ },
+ {
+  "i": 153,
+  "start": 653.415,
+  "end": 658.172,
+  "text": "Crypto lenders and funds had made huge bets on Luna and UST."
+ },
+ {
+  "i": 154,
+  "start": 658.592,
+  "end": 662.261,
+  "text": "Over the following months, one after another, they collapsed."
+ },
+ {
+  "i": 155,
+  "start": 663.111,
+  "end": 666.077,
+  "text": "Crypto lenders froze customer withdrawals."
+ },
+ {
+  "i": 156,
+  "start": 666.497,
+  "end": 671.019,
+  "text": "Then a major crypto hedge fund, Three Arrows Capital, went under."
+ },
+ {
+  "i": 157,
+  "start": 671.439,
+  "end": 673.551,
+  "text": "Then lenders that had lent to it."
+ },
+ {
+  "i": 158,
+  "start": 674.401,
+  "end": 683.063,
+  "text": "By November 2022, the crisis had reached one of the biggest crypto exchanges in the world, FTX."
+ },
+ {
+  "i": 159,
+  "start": 683.913,
+  "end": 689.737,
+  "text": "The crypto market lost hundreds of billions of dollars in 2022."
+ },
+ {
+  "i": 160,
+  "start": 690.587,
+  "end": 692.784,
+  "text": "Terra was not the only cause."
+ },
+ {
+  "i": 161,
+  "start": 693.204,
+  "end": 695.231,
+  "text": "But it was the first domino."
+ },
+ {
+  "i": 162,
+  "start": 696.081,
+  "end": 699.366,
+  "text": "In Korea, Terra had been a national story."
+ },
+ {
+  "i": 163,
+  "start": 699.786,
+  "end": 701.322,
+  "text": "Anger was huge."
+ },
+ {
+  "i": 164,
+  "start": 701.742,
+  "end": 706.841,
+  "text": "A man was reported to have broken into the building where Kwon's family lived."
+ },
+ {
+  "i": 165,
+  "start": 707.261,
+  "end": 710.119,
+  "text": "Kwon's wife asked the police for protection."
+ },
+ {
+  "i": 166,
+  "start": 710.969,
+  "end": 712.271,
+  "text": "And Do Kwon?"
+ },
+ {
+  "i": 167,
+  "start": 713.121,
+  "end": 715.105,
+  "text": "He was no longer in Korea."
+ },
+ {
+  "i": 168,
+  "start": 717.725,
+  "end": 722.119,
+  "text": "A few weeks after the crash, Kwon was already working on a plan."
+ },
+ {
+  "i": 169,
+  "start": 722.969,
+  "end": 724.505,
+  "text": "A new blockchain."
+ },
+ {
+  "i": 170,
+  "start": 724.925,
+  "end": 726.205,
+  "text": "A new Luna."
+ },
+ {
+  "i": 171,
+  "start": 726.625,
+  "end": 728.311,
+  "text": "Terra 2.0."
+ },
+ {
+  "i": 172,
+  "start": 729.161,
+  "end": 732.873,
+  "text": "Holders of the old coins would get some of the new ones."
+ },
+ {
+  "i": 173,
+  "start": 733.293,
+  "end": 736.151,
+  "text": "The old chain would live on as Terra Classic."
+ },
+ {
+  "i": 174,
+  "start": 737.001,
+  "end": 738.879,
+  "text": "Many people were furious."
+ },
+ {
+  "i": 175,
+  "start": 739.299,
+  "end": 741.965,
+  "text": "Others, astonishingly, bought in again."
+ },
+ {
+  "i": 176,
+  "start": 742.815,
+  "end": 744.778,
+  "text": "Kwon was living in Singapore."
+ },
+ {
+  "i": 177,
+  "start": 745.628,
+  "end": 748.807,
+  "text": "In Korea, prosecutors were investigating."
+ },
+ {
+  "i": 178,
+  "start": 749.227,
+  "end": 750.805,
+  "text": "Investors were suing."
+ },
+ {
+  "i": 179,
+  "start": 751.225,
+  "end": 757.327,
+  "text": "And in September 2022, a court in Seoul issued a warrant for his arrest."
+ },
+ {
+  "i": 180,
+  "start": 758.177,
+  "end": 761.931,
+  "text": "Korean prosecutors said he was obviously on the run."
+ },
+ {
+  "i": 181,
+  "start": 762.781,
+  "end": 766.067,
+  "text": "Kwon replied on Twitter that he was not on the run."
+ },
+ {
+  "i": 182,
+  "start": 766.487,
+  "end": 769.025,
+  "text": "That he was making no effort to hide."
+ },
+ {
+  "i": 183,
+  "start": 769.875,
+  "end": 772.073,
+  "text": "But he did not say where he was."
+ },
+ {
+  "i": 184,
+  "start": 772.923,
+  "end": 776.037,
+  "text": "Days later, Interpol issued a red notice."
+ },
+ {
+  "i": 185,
+  "start": 776.457,
+  "end": 780.532,
+  "text": "A request to police all over the world to find and arrest him."
+ },
+ {
+  "i": 186,
+  "start": 781.382,
+  "end": 783.601,
+  "text": "Korea cancelled his passport."
+ },
+ {
+  "i": 187,
+  "start": 784.451,
+  "end": 787.715,
+  "text": "Singapore said he was no longer in the country."
+ },
+ {
+  "i": 188,
+  "start": 788.565,
+  "end": 792.063,
+  "text": "For months, nobody officially knew where Do Kwon was."
+ },
+ {
+  "i": 189,
+  "start": 792.913,
+  "end": 798.716,
+  "text": "Then, in early 2023, American regulators sued him for fraud."
+ },
+ {
+  "i": 190,
+  "start": 799.566,
+  "end": 805.134,
+  "text": "And on March 23rd, at the airport in Podgorica, a passport check failed."
+ },
+ {
+  "i": 191,
+  "start": 807.754,
+  "end": 814.709,
+  "text": "Montenegro is a country of around six hundred thousand people, on the Adriatic coast of Europe."
+ },
+ {
+  "i": 192,
+  "start": 815.559,
+  "end": 820.316,
+  "text": "It is not where you would expect one of the world's most wanted men to show up."
+ },
+ {
+  "i": 193,
+  "start": 821.166,
+  "end": 828.675,
+  "text": "Police said Kwon and his companion had tried to board a flight to Dubai with forged Costa Rican passports."
+ },
+ {
+  "i": 194,
+  "start": 829.095,
+  "end": 831.783,
+  "text": "They also found fake Belgian passports."
+ },
+ {
+  "i": 195,
+  "start": 832.633,
+  "end": 837.86,
+  "text": "The man who had once been the king of crypto was now a prisoner in the Balkans."
+ },
+ {
+  "i": 196,
+  "start": 838.71,
+  "end": 844.833,
+  "text": "A Montenegrin court sentenced him to four months in prison for using a forged document."
+ },
+ {
+  "i": 197,
+  "start": 845.683,
+  "end": 847.688,
+  "text": "But that was only the beginning."
+ },
+ {
+  "i": 198,
+  "start": 848.538,
+  "end": 850.287,
+  "text": "Two countries wanted him."
+ },
+ {
+  "i": 199,
+  "start": 850.707,
+  "end": 852.499,
+  "text": "South Korea, his home."
+ },
+ {
+  "i": 200,
+  "start": 852.919,
+  "end": 857.634,
+  "text": "And the United States, where prosecutors had charged him with fraud."
+ },
+ {
+  "i": 201,
+  "start": 858.484,
+  "end": 860.148,
+  "text": "And where he went mattered."
+ },
+ {
+  "i": 202,
+  "start": 860.568,
+  "end": 865.283,
+  "text": "In the United States, fraud on this scale can mean decades in prison."
+ },
+ {
+  "i": 203,
+  "start": 866.133,
+  "end": 870.101,
+  "text": "So began a legal battle that went on for almost two years."
+ },
+ {
+  "i": 204,
+  "start": 870.951,
+  "end": 878.737,
+  "text": "Courts in Montenegro said yes to one country, then the decision was overturned, then the case went back again."
+ },
+ {
+  "i": 205,
+  "start": 879.157,
+  "end": 880.16,
+  "text": "Korea."
+ },
+ {
+  "i": 206,
+  "start": 880.58,
+  "end": 881.711,
+  "text": "America."
+ },
+ {
+  "i": 207,
+  "start": 882.131,
+  "end": 883.133,
+  "text": "Korea."
+ },
+ {
+  "i": 208,
+  "start": 883.553,
+  "end": 884.684,
+  "text": "America."
+ },
+ {
+  "i": 209,
+  "start": 885.534,
+  "end": 888.947,
+  "text": "Kwon stayed in a Montenegrin prison the whole time."
+ },
+ {
+  "i": 210,
+  "start": 889.797,
+  "end": 895.387,
+  "text": "Finally, at the end of 2024, Montenegro made its decision."
+ },
+ {
+  "i": 211,
+  "start": 896.237,
+  "end": 905.282,
+  "text": "On December 31st, 2024, at Podgorica airport, Do Kwon was handed over to American agents."
+ },
+ {
+  "i": 212,
+  "start": 906.132,
+  "end": 909.524,
+  "text": "The next time he arrived somewhere, it was New York."
+ },
+ {
+  "i": 213,
+  "start": 912.144,
+  "end": 919.312,
+  "text": "In January 2025, Kwon stood in a courtroom in Manhattan and pleaded not guilty."
+ },
+ {
+  "i": 214,
+  "start": 920.162,
+  "end": 923.319,
+  "text": "There was already a lot of evidence against him."
+ },
+ {
+  "i": 215,
+  "start": 924.169,
+  "end": 932.532,
+  "text": "The year before, the US Securities and Exchange Commission had taken Terraform and Kwon to a civil trial in New York."
+ },
+ {
+  "i": 216,
+  "start": 932.952,
+  "end": 935.683,
+  "text": "A jury had found them liable for fraud."
+ },
+ {
+  "i": 217,
+  "start": 936.103,
+  "end": 941.841,
+  "text": "Terraform, already bankrupt, agreed to pay around four and a half billion dollars."
+ },
+ {
+  "i": 218,
+  "start": 942.691,
+  "end": 948.942,
+  "text": "The secret of May 2021 was now in court records for everyone to read."
+ },
+ {
+  "i": 219,
+  "start": 949.792,
+  "end": 954.656,
+  "text": "On August 12th, 2025, Do Kwon changed his plea."
+ },
+ {
+  "i": 220,
+  "start": 955.506,
+  "end": 958.77,
+  "text": "He admitted to conspiracy and to wire fraud."
+ },
+ {
+  "i": 221,
+  "start": 959.62,
+  "end": 968.879,
+  "text": "In court, he said that he had made false and misleading statements about why UST had regained its peg in 2021."
+ },
+ {
+  "i": 222,
+  "start": 969.299,
+  "end": 973.949,
+  "text": "He admitted he had not told people that a trading firm had stepped in."
+ },
+ {
+  "i": 223,
+  "start": 974.799,
+  "end": 976.485,
+  "text": "He said he was sorry."
+ },
+ {
+  "i": 224,
+  "start": 977.335,
+  "end": 982.433,
+  "text": "Under his deal, prosecutors agreed to ask for no more than twelve years."
+ },
+ {
+  "i": 225,
+  "start": 983.283,
+  "end": 985.267,
+  "text": "His lawyers asked for five."
+ },
+ {
+  "i": 226,
+  "start": 987.887,
+  "end": 991.002,
+  "text": "December 11th, 2025."
+ },
+ {
+  "i": 227,
+  "start": 991.422,
+  "end": 992.489,
+  "text": "New York."
+ },
+ {
+  "i": 228,
+  "start": 993.339,
+  "end": 998.309,
+  "text": "Judge Paul Engelmayer had read letters from victims all over the world."
+ },
+ {
+  "i": 229,
+  "start": 999.159,
+  "end": 1003.746,
+  "text": "He called what Kwon had done a fraud on an epic, generational scale."
+ },
+ {
+  "i": 230,
+  "start": 1004.596,
+  "end": 1010.271,
+  "text": "He told Kwon that his crime had caused real people to lose forty billion dollars."
+ },
+ {
+  "i": 231,
+  "start": 1010.691,
+  "end": 1011.885,
+  "text": "Real money."
+ },
+ {
+  "i": 232,
+  "start": 1012.305,
+  "end": 1013.863,
+  "text": "Not a paper loss."
+ },
+ {
+  "i": 233,
+  "start": 1014.713,
+  "end": 1021.518,
+  "text": "He said that he believed Kwon had been bitten by the crypto bug, and that he did not think that had changed."
+ },
+ {
+  "i": 234,
+  "start": 1022.368,
+  "end": 1026.976,
+  "text": "He called the defence's request for five years utterly unthinkable."
+ },
+ {
+  "i": 235,
+  "start": 1027.826,
+  "end": 1033.522,
+  "text": "And he said that even the twelve years the prosecutors were asking for was too lenient."
+ },
+ {
+  "i": 236,
+  "start": 1034.372,
+  "end": 1037.081,
+  "text": "His sentence was fifteen years in prison."
+ },
+ {
+  "i": 237,
+  "start": 1037.931,
+  "end": 1041.921,
+  "text": "Kwon also had to give up millions of dollars and property."
+ },
+ {
+  "i": 238,
+  "start": 1042.771,
+  "end": 1045.053,
+  "text": "And his story may not be over."
+ },
+ {
+  "i": 239,
+  "start": 1045.473,
+  "end": 1052.919,
+  "text": "Under the deal, after serving half of his American sentence, he can ask to be transferred to South Korea."
+ },
+ {
+  "i": 240,
+  "start": 1053.769,
+  "end": 1058.355,
+  "text": "Where prosecutors are still waiting for him, with their own charges."
+ },
+ {
+  "i": 241,
+  "start": 1060.975,
+  "end": 1062.447,
+  "text": "So what was Terra?"
+ },
+ {
+  "i": 242,
+  "start": 1063.297,
+  "end": 1065.751,
+  "text": "Was it a fraud from the very first day?"
+ },
+ {
+  "i": 243,
+  "start": 1066.251,
+  "end": 1072.395,
+  "text": "Or a real idea that got out of control, and was then covered up when it started to fail?"
+ },
+ {
+  "i": 244,
+  "start": 1073.245,
+  "end": 1076.765,
+  "text": "The courts did not have to answer that question completely."
+ },
+ {
+  "i": 245,
+  "start": 1077.185,
+  "end": 1081.451,
+  "text": "Kwon pleaded guilty to specific lies, at specific times."
+ },
+ {
+  "i": 246,
+  "start": 1082.301,
+  "end": 1085.331,
+  "text": "But the lesson is not only about one man."
+ },
+ {
+  "i": 247,
+  "start": 1086.181,
+  "end": 1089.274,
+  "text": "Terra promised something that sounds impossible."
+ },
+ {
+  "i": 248,
+  "start": 1089.694,
+  "end": 1096.179,
+  "text": "Money that is as safe as a dollar, that pays twenty percent a year, with nothing solid underneath."
+ },
+ {
+  "i": 249,
+  "start": 1097.029,
+  "end": 1099.717,
+  "text": "Hundreds of thousands of people believed it."
+ },
+ {
+  "i": 250,
+  "start": 1100.137,
+  "end": 1101.908,
+  "text": "Some of them were experts."
+ },
+ {
+  "i": 251,
+  "start": 1102.328,
+  "end": 1104.269,
+  "text": "Some of them were giant funds."
+ },
+ {
+  "i": 252,
+  "start": 1105.119,
+  "end": 1107.167,
+  "text": "Because the price kept going up."
+ },
+ {
+  "i": 253,
+  "start": 1107.587,
+  "end": 1110.446,
+  "text": "And because the man in charge was so certain."
+ },
+ {
+  "i": 254,
+  "start": 1111.296,
+  "end": 1116.821,
+  "text": "Since the collapse, governments around the world have written new rules for stablecoins."
+ },
+ {
+  "i": 255,
+  "start": 1117.241,
+  "end": 1122.681,
+  "text": "Most of them now say that a digital dollar must be backed by something real."
+ },
+ {
+  "i": 256,
+  "start": 1123.531,
+  "end": 1125.814,
+  "text": "In a way, that is Terra's legacy."
+ },
+ {
+  "i": 257,
+  "start": 1126.664,
+  "end": 1128.563,
+  "text": "A rule written because of it."
+ },
+ {
+  "i": 258,
+  "start": 1129.413,
+  "end": 1132.826,
+  "text": "Do Kwon wanted to build money that could never break."
+ },
+ {
+  "i": 259,
+  "start": 1133.676,
+  "end": 1136.215,
+  "text": "He built a machine that ran on belief."
+ },
+ {
+  "i": 260,
+  "start": 1137.065,
+  "end": 1140.99,
+  "text": "And when the belief ran out, so did forty billion dollars."
+ },
+ {
+  "i": 261,
+  "start": 1141.84,
+  "end": 1146.96,
+  "text": "In the end, the man who would not debate the poor made a great many people poorer."
+ },
+ {
+  "i": 262,
+  "start": 1147.81,
+  "end": 1152.802,
+  "text": "And the coin called Luna, named after the moon, came crashing back to earth."
+ }
+]
