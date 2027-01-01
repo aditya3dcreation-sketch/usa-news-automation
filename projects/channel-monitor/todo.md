@@ -41,3 +41,6 @@ Done 26 Dec: Canada (live 24 Dec 15:00 UTC) description cleaned: credits at end,
 ## 2026-12-31
 - Quota hit again at 04:13; re-ran 08:20 UTC. Asked the user whether to move the daily monitor to 08:30 UTC.
 - Byzantine +2 (752), Canada +2 (8); rest flat. Part 3 still 0 views (scheduled/private).
+
+## 2027-01-01
+- Quota OK at 04:13 today. Byzantine +1 (753); everything else flat. Part 3 still 0 views; description still without sources/credits (expected live 2 Jan 00:00 UTC).
