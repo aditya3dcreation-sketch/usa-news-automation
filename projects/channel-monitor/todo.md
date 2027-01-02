@@ -44,3 +44,7 @@ Done 26 Dec: Canada (live 24 Dec 15:00 UTC) description cleaned: credits at end,
 
 ## 2027-01-01
 - Quota OK at 04:13 today. Byzantine +1 (753); everything else flat. Part 3 still 0 views; description still without sources/credits (expected live 2 Jan 00:00 UTC).
+
+## 2027-01-02
+- Part 3 still 0 views at 04:13 UTC, 4 h after the Sat 00:00 UTC slot: it did NOT go public on schedule. Told the user to check Studio visibility.
+- Byzantine +17 (770), best day in 2 weeks. Canada +2 (10).
